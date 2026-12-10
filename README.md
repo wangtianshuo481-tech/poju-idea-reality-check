@@ -1,0 +1,65 @@
+# Poju — idea reality check
+
+**This is not an idea scorer. Bring an idea, a file, or a website; first find the riskiest assumption and the stop line.**
+
+Poju is a personal project. This free package helps you turn what you already have into one question the market can answer, before you spend months building the wrong thing.
+
+Repository: `poju-idea-reality-check` · [中文说明](README.zh-CN.md)
+
+## Start with what you have
+
+You do not need to squeeze everything into one sentence.
+
+- **An idea:** one sentence or a short note is enough.
+- **Files:** a plan, research pack, prototype notes, spreadsheet, or existing project archive.
+- **A website or product:** something already built, even if nobody is using it yet.
+
+## What this free package does
+
+1. Organizes the material you already have.
+2. Separates facts, guesses, and missing evidence.
+3. Lists the strongest reasons the idea may fail.
+4. Names the single riskiest assumption.
+5. Drafts one real-world test with a cost limit, a pass line, and a stop line.
+
+The free package helps you ask the right question. It does not pretend that an AI opinion is market evidence.
+
+## Use it
+
+1. Read the [one-page checklist](checklists/before-you-build.md).
+2. Copy the template that matches your material:
+   - [Idea](templates/idea.md)
+   - [Files or project archive](templates/files.md)
+   - [Website or existing product](templates/website.md)
+3. Fill in the [riskiest assumption and stop line](templates/riskiest-assumption-and-stop-line.md).
+4. If you use an AI assistant, give it the [light skill](skills/poju-light/SKILL.md) and your completed template.
+
+## Poju judges itself
+
+The [case about Poju itself](examples/poju-itself-draft.md) shows the method and what remains unproven. It is not a customer case.
+
+## Honest status
+
+> Status as of 2026-12-11: 0 customers, 0 payments, 0 public calibration cases. We publish the method, our self-verdict, and the empty ledger first; verdicts entered there are locked before testing, and misses stay.
+
+See the empty [public ledger](calibration/README.md): sample size 0, no accuracy claim. Cases enter it only with the material owner's permission, and the number of cases without public permission is disclosed without private details. No invented customers, testimonials, revenue, or success stories; likes, stars, and polite interest do not count as market validation.
+
+## Where the free package stops
+
+Poju Light does **not** do complete market research, recruit people, run ads, conduct interviews, execute a test, or review real results for you. It also does not guarantee that an idea will work.
+
+Free round one runs 2026-12-11 to 2026-12-24 (JST): at most 5 free checkups, 0 customers, 0 payments, and nothing can be bought yet. Bring an idea, files, or a website here: https://poju-ai-check.pages.dev/?source=github
+
+Do not post private files or credentials in a public issue; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Repository map
+
+- `checklists/` — one-page pre-build checklist
+- `templates/` — idea, files, website, and stop-line templates
+- `skills/poju-light/` — light AI skill
+- `examples/` — self-case
+- `calibration/` — public ledger format, sample size 0
+
+## License and brand
+
+The files in this repository are under the [MIT License](LICENSE). MIT covers only this repository and does not grant rights to the “破局 / Poju” name or logo; see the [brand notice](BRAND.md). The core system and client material are not in this repository.
