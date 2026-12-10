@@ -34,6 +34,10 @@ The free package helps you ask the right question. It does not pretend that an A
 3. Fill in the [riskiest assumption and stop line](templates/riskiest-assumption-and-stop-line.md).
 4. If you use an AI assistant, give it the [light skill](skills/poju-light/SKILL.md) and your completed template.
 
+## DIY prompt: corner your idea, then check it for real
+
+[Copy our full prompt, then see the same question checked against public APIs](diy-prompt/README.md) — real links, dated numbers, and what was not checked. 0 customers, 0 payments; the example is our own product.
+
 ## Free dataset: 51 cold-start cases
 
 [51 cold-start cases, sorted by what they required first](datasets/51-cold-start-cases.md) — audience, budget, existing stock, an expired window, or conditions a zero-audience builder could actually test. Failure and warning cases stay in, every number keeps its source and evidence grade, and a [CSV](datasets/51-cold-start-cases.csv) is included. The dataset is in Chinese.

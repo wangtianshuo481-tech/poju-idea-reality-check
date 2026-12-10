@@ -34,6 +34,10 @@
 3. 填好[最危险假设与停止线](templates/riskiest-assumption-and-stop-line.zh-CN.md)。
 4. 如果你用 AI 助手，把[轻量 Skill](skills/poju-light/SKILL.md)和填好的模板一起给它。
 
+## DIY Prompt：先把自己问住，再真查一遍
+
+[复制我们自写的 Prompt 全文，再看同一道题真查公开接口的结果](diy-prompt/README.zh-CN.md)——真链接、带日期的数字、没查什么照实写。客户 0、付款 0，演示题目是破局自己。
+
 ## 免费清单：51 个冷启动案例
 
 [51 个冷启动案例：哪些零受众能抄，哪些要钱要资历](datasets/51-cold-start-cases.md)——先看前置资产，再看数字。失败和警示样本不删，每条保留来源链接、数字口径和证据等级，另有 [CSV](datasets/51-cold-start-cases.csv)。
