@@ -34,6 +34,10 @@
 3. 填好[最危险假设与停止线](templates/riskiest-assumption-and-stop-line.zh-CN.md)。
 4. 如果你用 AI 助手，把[轻量 Skill](skills/poju-light/SKILL.md)和填好的模板一起给它。
 
+## 免费清单：51 个冷启动案例
+
+[51 个冷启动案例：哪些零受众能抄，哪些要钱要资历](datasets/51-cold-start-cases.md)——先看前置资产，再看数字。失败和警示样本不删，每条保留来源链接、数字口径和证据等级，另有 [CSV](datasets/51-cold-start-cases.csv)。
+
 ## 破局判自己
 
 [“破局判自己”案例](examples/poju-itself-draft.zh-CN.md)写了方法、哪些事还没被证明。它不是客户案例。
@@ -59,6 +63,7 @@
 - `skills/poju-light/`：轻量 AI Skill
 - `examples/`：自判案例
 - `calibration/`：公开登记表格式，样本 0
+- `datasets/`：51 个冷启动案例，含前置资产、证据等级和来源
 
 ## 许可证和品牌
 
