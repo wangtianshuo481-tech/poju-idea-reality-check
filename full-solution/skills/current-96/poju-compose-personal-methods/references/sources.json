@@ -1,0 +1,10 @@
+[
+  {
+    "id": "AGENTSKILLS-SPEC",
+    "url": "https://agentskills.io/specification",
+    "type": "官方格式规范",
+    "read_scope": "已读目录、frontmatter、资源及渐进加载和格式校验段落",
+    "used_for": "分开SKILL.md、参考材料和脚本；将格式与内容/实际效果检查分开。",
+    "not_supported": "规范不提供宿主工具或授权，也不保证加载即有效。"
+  }
+]

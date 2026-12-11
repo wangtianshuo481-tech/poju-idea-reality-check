@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": 151,
+  "syntheticProviderCalls": 27,
+  "realProviderCalls": 0,
+  "productionWrites": 0,
+  "recoveryChecks": 135,
+  "scope": "Actual owner-scoped HTTP/SQLite: same-method revisions, preserved limits, exact test version and review, holdout isolation, pagination beyond recent runs, zero-write GET, foreign scope, lost operation lookup and pending stop. Current v21 backup and unchanged author-test contract."
+}

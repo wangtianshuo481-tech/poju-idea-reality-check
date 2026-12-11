@@ -1,0 +1,13 @@
+interface:
+  display_name: 从材料做出能用的成果
+  short_description: 保留原文依据和本人修改，交可编辑文稿、表格、申请片段与明确版本
+  default_prompt: 请用 $poju-make-editable-deliverables 帮我把当前任务做成能用的成果，并接住实际反馈。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

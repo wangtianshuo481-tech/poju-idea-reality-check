@@ -1,0 +1,14 @@
+interface:
+  display_name: 案例证据重建
+  short_description: Reconstruct decision episodes without hindsight or roleplay
+  default_prompt: Use $poju-case-reconstruction to reconstruct this decision episode
+    from its sources.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

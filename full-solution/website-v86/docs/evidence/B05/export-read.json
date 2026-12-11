@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": 32,
+  "realProviderCalls": 0,
+  "syntheticProviderCalls": 2,
+  "productionWrites": 0,
+  "scope": "Actual authenticated read handlers and isolated SQLite: exact original/edited/historical revision; wrong owner/self/task blocked; GET leaves backup payload unchanged apart from generated export and usage-as-of timestamps; every persisted table hash unchanged"
+}

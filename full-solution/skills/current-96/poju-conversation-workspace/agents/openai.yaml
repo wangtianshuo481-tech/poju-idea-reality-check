@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI对话工作区
+  short_description: 设计低学习成本交互、详情资料与方法、可纠改记忆及成果找回，并验证迭代交付
+  default_prompt: 使用 $poju-conversation-workspace 设计破局AI的易用交互、详情管理和成果续接，并给出可验证的迭代开发场景。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,19 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "D01",
+  "record": {
+    "work_id": null,
+    "intent": null,
+    "context_revision": null,
+    "method_name": null,
+    "method_sha256": null,
+    "resource_refs": [],
+    "routing_version": null,
+    "loaded_evidence": [],
+    "actual_steps": [],
+    "artifact_refs": [],
+    "execution_layer": "unknown",
+    "unresolved": []
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

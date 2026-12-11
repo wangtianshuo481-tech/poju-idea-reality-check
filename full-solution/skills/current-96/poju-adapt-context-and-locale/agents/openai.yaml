@@ -1,0 +1,14 @@
+interface:
+  display_name: 按实际处境与地区适配
+  short_description: 分开核对本人语言、地区、资格、资源和偏好，保留同等质量与选择权
+  default_prompt: Use $poju-adapt-context-and-locale to adapt help to the current
+    stated context.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

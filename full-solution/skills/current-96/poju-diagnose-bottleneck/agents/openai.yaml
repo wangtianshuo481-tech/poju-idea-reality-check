@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 破局诊断
+  short_description: 比较有证据的竞争解释，区分必改、可选、无阻塞与证据不足
+  default_prompt: 用 $poju-diagnose-bottleneck 判断这件事卡在哪里以及如何区分。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: 风险与决策防错
+  short_description: 区分风险、可预防错误与结果，核对共同预算并设计拦截、恢复和复盘
+  default_prompt: Use $poju-prevent-decision-errors to help me with my current situation
+    and produce a usable next step.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

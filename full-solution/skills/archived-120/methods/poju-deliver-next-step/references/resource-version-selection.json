@@ -1,0 +1,14 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-deliver-next-step",
+      "resource": "references/method.md",
+      "snapshot_variant": "references/snapshot-variants/references/method.md",
+      "selected": "snapshot",
+      "current_sha256": "a0704188764903b64ae2633fa4727ae2d9a63348db9c28bf58433b59fdafaf72",
+      "snapshot_sha256": "13c39535f176177f54195d4c0d73c34d4d2f761839790e87b771cdaca1a1fbb1"
+    }
+  ]
+}

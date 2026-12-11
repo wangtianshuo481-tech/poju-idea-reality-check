@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 分身协作与调度
+  short_description: 为同一事项调度分身、显示实际运行状态、合并证据和一条整体方案
+  default_prompt: 用 $poju-coordinate-avatars 给这些分身分工并汇成我能采用的一条路线。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

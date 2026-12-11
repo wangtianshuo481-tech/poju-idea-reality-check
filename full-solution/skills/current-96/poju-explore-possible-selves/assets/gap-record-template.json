@@ -1,0 +1,23 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "C02",
+  "record": {
+    "preserved_values": [],
+    "constraints": [],
+    "directions": [],
+    "key_unknown": null,
+    "trial": {
+      "kind": "unknown",
+      "status": "not_started",
+      "cost_limit": null,
+      "permission_basis": null
+    },
+    "before_expectation": null,
+    "actual_observations": [],
+    "external_feedback": [],
+    "direction_update": "unknown",
+    "real_experience_claim": false,
+    "next_choice": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

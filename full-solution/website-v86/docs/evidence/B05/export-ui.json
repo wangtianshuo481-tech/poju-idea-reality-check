@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": 24,
+  "scope": "Controlled React handlers: dirty/version conflicts, double click, failure/retry, owner ABA, unmount, second read, download receipt; not real browser/mobile",
+  "realProviderCalls": 0,
+  "productionWrites": 0
+}

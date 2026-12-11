@@ -1,0 +1,13 @@
+interface:
+  display_name: 推进联系并接住真实回复
+  short_description: 把找人、联系稿、发送状态、回复与有限跟进接成同一事项的连续操作
+  default_prompt: 请用 $poju-run-outreach-conversations 帮我把当前任务做成能用的成果，并接住实际反馈。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

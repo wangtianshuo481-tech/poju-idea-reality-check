@@ -1,0 +1,13 @@
+interface:
+  display_name: 目标转私有可复用方法包
+  short_description: 按目标把研究和材料编成自己的方法包，私有保存、按需再用并根据反馈修订
+  default_prompt: 用 $poju-compose-personal-methods 把这次目标与资料整理成可复用的私有方法包，保留来源并为下次调用做准备。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

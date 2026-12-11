@@ -1,0 +1,13 @@
+interface:
+  display_name: 安排会议并落实双方承诺
+  short_description: 核时区和真实空档，接续改期、会前材料、会后决议及各方承担的工作
+  default_prompt: 请用 $poju-coordinate-meetings-and-promises 帮我把当前任务做成能用的成果，并接住实际反馈。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

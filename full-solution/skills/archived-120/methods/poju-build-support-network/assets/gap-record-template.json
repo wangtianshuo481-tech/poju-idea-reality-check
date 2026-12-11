@@ -1,0 +1,18 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B03",
+  "record": {
+    "support_gap": null,
+    "candidate": null,
+    "role": null,
+    "consent_state": "unknown",
+    "scope": null,
+    "cadence": null,
+    "burden_limit": null,
+    "privacy_boundary": null,
+    "actual_help": [],
+    "fallback": null,
+    "exit_condition": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: 竞争假设辨别
+  short_description: Distinguish explanations with evidence and measurement checks
+  default_prompt: Use $poju-hypothesis-discrimination to compare competing explanations
+    and identify a safe discriminating observation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

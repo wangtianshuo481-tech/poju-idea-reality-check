@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": 217,
+  "formats": [
+    "DOCX",
+    "PDF",
+    "PPTX",
+    "TXT"
+  ],
+  "realProviderCalls": 0,
+  "productionWrites": 0,
+  "scope": "Actual local product renderers and OOXML editability; Office/PDF visual conversion checked separately",
+  "fontSHA256": "f484e5bcaa5c6488deb45fe11cb84675437ce1ea4085ee31ddca46afd8c08667"
+}

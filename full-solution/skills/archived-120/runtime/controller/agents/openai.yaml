@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局连续对话总控
+  short_description: 从阻塞诊断到干预设计、路线比较、行动交付和反馈复盘的连续破局对话
+  default_prompt: 请使用 $poju-breakthrough-dialogue 为我的困境设计破局路径，并给出现在可执行的下一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

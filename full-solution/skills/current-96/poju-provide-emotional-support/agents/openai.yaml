@@ -1,0 +1,13 @@
+interface:
+  display_name: 提供有分寸的情绪支持
+  short_description: 理解具体感受，保留事实与自主选择，并按需要接到可用帮助
+  default_prompt: 请用 $poju-provide-emotional-support 回应我现在的难处，并按我需要的方式帮忙。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

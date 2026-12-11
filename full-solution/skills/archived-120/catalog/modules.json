@@ -1,0 +1,15 @@
+{
+  "sharded": true,
+  "parts": [
+    "modules.part-01.json",
+    "modules.part-02.json",
+    "modules.part-03.json",
+    "modules.part-04.json",
+    "modules.part-05.json",
+    "modules.part-06.json",
+    "modules.part-07.json",
+    "modules.part-08.json",
+    "modules.part-09.json"
+  ],
+  "reassemble": "python3 full-solution/tools/reassemble_modules.py <this-directory>"
+}

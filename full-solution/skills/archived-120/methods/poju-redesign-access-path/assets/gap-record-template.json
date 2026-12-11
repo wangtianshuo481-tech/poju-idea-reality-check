@@ -1,0 +1,23 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B02",
+  "record": {
+    "goal": null,
+    "jurisdiction": null,
+    "rule_as_of": null,
+    "source_refs": [],
+    "eligibility": "unknown",
+    "documents": [],
+    "case_reference": null,
+    "submission_state": "not_started",
+    "receipt_ref": null,
+    "provider_capacity": "unknown",
+    "closed_loop": false,
+    "resolution": "unknown",
+    "got_help": null,
+    "need_met": null,
+    "outcome_evidence": [],
+    "next_owner": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

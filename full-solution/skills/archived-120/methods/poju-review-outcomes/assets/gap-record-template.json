@@ -1,0 +1,20 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B08",
+  "record": {
+    "baseline": null,
+    "observed_at": null,
+    "support_received": [],
+    "assisted_output": null,
+    "independent_observations": [],
+    "independent_improvement": null,
+    "real_outcomes": [],
+    "outcome_evidence": [],
+    "costs": [],
+    "harms": [],
+    "maintenance_observations": [],
+    "missing_status": "unknown",
+    "proposed_update": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

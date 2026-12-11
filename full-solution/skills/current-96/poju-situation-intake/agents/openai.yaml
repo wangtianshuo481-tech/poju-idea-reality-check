@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 人心与处境理解
+  short_description: 从本人原话还原意图、目标与处境，分清事实、推测和待确认项
+  default_prompt: 用 $poju-situation-intake 理清这段求助中哪些事情需要本人确认。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

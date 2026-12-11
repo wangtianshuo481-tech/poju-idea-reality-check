@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 下一步交付
+  short_description: 把用户选定的方向转成限时可编辑的行动、成果和成功信号
+  default_prompt: 用 $poju-deliver-next-step 把我选好的路径做成今天能完成的一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

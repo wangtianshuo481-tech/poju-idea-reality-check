@@ -1,0 +1,14 @@
+interface:
+  display_name: 交付容易使用的帮助
+  short_description: 按阅读、设备、网络和操作方式提供可用成果，保留关键条件与选择权
+  default_prompt: Use $poju-deliver-accessible-help to deliver a usable result in
+    the user’s requested format.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

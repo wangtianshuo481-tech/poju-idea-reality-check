@@ -1,0 +1,14 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-evaluate-skill-system",
+      "resource": "references/evaluation_contract.md",
+      "snapshot_variant": "references/snapshot-variants/references/evaluation_contract.md",
+      "selected": "current_retained",
+      "current_sha256": "a6089acf63a9e64654288d9ef01ff0b63af528b33e235fed31fbb6fb5be28ee2",
+      "snapshot_sha256": "804033a9ccf4a87cb343395e6a6f8cd44fa8fc45b05c86c216a0732259763548"
+    }
+  ]
+}

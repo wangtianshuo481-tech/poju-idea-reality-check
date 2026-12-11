@@ -1,0 +1,5 @@
+name: "poju_agent_ops"
+title: "破局Agent运行纪律契约台账验证门"
+description: "开管线轮、派子agent、做对外动作或改方法论前调用：运行契约、并行只读单写者、熔断、幂等台账拦截重复、失败码计数、干净reviewer、记忆晋升门与评测纪律。"
+category: "Work and knowledge"
+include_in_prompt: false

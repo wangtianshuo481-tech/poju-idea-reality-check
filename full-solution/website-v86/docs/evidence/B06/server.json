@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": 111,
+  "syntheticProviderCalls": 12,
+  "realProviderCalls": 0,
+  "productionWrites": 0,
+  "scope": "Actual HTTP/SQLite: current input, supplied materials, exact quotes, wrong identity, metadata-only rejection, tamper-resistant relationships, source update/withdrawal, independent task, read-only view, writer21 and v21 restore; semantic mismatch intentionally remains unverified"
+}

@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI界面设计与验收
+  short_description: 统一破局AI的界面风格、分身协作状态与完整操作验收
+  default_prompt: 使用 $poju-ui-review，把当前破局AI页面的视觉、任务状态和完整操作路径一起审查并提出可验收改动。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

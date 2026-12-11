@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 分身材料整理
+  short_description: 读懂获准的对话与材料，按目标分配给合适分身，逐步补齐并保留可查来源
+  default_prompt: 用 $poju-organize-avatar-context 把这段已获准的对话拆成事项、分身建议和分批配料预览。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: 用真实回执衔接外部执行
+  short_description: 区分工具请求和实际效果，按同一动作处理超时、重复、撤回和跨设备接续
+  default_prompt: 请用 $poju-run-receipt-workflows 帮我把当前任务做成能用的成果，并接住实际反馈。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

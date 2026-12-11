@@ -1,0 +1,21 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B06",
+  "record": {
+    "stage_goal": null,
+    "recipient": null,
+    "approver": null,
+    "requirements_source": null,
+    "hypothesis": null,
+    "test": null,
+    "decision_criterion": null,
+    "praise_evidence": [],
+    "trial_evidence": [],
+    "adoption_evidence": [],
+    "payment_evidence": [],
+    "benefit_evidence": [],
+    "maintenance": null,
+    "next_decision": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

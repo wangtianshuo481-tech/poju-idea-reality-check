@@ -1,0 +1,13 @@
+interface:
+  display_name: 中断后重新接着走
+  short_description: 在用户回来、暂停恢复或计划搁置后，保留有效成果并选择当前可承担的下一步
+  default_prompt: 用 $poju-reconnect-after-interruption 帮我从中断处重新接着走，保留已有成果并减轻负担。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: 破局机制公式编译
+  short_description: 将有出处的人生节点编成带条件、动作、反馈、失效分支与验证记录的可用方法
+  default_prompt: Use $poju-compile-breakthrough-formulas to turn documented historical
+    episodes into conditional methods and executable artifacts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

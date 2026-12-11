@@ -1,0 +1,19 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B04",
+  "record": {
+    "requested_change": null,
+    "known_facts": [],
+    "assumptions": [],
+    "decision_authority": null,
+    "dependencies": [],
+    "possible_consequences": [],
+    "policy_source": null,
+    "deadline": null,
+    "routes": [],
+    "chosen_route": null,
+    "draft": null,
+    "exit_condition": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

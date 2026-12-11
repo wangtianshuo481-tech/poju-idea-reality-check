@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": 26,
+  "scope": "Actual client validators and controlled React handlers: pending semantic status, explicit contradiction, ephemeral review reset, unavailable quote, forged pointers/text, legacy, same owner/generation/task/message, ABA and timeout; not real browser/mobile",
+  "realProviderCalls": 0,
+  "productionWrites": 0
+}

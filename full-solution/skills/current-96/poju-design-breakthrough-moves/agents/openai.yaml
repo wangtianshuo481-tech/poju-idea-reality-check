@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局路径与干预设计
+  short_description: 针对真实阻塞设计能改变条件的新路径，比较代价并交付可执行验证
+  default_prompt: 请使用 $poju-design-breakthrough-moves 为我的困境设计具体破局路径和第一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

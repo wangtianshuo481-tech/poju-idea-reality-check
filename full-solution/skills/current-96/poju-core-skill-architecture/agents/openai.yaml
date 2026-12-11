@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI 核心技能分层
+  short_description: 审查核心方法的安装位置、权限、版本和按需调用，并验证反馈与资料隔离
+  default_prompt: 用 $poju-core-skill-architecture 拆分这段破局AI流程并检查权限和验收。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

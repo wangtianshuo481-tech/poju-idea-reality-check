@@ -1,0 +1,13 @@
+interface:
+  display_name: 把机会与成果接到真实采用
+  short_description: 结合当前处境完成把机会与成果接到真实采用，交付可用结果并保留未知、代价与后续选择。
+  default_prompt: 使用 $poju-build-adoption-path，结合我的处境完成当前请求，交付可用结果并说明未知和下一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

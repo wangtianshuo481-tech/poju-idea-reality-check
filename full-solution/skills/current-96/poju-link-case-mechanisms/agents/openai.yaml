@@ -1,0 +1,14 @@
+interface:
+  display_name: 历史阶段与当前处境关联
+  short_description: 按机制、前提和差异关联人物阶段，生成可核对的小步尝试方案
+  default_prompt: Use $poju-link-case-mechanisms to connect a historical episode to
+    my current situation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

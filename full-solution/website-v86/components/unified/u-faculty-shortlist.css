@@ -1,0 +1,8 @@
+.uj-shortlist{margin:10px 0;padding:0 12px;border:1px solid var(--ug-line,#d9e0eb);border-radius:10px}
+.uj-shortlist>details>summary{min-height:44px;box-sizing:border-box;padding-block:10px;cursor:pointer;color:var(--accent,#4338ca);font-weight:600}
+.uj-shortlist-body{padding-bottom:10px}
+.uj-shortlist-results{display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.uj-shortlist-item{padding:8px 10px;border:1px solid var(--ug-line,#d9e0eb);border-radius:8px;overflow-wrap:anywhere}
+.uj-shortlist-item>p,.uj-shortlist-notice{margin:4px 0}
+.uj-shortlist-actions{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.uj-shortlist-actions button,.uj-save-faculty{min-height:44px}

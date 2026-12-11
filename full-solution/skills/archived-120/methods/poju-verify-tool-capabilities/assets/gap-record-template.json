@@ -1,0 +1,18 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "D02",
+  "record": {
+    "operation_id": null,
+    "input_fingerprint": null,
+    "scope_ref": null,
+    "authorization_ref": null,
+    "capability_state": "unknown",
+    "reservation_ref": null,
+    "execution_state": "not_started",
+    "receipt_ref": null,
+    "original_operation_lookup": "not_done",
+    "next_action": null,
+    "unresolved": []
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

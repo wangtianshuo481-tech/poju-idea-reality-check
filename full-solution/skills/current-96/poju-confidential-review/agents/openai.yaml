@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI保密与技术审查
+  short_description: 在内部分析、开发与对外材料之间核对披露范围，保护未公开技术及专利准备资料
+  default_prompt: 使用 $poju-confidential-review 审查破局AI材料的披露范围，保留内部技术底稿并给出必要修改。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

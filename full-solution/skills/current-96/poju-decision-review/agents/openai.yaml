@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局方案检视
+  short_description: 检查案例偏差、关键任务、失败条件与小规模验证，形成有据的下一步行动
+  default_prompt: 使用 $poju-decision-review 检视当前破局方案，找出最重要的证据缺口并给出下一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

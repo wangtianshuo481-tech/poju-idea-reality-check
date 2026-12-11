@@ -1,0 +1,13 @@
+interface:
+  display_name: 选择合适的陪伴帮助
+  short_description: 依据当前目标、容量、节奏和真实变化，选择主动帮助、减负、等待或保持安静
+  default_prompt: 用 $poju-choose-companion-intervention 判断此刻怎样帮助用户，并接到相关破局方法。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

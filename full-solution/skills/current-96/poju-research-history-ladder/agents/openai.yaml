@@ -1,0 +1,14 @@
+interface:
+  display_name: 全球人物阶梯研究
+  short_description: 从全球人物资料逐层筛选并深挖节点，用深读反馈修正初筛、机制公式与研究缺口
+  default_prompt: Use $poju-research-history-ladder to research a global historical
+    cohort through traceable depth levels and feedback passes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

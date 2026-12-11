@@ -1,0 +1,14 @@
+interface:
+  display_name: 阶段目标与破局值
+  short_description: 把个人目标转成可核对的阶段标准，区分状态、完成度与整体进度
+  default_prompt: Use $poju-contract-stage-goals to define a stage target and explain
+    its completion score.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

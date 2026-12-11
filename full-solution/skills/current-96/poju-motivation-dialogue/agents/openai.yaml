@@ -1,0 +1,13 @@
+interface:
+  display_name: 矛盾动机与改变对话
+  short_description: 面向分身连续对话的矛盾动机与改变对话，根据本人处境组织事实、决策和下一步
+  default_prompt: 请使用 $poju-motivation-dialogue 帮我推进当前破局事项。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "按处境检索并据证据回答"
+  short_description: "面向分身连续对话的按处境检索并据证据回答，根据本人处境组织事实、决策和下一步"
+  default_prompt: "请使用 $poju-ground-retrieval 帮我推进当前破局事项。"

@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI项目理解
+  short_description: 统一破局AI的产品目标、交互机制、已确认需求和优势证据，防止旧版本混用
+  default_prompt: 使用 $poju-project-context 理解破局AI的当前产品方向，区分特色、待验证优势和实际实现。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

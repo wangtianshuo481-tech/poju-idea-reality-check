@@ -1,0 +1,5 @@
+name: "poju_imitate"
+title: "破局模仿系统查库借机制"
+description: "做产品、分发或交付前先查108机制资料库选自写模板/代码，单变量真测并回写真实数据；只借机制不抄代码文案。"
+category: "Work and knowledge"
+include_in_prompt: false

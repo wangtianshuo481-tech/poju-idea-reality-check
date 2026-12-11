@@ -1,0 +1,14 @@
+interface:
+  display_name: 研究来源与用途登记
+  short_description: 登记材料的出处、版本、用途、许可冲突与来源依赖，支持可检查复用
+  default_prompt: Use $poju-register-research-sources to register research material
+    and its permitted use.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

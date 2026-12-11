@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI目标与方法检索
+  short_description: 按目标找已有方法、多源依据与反例，补能力覆盖并交接个人可用方法包
+  default_prompt: 用 $poju-discover-evidence 按我的目标找可复用方法和证据，列出已覆盖与还需补齐的能力。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

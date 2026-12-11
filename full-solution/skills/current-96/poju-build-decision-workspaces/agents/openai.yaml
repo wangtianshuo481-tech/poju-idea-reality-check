@@ -1,0 +1,13 @@
+interface:
+  display_name: 把选择与证据做成可核工作台
+  short_description: 用真实约束、偏好、证据和事前记录比较选择，展示会改变结论的条件
+  default_prompt: 请用 $poju-build-decision-workspaces 帮我把当前几个选择及其依据比较清楚。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

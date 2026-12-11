@@ -1,0 +1,19 @@
+.pd-manual-check {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.pd-manual-check h3 {
+  margin: 0 0 5px;
+  color: var(--ink);
+  font-size: 18px;
+}
+
+.pd-manual-check > p {
+  margin: 0 0 12px;
+}
+
+.pd-manual-check textarea {
+  scroll-margin-top: 112px;
+}

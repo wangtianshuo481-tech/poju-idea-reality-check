@@ -1,0 +1,13 @@
+interface:
+  display_name: 按当时信息复盘决策
+  short_description: 冻结历史资料与预测记录，检查事后信息泄漏并区分回放与前瞻验证
+  default_prompt: 使用 $poju-replay-decisions 按当时可得资料复盘这个决策，并保留未知与未来信息泄漏的边界。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

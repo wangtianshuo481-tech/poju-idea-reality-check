@@ -1,0 +1,20 @@
+{
+  "relocated_content_integrity": {
+    "manifest_files_verified": 1392,
+    "canonical_main_files_verified": 119,
+    "canonical_resources_verified": 1150,
+    "python_files_syntax_checked": 128,
+    "catalog_phase_coverage_verified": true,
+    "current_runtime_catalog_matches": true
+  },
+  "relocated_runtime_smoke": {
+    "canonical_methods_loaded": 119,
+    "explicit_intent_routes_checked": 9,
+    "pause_and_external_action_boundaries_checked": true,
+    "external_accounts_used": 0,
+    "model_calls": 0
+  },
+  "changed_main_rejected": true,
+  "unsafe_manifest_paths_rejected": 4,
+  "relocation_fixture_removed": true
+}

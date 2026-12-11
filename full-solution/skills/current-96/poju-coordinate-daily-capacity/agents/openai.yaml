@@ -1,0 +1,13 @@
+interface:
+  display_name: 把日常责任排成可承担安排
+  short_description: 把工作、照护、准备、通勤和休息放入同一时间账，支持认领、跳过与重排
+  default_prompt: 请用 $poju-coordinate-daily-capacity 帮我把当前任务做成能用的成果，并接住实际反馈。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

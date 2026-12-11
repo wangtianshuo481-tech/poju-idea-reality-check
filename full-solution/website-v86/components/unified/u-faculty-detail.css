@@ -1,0 +1,12 @@
+.uj-faculty-details{display:grid;gap:12px;padding-top:8px}
+.uj-faculty-details p{margin:0}
+.uj-faculty-facts{display:grid;grid-template-columns:minmax(6.5rem,max-content) minmax(0,1fr);gap:7px 10px;margin:0}
+.uj-faculty-facts dt{font-weight:650}
+.uj-faculty-facts dd{margin:0;overflow-wrap:anywhere}
+.uj-faculty-facts ul,.uj-faculty-sources{display:grid;gap:3px;margin:0;padding-inline-start:1rem}
+.uj-faculty-research,.uj-faculty-guidance{display:grid;gap:5px;border-top:1px solid var(--ug-line,#d9e0eb);padding-top:10px}
+.uj-faculty-guidance :where(ol,ul){margin-block:2px 6px}
+@media(max-width:370px){
+ .uj-faculty-facts{grid-template-columns:1fr;gap:3px}
+ .uj-faculty-facts dd+dt{margin-top:5px}
+}

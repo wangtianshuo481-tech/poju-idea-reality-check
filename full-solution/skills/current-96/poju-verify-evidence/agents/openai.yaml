@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 证据与案例核验
+  short_description: 逐条核对出处、限定语、适用条件、专业归因及独立反例
+  default_prompt: 用 $poju-verify-evidence 核对这些材料是否真的支持当前判断。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

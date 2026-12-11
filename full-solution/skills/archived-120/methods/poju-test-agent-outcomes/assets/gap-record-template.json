@@ -1,0 +1,24 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "D03",
+  "record": {
+    "evidence_layer": "unknown",
+    "population": null,
+    "stage": null,
+    "arms": {
+      "usual_support": null,
+      "gpt_support": null,
+      "full_system": null
+    },
+    "primary_outcome": null,
+    "followup_window": null,
+    "allocation": null,
+    "baseline_plan": null,
+    "cost_and_harm_plan": null,
+    "actual_use_plan": null,
+    "missing_data_plan": null,
+    "claims_causal_life_gain": false,
+    "observed_data_refs": []
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

@@ -1,0 +1,7 @@
+{
+  "now": "2026-11-28T10:00:00+09:00",
+  "event": {"id": "synthetic-review-1", "kind": "scheduled_check"},
+  "state": {"lifecycle": "active", "goal_version": 2, "context_current": true, "capacity_minutes": 20, "task_minutes": 45, "unanswered_checkins": 0},
+  "preferences": {"outreach_enabled": true, "timezone": "Asia/Tokyo", "quiet_hours": {"start": "22:00", "end": "08:00"}, "min_gap_minutes": 720, "max_unanswered_checkins": 2},
+  "signals": {"due": true}
+}

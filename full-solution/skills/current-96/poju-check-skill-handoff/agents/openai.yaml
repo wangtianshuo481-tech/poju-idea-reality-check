@@ -1,0 +1,14 @@
+interface:
+  display_name: 技能结果交接检查
+  short_description: 核对任务身份、输入版本与可写范围，让方法结果正确交回协调层
+  default_prompt: Use $poju-check-skill-handoff to handle this Poju task with current
+    context and explicit results.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

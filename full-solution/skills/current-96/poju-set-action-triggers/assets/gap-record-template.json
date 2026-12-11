@@ -1,0 +1,17 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B01",
+  "record": {
+    "target_behavior": null,
+    "last_event": null,
+    "cue": null,
+    "friction": null,
+    "environment_change": null,
+    "response": null,
+    "capacity_check": null,
+    "interruption_reason": null,
+    "restart_plan": null,
+    "actual_observation": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

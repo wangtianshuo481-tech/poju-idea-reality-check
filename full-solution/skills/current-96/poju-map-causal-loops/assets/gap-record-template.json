@@ -1,0 +1,18 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B05",
+  "record": {
+    "observed_variable": null,
+    "unit": null,
+    "causal_links": [],
+    "leading_signal": null,
+    "result_window": null,
+    "window_basis": null,
+    "costs": [],
+    "rebound_signals": [],
+    "stop_conditions": [],
+    "actual_observations": [],
+    "decision": "unknown"
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

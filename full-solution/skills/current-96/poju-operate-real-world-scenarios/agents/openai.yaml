@@ -1,0 +1,13 @@
+interface:
+  display_name: 把破局方法接成真实任务
+  short_description: 按108项方法的具体场景选择执行链，核对当前产物、工具、回执与下一分支
+  default_prompt: 请用 $poju-operate-real-world-scenarios 帮我把当前任务做成能用的成果，并接住实际反馈。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

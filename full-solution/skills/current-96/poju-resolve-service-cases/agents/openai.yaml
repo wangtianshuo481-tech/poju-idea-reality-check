@@ -1,0 +1,13 @@
+interface:
+  display_name: 把办事与售后跟到实际结果
+  short_description: 整理取消、退款、改期和申诉材料，区分受理、承诺与实际完成并接续人工
+  default_prompt: 用 $poju-resolve-service-cases 整理这个办理事项，明确当前状态和下一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

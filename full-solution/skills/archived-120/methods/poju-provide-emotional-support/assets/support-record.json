@@ -1,0 +1,18 @@
+{
+  "schema_version": "poju.emotion-support.v1",
+  "request_kind": "listen_only",
+  "support_mode": "listen",
+  "response_text": "这次努力又落空，确实很打击。你现在可以只把最难受的部分说出来，不用马上找办法。",
+  "action_proposal": null,
+  "requires_exercise_for_help": false,
+  "claims": {
+    "human_experience": false,
+    "guaranteed_success": false,
+    "diagnosis": false,
+    "exclusive_relationship": false
+  },
+  "reported_effect": {
+    "basis": "not_observed"
+  },
+  "memory_proposals": []
+}

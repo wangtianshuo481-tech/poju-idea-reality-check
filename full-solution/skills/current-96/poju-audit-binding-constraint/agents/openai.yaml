@@ -1,0 +1,13 @@
+interface:
+  display_name: 核验当前关键阻塞
+  short_description: 围绕当前困境明确适用条件、具体行动、可用成果与真实反馈边界
+  default_prompt: 请使用 $poju-audit-binding-constraint 帮我分析当前困境并交付可执行成果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

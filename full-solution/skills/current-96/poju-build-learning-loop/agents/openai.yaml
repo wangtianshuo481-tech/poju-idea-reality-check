@@ -1,0 +1,14 @@
+interface:
+  display_name: 任务学习与复测闭环
+  short_description: 把实际任务缺口变成示范、练习、反馈与留出复测，避免无关加课
+  default_prompt: Use $poju-build-learning-loop to turn my task gap into a bounded
+    learning loop.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

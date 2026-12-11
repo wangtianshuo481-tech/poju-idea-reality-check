@@ -1,0 +1,14 @@
+interface:
+  display_name: 建立主动选择
+  short_description: 在外部限制和等待中制作有限请求与替代入口，恢复本人可选择的行动空间
+  default_prompt: Use $poju-build-active-options to help me with my current situation
+    and produce a usable next step.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

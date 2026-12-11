@@ -1,0 +1,14 @@
+interface:
+  display_name: 恢复可行动的秩序
+  short_description: 将目标任务承诺与等待整理成可行动的一步，减轻负担并核对共同资源
+  default_prompt: Use $poju-restore-working-order to help me with my current situation
+    and produce a usable next step.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

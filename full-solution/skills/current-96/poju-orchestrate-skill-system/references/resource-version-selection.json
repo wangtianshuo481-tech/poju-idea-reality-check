@@ -1,0 +1,14 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "scripts/skill_system_runtime.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/skill_system_runtime.py",
+      "selected": "snapshot",
+      "current_sha256": "758d3e819a0f81b159de9c719529dd302e9745d30881ed76201d0b336486579f",
+      "snapshot_sha256": "eff04deeeede5ecb5c64ebf164490b6e4224c9714e0c1b0444b972a8ff368f47"
+    }
+  ]
+}

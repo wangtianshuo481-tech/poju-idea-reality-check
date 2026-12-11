@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 分身方法自动配置
+  short_description: 按分身职责寻找并核验合适方法，在已授权的范围内自动配备并保留撤回入口
+  default_prompt: 用 $poju-provision-avatar-skills 为这件事项寻找并配置合适的方法，说明命中、权限和缺口。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

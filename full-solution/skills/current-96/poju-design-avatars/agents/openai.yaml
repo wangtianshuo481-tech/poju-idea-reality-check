@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI · 分身拆分与配置
+  short_description: 从目标、工作边界和资料权限形成少而完整的分身配置候选
+  default_prompt: 用 $poju-design-avatars 整理这些目标，告诉我哪些需要分身、怎样配置。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

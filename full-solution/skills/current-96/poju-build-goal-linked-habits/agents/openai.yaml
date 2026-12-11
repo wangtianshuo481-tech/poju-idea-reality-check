@@ -1,0 +1,13 @@
+interface:
+  display_name: 建立目标相关的小习惯
+  short_description: 把有价值的重复行为接到真实目标，安排线索、备用与恢复方式
+  default_prompt: 请用 $poju-build-goal-linked-habits 帮我设计一个与目标有关、目前能承担的小习惯。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局任务迁移与长期机制检验
+  short_description: 按面试申请协商等原始任务检验交付学习迁移和长期变化，保留真实与合成边界
+  default_prompt: 使用 $poju-test-task-transfer 检验这组任务、实际输出和变化记录，指出具体失败及可复验的改进。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

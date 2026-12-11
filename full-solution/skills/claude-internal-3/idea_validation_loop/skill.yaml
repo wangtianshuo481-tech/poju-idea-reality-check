@@ -1,0 +1,5 @@
+name: "idea_validation_loop"
+title: "Idea Validation Loop"
+description: "在一周内验证一个商业想法是否值得开发，包括路径选择、产品验证、发布和用强信号做继续或放弃的决定，适合个人和团队共同跑闭环时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

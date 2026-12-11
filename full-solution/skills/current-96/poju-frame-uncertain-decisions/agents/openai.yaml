@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局 AI｜模糊方向推演
+  short_description: 从具体经历澄清方向，推导可以验证的路径、继续条件与转向条件
+  default_prompt: 用 $poju-frame-uncertain-decisions 帮我判断这个还没想清楚的方向，先给出可验证的阶段和几个选择。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

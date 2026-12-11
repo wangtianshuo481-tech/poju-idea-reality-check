@@ -1,0 +1,14 @@
+interface:
+  display_name: 人物阶段研究库编排
+  short_description: 把人物线索与材料分批重建为可追溯阶段，记录真实进度、失败和恢复
+  default_prompt: Use $poju-build-stage-corpus to plan and audit a batch of life-stage
+    research.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

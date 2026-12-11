@@ -1,0 +1,5 @@
+row,order,sku,amount,currency
+27,A-01,X,240,JPY
+28,A-01,Y,100,JPY
+29,A-01,X,240,JPY
+30,A-02,Y,300,JPY

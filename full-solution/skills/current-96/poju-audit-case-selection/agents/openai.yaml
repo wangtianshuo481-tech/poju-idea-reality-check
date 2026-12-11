@@ -1,0 +1,14 @@
+interface:
+  display_name: 案例覆盖与样本检查
+  short_description: 检查人物阶段案例的选择、聚类、缺失和留出范围，防止数量制造可信感
+  default_prompt: Use $poju-audit-case-selection to audit a case corpus and its evaluation
+    split.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

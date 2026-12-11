@@ -1,0 +1,16 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "C01",
+  "record": {
+    "intent": null,
+    "working_explanations": [],
+    "capacity_self_report": null,
+    "chosen_support": null,
+    "support_declined": [],
+    "usable_artifact": null,
+    "burden_observation": null,
+    "next_state": "unknown",
+    "restart_signal": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

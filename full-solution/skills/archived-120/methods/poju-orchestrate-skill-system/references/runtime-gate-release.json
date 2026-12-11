@@ -1,0 +1,15 @@
+{
+  "version": "2026-11-29.runtime-gate-v2",
+  "method_count": 106,
+  "new_method_count": 0,
+  "updated_methods": [
+    "poju-breakthrough-dialogue",
+    "poju-orchestrate-skill-system",
+    "poju-check-skill-handoff",
+    "poju-evaluate-skill-system"
+  ],
+  "new_source_records": 15,
+  "previous_source_records": 58,
+  "retained_prior_method_bodies": 102,
+  "scope": "automatic checks and safe draft correction in local reference host, not production app integration or model superiority"
+}

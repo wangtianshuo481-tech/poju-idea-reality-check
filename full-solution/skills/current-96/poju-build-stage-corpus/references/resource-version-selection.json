@@ -1,0 +1,14 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-build-stage-corpus",
+      "resource": "scripts/audit_batch.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/audit_batch.py",
+      "selected": "snapshot",
+      "current_sha256": "78fc6d0f06b19c0371faf8921465e68593c441bead784f8234f5a4cc6644218c",
+      "snapshot_sha256": "79b8e1a94dd6dec98868ca44c95bbb8a37a2b31e0e1fa2708efdc46b9d4b0b2a"
+    }
+  ]
+}

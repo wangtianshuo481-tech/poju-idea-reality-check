@@ -1,0 +1,21 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "D04",
+  "record": {
+    "question": null,
+    "study_state": "proposal",
+    "design": null,
+    "decision_points": null,
+    "availability": null,
+    "support_options": [],
+    "probability": null,
+    "delivered": null,
+    "proximal_outcome": null,
+    "burden": null,
+    "participant_id": null,
+    "decision_point_id": null,
+    "followup": null,
+    "actual_data_refs": []
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}

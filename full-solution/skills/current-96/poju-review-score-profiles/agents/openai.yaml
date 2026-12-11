@@ -1,0 +1,14 @@
+interface:
+  display_name: 评分规则逐项审查
+  short_description: 逐项核对评分对象、原始单位与锚点，识别支持偏差和虚假进步
+  default_prompt: Use $poju-review-score-profiles to review a proposed score before
+    applying it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

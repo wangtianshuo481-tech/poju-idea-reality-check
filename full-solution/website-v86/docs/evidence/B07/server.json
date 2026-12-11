@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": 272,
+  "syntheticProviderCalls": 37,
+  "realProviderCalls": 0,
+  "productionWrites": 0,
+  "recoveryChecks": 155,
+  "scope": "Actual HTTP/SQLite with simulated three days, >20 newer events, explicit goal correction and history, expired conditions, exact saved manuscript, one 40-minute shared budget, per-self privacy, unshared dates, withdrawal, late response, readonly receipts, current v21 restore and writer guard. Not physical devices or live semantic accuracy."
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "poju.gap-record.v1",
+  "gap_id": "B07",
+  "record": {
+    "preserved_values": [],
+    "goal": null,
+    "route": null,
+    "continue_evidence": [],
+    "exit_signal": null,
+    "review_date": null,
+    "new_costs": [],
+    "transition_obligations": [],
+    "reusable_assets": [],
+    "actual_losses": [],
+    "chosen_option": null,
+    "reentry_condition": null
+  },
+  "note": "Optional internal record fields; not a questionnaire or authenticated host envelope."
+}
