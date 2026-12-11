@@ -1,0 +1,2474 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "source_count": 73,
+  "notice": "73 source records, not 73 independent effect studies; preserve original reading boundaries; patents are landscape references, not licensed implementations",
+  "sources": [
+    {
+      "id": "EMO01",
+      "title": "AI can help people feel heard, but an AI label diminishes this impact",
+      "url": "https://pdfs.semanticscholar.org/32be/fd3b5faf6c31c981f39dd05f71000962b27a.pdf",
+      "year": 2024,
+      "doi": "10.1073/pnas.2319112121",
+      "reading_scope": "原始PNAS论文PDF的2×2设计、参与者筛选、主要结果与讨论；未逐项核补充材料。",
+      "evidence_type": "预注册单次回应实验；分析455名接收者，另有1449名第三方评分者",
+      "key_finding": "回应内容与来源标签可分别影响被听见的感受；情绪支持有即时价值。",
+      "limitation": "美国英语、单次文字回应；人类对照为普通参与者，不是专业治疗；未验证长期成长，标签效果不构成隐瞒AI身份的理由。",
+      "poju_application": "准确回应具体处境与情绪，保留AI身份；感受被理解和现实改变分别测量。",
+      "web_ref": "turn577336682view1",
+      "read_status": "相关全文段落已核",
+      "related_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38551835/"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO01",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-test-agent-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-test-agent-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO02",
+      "title": "AI Companions Reduce Loneliness",
+      "url": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "year": "2025在线／2026期刊卷期",
+      "doi": "10.1093/jcr/ucaf040",
+      "reading_scope": "作者稿五项研究概览，研究3方法、失访与一周结果，研究4机制及总讨论。",
+      "evidence_type": "多研究论文：评论相关研究、受控实验与一周纵向实验",
+      "key_finding": "陪伴回应可缓解当下孤独，感到被听见是相关解释之一；一周结果未显示离开互动后持续降低基线孤独。",
+      "limitation": "急性缓解不等于持久改善；纵向样本有付费激励及差异失访。中介不单凭相关分析确证因果。",
+      "poju_application": "保留当下安慰的价值，同时另测离开系统后的行动、能力与关系。",
+      "web_ref": "turn406768227view0",
+      "read_status": "相关全文段落已核",
+      "related_urls": [
+        "https://academic.oup.com/jcr/article-abstract/52/6/1126/8173802"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO02",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-review-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-review-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO03",
+      "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Controlled Study",
+      "url": "https://dam-prod.media.mit.edu/x/2025/03/21/Randomized_Control_Study_on_Chatbot_Psychosocial_Effect.pdf",
+      "year": 2025,
+      "reading_scope": "MIT官方出版页及50页作者报告的方法、结果解释与局限相关段落。",
+      "evidence_type": "981人四周随机配置比较及使用模式分析",
+      "key_finding": "不同ChatGPT配置与使用模式需分开看；自愿更高使用量与部分较差心理社会指标相关。",
+      "limitation": "没有不使用AI的对照；使用量未随机，不能推出高频使用致害；四周、英语和特定接口限制外推。",
+      "poju_application": "把依赖、现实社交及用户负担与回访率并列；不把使用时长当成长。",
+      "web_ref": "turn856970924view6",
+      "read_status": "相关全文段落已核",
+      "related_urls": [
+        "https://www.media.mit.edu/publications/how-ai-and-human-behaviors-shape-psychosocial-effects-of-chatbot-use-a-longitudinal-controlled-study/"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO03",
+      "project_methods": [
+        "poju-evaluate-skill-system",
+        "poju-test-agent-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-evaluate-skill-system/references/emotion-habit-provenance.json",
+        "poju-test-agent-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO04",
+      "title": "Establishing and Maintaining Long-Term Human-Computer Relationships",
+      "url": "https://dam-prod.media.mit.edu/x/files/pdfs/04.bickmore-picard-tochi.pdf",
+      "year": "2004作者稿（MIT条目日期）",
+      "reading_scope": "46页作者稿的随机分组、关系行为、30天实验结果与随访相关段落。",
+      "evidence_type": "101人运动采用系统受控实验；89完成干预，84完成随访",
+      "key_finding": "加入关系性行为改善部分联盟情感纽带、喜欢程度和继续与角色合作的意愿。",
+      "limitation": "旧式动画/规则界面、小样本；不能把关系评价改善直接等同运动量或人生目标改善；不与相关工作联盟论文重复算独立样本。",
+      "poju_application": "把记得处境、合适社交和有边界的关怀作为持续合作设计；同时保留行动结果评估。",
+      "web_ref": "turn856970924view5",
+      "read_status": "相关全文段落已核",
+      "related_urls": [
+        "https://www.media.mit.edu/publications/establishing-and-maintaining-long-term-human-computer-relationships/"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO04",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-choose-companion-intervention"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-choose-companion-intervention/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO05",
+      "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42932588/",
+      "year": 2025,
+      "doi": "10.1056/AIoa2400802",
+      "reading_scope": "期刊/PubMed原始摘要及Dartmouth研究团队报道；期刊全文403，注册页面未取到详细正文。",
+      "evidence_type": "Therabot，210名有临床相关症状成人，4周干预对等候名单，8周随访",
+      "key_finding": "专家微调的治疗系统在特定临床样本报告症状获益，并形成较高联盟评分。",
+      "limitation": "不是普通暖心聊天实验，也没有同期真人治疗师随机对照；完整治疗包与研究监督不可外推为破局AI疗效。",
+      "poju_application": "借鉴持续回应、内容质量和监督的组合；不移用临床疗效或声称替代治疗。",
+      "web_ref": "turn856970924view4",
+      "read_status": "原始摘要与机构研究报道已核；全文受限",
+      "related_urls": [
+        "https://doi.org/10.1056/AIoa2400802",
+        "https://home.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits",
+        "https://clinicaltrials.gov/study/NCT06013137"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "摘要或正文受限，按范围引用",
+      "source_id": "emotion-habits-20261129:EMO05",
+      "project_methods": [
+        "poju-test-agent-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-test-agent-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO06",
+      "title": "Systematic review and meta-analysis of AI-based conversational agents for promoting mental health and well-being",
+      "url": "https://www.nature.com/articles/s41746-023-00979-5.pdf",
+      "year": 2023,
+      "doi": "10.1038/s41746-023-00979-5",
+      "reading_scope": "原始综述PDF的纳入范围、合并结果、偏倚与GRADE、异质性及讨论。",
+      "evidence_type": "35研究综述；15项随机试验入元分析",
+      "key_finding": "部分痛苦/抑郁指标获益，整体心理幸福感合并结果未显著。",
+      "limitation": "异质性高、样本与技术混杂；亚组差异不是随机证明某设计更好；与其他元分析含重叠试验。",
+      "poju_application": "分别验证痛苦缓解、幸福感和阶段成果，不用一个总分或一种感受代替全部结果。",
+      "web_ref": "turn671350472view0",
+      "read_status": "相关全文段落已核",
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO06",
+      "project_methods": [
+        "poju-test-agent-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-test-agent-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO07",
+      "title": "Conversational Agent Interventions for Mental Health Problems: Systematic Review and Meta-analysis of Randomized Controlled Trials",
+      "url": "https://www.jmir.org/2023/1/e43862",
+      "year": 2023,
+      "doi": "10.2196/43862",
+      "reading_scope": "原文方法、32项研究的合并短长期结果、元回归与局限。",
+      "evidence_type": "32项试验、6089参与者的系统综述与元分析",
+      "key_finding": "多项短期指标呈小幅获益，长期结果多数不显著；个性化与共情被报告为相关设计因素。",
+      "limitation": "多为较早系统、不同人群/对照；研究级剂量相关不能推出对每个用户多发消息更好，且与其他综述重叠。",
+      "poju_application": "共同测短期感受、延迟结果与沟通负担，不把每日互动量直接优化成目标。",
+      "web_ref": "turn883849119view1",
+      "read_status": "相关全文段落已核",
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO07",
+      "project_methods": [
+        "poju-evaluate-skill-system"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-evaluate-skill-system/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO08",
+      "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41886588/",
+      "year": 2026,
+      "doi": "10.1126/science.aec8352",
+      "reading_scope": "2026期刊原始摘要；另读2025作者预印本，明确分开版本，未冒充期刊全文。",
+      "evidence_type": "期刊版：11模型评估及3项预注册实验、2405人",
+      "key_finding": "迎合回应可同时增加偏好/信任，并削弱承担责任、修复人际冲突的意愿。",
+      "limitation": "主要是意愿与判断，不等于长期真实关系结果；2025 arXiv v1仅2实验1604人，不能混数。",
+      "poju_application": "认可感受不等于认可全部判断；评价应包含观点修正、责任和关系修复，而非只看满意与回访。",
+      "web_ref": "turn387391369view0",
+      "read_status": "期刊原始摘要已核；旧作者稿相关全文已核",
+      "related_urls": [
+        "https://arxiv.org/html/2510.01395v1",
+        "https://doi.org/10.1126/science.aec8352"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "摘要或正文受限，按范围引用",
+      "source_id": "emotion-habits-20261129:EMO08",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-motivation-dialogue"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-motivation-dialogue/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO09",
+      "title": "How emotional response styles of generative AI companions shape adaptive emotion regulation and short-term AI reliance",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1950163/full",
+      "year": 2026,
+      "doi": "10.3389/fpsyg.2026.1950163",
+      "reading_scope": "原文方法、样本排除、操纵与结果、近迁移、预先计划和局限。",
+      "evidence_type": "396名完成随机流程，排除16，分析380；单次三轮回应风格实验",
+      "key_finding": "自主调节导向与持续安慰导向的即时缓解差异未显著，但前者的独立调节近迁移更好。",
+      "limitation": "内部预先计划非公开预注册；无长期依赖证据；真实再请求行为差异未显著；中介未随机。",
+      "poju_application": "温暖回应之后可支持本人选择与可复用应对；测离开AI后的能力，不把短期依赖意愿称成瘾。",
+      "web_ref": "turn856970924view1",
+      "read_status": "相关全文段落已核",
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO09",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-test-agent-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-test-agent-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO10",
+      "title": "Attachment, loneliness, and social support as moderators of conversational AI–based mental health outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720182/",
+      "year": 2026,
+      "doi": "10.1038/s41746-026-02974-y",
+      "reading_scope": "原文样本、干预、统计、局限、利益冲突；另核原登记PDF。",
+      "evidence_type": "论文报告977名以色列大学生、三组12周干预；T3完成629人",
+      "key_finding": "完整Kai干预包报告若干心理健康获益，是有局限的新近研究线索。",
+      "limitation": "预注册称谓与原登记不符；64.4%随访、自报、剂量/个性化不同、商业利益；正文未明示ITT/缺失处理，补充件未读。",
+      "poju_application": "借鉴连续支持与技能资源组合；不当作温暖本身的因果证据或本产品疗效。",
+      "web_ref": "turn834262300view0",
+      "read_status": "相关全文及独立登记已核；需澄清事项已标",
+      "study_family": "Kai_ISRCTN61075527",
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "登记与研究质量问题已标明",
+      "source_id": "emotion-habits-20261129:EMO10",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO11",
+      "title": "Testing an AI emotional support companion for university students psychological wellbeing and mental health — ISRCTN61075527",
+      "url": "https://www.isrctn.com/pdf/ISRCTN61075527",
+      "year": 2025,
+      "doi": "10.1186/ISRCTN61075527",
+      "category": "研究注册核查",
+      "reading_scope": "原始注册PDF：状态勾选、登记/入组日期、干预、结局与样本。",
+      "evidence_type": "同一Kai研究的原始登记，不是额外效果试验",
+      "key_finding": "未标前瞻登记；登记2025-05-12，首例入组2025-05-10。",
+      "limitation": "论文写数据收集始于2025-04-10；日期与注册表述需作者澄清，不据此指控造假。",
+      "poju_application": "核登记顺序、预设结局和样本口径；不按论文自述标签自动给最高证据等级。",
+      "web_ref": "turn577336682view0",
+      "read_status": "原始注册PDF已核",
+      "study_family": "Kai_ISRCTN61075527",
+      "checked_date": "2026-11-29",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope",
+      "source_file": "sources_emotion.json",
+      "source_type": "试验登记",
+      "disposition": "登记与研究质量问题已标明",
+      "source_id": "emotion-habits-20261129:EMO11",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "EMO12",
+      "title": "Sycophantic AI makes human interaction feel more effortful and less satisfying over time",
+      "url": "https://arxiv.org/html/2605.07912v3",
+      "year": 2026,
+      "publication_status": "预印本v3，2026-06-21",
+      "reading_scope": "作者预印本的操纵、5研究、三周试验、缺失处理与局限。",
+      "evidence_type": "5项研究3075人；纵向部分1364人，四条件含无AI对照",
+      "key_finding": "迎合型可能提高被理解感与偏好，同时降低对现实互动的满意；未见现实社交时间显著下降。",
+      "limitation": "预印本、自报为主、三周、特定英语文化与模型；统计中介不等于因果机制。",
+      "poju_application": "把现实关系质量和实际行为与回访、亲近感分别记录；独立选择语气也不足以替代设计侧约束。",
+      "web_ref": "turn702866403view0",
+      "read_status": "相关全文段落已核",
+      "related_urls": [
+        "https://scale.stanford.edu/ai/repository/sycophantic-ai-makes-human-interaction-feel-more-effortful-and-less-satisfying-over-time"
+      ],
+      "checked_date": "2026-11-29",
+      "category": "情绪支持科学证据",
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained",
+      "source_file": "sources_emotion.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:EMO12",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-evaluate-skill-system"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-evaluate-skill-system/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false
+    },
+    {
+      "id": "H01",
+      "title": "How are habits formed: Modelling habit formation in the real world",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.674",
+      "year": 2010,
+      "category": "原始研究",
+      "reading_scope": "出版方摘要及模型样本说明；全文未取得",
+      "evidence_type": "12周日常自选行为纵向研究；自报自动性",
+      "key_finding": "同情境重复与自动性增长相连；错过一次未明显破坏形成过程。",
+      "limitation": "96人招募、82人可分析；18—254天为到个体自动性上限95%的模型估计，不是统一期限。",
+      "poju_application": "按机会重复，漏一次后接续，不把21或66天设为达标期限。",
+      "web_ref": "turn711781978view3",
+      "read_status": "abstract_read",
+      "doi": "10.1002/ejsp.674",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "摘要或正文受限，按范围引用",
+      "source_id": "emotion-habits-20261129:H01",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H02",
+      "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "year": 2024,
+      "category": "系统综述与元分析",
+      "reading_scope": "全文方法、结果、形成时间和局限相关段落",
+      "evidence_type": "20研究、2601人；健康行为习惯综述",
+      "key_finding": "形成时间及自动性变化差异很大；仅4项研究直接报告形成时间。",
+      "limitation": "11项高偏倚，约三分之一无对照；前后习惯评分变化不等于致富或普遍突破效果。",
+      "poju_application": "用个体进程与实际收益复核，提供现实预期并容许调整。",
+      "web_ref": "turn689946427view2",
+      "read_status": "fulltext_sections_read",
+      "doi": "10.3390/healthcare12232488",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H02",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-set-action-triggers"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-set-action-triggers/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H03",
+      "title": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10463283.2024.2334563",
+      "year": 2024,
+      "category": "元分析",
+      "reading_scope": "出版方被检索到的完整摘要与书目信息；abs/full两次打开403，OSF未访问成功",
+      "evidence_type": "642项独立检验元分析；在线2024，卷期2025",
+      "key_finding": "摘要支持条件式行动计划帮助执行跟进，情境与计划构造会调节效果。",
+      "limitation": "本轮未读正文；不将执行意图等同习惯自动性，也不引用未核子组细节。",
+      "poju_application": "把模糊目标写为线索出现时的一项可行动响应。",
+      "web_ref": "turn220150141search6",
+      "read_status": "indexed_publisher_abstract_only_fulltext_restricted",
+      "doi": "10.1080/10463283.2024.2334563",
+      "adoption_status": "bibliographic_support_only",
+      "checked_date": "2026-11-29",
+      "publication_note": "2024年在线发表，2025年卷期。",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "摘要或正文受限，按范围引用",
+      "source_id": "emotion-habits-20261129:H03",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-deliver-next-step"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-deliver-next-step/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H04",
+      "title": "Psychology of Habit",
+      "url": "https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/wood.runger.2016.pdf",
+      "year": 2016,
+      "category": "学术综述",
+      "reading_scope": "作者大学公开稿；自动性、情境、干预与复发章节",
+      "evidence_type": "习惯认知与干预综述",
+      "key_finding": "习惯与反复情境线索相连；旧线索可导致复发，提醒驱动完成与自动化应分别测。",
+      "limitation": "综述含当时有限或未发表研究；不把单项提醒发现泛化为所有提醒有害。",
+      "poju_application": "改环境线索与摩擦，记录提醒支持下完成和撤除支持后的维持。",
+      "web_ref": "turn862527934view2",
+      "read_status": "author_pdf_sections_read",
+      "doi": "10.1146/annurev-psych-122414-033417",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H04",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-set-action-triggers"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-set-action-triggers/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H05",
+      "title": "Creating Exercise Habits Using Incentives: The Trade-off Between Flexibility and Routinization",
+      "url": "https://www.robmislavsky.com/publications/21526-creating-exercise-habits-using-incentives-the-tradeoff-between-flexibility-and-routinization",
+      "year": 2021,
+      "category": "随机现场实验",
+      "reading_scope": "真实论文PDF方法、结果、讨论与局限；另核作者书目页",
+      "evidence_type": "2508名Google员工；4周固定窗口/灵活奖励实验及后续观察",
+      "key_finding": "限定每日两小时窗口的奖励方案，健身房访问及部分停奖后表现不如灵活方案。",
+      "limitation": "单一公司、付费激励与工作场所健身房；不能推导所有稳定线索都无用。",
+      "poju_application": "保留锚点，同时允许备用时段、容量降级与错过后恢复。",
+      "web_ref": "turn833822540view3",
+      "read_status": "primary_paper_sections_read",
+      "doi": "10.1287/mnsc.2020.3706",
+      "read_url": "https://static1.squarespace.com/static/5353b838e4b0e68461b517cf/t/5faabd2e420aac6e8253ef5e/1605025072088/creating-exercise-habits.pdf",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "publication_note": "2020年在线发表，2021年卷期；作者书目页页码4139—4171。",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H05",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-set-action-triggers"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-set-action-triggers/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H06",
+      "title": "Megastudies improve the impact of applied behavioural science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822539/",
+      "year": 2021,
+      "category": "随机现场巨型研究",
+      "reading_scope": "全文摘要、方案比较、干预后效果和方法相关段落",
+      "evidence_type": "61293人、54种四周健身促进方案；客观签到",
+      "key_finding": "45%方案干预期显著增加签到；仅8%在随后四周仍显示显著增量。恢复漏做后的微奖励值得测试。",
+      "limitation": "健身链自愿参与者；方案有多组件和比较偏差，签到不等于自动性或人生突破。",
+      "poju_application": "同条件比较方法，分别看当下行为、停支持后维持和现实结果。",
+      "web_ref": "turn862527934view3",
+      "read_status": "fulltext_sections_read",
+      "doi": "10.1038/s41586-021-04128-4",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H06",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-review-outcomes"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-review-outcomes/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H07",
+      "title": "Teaching temptation bundling to boost exercise: A field experiment",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/07/TemptationBundling.pdf",
+      "year": 2020,
+      "category": "随机现场实验",
+      "reading_scope": "大学公开论文PDF摘要、设计及结果相关段落",
+      "evidence_type": "6792人四周锻炼促进计划；有声书及捆绑说明比较",
+      "key_finding": "让行动本身更愉快具有可检验价值；单独增加捆绑说明的边际优势有限。",
+      "limitation": "单一活动与具体奖励，不能把喜欢的内容绑定任何工作都视为有效。",
+      "poju_application": "选择本人喜欢且不妨碍目标的活动路径，而非只加要求或夸奖。",
+      "web_ref": "turn845413451view3",
+      "read_status": "primary_paper_sections_read",
+      "doi": "10.1016/j.obhdp.2020.09.003",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H07",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H08",
+      "title": "Fogg Behavior Model",
+      "url": "https://behaviordesign.stanford.edu/resources/fogg-behavior-model",
+      "year": 2009,
+      "category": "作者模型与大学说明",
+      "reading_scope": "斯坦福实验室完整模型说明；未将其视为本产品试验",
+      "evidence_type": "行为设计框架",
+      "key_finding": "将发生行为所需的动机、可做性与提示放在同一时刻分析。",
+      "limitation": "模型说明不是每个应用都有效的因果试验。",
+      "poju_application": "缺行动时先查具体障碍；能简化或改善条件时，不一律加激励。",
+      "web_ref": "turn518350276view0",
+      "read_status": "official_page_read",
+      "adoption_status": "design_reference",
+      "checked_date": "2026-11-29",
+      "publication_note": "2009为被链接模型论文年份；现行大学说明页未标发布日期。",
+      "source_file": "sources_habits.json",
+      "source_type": "作者方法说明",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H08",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H09",
+      "title": "Tiny Habits 官方方法入门",
+      "url": "https://tinyhabits.com/welcome/",
+      "year": "未标日期",
+      "category": "作者方法",
+      "reading_scope": "官方入门全文；配方、锚点与低负担定义",
+      "evidence_type": "作者实践方法及产品说明",
+      "key_finding": "把很容易的动作接到已有稳定事件后，先练会启动。",
+      "limitation": "入门页面含推广主张，不能把其用户数或成功叙事当独立因果证据。",
+      "poju_application": "建立最小版、正常版和备用版，真实负担由用户决定。",
+      "web_ref": "turn518350276view1",
+      "read_status": "official_page_read",
+      "adoption_status": "design_reference",
+      "checked_date": "2026-11-29",
+      "publication_note": "方法书籍2020年出版，不将现行入门网页误标为2020年发布。",
+      "source_file": "sources_habits.json",
+      "source_type": "作者方法说明",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H09",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H10",
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "url": "https://jamesclear.com/habit-guide",
+      "year": "未标日期",
+      "category": "作者文章",
+      "reading_scope": "作者指南全文，未声称整本Atomic Habits已读完",
+      "evidence_type": "作者综合与行为设计建议",
+      "key_finding": "从易做版本开始，逐步调整，错过后恢复，保持可持续节奏。",
+      "limitation": "1%复利是说明性比喻；旧文意志力肌肉论不作为本项目已证实机制。",
+      "poju_application": "保留渐进与恢复；不设每天线性增加或人生指数收益承诺。",
+      "web_ref": "turn518350276view2",
+      "read_status": "author_article_read",
+      "adoption_status": "design_reference",
+      "checked_date": "2026-11-29",
+      "publication_note": "作者现行指南网页；未核网页首次发布日期。",
+      "source_file": "sources_habits.json",
+      "source_type": "作者方法说明",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H10",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H11",
+      "title": "The 7 Habits of Highly Effective People 官方课程与AI Coach",
+      "url": "https://www.franklincovey.com/courses/the-7-habits/",
+      "year": "未标日期",
+      "category": "官方框架与产品",
+      "reading_scope": "七项原则、课程应用及AI Coach功能说明；未读整书",
+      "evidence_type": "作者品牌官方框架和厂商功能说明",
+      "key_finding": "七习惯涉及目标、优先级、关系和持续更新；AI Coach已提供情境模拟及倾听反馈。",
+      "limitation": "不等于富人的七个自动小动作；厂商宣称不能证明用户因而致富。",
+      "poju_application": "把原则变成当前情境的练习、草稿和反馈，保留目标取舍。",
+      "web_ref": "turn518350276view3",
+      "read_status": "official_page_read",
+      "adoption_status": "design_reference",
+      "checked_date": "2026-11-29",
+      "publication_note": "现行官方产品与课程页面，2026-11-29核阅。",
+      "source_file": "sources_habits.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H11",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-build-learning-loop"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-build-learning-loop/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H12",
+      "title": "BJ Fogg 在TED官方的Tiny Habits书籍节选：庆祝与新习惯",
+      "url": "https://www.ted.com/ideas/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "year": 2020,
+      "category": "作者文章与TED",
+      "reading_scope": "TED官方授权书摘全文；不是完整TEDx视频观看记录",
+      "evidence_type": "作者方法与个人案例",
+      "key_finding": "提出用及时、本人能接受的积极感受回应小进展。",
+      "limitation": "不能把作者关于情绪与大脑的概括当作普适神经机制或独立RCT结论。",
+      "poju_application": "认可具体真实进展，测试用户是否感到受支持；不强迫庆祝或虚假表扬。",
+      "web_ref": "turn126607912view0",
+      "read_status": "official_excerpt_read",
+      "adoption_status": "design_hypothesis",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "作者方法说明",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H12",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H13",
+      "title": "The Diary of a CEO × James Clear（官方视频，rtufWBLOXgw）",
+      "url": "https://www.youtube.com/watch?v=rtufWBLOXgw",
+      "year": 2025,
+      "category": "官方访谈节目",
+      "reading_scope": "官方频道检索返回的简介与章节；打开页仅元数据，未取得完整转录",
+      "evidence_type": "作者访谈目录线索",
+      "key_finding": "章节可定位两分钟启动、系统与目标、环境、身份和中断等主题。",
+      "limitation": "标题有版本变化；不声称逐分钟听完，不将节目宣传当效果证据。",
+      "poju_application": "后续定点核访谈细节，当前方法判断以作者原文与研究支撑。",
+      "web_ref": "turn998337531youtube6",
+      "read_status": "official_episode_metadata_only",
+      "adoption_status": "candidate_for_transcript_review",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "节目入口或摘要，转录未全读",
+      "source_id": "emotion-habits-20261129:H13",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "metadata_topic_reference_only",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "H14",
+      "title": "Choiceology：Creatures of Habit（Wendy Wood、Angela Duckworth等）",
+      "url": "https://www.schwab.com/learn/story/creatures-habit-with-guests-wendy-wood-angela-duckworth-stephan-kesting",
+      "year": 2019,
+      "category": "官方播客",
+      "reading_scope": "官方节目页与介绍；Read Transcript正文未被提取",
+      "evidence_type": "研究者访谈节目目录",
+      "key_finding": "原节目把反复训练、习惯与自我控制联系起来。",
+      "limitation": "仅核原页主题，不能代替采访完整转录或对应原实验。",
+      "poju_application": "作为有定位的访谈入口，具体技术回到对应原论文核。",
+      "web_ref": "turn126607912view2",
+      "read_status": "official_episode_page_read_transcript_unread",
+      "adoption_status": "candidate_for_transcript_review",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "节目入口或摘要，转录未全读",
+      "source_id": "emotion-habits-20261129:H14",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "metadata_topic_reference_only",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "H15",
+      "title": "Behavior Change",
+      "url": "https://katherinemilkman.squarespace.com/s/behavior-change-annurev-psych-031626-111545.pdf",
+      "year": 2026,
+      "category": "学术综述",
+      "reading_scope": "作者公开28页稿的阶段、跟进、习惯与限制章节；PubMed核在线先行书目",
+      "evidence_type": "优先客观行为RCT的跨领域综述；在线先行",
+      "key_finding": "区分动机、执行跟进与仅重复目标需要的习惯；结构条件重要，长期维持不自动证明自动性。",
+      "limitation": "综合框架非破局AI实测；作者指出效应异质、发表偏倚及跨阶段综合干预证据不足。",
+      "poju_application": "按障碍选帮助，把小行动、练习、习惯与外部资源路径分流。",
+      "web_ref": "turn711781978view0",
+      "read_status": "author_pdf_sections_read_metadata_verified",
+      "doi": "10.1146/annurev-psych-031626-111545",
+      "metadata_url": "https://pubmed.ncbi.nlm.nih.gov/42566686/",
+      "adoption_status": "mechanism_reference",
+      "checked_date": "2026-11-29",
+      "publication_note": "2026-08-07在线先行；不将未来卷期当成已发生的正式卷期。",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:H15",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-diagnose-bottleneck"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-diagnose-bottleneck/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "H16",
+      "title": "Can reminder emails compel Americans to save? A two-million-person megastudy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12477529/",
+      "year": 2025,
+      "category": "随机现场巨型研究（待核勘误）",
+      "reading_scope": "原文方法、结果、讨论；出版方检索页提示2026勘误但勘误未打开",
+      "evidence_type": "约192.6万银行客户，七类两个月邮件干预",
+      "key_finding": "按近期真实行为切换提醒和祝贺是一项有原始试验可核的机制。",
+      "limitation": "2026勘误内容未核；不采用总增量、总金额或精确效果数值，不当富人习惯因果证明。",
+      "poju_application": "保留为情绪反馈与实际行为衔接的候选资料，补核勘误再用量化结论。",
+      "web_ref": "turn272247903view2",
+      "read_status": "original_sections_read_correction_unverified",
+      "doi": "10.1093/pnasnexus/pgaf280",
+      "correction_doi": "10.1093/pnasnexus/pgag268",
+      "adoption_status": "candidate_pending_correction",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_habits.json",
+      "source_type": "研究与学术综述",
+      "disposition": "更正待核，数值不采用",
+      "source_id": "emotion-habits-20261129:H16",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P01",
+      "title": "Empathetic personal virtual digital assistant",
+      "url": "https://patents.google.com/patent/US10522143B2/en",
+      "year": 2019,
+      "publication_number": "US10522143B2",
+      "applicant": "Microsoft Technology Licensing LLC",
+      "priority_date": "2018-02-27",
+      "family_key": "microsoft-20180227-empathetic-pva",
+      "status_scope": "已读取B2授权文本；页面显示Active，未向官方登记簿独立核验当前法律状态；US20190266999A1/WO2019168716A1同族不另计。",
+      "reading_scope": "题录、优先权、摘要、说明书相关段落、独立权利要求1（Google Patents行817—833）。",
+      "key_finding": "将用户状态估计、语言/音量/语气选择和反馈学习串联；不是只给回复加温柔措辞。",
+      "poju_application": "将支持策略、表达风格、用户反馈分开存储；用户可纠正状态推断，不以声音/表情推断替代本人陈述。",
+      "web_ref": [
+        "turn649586689view0",
+        "turn649586689view4",
+        "turn310327795view0"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P01",
+      "project_methods": [
+        "poju-core-skill-architecture",
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-core-skill-architecture/references/emotion-habit-provenance.json",
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P02",
+      "title": "Context-aware dialogue system",
+      "url": "https://patents.google.com/patent/US20250133038A1/en",
+      "year": 2025,
+      "publication_number": "US20250133038A1",
+      "applicant": "页面显示University of Michigan (System)；原申请人为Individual，后列Regents转让记录。",
+      "priority_date": "2023-10-23",
+      "family_key": "michigan-20231023-context-dialogue",
+      "status_scope": "A1申请公开；页面Pending，未独立核验官方审查/权利登记。",
+      "reading_scope": "题录、优先权、摘要、个性化记忆/情境相关说明、独立权利要求1（行1112—1122）。",
+      "key_finding": "当前线索检索相关历史情境，用历史和当前情境共同生成个性化回答。",
+      "poju_application": "陪伴记住用户确认过的困难、资源、尝试及结果，按当前任务召回；不需要默认持续监控环境。",
+      "web_ref": [
+        "turn649586689view1",
+        "turn649586689view5",
+        "turn310327795view1"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P02",
+      "project_methods": [
+        "poju-organize-avatar-context"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-organize-avatar-context/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P03",
+      "title": "Dialogue system and a dialogue method",
+      "url": "https://patents.google.com/patent/US20260024525A1/en",
+      "year": 2026,
+      "publication_number": "US20260024525A1",
+      "applicant": "Limbic Ltd",
+      "priority_date": "2023-06-02",
+      "family_key": "limbic-20230602-dialogue-intervention",
+      "status_scope": "A1申请公开；页面Pending；同族continuation申请不另计，未核验官方当前状态。",
+      "reading_scope": "题录、优先权、摘要、双模块相关说明、独立权利要求1（行2851—2865）。",
+      "key_finding": "分离结构化理解/干预选择与对话输出；具体实施包含临床状态及预定干预映射。",
+      "poju_application": "借鉴理解—策略—表达的分层结构；Poju非临床场景不复制诊断分类和治疗决策。",
+      "web_ref": [
+        "turn649586689view2",
+        "turn649586689view6",
+        "turn310327795view2"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P03",
+      "project_methods": [
+        "poju-core-skill-architecture"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-core-skill-architecture/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P04",
+      "title": "Comprehensive system of optimizing habit engagement",
+      "url": "https://patents.google.com/patent/WO2022197360A1/en",
+      "year": 2022,
+      "publication_number": "WO2022197360A1",
+      "applicant": "BJ Fogg LLC；发明人Brian J. Fogg、Steven Michael Crane。",
+      "priority_date": "2021-03-15",
+      "family_key": "bjfogg-20210315-habit-engagement",
+      "status_scope": "WO A1国际申请公开；该页面标Ceased，不能推出各国同族均无权利；未做官方法律状态核验。",
+      "reading_scope": "题录、优先权、摘要、事件/状态/干预窗口说明、独立权利要求1（行790起）。",
+      "key_finding": "事件历史被映射到不同习惯参与状态和表现分段，以支持状态差异化分析及干预。",
+      "poju_application": "区分未启动、尝试、重复、受阻、暂停、重接；提醒、缩小动作、改情境和休息分支分别处理。",
+      "web_ref": [
+        "turn649586689view3",
+        "turn649586689view7",
+        "turn310327795view3"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P04",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P05",
+      "title": "Generating communicative behaviors for anthropomorphic virtual agents based on user's affect",
+      "url": "https://patents.google.com/patent/WO2018093770A2/en",
+      "year": 2018,
+      "publication_number": "WO2018093770A2",
+      "applicant": "原申请人IPsoft Inc；页面当前权利人Amelia US LLC。",
+      "priority_date": "2016-11-18",
+      "family_key": "ipsoft-20161118-affect-behavior",
+      "status_scope": "WO A2国际申请公开；页面Ceased只代表该条目显示，未独立核验各国同族状态。",
+      "reading_scope": "题录、优先权、摘要、情绪/心境/人格行为模型说明、独立权利要求1（行1374—1379）。",
+      "key_finding": "根据情绪、心境和人格向量选择文字、声音、表情、身体等表达行为。",
+      "poju_application": "建立可调表达一致性，但不把模型推断当成用户心理真相，也不要求拟人强度越高越好。",
+      "web_ref": [
+        "turn973912932view0",
+        "turn224255632view0",
+        "turn310327795view4"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P05",
+      "project_methods": [
+        "poju-core-skill-architecture"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-core-skill-architecture/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P06",
+      "title": "Systems and methods for assisting individuals in behavior change programs",
+      "url": "https://patents.google.com/patent/JP2023509639A/en",
+      "year": 2023,
+      "publication_number": "JP2023509639A",
+      "applicant": "Cilag GmbH International",
+      "priority_date": "2019-12-30",
+      "family_key": "cilag-20191230-behavior-program",
+      "status_scope": "本次读的是JP A公开文本及网页英译；页面列授权后续JP7712275B2，未读B2授权权利要求、未独立核验当前权利状态。",
+      "reading_scope": "题录、优先权、摘要、教练/个性内容说明、独立权利要求1（网页日英译行826—836）。",
+      "key_finding": "共享既往信息、历史和主题资源，支持教练/顾问或自动内容给予个性化协助。",
+      "poju_application": "技能交接带上已知事实、用户偏好、先前失败原因和有效帮助，避免每个分身重复询问。",
+      "web_ref": [
+        "turn973912932view1",
+        "turn973912932view5",
+        "turn224255632view2",
+        "turn310327795view5"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P06",
+      "project_methods": [
+        "poju-organize-avatar-context"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-organize-avatar-context/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P07",
+      "title": "Artificial intelligence assisted service provisioning and modification for delivering message-based services",
+      "url": "https://patents.google.com/patent/US10834026B2/en",
+      "year": 2020,
+      "publication_number": "US10834026B2",
+      "applicant": "Jiseki Health Inc",
+      "priority_date": "2019-01-24",
+      "family_key": "jiseki-20190124-message-workflow",
+      "status_scope": "已读取B2授权文本；页面Expired-Fee Related，未向官方核验维持费/恢复等状态，不构成自由实施判断。",
+      "reading_scope": "题录、优先权、摘要、机器人/人工交接说明、独立权利要求1（行1800—1813）。",
+      "key_finding": "根据服务类型与用户资料建立包含渠道/优先级的工作流，并随新输入调整，由机器人或人员共同执行。",
+      "poju_application": "把情绪支持、实际行动、学习训练、人工支持做成可交接工作流，持续带入反馈。",
+      "web_ref": [
+        "turn973912932view2",
+        "turn224255632view1",
+        "turn310327795view6"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P07",
+      "project_methods": [
+        "poju-orchestrate-skill-system"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-orchestrate-skill-system/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-P08",
+      "title": "Method and system for personalized multimodal response generation through virtual agents",
+      "url": "https://patents.google.com/patent/US20240095491A1/en",
+      "year": 2024,
+      "publication_number": "US20240095491A1",
+      "applicant": "Quantiphi Inc",
+      "priority_date": "2023-12-01",
+      "family_key": "quantiphi-20231201-multimodal-response",
+      "status_scope": "A1申请公开；页面Pending，未核官方当前审查/权利登记。",
+      "reading_scope": "题录、优先权、摘要、个性化/情绪自适应说明、独立权利要求1（行774—781）及相关从属项。",
+      "key_finding": "先检索信息并生成内容，再按用户特征和输入构建提示调整多模态呈现；情绪适配出现在相关从属细节。",
+      "poju_application": "事实正确性、支持策略、语气和呈现渠道独立检查；不得为安慰扭曲事实或隐藏用户需要的信息。",
+      "web_ref": [
+        "turn973912932view3",
+        "turn973912932view7",
+        "turn310327795view7"
+      ],
+      "category": "patent",
+      "evidence_type": "专利公开/授权文献中的技术主张，不是效果证据",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "read_status": "header_abstract_independent_claim_and_selected_description_read",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "专利文献组",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-P08",
+      "project_methods": [
+        "poju-core-skill-architecture"
+      ],
+      "transformation_status": "patent_landscape_only",
+      "implementation_files": [
+        "poju-core-skill-architecture/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-S01",
+      "title": "empathy — danielroe/empathy",
+      "url": "https://github.com/danielroe/empathy",
+      "year": 2026,
+      "category": "actual_skill",
+      "license": "MIT；已读根目录LICENCE正文。",
+      "reading_scope": "README、55行SKILL.md全文、LICENCE。",
+      "actual_files": [
+        "README.md",
+        "SKILL.md",
+        "LICENCE"
+      ],
+      "key_finding": "把接收者的注意力、信息是否受欢迎、诚实表述和可兑现承诺纳入沟通，避免习惯性恭维。",
+      "limitation": "主要面向开源维护/人机沟通，不是心理治疗或长期陪伴效果验证。",
+      "poju_application": "温暖须与真实事实、用户可接受度和兑现能力绑定；允许少说、等待和不打扰。",
+      "web_ref": [
+        "turn756331233view2",
+        "turn906995150view0",
+        "turn352057633view0"
+      ],
+      "evidence_type": "公开Skill指令正文；非效果研究",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "真实Skill正文",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-S01",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "licensed_skill_adaptation",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-S02",
+      "title": "habit-builder — JayRHa/agent-skills",
+      "url": "https://github.com/JayRHa/agent-skills/blob/main/habit-builder/SKILL.md",
+      "year": 2026,
+      "category": "actual_skill",
+      "license": "MIT；已读根目录LICENSE。",
+      "reading_scope": "59行SKILL.md全文、README、根目录LICENSE；链接tracking.md未成功读取。",
+      "actual_files": [
+        "habit-builder/SKILL.md",
+        "README.md",
+        "LICENSE"
+      ],
+      "key_finding": "将小动作、固定线索、环境摩擦、即时奖励与复盘写成可执行步骤。",
+      "limitation": "正文含never miss twice、连续两次中断代表坏模式等绝对化经验规则；不是普适定律，配套参考文件未核。",
+      "poju_application": "保留线索与降摩擦；删去惩罚性连续打卡和把中断解释为人格问题的规则，支持病假、照护与旅行。",
+      "web_ref": [
+        "turn352057633view3",
+        "turn841583867view1",
+        "turn352057633view4"
+      ],
+      "evidence_type": "公开Skill指令正文；非效果研究",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "真实Skill正文",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-S02",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "licensed_skill_adaptation",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-S03",
+      "title": "Learning Coach — cheng-dp/learning-coach-skill",
+      "url": "https://github.com/cheng-dp/learning-coach-skill",
+      "year": 2026,
+      "category": "actual_skill",
+      "license": "MIT；已读LICENSE。",
+      "reading_scope": "SKILL.md全文124行、README、LICENSE；链接08-practice-feedback.md访问失败。",
+      "actual_files": [
+        "README.md",
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "key_finding": "小块讲解、提取练习、反馈、持久化PROGRESS.md与当前课状态；继续对话不等于已经掌握。",
+      "limitation": "只是技能指令与文件约定，不包含自动运行的后端/提醒服务；不是实证学习效果。",
+      "poju_application": "把微习惯训练做成真实演练及反馈；记住已练什么、困难何在，避免每天重讲同一套大道理。",
+      "web_ref": [
+        "turn352057633view1",
+        "turn841583867view0",
+        "turn352057633view2"
+      ],
+      "evidence_type": "公开Skill指令正文；非效果研究",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "真实Skill正文",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-S03",
+      "project_methods": [
+        "poju-build-learning-loop"
+      ],
+      "transformation_status": "licensed_skill_adaptation",
+      "implementation_files": [
+        "poju-build-learning-loop/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-R04",
+      "title": "ESConv — thu-coai/Emotional-Support-Conversation",
+      "url": "https://github.com/thu-coai/Emotional-Support-Conversation",
+      "year": 2021,
+      "category": "open_dataset_and_code",
+      "license": "CC BY-NC 4.0；根README另声明数据和代码仅供学术研究，不能当成可直接商业训练数据。",
+      "reading_scope": "README、LICENSE、strategy.json八类策略全文、失败对话集的目录说明；未逐条全文读全部数据。",
+      "actual_files": [
+        "README.md",
+        "LICENSE",
+        "strategy.json",
+        "FailedESConv目录说明"
+      ],
+      "key_finding": "区分提问、复述、情感反映、肯定、建议、信息等支持策略；项目还保留失败对话供分析。",
+      "limitation": "有限数据情境和人工标注不等于真实用户长期收益；自我披露类别不能让AI编造本人经历。",
+      "poju_application": "按用户需要选择支持方法，先核是否想被理解、要信息还是要行动；评估失败路径与策略选择。",
+      "web_ref": [
+        "turn756331233view0",
+        "turn841583867view3",
+        "turn907282193view3"
+      ],
+      "evidence_type": "公开代码/项目说明；非真实世界效果证据",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "公开代码或数据材料",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-R04",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "technical_mechanism_reference_no_code_copied",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-R05",
+      "title": "EmpatheticDialogues — facebookresearch/EmpatheticDialogues",
+      "url": "https://github.com/facebookresearch/EmpatheticDialogues",
+      "year": 2019,
+      "category": "open_dataset_and_code",
+      "license": "CC BY-NC 4.0；数据/仓库使用须遵从非商业限制，非MIT。",
+      "reading_scope": "README、LICENSE、retrieval_train.py中损失、训练、验证与模型建立相关段落；仓库已归档。",
+      "actual_files": [
+        "README.md",
+        "LICENSE",
+        "retrieval_train.py（主要函数与训练段落）"
+      ],
+      "key_finding": "约2.5万情绪情境对话；可见代码用检索候选排序/训练损失优化相应任务。",
+      "limitation": "检索P@k、语言相似度和共情评分不是生活破局、心理改善或习惯养成证据。",
+      "poju_application": "作为评测设计与策略研究参考，商业使用前另核授权，不直接复制其数据进生产训练集。",
+      "web_ref": [
+        "turn756331233view1",
+        "turn907282193view4",
+        "turn207303044view0"
+      ],
+      "evidence_type": "公开代码/项目说明；非真实世界效果证据",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "公开代码或数据材料",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-R05",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "technical_mechanism_reference_no_code_copied",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-R06",
+      "title": "Habitica — HabitRPG/habitica",
+      "url": "https://github.com/HabitRPG/habitica",
+      "year": null,
+      "category": "open_product_code",
+      "license": "代码GPL v3；BrowserQuest资源CC BY-SA 3.0；HabitRPG设计的资源及内容CC BY-NC-SA 3.0。三者不能混为MIT或统一商业许可。",
+      "reading_scope": "README、LICENSE完整混合许可、服务端任务计分路径和共享scoreTask实现主要逻辑。",
+      "actual_files": [
+        "README.md",
+        "LICENSE",
+        "website/server/libs/tasks/index.js",
+        "website/common/script/ops/scoreTask.js"
+      ],
+      "key_finding": "完成任务可获得经验/金币；未完成有HP惩罚；服务端有重复完成/撤销检查，并记录任务完成状态。",
+      "limitation": "游戏奖励与真实目标成果不同；HP惩罚/连带压力未必适合受挫用户；未核全部依赖、资源来源和生产安全。",
+      "poju_application": "可借鉴可见进步、可选奖励和操作幂等；不采用羞耻或扣血推动用户，也不把游戏分数当现实成绩。",
+      "web_ref": [
+        "turn756331233view5",
+        "turn907282193view2",
+        "turn536151548search5"
+      ],
+      "evidence_type": "公开代码/项目说明；非真实世界效果证据",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "file_sha": {
+        "website/server/libs/tasks/index.js": "c2b906a79e11b35a2463e70684beccc716c9c282",
+        "website/common/script/ops/scoreTask.js": "9b1f928372a30ff867226669ae9a4d1af0944c26"
+      },
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "公开代码或数据材料",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-R06",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-orchestrate-skill-system"
+      ],
+      "transformation_status": "technical_mechanism_reference_no_code_copied",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-orchestrate-skill-system/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-R07",
+      "title": "Loop Habit Tracker — iSoron/uhabits",
+      "url": "https://github.com/iSoron/uhabits",
+      "year": null,
+      "category": "open_product_code",
+      "license": "GPL-3.0-or-later；已读LICENSE.txt。",
+      "reading_scope": "README、LICENSE.txt、Score.kt全文、维护者官方FAQ讨论#689。",
+      "actual_files": [
+        "README.md",
+        "LICENSE.txt",
+        "uhabits-core/src/commonMain/kotlin/org/isoron/uhabits/core/models/Score.kt",
+        "https://github.com/iSoron/uhabits/discussions/689"
+      ],
+      "key_finding": "习惯分数为按频率加权的指数平滑；支持弹性频率及跳过，历史进展不会因一次遗漏全部归零。",
+      "limitation": "软件算法分数不是经过验证的自动化程度或习惯强度心理测量；未运行APP。",
+      "poju_application": "显示长期趋势、允许合理跳过和复接；另外记录自动化感受、实际结果与负担，避免只追连续天数。",
+      "web_ref": [
+        "turn756331233view6",
+        "turn907282193view5",
+        "turn996773662view6"
+      ],
+      "evidence_type": "公开代码/项目说明；非真实世界效果证据",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "file_sha": {
+        "uhabits-core/src/commonMain/kotlin/org/isoron/uhabits/core/models/Score.kt": "9b26f3486c2a51b2ed0188195af5d1e2e1a09084"
+      },
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "公开代码或数据材料",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-R07",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "technical_mechanism_reference_no_code_copied",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-R08",
+      "title": "PEER — Yunxiao-Wang/PEER",
+      "url": "https://github.com/Yunxiao-Wang/PEER",
+      "year": 2025,
+      "category": "open_research_code",
+      "license": "根LICENSE为Apache-2.0；README用途声明限学术研究并明确非可部署情绪支持系统。上游数据/模型许可须逐项另核。",
+      "reading_scope": "README、LICENSE、data/README.md格式说明、peer_grpo/train.sh及plugin.py实际代码。",
+      "actual_files": [
+        "README.md",
+        "LICENSE",
+        "data/README.md",
+        "peer_grpo/train.sh",
+        "peer_grpo/plugin.py"
+      ],
+      "key_finding": "策略推理与最终回复共同训练/评价；插件包含过程格式、统一奖励、与历史及同批回复相似度相关的重加权。",
+      "limitation": "使用模型评审和训练代理目标；模型奖励与用户长期受益不同。依赖本地模型服务/GPU等，未安装、训练或运行。",
+      "poju_application": "分别审查情境理解、支持策略、输出，以及模板重复；用户负担和真实进展还需独立结果指标。",
+      "web_ref": [
+        "turn985219209view2",
+        "turn907282193view6",
+        "turn207303044view1"
+      ],
+      "evidence_type": "公开代码/项目说明；非真实世界效果证据",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "file_sha": {
+        "peer_grpo/train.sh": "65b022cfdd3a9834221f1674a8a58bcbc57396fd"
+      },
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "公开代码或数据材料",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-R08",
+      "project_methods": [
+        "poju-core-skill-architecture"
+      ],
+      "transformation_status": "technical_mechanism_reference_no_code_copied",
+      "implementation_files": [
+        "poju-core-skill-architecture/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-R09",
+      "title": "EVA — sonsuhyune/EVA",
+      "url": "https://github.com/sonsuhyune/EVA",
+      "year": null,
+      "category": "open_research_code_license_unverified",
+      "license": "未找到并成功读取根LICENSE；不可称为可直接复用的许可明确开源组件。",
+      "reading_scope": "README及ALI/dpo_peft_qwen.py实际训练代码；EVAD_sample.json仅文件页元数据/入口，未核完整样例。",
+      "actual_files": [
+        "README.md",
+        "ALI/dpo_peft_qwen.py"
+      ],
+      "key_finding": "围绕情绪确认的数据偏好训练；代码将Chosen/Rejected回答构成DPO训练对，LoRA微调。",
+      "limitation": "情绪确认偏好不等于长期行为改变；许可和上游数据权限未核，未运行；不应直接进入商业生产训练。",
+      "poju_application": "作为区分倾听、反映与情绪确认的机制线索；不强迫亲密度升级，不把确认情绪等同同意所有判断。",
+      "web_ref": [
+        "turn985219209view1",
+        "turn207303044view3"
+      ],
+      "evidence_type": "公开代码/项目说明；非真实世界效果证据",
+      "read_status": "primary_readme_license_and_specified_actual_files_read",
+      "ran": false,
+      "file_sha": {
+        "ALI/dpo_peft_qwen.py": "894c0c56aff3fa229fafd3bf76e51a74d1d9b069"
+      },
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "公开代码或数据材料",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-R09",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T-S10",
+      "title": "habit-builder — SkillMedev/skills（旧来源G09复核）",
+      "url": "https://github.com/SkillMedev/skills/blob/main/skills/habit-builder/SKILL.md",
+      "year": 2026,
+      "category": "actual_skill_prior_source_recheck",
+      "license": "MIT；已读根目录LICENSE，2026 Alexander Ouellet。",
+      "reading_scope": "真实SKILL.md全文，经GitHub文件接口读取；根LICENSE；与旧来源矩阵G09对应。",
+      "actual_files": [
+        "skills/habit-builder/SKILL.md",
+        "LICENSE"
+      ],
+      "key_finding": "微小起点、行为锚点、环境调整与追踪规则写成明确程序。",
+      "limitation": "正文含连续两次中断、每周5/7、4—8周自动化和10%加量等硬阈值，不足以作为普适科学结论。",
+      "poju_application": "保留低成本行为和情境设计；删除固定养成天数、富人成因等推论，按用户负担和实际障碍调节。",
+      "web_ref": [
+        "turn667972786view2"
+      ],
+      "read_status": "full_skill_via_github_api_and_license_read",
+      "evidence_type": "公开Skill指令正文；非效果研究",
+      "ran": false,
+      "file_sha": {
+        "skills/habit-builder/SKILL.md": "b517ca5b31f6b172dbb9f519eae467676445b6a1"
+      },
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "真实Skill正文",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-S10",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "licensed_skill_adaptation",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-S11",
+      "title": "life-coach — SkillMedev/skills（旧来源G08复核）",
+      "url": "https://github.com/SkillMedev/skills/blob/main/skills/life-coach/SKILL.md",
+      "year": 2026,
+      "category": "actual_skill_prior_source_recheck",
+      "license": "MIT；已读根目录LICENSE，2026 Alexander Ouellet。",
+      "reading_scope": "真实SKILL.md全文，经GitHub文件接口读取；根LICENSE；与旧来源矩阵G08对应。",
+      "actual_files": [
+        "skills/life-coach/SKILL.md",
+        "LICENSE"
+      ],
+      "key_finding": "GROW、价值澄清、现实约束、选项、行动承诺和障碍if-then计划形成教练循环。",
+      "limitation": "每次对话强制一个动作和期限、置信度必须≥7、默认90天/每周、先问永不建议等规则不能无条件迁移。",
+      "poju_application": "区分情绪承接、休息与行动准备度，用户可暂不承诺；关键是可用帮助及自主选择，不是完成教练格式。",
+      "web_ref": [
+        "turn667972786view2"
+      ],
+      "read_status": "full_skill_via_github_api_and_license_read",
+      "evidence_type": "公开Skill指令正文；非效果研究",
+      "ran": false,
+      "file_sha": {
+        "skills/life-coach/SKILL.md": "66c4ff685979bc1a31faf3375a5e7ff75cd944c7"
+      },
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "真实Skill正文",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T-S11",
+      "project_methods": [
+        "poju-build-goal-linked-habits",
+        "poju-motivation-dialogue"
+      ],
+      "transformation_status": "licensed_skill_adaptation",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json",
+        "poju-motivation-dialogue/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T-C12",
+      "title": "need-a-hug — lonelymoon87/need-a-hug（仅候选）",
+      "url": "https://github.com/lonelymoon87/need-a-hug",
+      "year": null,
+      "category": "skill_candidate_access_limited",
+      "license": "README声称MIT；本次未取得原仓库LICENSE正文，未核实该声明。",
+      "reading_scope": "仅README及其Skill路径说明；原始skills/need-a-hug/SKILL.md未成功取得，第三方镜像不计一手正文。",
+      "actual_files": [
+        "README.md"
+      ],
+      "key_finding": "README描述在明显疲劳/崩溃语境中先降低任务压力、提供安慰，再回到可接受的小步。",
+      "limitation": "未核实际Skill正文、原始许可或效果，不能算已读Skill或可直接复用组件。",
+      "poju_application": "只保留为后续核实候选；不得伪称已审阅实现。",
+      "web_ref": [
+        "turn129855941search0",
+        "turn209512623view3"
+      ],
+      "read_status": "readme_only_skill_and_license_not_obtained",
+      "evidence_type": "原仓库README候选线索",
+      "ran": false,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_tech.json",
+      "source_type": "仓库候选",
+      "disposition": "候选或读取不完整",
+      "source_id": "emotion-habits-20261129:T-C12",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "R01",
+      "title": "사주아이 / 复냥이（官方产品）",
+      "url": "https://saju-kid.com/",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "首页菜单、用户评论展示、FAQ及运营者信息",
+      "evidence_type": "官方展示与自选用户见证",
+      "key_finding": "猫形象、低门槛单次服务、个人化解释和每日对话入口并存。",
+      "limitation": "未实际购买或进入登录服务；评论经厂商选择，不能分离情绪、价格、文化和传播的因果贡献。",
+      "poju_application": "借鉴亲和表达与低负担进入，按可核事实解释本人处境。",
+      "web_ref": "turn659720570view0",
+      "read_status": "official_page_read",
+      "product_group": "Saju-i",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R01",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R02",
+      "title": "정현아前公务员创办사주아이：原始采访公开部分",
+      "url": "https://www.joongang.co.kr/article/25472520",
+      "year": "2026",
+      "category": "经营者原始访谈",
+      "reading_scope": "公开采访正文；另开付费长文25465635，仅可读开头",
+      "evidence_type": "经营者采访及媒体转述",
+      "key_finding": "可确认前人事部门公务员、产品名称和猫角色；经营解释涉及价格、内容和产品细节。",
+      "limitation": "完整策略段付费受限；营收/用户数为报道口径，未独立审计，不作为情绪价值致增长的证据。",
+      "poju_application": "把案例分解为进入成本、表达、解释、反馈和真实结果。",
+      "web_ref": "turn319564729view0",
+      "read_status": "interview_partial_read",
+      "product_group": "Saju-i",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R02",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R03",
+      "title": "Dot / New Computer官方结束运营公告",
+      "url": "https://new.computer/",
+      "year": "公告未标明日历年",
+      "category": "官方产品",
+      "reading_scope": "官方短页全文",
+      "evidence_type": "经营者一手公告",
+      "key_finding": "原定位涉及理解、朋友、倾诉与陪伴；官网已公告结束运营。",
+      "limitation": "不能当仍在营可选产品；不从关闭反推情绪支持无效，也不称它原本没有情绪价值。",
+      "poju_application": "研究长期记忆与关系连续性，并保留用户自主与可退出性。",
+      "web_ref": "turn135082794view0",
+      "read_status": "official_page_read",
+      "product_group": "Dot",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R03",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R04",
+      "title": "豆包记忆功能FAQ",
+      "url": "https://www.doubao.com/legal/memory_faq",
+      "year": "2026访问",
+      "category": "官方产品技术说明",
+      "reading_scope": "官方FAQ正文",
+      "evidence_type": "官方功能与边界说明",
+      "key_finding": "可明确记住/忘记、管理记忆；自动提炼可能含推断而非已核事实。",
+      "limitation": "不能据此推断豆包全部内部情绪识别架构或用户留存原因；未体验账户功能。",
+      "poju_application": "共享偏好和事情版本，感受与事实分开，允许纠正和遗忘。",
+      "web_ref": "turn135082794view1",
+      "read_status": "official_page_read",
+      "product_group": "豆包",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R04",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R05",
+      "title": "Finch自我照顾宠物产品介绍",
+      "url": "https://finchcare.com/about-finch",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "官方产品介绍",
+      "evidence_type": "厂商产品设计",
+      "key_finding": "小步自我照顾与宠物鼓励结合。",
+      "limitation": "产品说明不是独立试验；本轮未实际使用、比较留存或核完付费差异。",
+      "poju_application": "可选可爱形象与轻量正反馈，不把用户不来解释为伤害宠物。",
+      "web_ref": "turn334473339view0",
+      "read_status": "official_page_read",
+      "product_group": "Finch",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R05",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R06",
+      "title": "Finch创建与完成目标",
+      "url": "https://help.finchcare.com/hc/en-us/articles/37779940291213-Creating-and-Completing-Goals",
+      "year": "2025更新",
+      "category": "官方产品",
+      "reading_scope": "官方帮助步骤与目标设置",
+      "evidence_type": "厂商操作文档",
+      "key_finding": "用户可设目标并归入自我照顾领域。",
+      "limitation": "界面设置不证明实际行为改变。",
+      "poju_application": "减少配置负担，把已表达目标接成可修改的小动作。",
+      "web_ref": "turn334473339view1",
+      "read_status": "official_page_read",
+      "product_group": "Finch",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R06",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R07",
+      "title": "Finch Goal Buddies",
+      "url": "https://help.finchcare.com/hc/en-us/articles/37936388919693-Goal-Buddies",
+      "year": "2025",
+      "category": "官方产品",
+      "reading_scope": "官方日常共同目标、邀请与限制全文",
+      "evidence_type": "厂商操作文档",
+      "key_finding": "共同日常目标可分享进展并互相鼓励。",
+      "limitation": "页面2倍坚持说法未给本轮可核研究；不当因果效应或强制公开承诺。",
+      "poju_application": "真人支持按本人选择加入，保持可拒绝，不自动公开进度。",
+      "web_ref": "turn245262641view2",
+      "read_status": "official_page_read",
+      "product_group": "Finch",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R07",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R08",
+      "title": "Finch Self-Care Areas",
+      "url": "https://help.finchcare.com/hc/en-us/articles/37780731973133-Self-Care-Areas",
+      "year": "2025",
+      "category": "官方产品",
+      "reading_scope": "官方分类、里程碑与奖励全文",
+      "evidence_type": "厂商操作文档",
+      "key_finding": "主题归类与可视化里程碑连接日常目标。",
+      "limitation": "星星、奖励与成长不等价；不复制过量任务与用户负担。",
+      "poju_application": "把动作关联到本人阶段目标，同时显示实际成果。",
+      "web_ref": "turn245262641view3",
+      "read_status": "official_page_read",
+      "product_group": "Finch",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R08",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R09",
+      "title": "Pi情感智能与日常帮助官方介绍",
+      "url": "https://hey.pi.ai/",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "倾诉、决策、待办、语音等官方产品页",
+      "evidence_type": "厂商功能说明",
+      "key_finding": "情绪对话与实际日常帮助可同处一个产品。",
+      "limitation": "页面示例和可下载入口不等于本轮账户实测或效果对照。",
+      "poju_application": "参考语气、倾听与具体帮助结合，不以声音拟人代替成果。",
+      "web_ref": "turn245262641view0",
+      "read_status": "official_page_read",
+      "product_group": "Pi",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R09",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R10",
+      "title": "Replika官方产品页",
+      "url": "https://replika.com/",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "定位和功能展示相关段落",
+      "evidence_type": "厂商功能说明",
+      "key_finding": "持续AI关系、聊天及体验设计是产品定位。",
+      "limitation": "厂商用户数与见证未独立审计；不将亲密关系设计直接迁移。",
+      "poju_application": "保留连续性与亲和性，按用户目的设置关系与表达程度。",
+      "web_ref": "turn623075969view0",
+      "read_status": "official_page_sections_read",
+      "product_group": "Replika",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R10",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R11",
+      "title": "Wysa官方日常支持与照护整合",
+      "url": "https://www.wysa.com/",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "支持场景、转介及临床证据入口相关段落",
+      "evidence_type": "厂商产品说明",
+      "key_finding": "自助支持可与现实专业照护及跟进相接。",
+      "limitation": "不把产品宣传当本项目治疗效果；未实际使用或复核网站列出的全部试验。",
+      "poju_application": "明确普通支持和专业服务角色，遇真实需要接现实支持网络。",
+      "web_ref": "turn659720570view5",
+      "read_status": "official_page_sections_read",
+      "product_group": "Wysa",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R11",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R12",
+      "title": "Rosebud AI journaling官方产品页",
+      "url": "https://www.rosebud.app/",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "情绪处理、记忆、周报告、习惯与目标功能相关段落",
+      "evidence_type": "厂商功能说明",
+      "key_finding": "已把日记、情绪支持、习惯和个人成长组合。",
+      "limitation": "营销的改善速度与自选见证不视为独立效果证据。",
+      "poju_application": "对标连续反思；差异应体现在真实卡点、可用交付和现实采用。",
+      "web_ref": "turn659720570view7",
+      "read_status": "official_page_sections_read",
+      "product_group": "Rosebud",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R12",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R13",
+      "title": "Fabulous如何工作",
+      "url": "https://help.thefabulous.co/en/articles/101000427430",
+      "year": "2026访问",
+      "category": "官方产品",
+      "reading_scope": "帮助正文的routines、journeys、coaching相关内容",
+      "evidence_type": "厂商操作文档",
+      "key_finding": "日常流程、渐进旅程与短教练内容相接。",
+      "limitation": "不证明统一晨间routine适合所有人；未实际体验。",
+      "poju_application": "参考循序支持和材料安排，同时保留容量与备用路径。",
+      "web_ref": "turn623075969view1",
+      "read_status": "official_page_read",
+      "product_group": "Fabulous",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R13",
+      "project_methods": [
+        "poju-build-goal-linked-habits"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-build-goal-linked-habits/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "R14",
+      "title": "Yale：How We Feel app",
+      "url": "https://medicine.yale.edu/news-article/the-how-we-feel-app-helping-emotions-work-for-us-not-against-us/",
+      "year": "2022",
+      "category": "官方产品与大学原始说明",
+      "reading_scope": "正文511—539相关段落；官网JS正文另未取到",
+      "evidence_type": "项目团队一手说明",
+      "key_finding": "由本人识别/记录情绪、看诱因和模式、选择调节策略。",
+      "limitation": "大学和用户评分不是该app本身的效果试验。",
+      "poju_application": "可选地帮本人把感受说清，选择合适回应，而非固定正能量。",
+      "web_ref": "turn453845178view0",
+      "read_status": "official_article_read",
+      "product_group": "How We Feel",
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方产品页面",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:R14",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "vendor_design_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "I01",
+      "title": "Guy Winch：Why we all need to practice emotional first aid",
+      "url": "https://www.ted.com/talks/guy_winch_why_we_all_need_to_practice_emotional_first_aid?view=transcript",
+      "year": "2014",
+      "category": "官方演讲",
+      "reading_scope": "官方节目摘要和讲者信息；转录视图未提供全文",
+      "evidence_type": "作者演讲入口",
+      "key_finding": "把日常情绪照顾作为可学习的实践议题。",
+      "limitation": "未完整观看或逐句核转录；本轮不引用其中健康风险百分比。",
+      "poju_application": "将挫败后的支持列为常规产品情境。",
+      "web_ref": "turn245262641view1",
+      "read_status": "official_episode_summary_only",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "节目入口或摘要，转录未全读",
+      "source_id": "emotion-habits-20261129:I01",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "metadata_topic_reference_only",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "I02",
+      "title": "DOAC：Moment 131 / Dr Julie Smith",
+      "url": "https://podcasts.apple.com/gb/podcast/moment-131-why-you-need-to-start-embracing-all-your/id1291423644?i=1000631171047",
+      "year": "2023",
+      "category": "官方访谈",
+      "reading_scope": "发布者FlightStory节目页、简介与日期",
+      "evidence_type": "原始节目说明",
+      "key_finding": "讨论对情绪的理解和非评判性应对。",
+      "limitation": "只核9分钟节目页，未取得完整转录；不能作效果试验。",
+      "poju_application": "不同感受可被理解，不强迫时时开心。",
+      "web_ref": "turn285524435view1",
+      "read_status": "official_episode_metadata_only",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "节目入口或摘要，转录未全读",
+      "source_id": "emotion-habits-20261129:I02",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "metadata_topic_reference_only",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "I03",
+      "title": "DOAC：Lisa Feldman Barrett访谈（rCtvAvZtJyE）",
+      "url": "https://www.youtube.com/watch?v=rCtvAvZtJyE",
+      "year": "2025",
+      "category": "官方访谈",
+      "reading_scope": "官方频道检索章节和说明；打开页未取完整转录",
+      "evidence_type": "作者原始节目入口",
+      "key_finding": "章节涉及情绪测量、预测与语言/意义。",
+      "limitation": "未完整观看；标题曾变化，不采用30天改变保证或把焦虑等同简单预测错误。",
+      "poju_application": "按原章节继续核对应论文，不把流量标题做产品承诺。",
+      "web_ref": "turn245262641youtube9",
+      "read_status": "official_episode_metadata_only",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "节目入口或摘要，转录未全读",
+      "source_id": "emotion-habits-20261129:I03",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "metadata_topic_reference_only",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "I04",
+      "title": "TED Fixable：How to handle big feelings at work with Ethan Kross",
+      "url": "https://www.ted.com/podcasts/how-to-handle-big-feelings-at-work-with-ethan-kross-transcript",
+      "year": "2026",
+      "category": "官方访谈",
+      "reading_scope": "官方转录的时距视角、暂离再返回、工作情绪相关段落",
+      "evidence_type": "研究者原始访谈",
+      "key_finding": "支持选择合适应对方式，暂离与之后返回可以并用。",
+      "limitation": "转录可能与音频有小差异；访谈讲解不是独立实验。",
+      "poju_application": "在持续反刍时可约定短暂转移再处理；不统一强迫当场解决。",
+      "web_ref": "turn285524435view0",
+      "read_status": "official_transcript_sections_read",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:I04",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "I05",
+      "title": "Huberman Lab × Marc Brackett：How to Better Regulate Your Emotions",
+      "url": "https://www.hubermanlab.com/episode/how-to-better-regulate-your-emotions-marc-brackett",
+      "year": "2026",
+      "category": "官方访谈",
+      "reading_scope": "官方节目章节与Meta-Moment、情绪命名、共同调节转录相关段落",
+      "evidence_type": "研究者原始访谈",
+      "key_finding": "命名感受、理解假设、停顿后选择更合目的回应。",
+      "limitation": "站点注明转录仍在人工复核；不把所有受访说法当已验证普适机制。",
+      "poju_application": "职场反应前的可选短停顿、具体表达和沟通演练。",
+      "web_ref": "turn621959120view8",
+      "read_status": "official_transcript_sections_read",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "原始访谈与节目",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:I05",
+      "project_methods": [
+        "poju-provide-emotional-support"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T01",
+      "title": "Hume Audio Decisions API（旧EVI入口现重定向）",
+      "url": "https://dev.hume.ai/audio-decisions/docs/overview",
+      "year": "2026访问",
+      "category": "官方技术文档",
+      "reading_scope": "现行文档的输入、概率输出、用途和兼容性说明",
+      "evidence_type": "官方API文档；未调用",
+      "key_finding": "评分估计人评会怎样标注声音，可用于语音表达质量检查。",
+      "limitation": "不是当前EVI对话能力或读出内在情绪的证明；模型更新可改变答案。",
+      "poju_application": "将语音自然度作为辅助质量指标，保留人评与实际用户反馈。",
+      "web_ref": "turn453845178view3",
+      "read_status": "official_technical_sections_read",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方技术文档",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:T01",
+      "project_methods": [
+        "poju-core-skill-architecture"
+      ],
+      "transformation_status": "technical_mechanism_reference_no_code_copied",
+      "implementation_files": [
+        "poju-core-skill-architecture/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "T02",
+      "title": "火山引擎：通过指令控制语音表现",
+      "url": "https://docs.volcengine.com/docs/real-time-communication/control-voice-expression-with-instructions?lang=zh",
+      "year": "2026访问",
+      "category": "官方技术文档",
+      "reading_scope": "索引摘要及文档页面；正文关键段未完整提取",
+      "evidence_type": "官方文档候选；未调用",
+      "key_finding": "索引描述按上下文控制TTS语气情感。",
+      "limitation": "正文受动态页面限制；不声称已核全部参数、模型兼容或产品效果。",
+      "poju_application": "可选语音表达候选；先把文字支持和真实交付做好。",
+      "web_ref": "turn621959120view1",
+      "read_status": "body_not_fully_retrieved_candidate",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方技术文档",
+      "disposition": "候选或读取不完整",
+      "source_id": "emotion-habits-20261129:T02",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "T03",
+      "title": "火山引擎：音频情感标签Inline Tag最佳实践",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/audio-emotion-tag-inline-best-practices?lang=zh",
+      "year": "2026-11-23更新",
+      "category": "官方技术文档",
+      "reading_scope": "索引摘要、文档标题与更新时间；正文JS受限",
+      "evidence_type": "官方文档候选；未调用",
+      "key_finding": "索引介绍用情感与富语言标签控制语音呈现。",
+      "limitation": "未核全文，不采用索引中的标签总数作接口保证。",
+      "poju_application": "待核语音表情适配；声音表达与理解用户感受分开。",
+      "web_ref": "turn621959120view0",
+      "read_status": "body_not_fully_retrieved_candidate",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "官方技术文档",
+      "disposition": "候选或读取不完整",
+      "source_id": "emotion-habits-20261129:T03",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "E01R",
+      "title": "A New Look at Social Support: A Theoretical Perspective on Thriving Through Relationships",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480897/",
+      "year": "2014在线/2015卷期",
+      "category": "理论与学术综述",
+      "reading_scope": "摘要及响应性、自主、过度介入和支持网络相关段落",
+      "evidence_type": "人际支持理论综合",
+      "key_finding": "困境支持与成长机会支持分流；支持应贴合需求并尊重自主。",
+      "limitation": "不是AI陪伴实验；不能把人类关系发现直接换成AI效果。",
+      "poju_application": "情绪支持与现实帮助结合，连接人类支持而非独占关系。",
+      "web_ref": "turn621959120view6",
+      "read_status": "fulltext_sections_read",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "研究与学术综述",
+      "disposition": "已核相关原文或指定材料",
+      "source_id": "emotion-habits-20261129:E01R",
+      "project_methods": [
+        "poju-provide-emotional-support",
+        "poju-coordinate-avatars"
+      ],
+      "transformation_status": "bounded_research_or_author_method_reference",
+      "implementation_files": [
+        "poju-provide-emotional-support/references/provenance.json",
+        "poju-coordinate-avatars/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "project_procedure_adapted; upstream code not installed or trained"
+    },
+    {
+      "id": "C01",
+      "title": "Self-compassion increases self-improvement motivation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22645164/",
+      "year": "2012",
+      "category": "研究候选",
+      "reading_scope": "出版方与PubMed索引摘要；打开正文/PDF受限",
+      "evidence_type": "四项实验的原始摘要线索",
+      "key_finding": "可核自我关怀与面对错误后的改进动机关系。",
+      "limitation": "本轮未核完整方法与全文，不作为中心效果数字。",
+      "poju_application": "作为不羞辱式复盘的后续细读候选。",
+      "web_ref": "turn285524435search0",
+      "read_status": "indexed_primary_abstract_only",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "研究与学术综述",
+      "disposition": "候选或读取不完整",
+      "source_id": "emotion-habits-20261129:C01",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    },
+    {
+      "id": "C02",
+      "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/",
+      "year": "2019",
+      "category": "研究候选",
+      "reading_scope": "原始期刊/PMC索引摘要；全文遇captcha/超时",
+      "evidence_type": "原始综述摘要线索",
+      "key_finding": "面部动作与内在情绪的直接推断需要谨慎核条件。",
+      "limitation": "本轮未核全文；不当所有情绪识别技术无效的证明。",
+      "poju_application": "不把推断情绪当确诊事实，优先本人描述和可纠正理解。",
+      "web_ref": "turn285524435search9",
+      "read_status": "indexed_primary_abstract_only",
+      "product_group": null,
+      "checked_date": "2026-11-29",
+      "source_file": "sources_root.json",
+      "source_type": "研究与学术综述",
+      "disposition": "候选或读取不完整",
+      "source_id": "emotion-habits-20261129:C02",
+      "project_methods": [
+        "poju-register-research-sources"
+      ],
+      "transformation_status": "registered_not_adopted",
+      "implementation_files": [
+        "poju-register-research-sources/references/emotion-habit-provenance.json"
+      ],
+      "permissions_inherited": false,
+      "evidence_of_poju_effect": false,
+      "implementation_status": "registered_with_explicit_scope"
+    }
+  ]
+}

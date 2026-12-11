@@ -1,0 +1,2283 @@
+{
+  "version": "2026-11-28.gap14-v1",
+  "sources": [
+    {
+      "id": "E01",
+      "title": "Klimczak等，2023：自助在线ACT系统综述与元分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36847182/",
+      "kind": "研究",
+      "gaps": [
+        "C01",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "原摘要；期刊页面检索选段；未逐篇评审纳入试验",
+      "finding": "对照组不同会改变结论；对等待名单的优势不能替代对其他有效支持的比较。",
+      "proposed_use": "支持方式可以短小、可选择；同时记录本人负担、是否恢复活动，设置有效比较条件。",
+      "limits": "这些研究评估结构化在线干预；不能移植成任意AI对话的治疗效果。",
+      "retrieval_keys": [
+        "papers_states",
+        "read_act"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E02",
+      "title": "WHO，2026：个别递送心理自助干预实施手册",
+      "url": "https://www.who.int/publications/i/item/9789240120785",
+      "kind": "实施指南",
+      "gaps": [
+        "C01",
+        "B03",
+        "D04"
+      ],
+      "reading_scope": "官网概述；141页手册正文未阅读全文",
+      "finding": "官网区分有指导与无指导的递送，并面向实施者讨论组织和支持。",
+      "proposed_use": "先明确提供什么一般支持、由谁提供、何时转接；把具体程序和递送条件分别写清。",
+      "limits": "手册的效果依据属于其特定干预与研究；本轮不将临床流程直接移作破局教练。",
+      "retrieval_keys": [
+        "read_who"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E03",
+      "title": "Li等，2024：职业建构理论的工具、干预与未来方向",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1381233/full",
+      "kind": "研究",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "原文摘要及职业建构、访谈、行动等选段",
+      "finding": "职业人格、适应过程与个人意义不同；访谈和叙事应连接本人实际活动。",
+      "proposed_use": "把个人故事、当前处境、可能身份和实际尝试分别保存，并允许新的经历否定原方向。",
+      "limits": "这是小型综述；不能把叙事解释当成确定人格或保证转型成功。",
+      "retrieval_keys": [
+        "read_career_full",
+        "read_results_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E04",
+      "title": "Singh等，2024：健康行为习惯形成时间的系统综述与元分析",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "kind": "研究",
+      "gaps": [
+        "B01",
+        "B05"
+      ],
+      "reading_scope": "摘要与引言选段",
+      "finding": "形成时间差异很大；研究偏倚与行为类别限制明显，前后变化也不等于有随机对照的净效果。",
+      "proposed_use": "记录具体情境、提示、动作、摩擦和中断后的恢复；按实际观察调整。",
+      "limits": "不能规定21天或66天后所有习惯形成，更不能据此推算人生复利。",
+      "retrieval_keys": [
+        "read_habits"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E05",
+      "title": "Bettinger等，2012：FAFSA申请协助与信息的随机现场实验",
+      "url": "https://gsbpreserve.stanford.edu/view/43896",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "B06",
+        "D03"
+      ],
+      "reading_scope": "作者所属大学保存的原摘要；未阅读全文",
+      "finding": "结合实际申请协助的信息干预，与只给信息有不同结果。",
+      "proposed_use": "把资源介绍延伸为材料取得、草稿、正式提交、补件、决定、真实受益；分别记录。",
+      "limits": "特定美国助学金场景的结果不等于所有国家、所有申请或AI代办的效果。",
+      "retrieval_keys": [
+        "read_access",
+        "papers_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E06",
+      "title": "Moynihan、Herd与Harvey，2015：行政负担",
+      "url": "https://scholars.uky.edu/en/publications/administrative-burden-learning-psychological-and-compliance-costs/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "C01"
+      ],
+      "reading_scope": "作者机构原摘要",
+      "finding": "获取公共服务包含学习、心理和合规成本，负担也受制度安排影响。",
+      "proposed_use": "逐段问清不知道哪里、难以承受哪里、缺哪份材料、能由谁减少负担。",
+      "limits": "不能把制度排除归咎于用户思维，也不能仅凭减轻填写负担承诺资格。",
+      "retrieval_keys": [
+        "read_burden"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E07",
+      "title": "Eby等，2008：跨领域导师关系元分析",
+      "url": "https://digitalcommons.usf.edu/psy_facpub/23/",
+      "kind": "研究",
+      "gaps": [
+        "B03"
+      ],
+      "reading_scope": "作者机构摘要的研究目的与领域范围；未读效应表",
+      "finding": "青年、学术和工作导师关系需要区分，不是一个统一干预。",
+      "proposed_use": "先定义具体支持任务与关系条件，再找合适的人；分别记录得到的反馈和实际帮助。",
+      "limits": "本轮摘要选段不足以给出准确效果量；导师选择与受助者差异也需要考虑。",
+      "retrieval_keys": [
+        "read_support_full",
+        "read_results_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E08",
+      "title": "Edmondson，1999：团队心理安全与学习行为",
+      "url": "https://journals.sagepub.com/doi/10.2307/2666999",
+      "kind": "研究",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "原刊检索摘要；未取得全文评审",
+      "finding": "团队心理安全与学习行为有关，研究基于组织团队的现场数据。",
+      "proposed_use": "把是否能安全提出问题、是否可获得支持，列为沟通路径的条件。",
+      "limits": "关联研究不保证发声安全；不能由AI判断某个雇主不会报复。",
+      "retrieval_keys": [
+        "papers_states"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E09",
+      "title": "Frazier等，2017：心理安全的元分析与扩展",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/peps.12183",
+      "kind": "研究",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "出版社摘要，正文与效应表未审读",
+      "finding": "研究聚合不同层次样本，并考察研究设计和国家文化等条件。",
+      "proposed_use": "把组织层面的气氛和某一次个人沟通的具体后果分开；保留环境与权力变量。",
+      "limits": "不能从总体相关直接推导某用户应该正面交涉。",
+      "retrieval_keys": [
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E10",
+      "title": "Proctor等，2011：实施结果与服务、最终结果的区分",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/",
+      "kind": "研究框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "摘要及正文开头关于结果层级的选段",
+      "finding": "可接受、采用、适切、可行、忠实度、实施成本、渗透与维持是不同概念。",
+      "proposed_use": "将愿意试、实际开始、持续使用、交付达标和用户生活结果分栏；不相互代替。",
+      "limits": "原框架来自服务实施研究；破局系统的指标定义仍须按任务具体化。",
+      "retrieval_keys": [
+        "read_proctor"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E11",
+      "title": "Wrosch等，2003：不可达目标的脱离、再投入与主观福祉",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15018681/",
+      "kind": "研究",
+      "gaps": [
+        "B07"
+      ],
+      "reading_scope": "原摘要开头与研究设计选段；未阅读全文",
+      "finding": "研究分别考察放下不可达目标和投入其他目标，并非将所有放弃视为失败。",
+      "proposed_use": "设置保留价值、调整目标、转换路径及处理旧义务的不同分支。",
+      "limits": "本轮选段只支持研究主题与设计；不据此给切换时机或效应量。",
+      "retrieval_keys": [
+        "read_goals",
+        "read_results_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E12",
+      "title": "Soderstrom与Bjork，2015：学习与表现的综合综述",
+      "url": "https://www.psychologicalscience.org/journals/perspectives/0/",
+      "kind": "研究",
+      "gaps": [
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "原刊与PubMed检索摘要；实验室PDF获取失败",
+      "finding": "训练中的当场表现与较持久的学习需要区分。",
+      "proposed_use": "区分AI协助下交付物、本人独立表现和较后时间的保持或迁移。",
+      "limits": "不要求所有任务都做教学测试；用户只要材料时应直接帮助交付。",
+      "retrieval_keys": [
+        "papers_verify_extra",
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E13",
+      "title": "Skivington等，2021：MRC复杂干预开发与评价更新框架",
+      "url": "https://www.bmj.com/content/374/bmj.n2061",
+      "kind": "研究指南",
+      "gaps": [
+        "D03",
+        "D04",
+        "B05"
+      ],
+      "reading_scope": "原刊与PubMed检索摘要；原刊403、PMC验证受限",
+      "finding": "复杂干预的理论、环境、开发与评价须共同考虑。",
+      "proposed_use": "把方法组件、递送方式、运行条件、实际行为与最终结果连接成可检验假设。",
+      "limits": "本轮未取得完整正文；不把该框架当成已经证明整套系统有效。",
+      "retrieval_keys": [
+        "papers_framework",
+        "papers_verify_extra",
+        "mrc_and_tidier"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E14",
+      "title": "Hoffmann等，2014：TIDieR干预描述与复制清单",
+      "url": "https://equator-network.org/reporting-guidelines/tidier/",
+      "kind": "报告规范",
+      "gaps": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "官方说明页；两页清单全文及截图核读",
+      "finding": "报告应交代材料、步骤、提供者、方式、地点、剂量、适配、修改及计划和实际执行。",
+      "proposed_use": "用同样口径描述普通支持、GPT支持和整套系统；记录用户实际收到的版本与支持。",
+      "limits": "这是描述与报告规范，不是实验设计工具，也不是质量评分表。",
+      "retrieval_keys": [
+        "mrc_and_tidier",
+        "read_trial_framework",
+        "tidier_visual"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E15",
+      "title": "Klasnja等，2019：HeartSteps情境化建议的微随机试验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6401341/",
+      "kind": "研究",
+      "gaps": [
+        "D04",
+        "B05",
+        "B08"
+      ],
+      "reading_scope": "摘要、主要结果、干预负担与样本选段",
+      "finding": "不同建议、时间与使用阶段的效果不同；初期有效并不保证持续有效。",
+      "proposed_use": "给是否提供支持保留真实的对照机会，测短期行为与时间变化，并记录打扰。",
+      "limits": "样本和步行场景有限；这些数值不是破局系统的效果或样本量依据。",
+      "retrieval_keys": [
+        "read_designs",
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E16",
+      "title": "SMART纵向分析教程，2019在线／2020卷期",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480232/",
+      "kind": "研究方法",
+      "gaps": [
+        "D04",
+        "D03"
+      ],
+      "reading_scope": "序贯随机、重复测量及分析选段",
+      "finding": "多阶段适应性方案应在决策点前后测量，识别哪些后续安排适合未响应者。",
+      "proposed_use": "先预定义响应、不响应、切换时间和可选支持，再讨论序贯试验。",
+      "limits": "不是见到未完成就自动加任务；也不能把教程示例直接当本产品样本量。",
+      "retrieval_keys": [
+        "read_designs"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_note": "2019在线发表，2020卷期；PMC作者稿公开时间另为2020-09-09。",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E17",
+      "title": "Collins等，2013在线／2014卷期：从析因筛选实验选择干预组件",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4167900/",
+      "kind": "研究方法",
+      "gaps": [
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "组件定义、资源约束与组合筛选选段",
+      "finding": "MOST把干预优化与整包评价区分，并关注组件和组合的资源代价。",
+      "proposed_use": "将组件表示为具体支持功能，保留交互、成本与不提供某组件的条件。",
+      "limits": "不能对100项方法直接暴力展开所有组合；优先研究少数可辨识组件。",
+      "retrieval_keys": [
+        "read_designs"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_note": "2013在线发表，2014卷期。",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E18",
+      "title": "Olson等，2025：用户从闭环转介中寻找和获得社会支持的体验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052525/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "B08"
+      ],
+      "reading_scope": "混合方法研究摘要、样本与主要发现选段",
+      "finding": "用户与工作人员对是否得到有用帮助的评价可能不同；需要用户自己的结果报告。",
+      "proposed_use": "外部处理状态、服务方记录和本人是否真正受益分别收集，并保留不一致。",
+      "limits": "调查回应样本有限；不能当成转介平台整体的因果效果。",
+      "retrieval_keys": [
+        "read_referral_results",
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E19",
+      "title": "NCCARE360实施案例，2024：资金与转介解决",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13368327/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "摘要、结果与限制选段",
+      "finding": "服务资金可用与耗尽的时期，转介活动和解决率明显不同。",
+      "proposed_use": "给资源目录加入容量、资金与服务实际可用性；无容量时切到替代渠道。",
+      "limits": "观察性前后时期比较，不能排除其他变化；不能把差别直接归因于平台。",
+      "retrieval_keys": [
+        "read_referral_results"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E20",
+      "title": "METR，2025：有经验开源开发者AI生产率研究与匿名数据",
+      "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+      "kind": "研究数据",
+      "gaps": [
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "研究仓库README与变量说明；未运行回归、未阅读全文",
+      "finding": "公开区分随机分配前的时间预期、AI使用条件及实际完成时间。",
+      "proposed_use": "借鉴事前预期与事后实测分离、任务级分配、匿名数据和可复现分析。",
+      "limits": "特定工具、时段和开发任务，不能外推今天所有AI或人生长期结果。",
+      "retrieval_keys": [
+        "readme_metr"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E21",
+      "title": "Oprea等，2019：工作重塑干预元分析与效用分析",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/1359432X.2019.1646728",
+      "kind": "研究候选",
+      "gaps": [
+        "C02",
+        "B01"
+      ],
+      "reading_scope": "仅原刊检索摘要；正文403",
+      "finding": "主题直接涉及工作重塑干预与工作投入、表现。",
+      "proposed_use": "列为补充阅读，重点核查是否改变实际任务、关系或工作条件。",
+      "limits": "尚不足以移植效果量或具体步骤，不作为已核读的有效性证据。",
+      "retrieval_keys": [
+        "papers_capacity",
+        "papers_verify_extra",
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "status": "待取得正文并核查",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "E22",
+      "title": "Kluger与DeNisi，1998：反馈干预的双刃剑",
+      "url": "https://itgs.ict.usc.edu/papers/Kluger%26DeNisiFeedbackCDPS98.pdf",
+      "kind": "研究候选",
+      "gaps": [
+        "B03",
+        "B08"
+      ],
+      "reading_scope": "原作者论文的检索选段；1996元分析需另核原文",
+      "finding": "反馈影响可能有方向差异；不能把更多反馈视为必然更好。",
+      "proposed_use": "把反馈对象指向可改的任务与步骤，观察收到后是否更能行动或负担更重。",
+      "limits": "本轮未评审原始效应表；不移植总体比例到破局用户。",
+      "retrieval_keys": [
+        "papers_actions"
+      ],
+      "checked_date": "2026-11-28",
+      "status": "补充阅读候选",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P01",
+      "title": "How We Feel情绪识别工具",
+      "url": "https://howwefeel.org/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B08"
+      ],
+      "reading_scope": "官网检索简介；正文未成功提取",
+      "finding": "提供理解本人情绪的产品形态。",
+      "proposed_use": "可参考让用户选择感受、需要和支持方式的入口。",
+      "limits": "尚未体验产品或核查效果研究；不把情绪记录等同于行动恢复。",
+      "retrieval_keys": [
+        "product_extra",
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P02",
+      "title": "Goblin Tools：Magic ToDo等小工具",
+      "url": "https://android.goblin.tools/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "官网工具列表与介绍",
+      "finding": "用小工具降低复杂任务的启动负担。",
+      "proposed_use": "将拆小任务、改写草稿作为可直接提供的帮助，减少要求用户先学习体系。",
+      "limits": "自动拆分仍可能过细、失真或增加任务；需允许删除和合并。",
+      "retrieval_keys": [
+        "product_extra"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P03",
+      "title": "Stanford Life Design Lab：Designing Your Life",
+      "url": "https://lifedesignlab.stanford.edu/dyl",
+      "kind": "课程实践",
+      "gaps": [
+        "C02",
+        "B03"
+      ],
+      "reading_scope": "官方课程页面主体",
+      "finding": "通过设计、同伴和探索活动处理生活与职业方向。",
+      "proposed_use": "参考多个可能方向、体验和反馈组合。",
+      "limits": "课程描述和见证不是本产品效果试验，页面课程安排不能默认仍开放。",
+      "retrieval_keys": [
+        "open_frameworks"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P04",
+      "title": "Designing Your Life作者工作表目录",
+      "url": "https://designingyour.life/worksheets-and-discussion-questions/",
+      "kind": "原作者工具",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "原作者目录与讨论问题；未逐份读取PDF",
+      "finding": "提供活动日志、多个生活方案和失败反思等工作表入口。",
+      "proposed_use": "先读原理论，再自行设计适合对话及现实体验的记录格式。",
+      "limits": "不打包原书或未经许可复制整份模板；目录存在不等于模板已全部核读。",
+      "retrieval_keys": [
+        "open_frameworks"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P05",
+      "title": "Forage：职业任务模拟",
+      "url": "https://www.theforage.com/",
+      "kind": "产品",
+      "gaps": [
+        "C02",
+        "B06",
+        "B08"
+      ],
+      "reading_scope": "官方介绍与自定进度、任务说明选段",
+      "finding": "提供由雇主设计的职业任务模拟。",
+      "proposed_use": "作为尝试某种工作内容的一种低成本选项，收集实际产物与本人体验。",
+      "limits": "模拟不等于真实岗位、被雇用或独立达标；案例见证不作成功率。",
+      "retrieval_keys": [
+        "sources_products_goals",
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P06",
+      "title": "法国Immersion Facilitée：真实工作情境试行",
+      "url": "https://immersion-facile.beta.gouv.fr/accueil-entreprises",
+      "kind": "公共服务",
+      "gaps": [
+        "C02",
+        "B02"
+      ],
+      "reading_scope": "官方页面与协定、陪同机构说明检索选段",
+      "finding": "真实场所体验依赖企业、本人和规定的陪同或转介安排。",
+      "proposed_use": "参考体验前条件核查、实际参与、反馈与后续决定。",
+      "limits": "法国特定制度；不能向其他地区用户承诺资格、保险或岗位。",
+      "retrieval_keys": [
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "baseline_overlap": "BASE:N44；本轮扩到具体服务环节",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P07",
+      "title": "Open Referral：Human Services Data Specification",
+      "url": "https://docs.openreferral.org/en/latest/hsds/overview.html",
+      "kind": "数据标准",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "官方概述与对象关系说明全文",
+      "finding": "把机构、服务、地点、材料、开放时间和适用条件等以关系数据组织。",
+      "proposed_use": "建立可以更新、溯源的资源目录；为每条服务保留辖区和核验日期。",
+      "limits": "目录交换规范不代表数据新鲜、具备名额或转介已经完成。",
+      "retrieval_keys": [
+        "verify_access",
+        "read_docs_a"
+      ],
+      "checked_date": "2026-11-28",
+      "rights": "当前仓库LICENSE为CC BY-SA 4.0；官网latest与仓库默认分支版本不同",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P08",
+      "title": "OpenFisca：按司法辖区编码税收与福利规则",
+      "url": "https://openfisca.org/doc/key-concepts/tax_and_benefit_system.html",
+      "kind": "规则引擎",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "官方概念页全文与API检索说明",
+      "finding": "核心引擎依赖具体地区的变量、参数与规则模型。",
+      "proposed_use": "将资格判断与自由文本解释分离，保留适用日期、缺失输入及计算依据。",
+      "limits": "并非开箱即覆盖所有国家；模拟值不等于正式批准。",
+      "retrieval_keys": [
+        "read_docs_a",
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P09",
+      "title": "Unite Us：社会服务闭环转介",
+      "url": "https://uniteus.com/products/closed-loop-referral-system/",
+      "kind": "产品",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "官方产品页与FAQ选段",
+      "finding": "转介被发出之后还需跟踪处理、状态和结果。",
+      "proposed_use": "参考跨服务方的责任、跟进和不可完成原因，而非只保存链接。",
+      "limits": "企业自述不是因果效果证据；需真实合作服务网络、权限和接口。",
+      "retrieval_keys": [
+        "read_docs_a",
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P10",
+      "title": "findhelp：转介分析与终结状态的官方定义",
+      "url": "https://go.findhelp.com/findhelp/analytic-definitions",
+      "kind": "产品文档",
+      "gaps": [
+        "B02",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方定义表；闭环说明页",
+      "finding": "闭环包含得到帮助，也包含无容量、不合资格、联系不上等结局。",
+      "proposed_use": "将流程结束、得到帮助、需要已解决三个字段分开；保留转介出处和状态来源。",
+      "limits": "点击联系方式只是连接活动；不能计作本人已经获取资源。",
+      "retrieval_keys": [
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P11",
+      "title": "Focusmate：真人共同工作与可选安静模式",
+      "url": "https://www.focusmate.com/faq/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B03",
+        "D04"
+      ],
+      "reading_scope": "官方FAQ关于工作方式、安静模式、隐私和规范的选段",
+      "finding": "以约定时段开始、各自做事、最后简短反馈组织支持。",
+      "proposed_use": "作为用户自愿选择的一种真人支持形式，提供退出和其他方式。",
+      "limits": "摄像头和陌生人不适合所有人；没有由本轮资料建立对破局的因果效果。页面出现服务异常提示，不据此保证即时可用。",
+      "retrieval_keys": [
+        "read_practice_actions"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P12",
+      "title": "Acas：工作问题的非正式、正式及支持渠道",
+      "url": "https://www.acas.org.uk/how-to-raise-a-problem-at-work",
+      "kind": "公共指导",
+      "gaps": [
+        "B04",
+        "B03"
+      ],
+      "reading_scope": "官方指南关于政策、严重问题、正式渠道与支持的选段",
+      "finding": "处理路径可包括非正式沟通、正式申诉和代表支持。",
+      "proposed_use": "先考虑安全、权力和现行制度，再准备事实材料与沟通方式。",
+      "limits": "英国劳动场景；其他国家程序、期限与权利必须另核。不能保证避免不利后果。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P13",
+      "title": "Donella Meadows：系统干预的杠杆点",
+      "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B05",
+        "B04"
+      ],
+      "reading_scope": "原文开头、干预层次及时滞选段",
+      "finding": "反馈、信息、规则、目标和系统结构都是观察角度；作者明确反对将清单当通用配方。",
+      "proposed_use": "为干预写出作用链、时滞、反弹与能否改变条件，不只列策略名。",
+      "limits": "系统图与层次表不是识别真实因果或预测未来的证明。",
+      "retrieval_keys": [
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P14",
+      "title": "Deltares：Dynamic Adaptive Policy Pathways",
+      "url": "https://www.deltares.nl/en/expertise/areas-of-expertise/sea-level-rise/dynamic-adaptive-policy-pathways",
+      "kind": "研究实践",
+      "gaps": [
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "研究机构官方介绍选段；未运行工具",
+      "finding": "面对深度不确定性，将近期动作和未来调整路径连接。",
+      "proposed_use": "写清继续、扩大、切换的信号及准备时间，保留可转换的成果。",
+      "limits": "原领域是长期适应政策；迁移到个人需要重设尺度和可观测信号。",
+      "retrieval_keys": [
+        "read_systems",
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "baseline_overlap": "BASE:N20；原论文与官方实践页分开",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P15",
+      "title": "Strategyzer：Test Card",
+      "url": "https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card",
+      "kind": "原作者工具",
+      "gaps": [
+        "C02",
+        "B06",
+        "D03"
+      ],
+      "reading_scope": "作者说明页的测试设计步骤；未完整观看内嵌视频",
+      "finding": "把假设、测试方式、测量和判断条件事先说清。",
+      "proposed_use": "把职业试行、机会探索与采用实验写成小测试，保留拒绝或负面结果。",
+      "limits": "商业模板不是全部人生问题的公式；不将访谈好评计作购买。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P16",
+      "title": "Strategyzer：Learning Card",
+      "url": "https://www.strategyzer.com/library/capture-customer-insights-and-actions-with-the-learning-card",
+      "kind": "原作者工具",
+      "gaps": [
+        "B06",
+        "B07",
+        "B08"
+      ],
+      "reading_scope": "作者说明页关于四个记录部分的选段；视频未完整观看",
+      "finding": "观察、推断与下一步动作需要分开记录。",
+      "proposed_use": "产物字段分为实际发生、解释、信心变化和后续动作，并链接原证据。",
+      "limits": "学习卡写满不代表假设得到验证；模板及视频权利须另看原方条款。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P17",
+      "title": "日本厚生劳动省：マイジョブ・カード",
+      "url": "https://www.job-card.mhlw.go.jp/guidance/jobseeker",
+      "kind": "公共服务",
+      "gaps": [
+        "C02",
+        "B02",
+        "B08"
+      ],
+      "reading_scope": "官方求职者页面与职业计划辅助表的检索选段",
+      "finding": "把职业经历、学习经历和证明资料连接到职业计划及咨询。",
+      "proposed_use": "参考可带去咨询或申请的可用材料，允许已填信息转用。",
+      "limits": "表单完成不等于获得工作；不照搬所有问题或强迫用户披露经历。",
+      "retrieval_keys": [
+        "practice_sources",
+        "read_referral_research"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P18",
+      "title": "日本厚生劳动省：job tag职业信息",
+      "url": "https://shigoto.mhlw.go.jp/User/Home",
+      "kind": "公共数据产品",
+      "gaps": [
+        "C02",
+        "B06"
+      ],
+      "reading_scope": "官方首页和主管部门描述的检索选段",
+      "finding": "从实际工作、任务、知识技能和进入方式提供职业信息。",
+      "proposed_use": "为身份试行和机会搜索补具体任务与进入条件，再与近期岗位核对。",
+      "limits": "职业概况不等于实时招聘或本人能力评定；数据使用条款须逐项核实。",
+      "retrieval_keys": [
+        "practice_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P19",
+      "title": "BJ Fogg：Tiny Habits原作者入门资料",
+      "url": "https://tinyhabits.com/welcome/",
+      "kind": "原作者方法",
+      "gaps": [
+        "B01",
+        "C01"
+      ],
+      "reading_scope": "原作者欢迎页与方法描述选段",
+      "finding": "用小动作及已有生活情境组织习惯练习。",
+      "proposed_use": "参考降低启动成本、把行为放到可识别的情境；本人可拒绝。",
+      "limits": "作者营销描述不作独立有效性证据；不推定小动作一定带来大成就。",
+      "retrieval_keys": [
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "P20",
+      "title": "RE-AIM：实施、覆盖、结果与维持",
+      "url": "https://re-aim.org/learn/what-is-re-aim/",
+      "kind": "评价框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方框架说明主体",
+      "finding": "覆盖人群、效果、采用、实施和维持需要分别看。",
+      "proposed_use": "统计谁能进入、谁流失、实际使用和长期结果；查看未受益者。",
+      "limits": "实施采用率与用户的人生结果是不同层级，不能相乘成破局分数。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T01",
+      "title": "Temporal：Activity、重试与幂等",
+      "url": "https://docs.temporal.io/activity-definition",
+      "kind": "技术文档",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "官方定义、幂等与最佳实践选段；官方Skill另见G10",
+      "finding": "外部操作可能重试，业务副作用必须自己做幂等处理。",
+      "proposed_use": "将提交或预约变成带操作标识、恢复状态与回执的过程。",
+      "limits": "工作流成功不能代替外部服务确已受理；宿主与版本尚待集成验证。",
+      "retrieval_keys": [
+        "read_docs_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T02",
+      "title": "Langfuse：提示版本与运行轨迹关联",
+      "url": "https://langfuse.com/docs/prompt-management/features/link-to-traces",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "B08"
+      ],
+      "reading_scope": "官方说明及关联字段示例选段",
+      "finding": "可将生成记录对应到具体提示版本及运行指标。",
+      "proposed_use": "把方法正文哈希、路由版本、工具请求和实际交付物关联到同一运行记录。",
+      "limits": "版本记录是追溯基础，不是破局效果证明；不要无差别保存用户隐私。",
+      "retrieval_keys": [
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T03",
+      "title": "Langfuse：数据集与评价",
+      "url": "https://langfuse.com/docs/evaluation/overview",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方评价概述；数据集检索说明",
+      "finding": "支持人工标注、自定测量、模型辅助评估和实验对照。",
+      "proposed_use": "先登记具体失败例与判断条件，再比较变化；保留人工与模型分歧。",
+      "limits": "模型打分须校准；文本好坏不能代替用户真实结果。",
+      "retrieval_keys": [
+        "read_docs_b",
+        "products_operations"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T04",
+      "title": "LangGraph：重试边界、恢复和幂等",
+      "url": "https://github.com/langchain-ai/docs/blob/main/src/oss/langgraph/fault-tolerance.mdx",
+      "kind": "技术文档",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "官方文档关于at-least-once、checkpoint和外部副作用的选段",
+      "finding": "重跑节点可能再次触发外部行为；持久化不自动产生恰好一次业务效果。",
+      "proposed_use": "将已经完成、尚未开始、外部结果未知拆开，未知时先查回执。",
+      "limits": "仍需真实API、授权与业务幂等；本轮未选定或安装运行框架。",
+      "retrieval_keys": [
+        "read_durable_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T05",
+      "title": "OpenFGA：细粒度授权",
+      "url": "https://openfga.dev/",
+      "kind": "技术文档",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "官方首页功能与授权模型说明",
+      "finding": "可表达对象、关系和权限检查。",
+      "proposed_use": "区分用户、分身、资料、外部操作等权限；在真正写入前由服务端检查。",
+      "limits": "授权引擎不负责判断建议是否合适，也不自动保留用户的知情选择。",
+      "retrieval_keys": [
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T06",
+      "title": "Promptfoo：断言、人工条件与模型辅助评价",
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方定义、断言类别、分组和模型辅助评价选段",
+      "finding": "可以复跑结构、内容、成本和自定判断，但测量含义由配置决定。",
+      "proposed_use": "用真实失败例测是否漏材料、误报已提交、改写事实或跳过用户底线。",
+      "limits": "测试百分比不是人生成功率；自定权重不能制造科学有效性。",
+      "retrieval_keys": [
+        "mrc_and_tidier"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T07",
+      "title": "PostgreSQL：事务与行锁",
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "kind": "技术文档",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "官方行锁、事务结束及死锁说明选段",
+      "finding": "行锁可协调并发更新，但也需要处理等待与死锁。",
+      "proposed_use": "真实预算或时段的占用需原子检查与预留，取消时释放并保留版本。",
+      "limits": "不是让聊天模型口头承诺不冲突；具体数据库版本及事务逻辑待开发时确认。",
+      "retrieval_keys": [
+        "read_durable_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T08",
+      "title": "Stripe：幂等请求的官方示例",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "kind": "技术文档",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "官方请求幂等页；用于设计示例，不接入支付",
+      "finding": "请求键、参数和返回结果的对应可用于避免重复业务动作。",
+      "proposed_use": "借鉴同一操作稳定标识与结果核对，设计申请提交或预约的恢复策略。",
+      "limits": "该服务的规则不能自动套到其他网站；目标服务不支持时必须另设计核对。",
+      "retrieval_keys": [
+        "read_durable_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T09",
+      "title": "Michigan d3center：干预优化统计代码目录",
+      "url": "https://d3c.isr.umich.edu/code-library/",
+      "kind": "研究软件目录",
+      "gaps": [
+        "D04",
+        "D03"
+      ],
+      "reading_scope": "研究中心官方目录与软件说明",
+      "finding": "目录包含SMART及微随机试验的设计、样本量和分析工具。",
+      "proposed_use": "在选择研究设计后，再挑匹配结果类型和分配结构的软件。",
+      "limits": "本轮未下载或运行；不能用软件名称代替统计假设检查。",
+      "retrieval_keys": [
+        "evaluation_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "T10",
+      "title": "d3center：二元近端结果MRT样本量计算",
+      "url": "https://d3c.isr.umich.edu/software/calculate-the-sample-size-or-power-for-a-micro-randomized-trial-mrt-with-a-binary-proximal-outcome/",
+      "kind": "研究软件",
+      "gaps": [
+        "D04"
+      ],
+      "reading_scope": "原研究团队软件说明页",
+      "finding": "计算依赖可用率、干预效应、决策点与结果假设。",
+      "proposed_use": "为真实可记录的近端结果规划试点，明确假设变化的敏感性。",
+      "limits": "没有本项目先导数据，不在这里报精确人数或把默认参数当事实。",
+      "retrieval_keys": [
+        "evaluation_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V01",
+      "title": "Bill Burnett：5 steps to designing the life you want",
+      "url": "https://www.ted.com/talks/bill_burnett_5_steps_to_designing_the_life_you_want",
+      "kind": "视频",
+      "gaps": [
+        "C02"
+      ],
+      "reading_scope": "TED官方节目页；未取得完整字幕、未完整观看",
+      "finding": "演讲以生活设计为主题。",
+      "proposed_use": "供研究团队理解原作者表达；操作依据另看P03/P04和原研究。",
+      "limits": "这是视频阅读候选，不计为本轮看完一部视频。",
+      "retrieval_keys": [
+        "videos_primary",
+        "read_media_1"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V02",
+      "title": "KC Davis：How to do laundry when you’re depressed",
+      "url": "https://www.ted.com/talks/kc_davis_how_to_do_laundry_when_you_re_depressed_sep_2022",
+      "kind": "视频",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "TED官方介绍；未完整观看",
+      "finding": "从日常照料难以启动的体验切入。",
+      "proposed_use": "可参考不羞辱、降低任务负担的语言，再核原内容与研究。",
+      "limits": "涉及特定心理困扰语境，不把演讲变成诊断或治疗程序。",
+      "retrieval_keys": [
+        "media_zh_jp"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V03",
+      "title": "How to ADHD：How I Finally Faced My Biggest Wall of Awful",
+      "url": "https://www.youtube.com/watch?v=nxGAPc7GihQ",
+      "kind": "博主视频",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "原频道视频检索元数据；页面限流、未读完整字幕",
+      "finding": "将难以启动任务作为讲解主题。",
+      "proposed_use": "记录为用户体验语言与障碍叙述的候选材料。",
+      "limits": "尚未逐段核查；不把博主比喻当普遍心理机制或疾病判断。",
+      "retrieval_keys": [
+        "media_more",
+        "read_media_2"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V04",
+      "title": "Ali Abdaal：How to Stop Procrastinating (Forever)",
+      "url": "https://www.youtube.com/watch?v=hJZ5v7dpKKM",
+      "kind": "博主视频",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "原作者频道检索简介；未完整观看或读字幕",
+      "finding": "以拖延与行动启动为主题。",
+      "proposed_use": "作为常见生产力讲解的对照，后续逐条核其建议与条件。",
+      "limits": "标题的永久性承诺不采纳；观看量不作效果证据。",
+      "retrieval_keys": [
+        "sources_media_blogs"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V05",
+      "title": "Annie Duke：Mental Models to Help You Cut Your Losses",
+      "url": "https://behavioralscientist.org/annie-duke-quit-mental-models-to-help-you-cut-your-losses/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B07",
+        "B05"
+      ],
+      "reading_scope": "原作者授权书摘选段",
+      "finding": "预先定义退出状态和检查时间，以减轻沉没成本下的拖延。",
+      "proposed_use": "把退出信号、改判条件和过渡义务事前写下。",
+      "limits": "原作者经验与模型不是退出正确性的保证；不复制整篇书摘。",
+      "retrieval_keys": [
+        "read_media_detail",
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V06",
+      "title": "Herminia Ibarra：原作者播客与访谈目录",
+      "url": "https://herminiaibarra.com/audio/",
+      "kind": "采访目录",
+      "gaps": [
+        "C02",
+        "B03",
+        "B07"
+      ],
+      "reading_scope": "原作者目录和各节目简介；未逐集听读",
+      "finding": "汇集职业身份转变、外部体验和领导者发展的访谈。",
+      "proposed_use": "从目录选择与真实尝试、过渡关系相关的节目，原理论见BASE:N04—N06。",
+      "limits": "目录不算已读几十场采访，也不将重复讲同一研究算多项证据。",
+      "retrieval_keys": [
+        "read_media_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V07",
+      "title": "Wendy Wood：Good Habits, Bad Habits访谈",
+      "url": "https://behavioralscientist.org/good-habits-bad-habits-a-conversation-with-wendy-wood/",
+      "kind": "采访",
+      "gaps": [
+        "B01",
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "原访谈关于情境线索、变化与习惯的选段",
+      "finding": "换环境可能同时带来新行为机会和旧习惯中断。",
+      "proposed_use": "把换工作、搬家或日程变动后的重新安排纳入B01/B07。",
+      "limits": "访谈用于解释机制与经验，效应仍需原研究支持。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V08",
+      "title": "Hidden Brain：Creatures Of Habit",
+      "url": "https://www.hiddenbrain.org/podcast/creatures-of-habit/",
+      "kind": "播客采访",
+      "gaps": [
+        "B01"
+      ],
+      "reading_scope": "节目页与文字稿入口、开头选段；未完整听读",
+      "finding": "节目采访Wendy Wood讨论习惯。",
+      "proposed_use": "适合作为对V07与原论文的通俗补读。",
+      "limits": "节目声明文字稿可能属于早期版本并含错误；不作为新的独立试验。",
+      "retrieval_keys": [
+        "read_media_2"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V09",
+      "title": "James Clear：TED播客习惯访谈文字稿",
+      "url": "https://www.ted.com/podcasts/how-to-be-a-better-human/how-to-develop-the-habits-you-want-w-james-clear-transcript",
+      "kind": "采访文字稿",
+      "gaps": [
+        "B01"
+      ],
+      "reading_scope": "官方文字稿页面及检索选段；未逐段核读",
+      "finding": "原作者通俗讲解习惯改变。",
+      "proposed_use": "后续选读实际线索、环境与中断恢复的部分，对照E04及BASE:N16/N17。",
+      "limits": "不能把书和播客的重复表达累加为多项有效性证据。",
+      "retrieval_keys": [
+        "sources_media_blogs",
+        "read_media_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V10",
+      "title": "Cal Newport：Time Blocking原作者说明",
+      "url": "https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B01",
+        "B05"
+      ],
+      "reading_scope": "原作者检索内容与页面定位；未阅读全文及评论区",
+      "finding": "用可见时段安排工作。",
+      "proposed_use": "只参考容量可见、为不同任务留位置的表示；允许重新安排。",
+      "limits": "不能强制每分钟填满、把不确定工作视为可准确预测。",
+      "retrieval_keys": [
+        "sources_media_blogs",
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V11",
+      "title": "WHO：Doing What Matters in Times of Stress介绍视频",
+      "url": "https://www.youtube.com/watch?v=E3Cts45FNrk",
+      "kind": "官方视频",
+      "gaps": [
+        "C01"
+      ],
+      "reading_scope": "原发布页检索简介；未完整观看",
+      "finding": "介绍一般压力应对指南。",
+      "proposed_use": "原视频作为一般支持的解释材料，优先链接原指南的多语言版本。",
+      "limits": "视频存在不等于产品接受了对应训练、实施或效果验证。",
+      "retrieval_keys": [
+        "papers_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V12",
+      "title": "李善友对话樊登：要么击穿那个点，要么什么都不是",
+      "url": "https://www.hundun.cn/articles/f997a425c7e2ad3c.html",
+      "kind": "中文采访",
+      "gaps": [
+        "B05",
+        "B06",
+        "B07"
+      ],
+      "reading_scope": "原发布平台检索选段；正文未完整提取",
+      "finding": "围绕创新、约束与突破点讲述创业经验。",
+      "proposed_use": "作为中文表达与假设生成材料，对其模型寻找失败案例和适用条件。",
+      "limits": "企业创新观点不能直接外推普通人的所有生活处境；名气不是因果论证。",
+      "retrieval_keys": [
+        "media_zh_jp",
+        "read_media_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V13",
+      "title": "KC Davis：Struggle Care节目与文字稿档案",
+      "url": "https://www.strugglecare.com/podcast-rss",
+      "kind": "博主播客档案",
+      "gaps": [
+        "C01",
+        "B01",
+        "B03"
+      ],
+      "reading_scope": "档案说明、日常组织主题文字稿选段；未逐集听读",
+      "finding": "包含日常事务、负担和支持方式的经验交流。",
+      "proposed_use": "参考减少羞耻、简化日常环境的提问方式。",
+      "limits": "嘉宾的性格分类和经验数字不直接采纳；档案说明节目已停止录制，不称其仍持续更新。",
+      "retrieval_keys": [
+        "read_media_2"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V14",
+      "title": "Esther Duflo：2019诺贝尔奖讲座",
+      "url": "https://www.nobelprize.org/uploads/2019/10/duflo-lecture.pdf",
+      "kind": "讲座候选",
+      "gaps": [
+        "B02",
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "官方讲座文件检索元数据；正文未阅读",
+      "finding": "与现场实验和政策实践有关。",
+      "proposed_use": "列为资源约束、实施与因果识别的补充阅读，先核原文再转步骤。",
+      "limits": "获奖不使所有观点自动成立；不计为本轮已读讲座全文。",
+      "retrieval_keys": [
+        "media_zh_jp"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "V15",
+      "title": "Annie Duke Thinks You Should Quit：Freakonomics采访",
+      "url": "https://freakonomics.com/podcast/annie-duke-thinks-you-should-quit-update/",
+      "kind": "采访候选",
+      "gaps": [
+        "B07"
+      ],
+      "reading_scope": "官方节目检索选段；正文403，未完整听读",
+      "finding": "围绕退出与重大选择。",
+      "proposed_use": "作为V05的后续采访入口。",
+      "limits": "使用V05已核选段支持具体步骤，不从受限采访编造引文或时间戳。",
+      "retrieval_keys": [
+        "media_more",
+        "read_media_1"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G01",
+      "title": "ClarvAI/job-search-hq · explore",
+      "url": "https://github.com/ClarvAI/job-search-hq/blob/1244091aa8bc65a3648131c46884f1b8c6acbb3d/.claude/skills/explore/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "主文全文；另核Codex适配入口及LICENSE非商业段",
+      "finding": "先处理现实约束，再记录多个生活方向、真实尝试、反馈与改判。",
+      "proposed_use": "补C02的方向试行、日期、完成/放弃状态与本人反思。",
+      "limits": "PolyForm Noncommercial 1.0.0；不直接纳入商业产品。可回到公开原研究独立设计；学校课程不为该仓库背书。",
+      "retrieval_keys": [
+        "file_explore_canonical"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "e18dd78cd60368a26a5726d17244a3c787a08d9f",
+      "source_characters": 9219,
+      "license_url": "https://github.com/ClarvAI/job-search-hq/blob/1244091aa8bc65a3648131c46884f1b8c6acbb3d/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "择要研究；商业复用受限",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G02",
+      "title": "abernier/claudia · exercise",
+      "url": "https://github.com/abernier/claudia/blob/6ee843d543b6cd028a0fe21e473e5ebfd1b154b2/plugin/skills/exercise/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C01",
+        "B08"
+      ],
+      "reading_scope": "主文全文；根LICENSE",
+      "finding": "可选择练习、可拒绝、分步产物与反思。",
+      "proposed_use": "只借鉴一般支持的选择权和短小产物结构。",
+      "limits": "MIT代码许可不证明治疗有效。需移除治疗师身份、临床推断和项目专用会话工具。",
+      "retrieval_keys": [
+        "file_exercise"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "d8966fc8f58cbe715ddd1443b4d860e5d837e6d3",
+      "source_characters": 3272,
+      "license_url": "https://github.com/abernier/claudia/blob/6ee843d543b6cd028a0fe21e473e5ebfd1b154b2/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "只采用非临床结构",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G03",
+      "title": "github/awesome-copilot · daily-focus-board",
+      "url": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/skills/daily-focus-board/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C01",
+        "B01",
+        "D01"
+      ],
+      "reading_scope": "主文全文；根LICENSE；参考资料仅检索选段",
+      "finding": "将当天任务、暂不做、完成与简短回顾变成可见产物。",
+      "proposed_use": "参考减负、任务状态与继续入口，接到现有秩序方法。",
+      "limits": "MIT。不要照搬固定任务数和未核实的ADHD/多巴胺或AI陪伴效果说法；浏览器localStorage不是共享真实账本。",
+      "retrieval_keys": [
+        "file_focusboard"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ca4f9c93f966bc57ba2be7418dace757c4189b4b",
+      "source_characters": 11849,
+      "license_url": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "适配交互与状态；不单立同名能力",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G04",
+      "title": "evgyur/fix-life-in-1-day · fix-life-in-1-day",
+      "url": "https://github.com/evgyur/fix-life-in-1-day/blob/ab0e09aed8e7e7e75d172a02e20cd6e510f0ac89/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C01",
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "主文全文；根LICENSE；未读其全部会话材料和脚本",
+      "finding": "将多段反思组织成可继续的状态化会话。",
+      "proposed_use": "仅保留继续、跳过、保存与导出等状态设计作为研究对象。",
+      "limits": "MIT不涵盖第三方文章的全部权利；一天修复人生、隐藏动机诊断与自我层次标签不采纳。",
+      "retrieval_keys": [
+        "file_fixlife"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "b932017d460cea8202d677ac852bab79aec251b7",
+      "source_characters": 4321,
+      "license_url": "https://github.com/evgyur/fix-life-in-1-day/blob/ab0e09aed8e7e7e75d172a02e20cd6e510f0ac89/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "不采纳核心人生承诺",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G05",
+      "title": "LucianFord/openclaw-habit-coach · habit-coach",
+      "url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/skills/habit-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "C01",
+        "D02"
+      ],
+      "reading_scope": "主文全文；根LICENSE；未运行插件",
+      "finding": "讨论计划后更新任务，并保留已经完成或跳过的状态。",
+      "proposed_use": "借鉴计划与工具状态同步、避免覆盖已完成事项。",
+      "limits": "MIT；依赖OpenClaw工具与状态文件。惩罚、支配服从、lieFlag和按连续打卡加压均不作为通用用户默认。",
+      "retrieval_keys": [
+        "file_habitcoach"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "556ab8ec7e7db136d8b9abdde744334a69505e5d",
+      "source_characters": 6887,
+      "license_url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "只取状态同步；排除惩罚机制",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G06",
+      "title": "rajksd01/behavioral-design-skill · behavioral-design",
+      "url": "https://github.com/rajksd01/behavioral-design-skill/blob/a98ec3825f826ca4a0586fcb2a138f506cde54f5/skills/behavioral-design/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "B06",
+        "D01"
+      ],
+      "reading_scope": "主文全文；根LICENSE；WORKFLOW和参考文档未逐份审读",
+      "finding": "先定位具体行为障碍，再选择最小变更；区分研究、数据和假设。",
+      "proposed_use": "补现场摩擦改造、可进入的失败状态和用户结果优先的验收。",
+      "limits": "MIT；主要是产品流程设计，不是对本人生活处境的完整干预；与现有COM-B/行为设计已有重叠。",
+      "retrieval_keys": [
+        "skill_behav"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ac827d240ba60bd7f712c0f48b5b1ae12e684f9a",
+      "source_characters": 4975,
+      "license_url": "https://github.com/rajksd01/behavioral-design-skill/blob/a98ec3825f826ca4a0586fcb2a138f506cde54f5/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "择要并入已有方法",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G07",
+      "title": "mohitagw15856/pm-claude-skills · life-premortem",
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/678d3ee45b74076c64c7dcd1ff5ce59e3fc8d461/skills/life-premortem/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B07",
+        "B05"
+      ],
+      "reading_scope": "主文全文；根LICENSE",
+      "finding": "事前写可能失败的情节、预防措施与预警信号。",
+      "proposed_use": "补现实场景的退出与预防示例，接现有premortem。",
+      "limits": "MIT；大多数失败都有廉价解法等概括不能当事实，风险概率不能靠叙事精确估计。",
+      "retrieval_keys": [
+        "skill_premortem"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ef05f546ca8cc8c6747359c35d7eabcf57758aa4",
+      "source_characters": 6186,
+      "license_url": "https://github.com/mohitagw15856/pm-claude-skills/blob/678d3ee45b74076c64c7dcd1ff5ce59e3fc8d461/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "现有职责扩例；不算新增机制",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G08",
+      "title": "cerredz/Vidbyte-Skills · implementation-intentions",
+      "url": "https://github.com/cerredz/Vidbyte-Skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/implementation-intentions/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "B08"
+      ],
+      "reading_scope": "主文来源、目标、机制与前段步骤选读；21201字符主文未全文审读；根LICENSE",
+      "finding": "将可识别提示和可执行反应连接成if–then计划，并要求可观察工作。",
+      "proposed_use": "采用可识别触发、具体反应、不可执行时修正的判据。",
+      "limits": "MIT；强制用户逐关作答会增加负担，应提供协助起草与跳过；不能保证动作自动发生。",
+      "retrieval_keys": [
+        "skill_intentions"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "3cdf982831f7084ab9821939c311adfd6ea66ffc",
+      "source_characters": 21201,
+      "license_url": "https://github.com/cerredz/Vidbyte-Skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；补现有行动触发",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G09",
+      "title": "davekilleen/Dex · career-coach",
+      "url": "https://github.com/davekilleen/Dex/blob/d1c50636df146488282c27d7fed710b45e1c0345/.agents/skills/_available/capabilities/career/skills/career-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B08",
+        "C02",
+        "D01"
+      ],
+      "reading_scope": "职责、工具、来源、证据账本与主文前段选读；35912字符未全文审读；根LICENSE",
+      "finding": "把职业经历证据、日期、覆盖范围、未知与推断分开。",
+      "proposed_use": "补成果与能力报告的来源台账；缺记录不等于缺能力。",
+      "limits": "MIT；依赖Career/Work MCP与固定目录，不能把映射结果当成HR决定，也不能直接当通用人生画像。",
+      "retrieval_keys": [
+        "skill_dex"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "59e0ace7e46dee8165d9fd210ed22fb67529521d",
+      "source_characters": 35909,
+      "license_url": "https://github.com/davekilleen/Dex/blob/d1c50636df146488282c27d7fed710b45e1c0345/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；适配证据与回顾",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G10",
+      "title": "temporalio/skill-temporal-developer · temporal-developer",
+      "url": "https://github.com/temporalio/skill-temporal-developer/blob/main/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "主文全文；gotchas第1—120行选读；根LICENSE",
+      "finding": "确定性重放与外部Activity分离，重试需业务幂等，版本不同会影响恢复。",
+      "proposed_use": "补执行恢复、重复提交防护与运行版本匹配的开发依据。",
+      "limits": "MIT；是开发技术，不是用户破局策略；必须具备相应宿主和真实回执。",
+      "retrieval_keys": [
+        "skill_temporal"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "e73f2ea700bad115866d5289443100b1fad3b48f",
+      "source_characters": 13107,
+      "license_url": "https://github.com/temporalio/skill-temporal-developer/blob/main/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "工程候选；未安装或试运行",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G11",
+      "title": "supratikpm/atomic-habits-skills · environment-design",
+      "url": "https://github.com/supratikpm/atomic-habits-skills/blob/main/skills/environment-design/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "D02"
+      ],
+      "reading_scope": "主文全文；根目录清单未见LICENSE文件",
+      "finding": "实际对象是代码目录、配置、工具与开发摩擦。",
+      "proposed_use": "可以作为研发环境整理的灵感。",
+      "limits": "未核实可复用许可；不是人的生活环境改造Skill，不能用名称给B01算覆盖。",
+      "retrieval_keys": [
+        "skill_atomic_environment"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "2b7fe3bb52955ecb0ccfa488cceecae4d327c04f",
+      "source_characters": 4230,
+      "license_url": null,
+      "license_read_scope": "根目录无可核实LICENSE；待查其他说明",
+      "adoption_decision": "研发参考；不算用户能力",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G12",
+      "title": "supratikpm/atomic-habits-skills · identity-shift",
+      "url": "https://github.com/supratikpm/atomic-habits-skills/blob/main/skills/identity-based-habit-formation/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01"
+      ],
+      "reading_scope": "主文全文；根目录清单未见LICENSE文件",
+      "finding": "实际是给编程智能体设定工程身份和工作标准。",
+      "proposed_use": "仅研究角色描述与流程约束的差别。",
+      "limits": "不能将AI角色声明当人的身份转型；身份比指令更可靠等说法没有由文件得到验证。",
+      "retrieval_keys": [
+        "skill_atomic_identity"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "37a6a4f9d44584f48cfc5edaeba8708c4f7298b7",
+      "source_characters": 4527,
+      "license_url": null,
+      "license_read_scope": "根目录无可核实LICENSE；待查其他说明",
+      "adoption_decision": "排除C02身份能力的误计",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G13",
+      "title": "supratikpm/atomic-habits-skills · reflect-review",
+      "url": "https://github.com/supratikpm/atomic-habits-skills/blob/main/skills/reflection-and-review/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "B08"
+      ],
+      "reading_scope": "主文全文；根目录清单未见LICENSE文件",
+      "finding": "检查工程工作是否偏离目标、哪里返工及下一步调整。",
+      "proposed_use": "参考研发复盘字段与用户反对意见的记录。",
+      "limits": "不移植无锚点1—10分、最佳努力等自评为产品效果；该主文不是人的长期结果测量。",
+      "retrieval_keys": [
+        "skill_atomic_review"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "fdb18bf02718fddb6a9efdc9a51b9ce189307914",
+      "source_characters": 4499,
+      "license_url": null,
+      "license_read_scope": "根目录无可核实LICENSE；待查其他说明",
+      "adoption_decision": "仅研发参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G14",
+      "title": "langfuse/skills · langfuse",
+      "url": "https://github.com/langfuse/skills/blob/d3b712390e7ac647575c5c898bd24c3bdb82c227/skills/langfuse/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "主文全文；judge-calibration前110行选读；根LICENSE",
+      "finding": "围绕追踪、数据集、版本和评审校准提供工程操作入口。",
+      "proposed_use": "将方法版本与产物关联，并用已标注样例校准模型评委。",
+      "limits": "MIT；依赖宿主、接口与数据权限。过宽的“所有AI任务都触发”不采用；本轮没有访问任何项目数据。",
+      "retrieval_keys": [
+        "skill_langfuse"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ba5b00b26d6fe02bb6605d4e4c43bf67d781ca08",
+      "source_characters": 9532,
+      "license_url": "https://github.com/langfuse/skills/blob/d3b712390e7ac647575c5c898bd24c3bdb82c227/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "工程候选；重点补测量与溯源",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G15",
+      "title": "samber/cc-skills · influence-and-negotiation",
+      "url": "https://github.com/samber/cc-skills/blob/50a33836b20f690c668af557bd9ef9d07a8c7ef2/skills/influence-and-negotiation/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B04",
+        "B03"
+      ],
+      "reading_scope": "职责、模式、依赖与开头路由选读；28353字符主文未全文审读；根LICENSE",
+      "finding": "包含协商准备、替代方案、相关人和沟通情境的路由。",
+      "proposed_use": "作为已有谈判方法的场景目录，按权力、后果和安全重新筛选。",
+      "limits": "MIT；不照搬绝对话术、永不妥协规则或对对方动机的确定分类。依赖文档未全读，尚不能推荐整包。",
+      "retrieval_keys": [
+        "skill_negotiation"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "16230836b947eccd76e318b87d3aa365100af66d",
+      "source_characters": 28352,
+      "license_url": "https://github.com/samber/cc-skills/blob/50a33836b20f690c668af557bd9ef9d07a8c7ef2/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "待扩读；择要场景参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G16",
+      "title": "fatihguner/foreman · mentoring-and-coaching",
+      "url": "https://github.com/fatihguner/foreman/blob/0700130bac7f054647873f98a8ad42f6a15f8316/plugins/foreman/skills/mentoring-and-coaching/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "职责、关系规则与导师框架前段选读；16976字符主文未全文审读；根LICENSE",
+      "finding": "明确支持范围、节奏、冲突处理和导师权力滥用。",
+      "proposed_use": "补双方可接受的支持约定、退出、替代支持者和反馈用途。",
+      "limits": "MIT；“先证明值得培养”等筛选视角不宜用于处境困难的用户；上游书文与第三方内容另有权利。",
+      "retrieval_keys": [
+        "skill_mentoring"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "3c9f35f65f7300946f0ed341e8c68fb4df63f3a1",
+      "source_characters": 16976,
+      "license_url": "https://github.com/fatihguner/foreman/blob/0700130bac7f054647873f98a8ad42f6a15f8316/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；保留关系边界",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "G17",
+      "title": "thoughtfulllc/careerbot · add-application",
+      "url": "https://github.com/thoughtfulllc/careerbot/blob/cf4b05446921ba0c95a792a738a6999173ba2bc9/.agents/skills/add-application/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B02",
+        "B06",
+        "D02"
+      ],
+      "reading_scope": "职责、依赖、岗位识别与去重前段选读；14007字符主文未全文审读；根LICENSE",
+      "finding": "给具体岗位建立稳定标识，去重并组织申请草稿。",
+      "proposed_use": "参考材料复用、职位ID和状态；补上提交、回执、补件及决定。",
+      "limits": "MIT；草稿文件不等于真实申请；训练记忆不能用来填当前公司政策，不能编造申请人的经历。",
+      "retrieval_keys": [
+        "skill_application"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ef85257e7f5f41d9ed7d7eb0279cf29d24af56c7",
+      "source_characters": 14007,
+      "license_url": "https://github.com/thoughtfulllc/careerbot/blob/cf4b05446921ba0c95a792a738a6999173ba2bc9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；材料阶段参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K01",
+      "title": "openreferral/specification",
+      "url": "https://github.com/openreferral/specification",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "HSDS的数据模型与交换结构",
+      "proposed_use": "目录结构、数据验证和更新来源",
+      "limits": "已核根LICENSE为CC BY-SA 4.0；官网latest与仓库默认分支不同；未审代码或数据内容。",
+      "retrieval_keys": [
+        "repo_openreferral/specification"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openreferral/specification",
+        "default_branch": "3.3.1",
+        "archived": false,
+        "pushed_at": "2026-10-29T11:01:40Z"
+      },
+      "metadata_license": "NOASSERTION",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K02",
+      "title": "openfisca/openfisca-core",
+      "url": "https://github.com/openfisca/openfisca-core",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "地区规则的可计算核心",
+      "proposed_use": "选择正确地区与日期的规则模型，给缺失输入保留未知",
+      "limits": "API元数据为AGPL-3.0；代码和具体地区模型未审读、未运行，不能直接承诺资格。",
+      "retrieval_keys": [
+        "repo_openfisca/openfisca-core"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openfisca/openfisca-core",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-24T15:46:34Z"
+      },
+      "metadata_license": "AGPL-3.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K03",
+      "title": "gip-inclusion/immersion-facile（历史入口）",
+      "url": "https://github.com/gip-inclusion/immersion-facile",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "C02",
+        "B02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "现实职业体验服务的代码入口",
+      "proposed_use": "仅作为寻找当前官方实现的线索",
+      "limits": "API返回迁移，按返回目标继续访问未成功；当前仓库、许可和分支均未核实，不列为可直接采用。",
+      "retrieval_keys": [
+        "repo_gip-inclusion/immersion-facile"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": null,
+        "default_branch": null,
+        "archived": null,
+        "pushed_at": null
+      },
+      "metadata_license": null,
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K04",
+      "title": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D01",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "持久化的智能体图运行框架",
+      "proposed_use": "以真实状态、恢复和副作用处理为评估点",
+      "limits": "元数据MIT；官方重试文档已选读，仓库代码未审读。不要因此另建不必要的多智能体结构。",
+      "retrieval_keys": [
+        "repo_langchain-ai/langgraph"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "langchain-ai/langgraph",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-26T01:12:20Z"
+      },
+      "metadata_license": "MIT",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K05",
+      "title": "ncase/loopy",
+      "url": "https://github.com/ncase/loopy",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B05"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "系统关系的交互表达",
+      "proposed_use": "帮助讨论假设链、反馈和时滞",
+      "limits": "元数据CC0-1.0；未审代码或运行；图能运转不代表真实因果已成立。",
+      "retrieval_keys": [
+        "repo_ncase/loopy"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "ncase/loopy",
+        "default_branch": "gh-pages",
+        "archived": false,
+        "pushed_at": "2024-07-08T08:50:23Z"
+      },
+      "metadata_license": "CC0-1.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K06",
+      "title": "quaquel/EMAworkbench",
+      "url": "https://github.com/quaquel/EMAworkbench",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "探索性建模与不确定性分析工作台",
+      "proposed_use": "在有可信模型时比较条件变化、脆弱性与稳健方案",
+      "limits": "元数据BSD-3-Clause；未审代码、未运行；不能把假设模拟当未来预测或三组真实人生。",
+      "retrieval_keys": [
+        "repo_quaquel/EMAworkbench"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "quaquel/EMAworkbench",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-20T09:22:37Z"
+      },
+      "metadata_license": "BSD-3-Clause",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K07",
+      "title": "openfga/openfga",
+      "url": "https://github.com/openfga/openfga",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "关系与权限引擎",
+      "proposed_use": "把可看、可改、可对外操作的权限落到后端",
+      "limits": "元数据Apache-2.0；官方概念已读，代码未审读，权限正确仍不等于操作获真实受理。",
+      "retrieval_keys": [
+        "repo_openfga/openfga"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openfga/openfga",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T01:34:08Z"
+      },
+      "metadata_license": "Apache-2.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K08",
+      "title": "promptfoo/promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D01",
+        "D03"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "可配置的AI行为回归评价",
+      "proposed_use": "复跑漏项、虚报完成、来源不符等测试",
+      "limits": "元数据MIT；文档已选读、代码未审读；模型评委分数须人工校准。",
+      "retrieval_keys": [
+        "repo_promptfoo/promptfoo"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "promptfoo/promptfoo",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-28T00:15:28Z"
+      },
+      "metadata_license": "MIT",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K09",
+      "title": "iSoron/uhabits",
+      "url": "https://github.com/iSoron/uhabits",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B01",
+        "B08"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "习惯记录与状态呈现的应用实现",
+      "proposed_use": "研究提醒、缺席、恢复、导出与本人控制",
+      "limits": "元数据GPL-3.0；未审代码，源码复用需再核许可；打卡记录不是破局效果。",
+      "retrieval_keys": [
+        "repo_iSoron/uhabits"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "iSoron/uhabits",
+        "default_branch": "dev",
+        "archived": false,
+        "pushed_at": "2026-10-22T03:29:33Z"
+      },
+      "metadata_license": "GPL-3.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "K10",
+      "title": "ankitects/anki",
+      "url": "https://github.com/ankitects/anki",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B08"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "间隔复习产品与记录实现",
+      "proposed_use": "仅在学习目标中研究保持、复习与支持撤除后的表现",
+      "limits": "已核根LICENSE以AGPL3为主且有多项例外；本轮未审算法；记忆测量不替代人生变化。",
+      "retrieval_keys": [
+        "repo_ankitects/anki"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "ankitects/anki",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-27T19:17:27Z"
+      },
+      "metadata_license": "NOASSERTION",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "Q01",
+      "title": "US20210174698A1：Methods and apparatus for adaptive coaching",
+      "url": "https://patents.google.com/patent/US20210174698A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C01",
+        "B03",
+        "B08"
+      ],
+      "reading_scope": "摘要、说明背景与权利要求1—7选段",
+      "finding": "观察记录、专业实践库和训练库连接到个别发展计划。",
+      "proposed_use": "借鉴真实观察—具体反馈—后续行动—复查的数据链。",
+      "limits": "原对象是教师、教练等专业实践，不是通用人生干预。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20210174698A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "Q02",
+      "title": "US20230230011A1：Skill-gap analysis and recommender system",
+      "url": "https://patents.google.com/patent/US20230230011A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B06"
+      ],
+      "reading_scope": "权利要求1—4及出版物关联选段",
+      "finding": "将学生目标、技能差距、学校及招聘资料与时效性建议连接。",
+      "proposed_use": "把当前能力、目标要求、缺口依据和补足动作分别记录。",
+      "limits": "不可只靠履历相似度决定人生方向；相同申请的US12106250B2另列为同族出版物，不算第二项发明。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20230230011A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "Q03",
+      "title": "US20250022050A1：System and method for providing virtual coaching",
+      "url": "https://patents.google.com/patent/US20250022050A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C01",
+        "D04"
+      ],
+      "reading_scope": "权利要求1—10选段",
+      "finding": "根据目标和反馈调整虚拟教练的表达或功能。",
+      "proposed_use": "可研究支持形式、频率和有效性反馈的分离。",
+      "limits": "权利要求1以虚拟财务教练为场景；强化或语气个性化不等于真实破局，不采纳默认惩罚。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20250022050A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "Q04",
+      "title": "US20260100136A1：Generating personalized coaching advice using guided and constrained AI",
+      "url": "https://patents.google.com/patent/US20260100136A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "D01",
+        "D04",
+        "C01"
+      ],
+      "reading_scope": "权利要求1—8选段；非完整法律分析",
+      "finding": "将交互数据、模式识别、结构化提示和建议生成连接。",
+      "proposed_use": "研究可解释的观察字段与建议依据，不把所有行为都归成投入不足。",
+      "limits": "包含摄像、音频、键盘、窗口等密集采集；破局系统不默认采用这些采集。检测标签与效果均需独立验证。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20260100136A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "Q05",
+      "title": "JP2024524115A：Automatic Generation and Recommendation of Goal-Directed Tasks",
+      "url": "https://patents.google.com/patent/JP2024524115A/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "B02",
+        "B07",
+        "D02"
+      ],
+      "reading_scope": "权利要求1及相关从属项选段",
+      "finding": "从对话识别目标和时间框架，生成可选任务组并跟踪实施、更新资料。",
+      "proposed_use": "把建议、本人选择、真实执行和后续改判分开存储。",
+      "limits": "机器翻译与日文权利要求选段；自动识别目标须本人核对。当前权利状态及同族未完整核查。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "JP2024524115A",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true
+    },
+    {
+      "id": "Q06",
+      "title": "US20240412127A1：Automated recommendation and curation of tasks for experiences",
+      "url": "https://patents.google.com/patent/US20240412127A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B05",
+        "D02"
+      ],
+      "reading_scope": "权利要求1—6选段",
+      "finding": "查询可用体验资源、结合偏好、选择后生成任务并反馈更新。",
+      "proposed_use": "给真实试行连接可用资源、必要材料和执行任务。",
+      "limits": "附属项涉及认知负荷估计；不能把无依据的负荷分数作为容量真值。与目标任务系列关系待完整合并。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20240412127A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true
+    }
+  ]
+}

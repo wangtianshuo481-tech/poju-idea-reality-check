@@ -1,0 +1,14 @@
+interface:
+  display_name: 阶段进展与破局值说明
+  short_description: 把阶段标准、够用水平、门槛与父计划份额转成用户可理解的真实反馈
+  default_prompt: Use $poju-explain-stage-progress to explain this stage result clearly
+    without mixing its score with life achievement.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

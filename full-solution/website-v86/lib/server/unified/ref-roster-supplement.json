@@ -1,0 +1,2194 @@
+{
+  "version": "jp-rosters-20261118-v2",
+  "checkedOn": "2026-11-18",
+  "scopes": [
+    {
+      "schoolCode": "F115110105046",
+      "schoolName": "新潟大学",
+      "unit": "農学部 教員一覧（農学部教員）",
+      "kind": "faculty",
+      "source": {
+        "title": "新潟大学農学部 教員紹介 — 農学部教員",
+        "url": "https://www.agr.niigata-u.ac.jp/teachers#kyoinNogakubu",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 58,
+      "entries": [
+        {
+          "name": "粟生田 忠雄",
+          "role": "助教",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "AODA Tadao",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/25_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-218fa8eb9f80265cfd50"
+        },
+        {
+          "name": "赤澤 隆志",
+          "role": "助教",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "AKAZAWA Takashi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003352_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-1ea460a670e61da178c4"
+        },
+        {
+          "name": "アシルオグル M. ラシット",
+          "role": "助教",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "Asiloglu M. Rasit",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001185_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-ada093583151eaf7b7a3"
+        },
+        {
+          "name": "板野 志郎",
+          "role": "准教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "ITANO Shiro",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000771_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-759c657b44ff195688f5"
+        },
+        {
+          "name": "伊藤 紀美子",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム・食品科学プログラム",
+          "romaji": "ITOH Kimiko",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/35_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-429d0ef032c61456b74e"
+        },
+        {
+          "name": "伊藤 英臣",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "ITOH Hideomi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003967_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-431253d976dbc462dc44"
+        },
+        {
+          "name": "伊藤 亮司",
+          "role": "助教",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "ITO Ryoji",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/44_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-1626b8d6a0339f97f094"
+        },
+        {
+          "name": "稲葉 一成",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "lNABA Kazunari",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/56_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-9ad987f9572ec8863a4c"
+        },
+        {
+          "name": "ウィタカ アンドリュー",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "WHITAKER Andrew",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/14_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-0e611649087c9d52be20"
+        },
+        {
+          "name": "上田 大次郎",
+          "role": "助教",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "UEDA Daijiro",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001490_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-ff299307588c861ce0c8"
+        },
+        {
+          "name": "大竹 憲邦",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "OHTAKE Norikuni",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/722_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-b1b340acea57ec1772fe"
+        },
+        {
+          "name": "大谷 真広",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム・生物資源科学プログラム",
+          "romaji": "OTANI Masahiro",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200000763_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-14f612d819337021b280"
+        },
+        {
+          "name": "大橋 慎太郎",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "OHASHI Shintaroh",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000152_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-a07bc9c0130911ba60c0"
+        },
+        {
+          "name": "岡田 萌子",
+          "role": "助教",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "OKADA Moeko",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003076_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-c0fb7de1d92278e7b638"
+        },
+        {
+          "name": "岡本 暁",
+          "role": "准教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "OKAMOTO Satoru",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001268_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-6e1ae94fc22fd56f3b3b"
+        },
+        {
+          "name": "北岡 本光",
+          "role": "教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "KITAOKA Motomitsu",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001608_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-585e732c00278d858fbf"
+        },
+        {
+          "name": "権田 豊",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "GONDA Yutaka",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/242_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-e113004be4c000a4eb47"
+        },
+        {
+          "name": "斎藤 嘉人",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "SAITO Yoshito",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200002763_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-5168352c91b8fccb1105"
+        },
+        {
+          "name": "坂田 寧代",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "SAKATA Yasuyo",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000632_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-110aca07ec204855c3f1"
+        },
+        {
+          "name": "佐藤 努",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "SATO Tsutomu",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/363_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-68893ca41c84b5d11ad9"
+        },
+        {
+          "name": "佐野 義孝",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム・生物資源科学プログラム",
+          "romaji": "SANO Yoshitaka",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/371_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-8f37a40fc1b0d703aa17"
+        },
+        {
+          "name": "柴田 嶺",
+          "role": "助教",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "SHIBATA Rei",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001596_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-2f4c0ae2285649acd1a3"
+        },
+        {
+          "name": "城 斗志夫",
+          "role": "教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "JOH Toshio",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/542_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-dba14ff7330238436337"
+        },
+        {
+          "name": "杉本 華幸",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム・食品科学プログラム",
+          "romaji": "SUGIMOTO Hayuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000514_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-dce3ff7329f2c41b871c"
+        },
+        {
+          "name": "杉山 稔恵",
+          "role": "教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "SUGIYAMA Toshie",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/579_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-729ebb5798694bea4599"
+        },
+        {
+          "name": "鈴木 一輝",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "SUZUKI Kazuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001089_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-ddf0bc4b5cf80a24ef7a"
+        },
+        {
+          "name": "鈴木 一史",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム・食品科学プログラム",
+          "romaji": "SUZUKI Kazushi",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/1075_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-603c1c16e54df7afe542"
+        },
+        {
+          "name": "鈴木 哲也",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "SUZUKI Tetsuya",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000467_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-7573ad99682900d59889"
+        },
+        {
+          "name": "関島 恒夫",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "SEKIJIMA Tsuneo",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/144_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-f15f26c27332ce888a68"
+        },
+        {
+          "name": "田丸 翔太郎",
+          "role": "助教",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "TAMARU Shotaro",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003883_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-fbbc95432d6a58de9222"
+        },
+        {
+          "name": "筒浦 さとみ",
+          "role": "准教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "TSUTSUURA Satomi",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001286_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-654ac7bae6564e8364c3"
+        },
+        {
+          "name": "寺田 拓実",
+          "role": "助教",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "TERADA Takumi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003562_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-a19fa223db9c1705e4d9"
+        },
+        {
+          "name": "豊田 集",
+          "role": "助教",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "TOYODA Tsudoi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003560_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-73a1f6cdcdbcc09241a5"
+        },
+        {
+          "name": "中井 博之",
+          "role": "准教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "NAKAI Hiroyuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000457_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-93658012327c413b3cac"
+        },
+        {
+          "name": "中川 颯也",
+          "role": "助教",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "NAKAGAWA Soya",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003561_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-43cce4b1f15ffd7fded0"
+        },
+        {
+          "name": "中野 優",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム・生物資源科学プログラム",
+          "romaji": "NAKANO Masaru",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/787_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-65cdb4e40ab3973967f4"
+        },
+        {
+          "name": "永野 博彦",
+          "role": "助教",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "NAGANO Hirohiko",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200002466_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-95f555dd6cc43210fe7f"
+        },
+        {
+          "name": "夏川 遼生",
+          "role": "助教",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "NATSUKAWA Haruki",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003190_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-5208f3b1537da4538c6c"
+        },
+        {
+          "name": "西井稜子",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "NISHII Ryoko",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001098_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-1ef1035b73a095ee9a6f"
+        },
+        {
+          "name": "西海 理之",
+          "role": "教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "NISHIUMI Tadayuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/612_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-52a270c50b22b10d7f5f"
+        },
+        {
+          "name": "長谷川 英夫",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "HASEGAWA Hideo",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000201_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-251d451ee5fa13dbed28"
+        },
+        {
+          "name": "原 崇",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム・食品科学プログラム",
+          "romaji": "HARA Takashi",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/247_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-0849854d35cb3d7467db"
+        },
+        {
+          "name": "氷見 理",
+          "role": "助教",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "HIMI Makoto",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200002467_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-0ce37bae3e982acf3f29"
+        },
+        {
+          "name": "平田 大",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム・食品科学プログラム",
+          "romaji": "HIRATA Dai",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200001789_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-d06c84bfae74303b29b3"
+        },
+        {
+          "name": "深井 英吾",
+          "role": "准教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "FUKAI Eigo",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200000362_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-8e6c4dc115eb7a52b9c0"
+        },
+        {
+          "name": "藤村 忍",
+          "role": "教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "FUJIMURA Shinobu",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/895_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-7e9b6f64162ad6191e29"
+        },
+        {
+          "name": "古澤 慎一",
+          "role": "助教",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "FURUZAWA Shinichi",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000623_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-266ebe77bb51c2b2305e"
+        },
+        {
+          "name": "三亀 啓吾",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム・流域環境学プログラム",
+          "romaji": "MIKAME Keigo",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000772_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-8f1b9362ab54bcca691f"
+        },
+        {
+          "name": "湊 菜未",
+          "role": "准教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "MINATO Nami",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001480_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-7ef8dbab84fe40f9db57"
+        },
+        {
+          "name": "宮津 進",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム",
+          "romaji": "MIYAZU Susumu",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001601_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-abd89ef4d1678d567d07"
+        },
+        {
+          "name": "宮本 託志",
+          "role": "准教授",
+          "unit": "農学部 / 応用生命科学プログラム",
+          "romaji": "MIYAMOTO Takuji",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200002261_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-d1f617da6bda30337910"
+        },
+        {
+          "name": "村上 拓彦",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "MURAKAMI Takuhiko",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/692_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-e26dd5c63845e588147a"
+        },
+        {
+          "name": "元永 佳孝",
+          "role": "准教授",
+          "unit": "農学部 / 食品科学プログラム",
+          "romaji": "MOTONAGA Yoshitaka",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/243_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-226ee08f844f61e3c56a"
+        },
+        {
+          "name": "森口 喜成",
+          "role": "准教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "MORIGUCHI Yoshinari",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000724_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-8bdd23f026fa8bec7190"
+        },
+        {
+          "name": "山崎 将紀",
+          "role": "教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "YAMASAKI Masanori",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200002726_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-53374ac0512614d7562a"
+        },
+        {
+          "name": "山城 秀昭",
+          "role": "教授",
+          "unit": "農学部 / 応用生命科学プログラム・生物資源科学プログラム",
+          "romaji": "YAMASHIRO Hideaki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000515_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-b1613dbc8706bb37fa1a"
+        },
+        {
+          "name": "山田 宜永",
+          "role": "教授",
+          "unit": "農学部 / 生物資源科学プログラム",
+          "romaji": "YAMADA Takahisa",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000344_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-70cbf36e5a704c79657b"
+        },
+        {
+          "name": "吉川 夏樹",
+          "role": "教授",
+          "unit": "農学部 / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "YOSHIKAWA Natsuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/174_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-c0e682b1d1c7d81d40ce"
+        }
+      ],
+      "id": "faculty-f115110105046-a56e5252bfd407b9"
+    },
+    {
+      "schoolCode": "F115110105046",
+      "schoolName": "新潟大学",
+      "unit": "農学部 教員一覧（佐渡自然共生科学センター所属のプログラム教員）",
+      "kind": "faculty",
+      "source": {
+        "title": "新潟大学農学部 教員紹介 — 佐渡自然共生科学センターに所属する流域環境プログラム、フィールド科学人材育成プログラムの教員",
+        "url": "https://www.agr.niigata-u.ac.jp/teachers#kyoinSado",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 7,
+      "entries": [
+        {
+          "name": "阿部 晴恵",
+          "role": "教授",
+          "unit": "佐渡自然共生科学センター / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "ABE Harue",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000516_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-d0facfed84c7abafb0b2"
+        },
+        {
+          "name": "安東 宏徳",
+          "role": "教授",
+          "unit": "佐渡自然共生科学センター / フィールド科学人材育成プログラム",
+          "romaji": "ANDO Hironori",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000524_ja.html?k=%E5%AE%89%E6%9D%B1%E3%80%80%E5%AE%8F%E5%BE%B3",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-15df1fe73574b904881d"
+        },
+        {
+          "name": "大森 紹仁",
+          "role": "准教授",
+          "unit": "佐渡自然共生科学センター / フィールド科学人材育成プログラム",
+          "romaji": "OMORI Akihito",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200001198_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-1b45180c6ccc8e789807"
+        },
+        {
+          "name": "河口 洋一",
+          "role": "教授",
+          "unit": "佐渡自然共生科学センター / フィールド科学人材育成プログラム",
+          "romaji": "KAWAGUCHI Yoichi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003690_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-38cb994928c935b9c397"
+        },
+        {
+          "name": "高津 邦夫",
+          "role": "准教授",
+          "unit": "佐渡自然共生科学センター / フィールド科学人材育成プログラム",
+          "romaji": "TAKATSU Kunio",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003033_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-8721da807bf2ad10dbb6"
+        },
+        {
+          "name": "豊田 光世",
+          "role": "教授",
+          "unit": "佐渡自然共生科学センター / フィールド科学人材育成プログラム",
+          "romaji": "TOYODA Mitsuyo",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200000796_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-af780f36fc38c09bda3b"
+        },
+        {
+          "name": "本間 航介",
+          "role": "准教授",
+          "unit": "佐渡自然共生科学センター / 流域環境学プログラム・フィールド科学人材育成プログラム",
+          "romaji": "HONMA Kosuke",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/1022_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-932185ceaeb003375b9e"
+        }
+      ],
+      "id": "faculty-f115110105046-359253efd0edb607"
+    },
+    {
+      "schoolCode": "F115110105046",
+      "schoolName": "新潟大学",
+      "unit": "農学部 教員一覧（理学部所属のフィールド科学人材育成プログラム教員）",
+      "kind": "faculty",
+      "source": {
+        "title": "新潟大学農学部 教員紹介 — 理学部に所属するフィールド科学人材育成プログラムの教員",
+        "url": "https://www.agr.niigata-u.ac.jp/teachers#kyoinRigakubu",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 10,
+      "entries": [
+        {
+          "name": "石崎 智美",
+          "role": "助教",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "ISHIZAKI Satomi",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000646_ja.html?k=%E7%9F%B3%E5%B4%8E%E6%99%BA%E7%BE%8E",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-f283aa11454a041ebbea"
+        },
+        {
+          "name": "栗原 敏之",
+          "role": "准教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "KURIHARA Toshiyuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000198_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-53facef337edad8bf56f"
+        },
+        {
+          "name": "椎野 勇太",
+          "role": "准教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "SHIINO Yuta",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200000378_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-1db55d30532b3e0dfd93"
+        },
+        {
+          "name": "高橋 直也",
+          "role": "助教",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "Naoya Takahashi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200003350_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-1bbcd6eec477475a2dbd"
+        },
+        {
+          "name": "奈良間 千之",
+          "role": "教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "NARAMA Chiyuki",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000631_ja.html?k=%E5%A5%88%E8%89%AF%E9%96%93%E3%80%80%E5%8D%83%E4%B9%8B",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-621549a2c2899fd3f48b"
+        },
+        {
+          "name": "野口 里奈",
+          "role": "准教授",
+          "unit": "理学部",
+          "romaji": "NOGUCHI Rina",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200002461_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-d48f20d9da6491b6a85b"
+        },
+        {
+          "name": "則末 和宏",
+          "role": "准教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "NORISUYE Kazuhiro",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000740_ja.html?k=%E5%89%87%E6%9C%AB%E3%80%80%E5%92%8C%E5%AE%8F",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-aea0abe5c8ad6c95fee1"
+        },
+        {
+          "name": "本田 明治",
+          "role": "教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "HONDA Akiharu",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000262_ja.html?k=%E6%9C%AC%E7%94%B0%E6%98%8E%E6%B2%BB",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-5ee485a6f1be92a7dc33"
+        },
+        {
+          "name": "松岡 史郎",
+          "role": "教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "Matsuoka Shiro",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/525_ja.html?k=%E6%9D%BE%E5%B2%A1%E3%80%80%E5%8F%B2%E9%83%8E",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-235fe7d074f1f4a68f16"
+        },
+        {
+          "name": "宮﨑 勝己",
+          "role": "教授",
+          "unit": "理学部 / フィールド科学人材育成プログラム",
+          "romaji": "MIYAZAKI Katsumi",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200000985_ja.html",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-56ae54a2c09e51290432"
+        }
+      ],
+      "id": "faculty-f115110105046-7e0979e569deab78"
+    },
+    {
+      "schoolCode": "F115110105046",
+      "schoolName": "新潟大学",
+      "unit": "理学部 理学科 化学プログラム 教員",
+      "kind": "faculty",
+      "source": {
+        "title": "新潟大学理学部理学科 化学プログラム 教員紹介 — 教員",
+        "url": "https://chem.sc.niigata-u.ac.jp/staff.html",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 12,
+      "entries": [
+        {
+          "name": "梅林 泰宏",
+          "role": "教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000649_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-d632952889e7a97d7da4"
+        },
+        {
+          "name": "後藤 真一",
+          "role": "准教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/273_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-6cd1b19d6e4f3d7014e6"
+        },
+        {
+          "name": "韓 智海",
+          "role": "助教",
+          "url": "https://researchers.adm.niigata-u.ac.jp/html/200002488_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-d9673cb1df045235e61d"
+        },
+        {
+          "name": "大鳥 範和",
+          "role": "教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/723_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-e5a5e6647dc30e0b0f36"
+        },
+        {
+          "name": "生駒 忠昭",
+          "role": "教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000002_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-299f5f9b630871d69478"
+        },
+        {
+          "name": "丸山 健二",
+          "role": "教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/149_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-852713e353912fa6861e"
+        },
+        {
+          "name": "古川 貢",
+          "role": "准教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000713_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-ab27b3ecbaa7ae9cab4c"
+        },
+        {
+          "name": "三浦 智明",
+          "role": "准教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000714_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-7dea8f560d820ec221cd"
+        },
+        {
+          "name": "俣野 善博",
+          "role": "教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000739_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-825e5916a54ac3d5a14b"
+        },
+        {
+          "name": "田山 英治",
+          "role": "准教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/825_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-9b22420431eea085bb31"
+        },
+        {
+          "name": "岩本 啓",
+          "role": "准教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/100000200_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-e85363eaa0f08c8dd8b5"
+        },
+        {
+          "name": "中馬 吉郎",
+          "role": "教授",
+          "url": "http://researchers.adm.niigata-u.ac.jp/html/200000053_ja.html",
+          "unit": "理学部 理学科 化学プログラム",
+          "match": "new",
+          "refId": "jp-faculty-f115110105046-0cf3ffd1c2a3ac1508b3"
+        }
+      ],
+      "id": "faculty-f115110105046-d96bff3b5ca1f74e"
+    },
+    {
+      "schoolCode": "F113110102700",
+      "schoolName": "東京大学",
+      "unit": "大学院情報理工学系研究科 本務教員（公表一覧）",
+      "kind": "faculty",
+      "source": {
+        "title": "東京大学 大学院情報理工学系研究科 研究科教員一覧（所属別）",
+        "url": "https://www.i.u-tokyo.ac.jp/edu/stud/teach.shtml",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 105,
+      "entries": [
+        {
+          "name": "河原林 健一",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-50a084aa1c5e92479b33"
+        },
+        {
+          "name": "小林 直樹",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-4f0a13856402e74080f3"
+        },
+        {
+          "name": "佐藤 一誠",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-aef018722ba4c1847438"
+        },
+        {
+          "name": "品川 高廣",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-876e40e19ff0504741df"
+        },
+        {
+          "name": "高前田 伸也",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-a4d9ba4347464ab99b2e"
+        },
+        {
+          "name": "宮尾 祐介",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-bcd5a3652a53bd825d9b"
+        },
+        {
+          "name": "MA, Lei",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-be347aa6137dcfc3c14e"
+        },
+        {
+          "name": "谷中 瞳",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-6dc31adc082837bfd886"
+        },
+        {
+          "name": "山崎 隼汰",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-028c303b3e6b364dbb3c"
+        },
+        {
+          "name": "吉本 芳英",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-f81e5f71d7e7c30eb5e8"
+        },
+        {
+          "name": "鈴木 裕太",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-ef5d5e507bb020382809"
+        },
+        {
+          "name": "朝倉 卓人",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-9cbad0dd0aadb5bf1bb7"
+        },
+        {
+          "name": "河瀬 良亮",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-5ea66d674da25dce575e"
+        },
+        {
+          "name": "酒寄 健",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-464be58ecf3b87affed4"
+        },
+        {
+          "name": "SHEN, I-Chao",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-edb11d043e5dbdd7a7e3"
+        },
+        {
+          "name": "林 興養",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 コンピュータ科学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-31b288b39a0924361ebb"
+        },
+        {
+          "name": "岩田 覚",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-6e7f55eaaffcd0947329"
+        },
+        {
+          "name": "駒木 文保",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-3451855a32e2333d377c"
+        },
+        {
+          "name": "高木 剛",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-b5daaa1c2190efcbbffc"
+        },
+        {
+          "name": "山西 健司",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-d01142126056b709a85b"
+        },
+        {
+          "name": "松尾 宇泰",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-9f506cfa3da614a260f7"
+        },
+        {
+          "name": "武田 朗子",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-8da6902fd44c52a2c311"
+        },
+        {
+          "name": "鈴木 大慈",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-786af96fb3a219af7a9e"
+        },
+        {
+          "name": "五十嵐 歩美",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-420a24eac06c72db6eda"
+        },
+        {
+          "name": "伊藤 伸志",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-d1354bfd106e5b7d78fd"
+        },
+        {
+          "name": "佐藤 一宏",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-6ae7a04c0373231b62a1"
+        },
+        {
+          "name": "高安 敦",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-627d94c8fd82018f0ba2"
+        },
+        {
+          "name": "松田 孟留",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-08625c85c1af3f0d9e37"
+        },
+        {
+          "name": "相川 勇輔",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-0efdeb2e2a1b6949de04"
+        },
+        {
+          "name": "土屋 平",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-22ca0e1cf0a29040467d"
+        },
+        {
+          "name": "早川 知志",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-9a424be3eea9dc1f1fdf"
+        },
+        {
+          "name": "馬原 凌河",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-157958eafb7a4875cfc9"
+        },
+        {
+          "name": "三好 裕之",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-ff7f9ea2c9b6b948dad3"
+        },
+        {
+          "name": "天野 薫",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-2d746abe653111a93ca6"
+        },
+        {
+          "name": "石井 秀明",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-d82adeff84f11ee16656"
+        },
+        {
+          "name": "川嶋 健嗣",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-4fd8d3f9ce880e443632"
+        },
+        {
+          "name": "中村 宏",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-56e5fec844a1c6f65425"
+        },
+        {
+          "name": "奈良 高明",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-77d9c01aeb31f1d9521c"
+        },
+        {
+          "name": "堀崎 遼一",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-e33e4ec2b96edb0a5f32"
+        },
+        {
+          "name": "高瀬 英希",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-cdea67f9a7bf5f5fdb64"
+        },
+        {
+          "name": "中井 智也",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-0974c12c1ab1b27bd8b3"
+        },
+        {
+          "name": "齋藤 佑樹",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-8bf0fee36f6a7dce5fa5"
+        },
+        {
+          "name": "笹原 帆平",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-4ce31dd9219b68a1ec65"
+        },
+        {
+          "name": "宮嵜 哲郎",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-a2d195597ab068675a8f"
+        },
+        {
+          "name": "宮廻 裕樹",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-b4159f0d04ea6caa563b"
+        },
+        {
+          "name": "伊藤 海斗",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-701917a5c9d1fd937541"
+        },
+        {
+          "name": "三河 祐梨",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-3eebd6f5e97bf63925d3"
+        },
+        {
+          "name": "巳鼻 孝朋",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-7fde1f3322cd4f378a7f"
+        },
+        {
+          "name": "山岡 洸瑛",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 システム情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-87cd819773872975dc1e"
+        },
+        {
+          "name": "伊庭 斉志",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-a8ee4aab549e29defbb0"
+        },
+        {
+          "name": "入江 英嗣",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-5437441dbd2741c736e8"
+        },
+        {
+          "name": "田浦 健次朗",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-0d2755305c6cd06160b1"
+        },
+        {
+          "name": "鶴岡 慶雅",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-8859f27992b9e7fcf361"
+        },
+        {
+          "name": "矢谷 浩司",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-836bc5e32cba85daac0b"
+        },
+        {
+          "name": "山崎 俊彦",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-37b286bad9be3d7fd7e7"
+        },
+        {
+          "name": "落合 秀也",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-0a84a0d69fe9081899c5"
+        },
+        {
+          "name": "門本 淳一郎",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-65ffb8b4ca764d32e489"
+        },
+        {
+          "name": "松井 勇佑",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-1bce8485e9977ee5769c"
+        },
+        {
+          "name": "土肥 浩",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 電子情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-7d22a437670cea9df57a"
+        },
+        {
+          "name": "葛岡 英明",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-b08bfb3b50124eeae769"
+        },
+        {
+          "name": "國吉 康夫",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-f01916d0b76b5cf21b3a"
+        },
+        {
+          "name": "高橋 宏知",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-1d66fcee3ebd7d79352b"
+        },
+        {
+          "name": "竹内 昌治",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-283ef652d48f70a40685"
+        },
+        {
+          "name": "鳴海 拓志",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-6b12795d54e41c1d7d72"
+        },
+        {
+          "name": "二瓶 美里",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-433e8c9d3e032a7efecb"
+        },
+        {
+          "name": "深尾 隆則",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-589bb76f8fa23e6f89a3"
+        },
+        {
+          "name": "白松 知世",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-02822c44e7cca91d6fa7"
+        },
+        {
+          "name": "中嶋 浩平",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-baf0cf0f9ac01d1cb810"
+        },
+        {
+          "name": "小島 邦生",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-012e7ce70a1b0d506065"
+        },
+        {
+          "name": "NIE, Minghao",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-2fca4a7dfee75bece1bb"
+        },
+        {
+          "name": "西尾 卓純",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-b7730e964a96d6ca7ee5"
+        },
+        {
+          "name": "秋田 大",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-83c5c95475313c79751d"
+        },
+        {
+          "name": "浅野 真輝",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-907e547892b525494e2e"
+        },
+        {
+          "name": "井上 克馬",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-fa2a7f4547cc514205e6"
+        },
+        {
+          "name": "JO, Byeonghook",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-30b6a8e06fc3d289f22b"
+        },
+        {
+          "name": "中川 聡",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-25f6fde1279ba61bf29c"
+        },
+        {
+          "name": "瑞穂 嵩人",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-639f30740300d63a7b57"
+        },
+        {
+          "name": "矢野倉 伊織",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 知能機械情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-a61b1348f7af44e2d88e"
+        },
+        {
+          "name": "五十嵐 健夫",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-0e4adf883d0a178b9c3c"
+        },
+        {
+          "name": "江崎 浩",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-890422bb57e3ae359435"
+        },
+        {
+          "name": "岡田 慧",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-64758dd5a8c29b785003"
+        },
+        {
+          "name": "定兼 邦彦",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-8afcd028adbc84cdc38f"
+        },
+        {
+          "name": "猿渡 洋",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-0cc3abc5e21e605625e1"
+        },
+        {
+          "name": "千葉 滋",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-735d06f3fe039d9dbfe6"
+        },
+        {
+          "name": "中山 英樹",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-b29cadb32abc4471a5a5"
+        },
+        {
+          "name": "鵜川 始陽",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-7cceee5e348316b96ec4"
+        },
+        {
+          "name": "梅谷 信行",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-2ea3be918b3a6f3b1ace"
+        },
+        {
+          "name": "塩谷 亮太",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-a5ba9a93ae64e17da35b"
+        },
+        {
+          "name": "塚田 学",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 創造情報学専攻",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-a12cade13060f906a8de"
+        },
+        {
+          "name": "谷川 智洋",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 ソーシャルICT研究センター",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-9b6cfcc864ae9deab7b9"
+        },
+        {
+          "name": "伊藤 昌毅",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 ソーシャルICT研究センター",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-05143baf9471f4746731"
+        },
+        {
+          "name": "山口 利恵",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 ソーシャルICT研究センター",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-786acb82c75444e5b5be"
+        },
+        {
+          "name": "ZHENG, Yinqiang",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 次世代知能科学研究部門（連携研究機構：AIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-9d2c06ea4c31ec527476"
+        },
+        {
+          "name": "大黒 達也",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 次世代知能科学研究部門（連携研究機構：AIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-ba79f46568106e70ce62"
+        },
+        {
+          "name": "河原塚 健人",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 次世代知能科学研究部門（連携研究機構：AIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-d274d9a5b8cd9812fb5b"
+        },
+        {
+          "name": "寒野 善博",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-5ed1f15cdebfe84cc69f"
+        },
+        {
+          "name": "清 智也",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-2fe6772f5ba87107dc7f"
+        },
+        {
+          "name": "荻原 哲平",
+          "role": "准教授",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-07c270178a19ccc9fcc5"
+        },
+        {
+          "name": "久野 遼平",
+          "role": "講師",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-7441b0e75bfa73064048"
+        },
+        {
+          "name": "高橋 翔大",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-d531edbd4697028970fb"
+        },
+        {
+          "name": "BAEK, Jeonghun",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-df8d6c2c6296142f9659"
+        },
+        {
+          "name": "山崎 徹郎",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 数理･情報教育研究部門（連携研究機構：MIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-6e260dd21e89c42edfd8"
+        },
+        {
+          "name": "関谷 勇司",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 情報セキュリティ教育研究部門（連携研究機構：SIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-fefa866edaf6a3f604f3"
+        },
+        {
+          "name": "矢崎 武瑠",
+          "role": "助教",
+          "unit": "大学院情報理工学系研究科 情報セキュリティ教育研究部門（連携研究機構：SIセンター）",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-5ecda12a0fe955e5e8e1"
+        },
+        {
+          "name": "鈴村 豊太郎",
+          "role": "教授",
+          "unit": "大学院情報理工学系研究科 データ科学研究部門",
+          "match": "new",
+          "refId": "jp-faculty-f113110102700-1a246a38013b156ff19b"
+        }
+      ],
+      "id": "faculty-f113110102700-4a736f5e0ceee7c6"
+    },
+    {
+      "schoolCode": "F126110107407",
+      "schoolName": "京都大学",
+      "unit": "大学院情報学研究科 知能情報学コース",
+      "kind": "faculty",
+      "source": {
+        "title": "京都大学大学院情報学研究科 知能情報学コース 教員一覧",
+        "url": "https://www.i.kyoto-u.ac.jp/course/ist/",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 41,
+      "entries": [
+        {
+          "name": "神谷 之康",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース 脳情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.8f4f353628c6dc71.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-7af349251ee605441438"
+        },
+        {
+          "name": "後藤 幸織",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 脳情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.067da34c80f1f670.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-ff77f86294c5627bcfc8"
+        },
+        {
+          "name": "細川 浩",
+          "role": "講師",
+          "unit": "大学院情報学研究科 知能情報学コース 脳情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.fcc442c40ca46c29.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-f7177b8b3791c94c8bb2"
+        },
+        {
+          "name": "長野 祥大",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース 脳情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.6fbf165445a0159c.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-0ac26132d9789a1c8fec"
+        },
+        {
+          "name": "前川 真吾",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース 脳情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.2c6ca5cdcee5821e.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-17e6f4efea82004602bf"
+        },
+        {
+          "name": "熊田 孝恒",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース 心理情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.a61c204316cdb5fc.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-77765845162539951859"
+        },
+        {
+          "name": "中島 亮一",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 心理情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.b39afd0352802d01.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-90b084ad33ba4108caec"
+        },
+        {
+          "name": "西田 眞也",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース 認知情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.a08927bd2d6f25ad.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-2613889c5a47f2ab9f02"
+        },
+        {
+          "name": "三好 清文",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 認知情報学",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.21183cba77d86b44.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-dcf009ce66f14dee950c"
+        },
+        {
+          "name": "YungHao Yang",
+          "role": "特定講師",
+          "unit": "大学院情報学研究科 知能情報学コース 認知情報学",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-de2ffb12f1abd306e164"
+        },
+        {
+          "name": "中原 裕之",
+          "role": "連携教授（理化学研究所）",
+          "unit": "大学院情報学研究科 知能情報学コース 計算論的認知神経科学",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-dee4b94143b605f262b7"
+        },
+        {
+          "name": "佐藤 弥",
+          "role": "連携教授（理化学研究所）",
+          "unit": "大学院情報学研究科 知能情報学コース 計算論的認知神経科学",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-7b514db40ecd80cfe6a0"
+        },
+        {
+          "name": "藤井 海斗",
+          "role": "講師",
+          "unit": "大学院情報学研究科 知能情報学コース 知能計算",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.a8bfad1bd05df46f.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-3446c8f873b7bca25cc7"
+        },
+        {
+          "name": "鹿島 久嗣",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース 集合知システム",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.c2d3ea24770c8ba9.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-ec94f9647404c36279b2"
+        },
+        {
+          "name": "竹内 孝",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 集合知システム",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.a18050dd512f4777.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-1b762860a3d8f411b821"
+        },
+        {
+          "name": "新 恭兵",
+          "role": "特定講師",
+          "unit": "大学院情報学研究科 知能情報学コース 集合知システム",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.ffcd3ca44d0777c2.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-3bc98c9ac5e0b210d69b"
+        },
+        {
+          "name": "幡谷 龍一郎",
+          "role": "特定助教",
+          "unit": "大学院情報学研究科 知能情報学コース 集合知システム",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-43f38b9aa9d6aca2a617"
+        },
+        {
+          "name": "谷口 忠大",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース 記号創発システム",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.f21bffd369f66015.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-bd1d9f73c3604731e363"
+        },
+        {
+          "name": "長野 匡隼",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース 記号創発システム",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.97f74f250d3978ec.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-b95acc18f04151d61f23"
+        },
+        {
+          "name": "村脇 有吾",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 言語メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.70004600ae3c9654.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-005e5b792274c0bb999f"
+        },
+        {
+          "name": "CHU Chenhui",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 言語メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.98bca69cc05576c0.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-779548fd711626dc8aad"
+        },
+        {
+          "name": "CHENG Fei",
+          "role": "特定講師",
+          "unit": "大学院情報学研究科 知能情報学コース 言語メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.ae4a2a8a68beb9c2.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-fed7299908b2efe2b402"
+        },
+        {
+          "name": "HUANG Yin Jou",
+          "role": "特定助教",
+          "unit": "大学院情報学研究科 知能情報学コース 言語メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.77ede4a43478ec74.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-c0a90a3e643cb59d39ee"
+        },
+        {
+          "name": "Sandhan Jivnesh Balasaheb",
+          "role": "特定助教",
+          "unit": "大学院情報学研究科 知能情報学コース 言語メディア",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-f08fe13eb64df89e97ec"
+        },
+        {
+          "name": "河原 達也",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース 音声メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.9dd83896b8408fc2.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-1483dcaed6ad7e3c7892"
+        },
+        {
+          "name": "井本 桂右",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 音声メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.d4678dd1a14ce2e8.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-d6e016944dc40dc3a389"
+        },
+        {
+          "name": "LALA Devish Kanu",
+          "role": "特定准教授",
+          "unit": "大学院情報学研究科 知能情報学コース 音声メディア",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-f5fd3b78e41643f86349"
+        },
+        {
+          "name": "井上 昂治",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース 音声メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.825b87e0533c1014.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-696d3150f190c104148d"
+        },
+        {
+          "name": "森 大河",
+          "role": "特定助教",
+          "unit": "大学院情報学研究科 知能情報学コース 音声メディア",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-40cae501f9b585e31fc4"
+        },
+        {
+          "name": "李 勝",
+          "role": "特定助教",
+          "unit": "大学院情報学研究科 知能情報学コース 音声メディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.7bfc4fadc01c11e5.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-ebb56759c9a6eac8d184"
+        },
+        {
+          "name": "西野 恒",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース コンピュータビジョン",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.94e5a33c16c8e8ee.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-b99534178ef53e77b859"
+        },
+        {
+          "name": "櫻田 健",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース コンピュータビジョン",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.08e1c834541f610e.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-278ee68a9db163d6b613"
+        },
+        {
+          "name": "川原 僚",
+          "role": "講師",
+          "unit": "大学院情報学研究科 知能情報学コース コンピュータビジョン",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.e6ede07679a8a1cf.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-57134006b81f368f941c"
+        },
+        {
+          "name": "中村 裕一",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース ヒューマンセンシング",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.c2dff4f40565b9fb.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-c92cc9e059f901671126"
+        },
+        {
+          "name": "近藤 一晃",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース ヒューマンセンシング",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.e3047b8938fdd0f0.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-8f0a71b876214d91f9ee"
+        },
+        {
+          "name": "下西 慶",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース ヒューマンセンシング",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.2457d2141c161780.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-1e56031d5a5dffe2a75a"
+        },
+        {
+          "name": "森 信介",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース テキストメディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.ca483e52c448beeb.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-702c9896e02d5082c7e3"
+        },
+        {
+          "name": "亀甲 博貴",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース テキストメディア",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.3ba402f9de3215cf.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-668eb858699a186126eb"
+        },
+        {
+          "name": "阿久津 達也",
+          "role": "教授",
+          "unit": "大学院情報学研究科 知能情報学コース バイオ情報ネットワーク",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.89ca8ae7dfcbf68a.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-3a34245361013ee4fa7f"
+        },
+        {
+          "name": "田村 武幸",
+          "role": "准教授",
+          "unit": "大学院情報学研究科 知能情報学コース バイオ情報ネットワーク",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.46d2781b52c27463.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-ae8b59b462f92f00553a"
+        },
+        {
+          "name": "松井 求",
+          "role": "助教",
+          "unit": "大学院情報学研究科 知能情報学コース バイオ情報ネットワーク",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.4dd2b2aae155ee72.html",
+          "match": "new",
+          "refId": "jp-faculty-f126110107407-a0d5cfd26a6cdc998808"
+        }
+      ],
+      "id": "faculty-f126110107407-698bde57754830c0"
+    },
+    {
+      "schoolCode": "F128110108654",
+      "schoolName": "神戸大学",
+      "unit": "大学院工学研究科 機械工学専攻・工学部 機械工学科",
+      "kind": "faculty",
+      "source": {
+        "title": "神戸大学大学院工学研究科・工学部 機械工学専攻・機械工学科 教員一覧",
+        "url": "https://www.eng.kobe-u.ac.jp/organization/staff/mechanical.html",
+        "checkedOn": "2026-11-18"
+      },
+      "expected": 33,
+      "entries": [
+        {
+          "name": "浅野 等",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=a44fc86204b3e5d2520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-667238ff649696d5eaac"
+        },
+        {
+          "name": "今井陽介",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=7cc9749ed864007a520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-5577da3175fe9b7cc6df"
+        },
+        {
+          "name": "林 公祐",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=e78459b908f278db520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-e2d6b569a333832d7d51"
+        },
+        {
+          "name": "片岡 武",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=087c25ae597839e3520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-0bc10d50705423ae6d3d"
+        },
+        {
+          "name": "栗本 遼",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=b495814e377be56e520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-6b96765426aa11c9eac2"
+        },
+        {
+          "name": "村川英樹",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=a072a04756d94ee3520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-5547a4e966b6c9ef02a1"
+        },
+        {
+          "name": "杉本勝美",
+          "role": "助教",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=69addadf33dee162520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-fe13658b8736954cd63a"
+        },
+        {
+          "name": "ZHANG HUACHENG",
+          "role": "助教",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-85d741c5f578e4f1003e"
+        },
+        {
+          "name": "松田孟大",
+          "role": "特命助教",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=35db52ec0f9d3297520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-48bd0a0efbf58e371a89"
+        },
+        {
+          "name": "LIU SHIKUN",
+          "role": "特命助教",
+          "unit": "大学院工学研究科 機械工学専攻 熱流体講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-2c2263d91c9f18ad8bd2"
+        },
+        {
+          "name": "塩澤大輝",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 材料物理講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=99816a9f4c32c6b2520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-5b424727b153facbde2d"
+        },
+        {
+          "name": "田中克志",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 材料物理講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=18036c26738620a7520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-da639893aa871a8e1039"
+        },
+        {
+          "name": "長谷部忠司",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 材料物理講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=f992d94624d47407520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-431f74f28aa02e7b6aee"
+        },
+        {
+          "name": "寺本武司",
+          "role": "助教",
+          "unit": "大学院工学研究科 機械工学専攻 材料物理講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=8c158e00aaf7b580520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-46073a640b20521b2ce8"
+        },
+        {
+          "name": "横田久美子",
+          "role": "助手",
+          "unit": "大学院工学研究科 機械工学専攻 材料物理講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=aa07a0032e8f999a520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-8646c89c6693c63e39a0"
+        },
+        {
+          "name": "神野伊策",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=a56f282d3260eea8520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-59000169cef0e6431168"
+        },
+        {
+          "name": "鈴木教和",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-04a376da11d2de3be7e2"
+        },
+        {
+          "name": "横小路泰義",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=48128a5f85959217520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-3cd7c47bb98f79c7203f"
+        },
+        {
+          "name": "田﨑勇一",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=eddaae07b35f49f5520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-0717045b5f443cfb01cb"
+        },
+        {
+          "name": "中楯 龍",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=564488fd0abca11a520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-d442c68da7b60054b1c9"
+        },
+        {
+          "name": "肥田博隆",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=41c967671a645c22520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-1172e78c6e381c70df16"
+        },
+        {
+          "name": "KWEON SANGHYO",
+          "role": "助教",
+          "unit": "大学院工学研究科 機械工学専攻 システム設計講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=cd070a5e9dedb01b520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-62151b877e1c1474b2cb"
+        },
+        {
+          "name": "磯野吉正",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=1a123053631d4449520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-b538994ea6241a987c0e"
+        },
+        {
+          "name": "菅野広二",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=f58266fb6fc08c85520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-03a41b76a8db5d4c4b86"
+        },
+        {
+          "name": "向井敏司",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=71b4c03e27b0abd6520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-215a7e4fa1de24281add"
+        },
+        {
+          "name": "松本洋明",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-d59cf324b8c5d4ef4306"
+        },
+        {
+          "name": "池尾直子",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=9f2fb08f2c5c54db520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-c82558fe8c073333aab7"
+        },
+        {
+          "name": "田川雅人",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=eaff16497cc0ca56520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-b09713db39f1d167530b"
+        },
+        {
+          "name": "本間浩明",
+          "role": "准教授",
+          "unit": "大学院工学研究科 機械工学専攻 先端機能創成学講座",
+          "url": "https://kuid-rm-web.ofc.kobe-u.ac.jp/search/detail.html?systemId=525732d6b5f8ab60520e17560c007669&lang=ja",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-4724f74222de90677ad2"
+        },
+        {
+          "name": "井上振一郎",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 【連携講座】機能適応モデル講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-bd195b2576e1948b8495"
+        },
+        {
+          "name": "三木茂人",
+          "role": "教授",
+          "unit": "大学院工学研究科 機械工学専攻 【連携講座】機能適応モデル講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-9621a547dbb47dbc0c1c"
+        },
+        {
+          "name": "久保田哲也",
+          "role": "客員教授",
+          "unit": "大学院工学研究科 機械工学専攻 【連携講座】開智型ものづくり講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-417c2a5aea74e2e1b581"
+        },
+        {
+          "name": "掃部雅幸",
+          "role": "客員准教授",
+          "unit": "大学院工学研究科 機械工学専攻 【連携講座】開智型ものづくり講座",
+          "match": "new",
+          "refId": "jp-faculty-f128110108654-1a5dcc4b6a540067c068"
+        }
+      ],
+      "id": "faculty-f128110108654-8bd43df655c11dd5"
+    }
+  ]
+}
