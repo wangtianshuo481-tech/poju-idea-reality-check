@@ -1,0 +1,933 @@
+[
+  {
+    "id": "D01",
+    "product": "SilverDecisions",
+    "title": "决策树、双准则与可保存敏感性参数",
+    "url": "https://github.com/SilverDecisions/SilverDecisions",
+    "kind": "official_open_source_and_paper",
+    "claims": [
+      "官方开发指南给出决策/机会/终点树、双准则模式、权重上下界和保存事件的 JSON 数据。",
+      "配套开放论文讨论概率变化下策略的稳定性；本轮只读摘要与引言。"
+    ],
+    "public_operations": [
+      "画出先决策、再出现结果的分支；给输入变量保留原始表达式。",
+      "配置两个准则、默认权重与上下界，并保存敏感性分析参数。",
+      "监听 SilverDecisionsSaveEvent，取回包含版本、树、全局参数、权重信息的 JSON。"
+    ],
+    "applicable_touchpoints": [
+      "在跳槽/留职/试行副业之间把先后承诺分开，显示每个分支的条件。",
+      "把用户可调整偏好与已经核实的事实分栏；缺概率时停用期望值排名。",
+      "修改权重后记录偏好何时翻转，并将用户最后选择与输入快照存档。"
+    ],
+    "mapped_skills": [
+      "poju-compare-options",
+      "poju-clarify-values",
+      "poju-frame-uncertain-decisions",
+      "poju-stage-commitments",
+      "poju-value-information",
+      "poju-replay-decisions"
+    ],
+    "license_or_unknown": {
+      "status": "LGPL-3.0",
+      "evidence": "已打开官方仓库 LICENSE.txt 的 LGPL Version 3 文字。",
+      "adoption_route": "先独立实现项目所需表单/快照接口；若采用库代码，固定版本并按实际分发、修改和链接方式处理许可要求。"
+    },
+    "limitations": [
+      "默认目标函数包括期望值最大化，不能在缺少依据时编造人生结果概率。",
+      "网页可导出图像不等于私有数据传输路径已审计；接入前需核导出实现。",
+      "双准则和敏感性计算不决定用户的价值取舍。"
+    ],
+    "read_scope": "README 的项目用途和论文入口；开发指南：配置、双准则权重、事件、保存 JSON 结构；未读全部关联 wiki；许可头及 LGPL-3.0 标识；配套论文摘要与引言；未阅读全文或复核数学证明",
+    "evidence_pages": [
+      {
+        "url": "https://github.com/SilverDecisions/SilverDecisions",
+        "tool_refs": [
+          "turn249453290view1"
+        ],
+        "read_scope": "README 的项目用途和论文入口"
+      },
+      {
+        "url": "https://github.com/SilverDecisions/SilverDecisions/wiki/Developer%27s-guide",
+        "tool_refs": [
+          "turn253107733view2",
+          "turn541734950view0",
+          "turn663648852view0"
+        ],
+        "read_scope": "开发指南：配置、双准则权重、事件、保存 JSON 结构；未读全部关联 wiki"
+      },
+      {
+        "url": "https://github.com/SilverDecisions/SilverDecisions/blob/master/LICENSE.txt",
+        "tool_refs": [
+          "turn253107733view0",
+          "turn437740535view1",
+          "turn579270007view5"
+        ],
+        "read_scope": "许可头及 LGPL-3.0 标识"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s10100-017-0479-6",
+        "tool_refs": [
+          "turn253107733view1",
+          "turn437740535view8",
+          "turn663648852view4"
+        ],
+        "read_scope": "配套论文摘要与引言；未阅读全文或复核数学证明"
+      }
+    ],
+    "tool_refs": [
+      "turn249453290view1",
+      "turn253107733view2",
+      "turn541734950view0",
+      "turn663648852view0",
+      "turn253107733view0",
+      "turn437740535view1",
+      "turn579270007view5",
+      "turn253107733view1",
+      "turn437740535view8",
+      "turn663648852view4"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "形成 option_tree.json 与 decision_snapshot.json；保留每个输入的事实/估计/偏好类型。",
+      "先做确定性约束筛选，再计算偏好排名；概率为空时只展示条件情景。"
+    ],
+    "proposed_acceptance": [
+      "无依据概率不能通过输入校验；同一快照可复算；修改权重只生成新版本，原选择可追溯。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D02",
+    "product": "Analytica",
+    "title": "输入范围、龙卷风图与选择切换点",
+    "url": "https://docs.analytica.com/index.php/Choosing_a_method_for_sensitivity_analysis",
+    "kind": "official_product_documentation",
+    "claims": [
+      "官方教程演示参数列表、范围敏感性、重要性分析、决策切换与双输入图表。"
+    ],
+    "public_operations": [
+      "把一个输入从单值改为数值列表，比较输出表或图。",
+      "用范围/龙卷风分析逐个改变输入，或以两项输入作图。",
+      "为离散选项和共同目标画出随参数变化的曲线，观察偏好切换点。"
+    ],
+    "applicable_touchpoints": [
+      "比较职位时查到手收入、通勤与可用时间改变到何处会换选项。",
+      "创业方案比较显示最低收入或最高等待时间边界，再决定值得查哪项信息。"
+    ],
+    "mapped_skills": [
+      "poju-compare-options",
+      "poju-value-information",
+      "poju-stress-test-paths",
+      "poju-manage-runway",
+      "poju-review-score-profiles"
+    ],
+    "license_or_unknown": {
+      "status": "未取得软件实现源码的可复用许可",
+      "adoption_route": "仅以公开教程作为交互和计算验收参照；本项目独立实现基础敏感性计算，或另行采用合法授权产品。"
+    },
+    "limitations": [
+      "重要性分析的输入/输出秩相关不等于因果效应。",
+      "输入分布和区间必须由数据或明确假设支持；漂亮图表不能补足未知。"
+    ],
+    "read_scope": "参数列表、范围、importance、switchover 和双输入 heatmap 的公开操作说明",
+    "evidence_pages": [
+      {
+        "url": "https://docs.analytica.com/index.php/Choosing_a_method_for_sensitivity_analysis",
+        "tool_refs": [
+          "turn361799589view1",
+          "turn541734950view1",
+          "turn579270007view8"
+        ],
+        "read_scope": "参数列表、范围、importance、switchover 和双输入 heatmap 的公开操作说明"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view1",
+      "turn541734950view1",
+      "turn579270007view8"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "在 option_comparison 中增设参数下界/基准/上界、切换阈值与尚待核实项。",
+      "把可行性硬边界和软偏好分开，输出随假设变化的结果而非一个不透明总分。"
+    ],
+    "proposed_acceptance": [
+      "单位不一致阻止计算；权重/输入变化能重现排名翻转；没有分布时不显示概率区间。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D03",
+    "product": "1000minds / PAPRIKA",
+    "title": "用少量成对取舍帮助说清偏好",
+    "url": "https://www.1000minds.com/paprika",
+    "kind": "official_product_method_documentation",
+    "claims": [
+      "官方页面示范只在两项准则上不同的假设选项比较，允许表示相等，并据回答形成偏好权重。"
+    ],
+    "public_operations": [
+      "固定其他条件，用两项存在取舍的选项提问。",
+      "记录 A、B 或相等的回答，再继续不同准则组合。",
+      "把回答形成的权重用于备选项比较。"
+    ],
+    "applicable_touchpoints": [
+      "用户无法说出自己更看重收入还是家庭时间时，先给具体的小范围取舍。",
+      "家庭/团队成员分别回答，暴露偏好差异，避免把平均分写成已经一致。"
+    ],
+    "mapped_skills": [
+      "poju-clarify-values",
+      "poju-question-next",
+      "poju-compare-options",
+      "poju-map-stakeholders",
+      "poju-design-shared-rules"
+    ],
+    "license_or_unknown": {
+      "status": "未确认 PAPRIKA 算法、软件或专利的可移植权利",
+      "adoption_route": "只借鉴公开的低负担成对提问交互；本项目独立实现一般偏好记录，或使用经授权服务。本轮未作专利库检索或权利要求分析。"
+    },
+    "limitations": [
+      "不得把用户此刻的取舍当客观最优、稳定人格或普适成功准则。",
+      "没有执行真实问卷或复刻其专有权重求解实现。"
+    ],
+    "read_scope": "公开方法说明、成对问题与权重用途；未分析实现代码或专利权利要求；产品首页用途概览",
+    "evidence_pages": [
+      {
+        "url": "https://www.1000minds.com/paprika",
+        "tool_refs": [
+          "turn253107733view3",
+          "turn437740535view2",
+          "turn437740535view3"
+        ],
+        "read_scope": "公开方法说明、成对问题与权重用途；未分析实现代码或专利权利要求"
+      },
+      {
+        "url": "https://www.1000minds.com/",
+        "tool_refs": [
+          "turn249453290view2"
+        ],
+        "read_scope": "产品首页用途概览"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view3",
+      "turn437740535view2",
+      "turn437740535view3",
+      "turn249453290view2"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "生成 preference_elicitation.json：原始选项、用户选择、相等/跳过、理由、时间及改答版本。",
+      "发现冲突时回到具体事实追问，不强行拟合成精确权重。"
+    ],
+    "proposed_acceptance": [
+      "相等、拒答、改变主意均可保存；任何推荐能追溯到哪次取舍；冲突不被静默覆盖。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D04",
+    "product": "Elicit",
+    "title": "先定纳入标准，再做可逐格核验的证据抽取",
+    "url": "https://support.elicit.com/en/articles/14759154-systematic-reviews-in-elicit",
+    "kind": "official_product_help",
+    "claims": [
+      "官方工作流包括问题/纳入条件、摘要与全文筛选、抽取列试跑、原文依据和分步骤导出。"
+    ],
+    "public_operations": [
+      "定义具体研究问题和纳入/排除条件，搜索并逐步筛选。",
+      "人工覆盖筛选决定并保留原因；先用少量材料试抽取列再扩批。",
+      "点开抽取单元格核验支持文字；按步骤导出 CSV。"
+    ],
+    "applicable_touchpoints": [
+      "核验某条破局假设时先说清对象、场景、对照、结果与时限。",
+      "对同一结论并排呈现支持、反对、适用条件与未知，而不是只收集正向论文。",
+      "把具体抽取结果与来源段落连起来，决定哪项证据足以改变下一步。"
+    ],
+    "mapped_skills": [
+      "poju-audit-assumptions",
+      "poju-hypothesis-discrimination",
+      "poju-discover-evidence",
+      "poju-check-evidence-coverage",
+      "poju-verify-evidence",
+      "poju-register-research-sources",
+      "poju-evidence-analysis"
+    ],
+    "license_or_unknown": {
+      "status": "产品工作流公开；未取得其内部实现的复用许可",
+      "adoption_route": "独立实现本项目的筛选/抽取/引用界面，或另行核实并授权接入服务。API 文档入口发现但打开超时，未计为已读或已接入。"
+    },
+    "limitations": [
+      "全文权限与产品计划会影响处理；未取得全文不能声称读完整篇。",
+      "报告可能只覆盖筛选后的一部分材料，不能等同全部检索结果。",
+      "不把厂商宣传的节省时间比例移写成本项目成效。"
+    ],
+    "read_scope": "系统综述设置、摘要/全文筛选、人工覆盖、抽取列试跑、依据文字与导出；未实际运行账户",
+    "evidence_pages": [
+      {
+        "url": "https://support.elicit.com/en/articles/14759154-systematic-reviews-in-elicit",
+        "tool_refs": [
+          "turn361799589view3",
+          "turn541734950view5",
+          "turn663648852view5"
+        ],
+        "read_scope": "系统综述设置、摘要/全文筛选、人工覆盖、抽取列试跑、依据文字与导出；未实际运行账户"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view3",
+      "turn541734950view5",
+      "turn663648852view5"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "增设 evidence_protocol.json 和 evidence_matrix.csv，每格有 source_id、定位、抽取值、适用边界及人工修改。",
+      "每轮先小批检查列定义，修正后再扩展；合成报告列出实际读取范围。"
+    ],
+    "proposed_acceptance": [
+      "未取得全文的项保持受限；引文与单元格可互相定位；修改纳入标准会使受影响结论待复核。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D05",
+    "product": "ASReview LAB",
+    "title": "主动学习排序与可修改的人审标签",
+    "url": "https://github.com/asreview/asreview",
+    "kind": "official_open_source_and_documentation",
+    "claims": [
+      "公开项目将导入材料、相关/不相关人工标签、异步重排、自动保存和标签修改接成筛选流程。"
+    ],
+    "public_operations": [
+      "导入 CSV/RIS/XLSX，按明确条件建立 review。",
+      "阅读题名/摘要，标记相关或不相关、添加备注/标签；模型据此调整未读顺序。",
+      "在 Collection 修改先前标签；导出标签/项目并记录停止筛选决定。"
+    ],
+    "applicable_touchpoints": [
+      "从大量人物案例候选中优先阅读可能相关材料，保留每次排除理由。",
+      "当研究口径变化时重标样本，而不是把旧排除静默继承。",
+      "用预先约定的验证/停止检查管理未读池，保留仍未覆盖的部分。"
+    ],
+    "mapped_skills": [
+      "poju-audit-case-selection",
+      "poju-build-stage-corpus",
+      "poju-research-history-ladder",
+      "poju-discover-evidence",
+      "poju-check-evidence-coverage",
+      "poju-register-research-sources"
+    ],
+    "license_or_unknown": {
+      "status": "Apache-2.0",
+      "evidence": "官方仓库 README 明示 Apache 2.0。",
+      "adoption_route": "可按许可采用；接入时锁定版本、保留归属和通知，单独检查数据/模型依赖。"
+    },
+    "limitations": [
+      "高排序不证明材料可信，低排序不证明不相关。",
+      "停止筛选由研究者选择；未给出可证明穷尽检索的结果。",
+      "切换模型后界面可能暂时仍显示旧模型排序，应保存模型与标签版本。"
+    ],
+    "read_scope": "README 的导入、人工筛选、导出与 Apache-2.0 标识；完整筛选页：异步重排、自动保存、Collection 改标签、模型切换显示限制；验证 reviews 页面入口与用途；未执行验证实验",
+    "evidence_pages": [
+      {
+        "url": "https://github.com/asreview/asreview",
+        "tool_refs": [
+          "turn361799589view4",
+          "turn253107733view7"
+        ],
+        "read_scope": "README 的导入、人工筛选、导出与 Apache-2.0 标识"
+      },
+      {
+        "url": "https://asreview.readthedocs.io/en/stable/lab/screening.html",
+        "tool_refs": [
+          "turn579270007view1",
+          "turn964907993view2"
+        ],
+        "read_scope": "完整筛选页：异步重排、自动保存、Collection 改标签、模型切换显示限制"
+      },
+      {
+        "url": "https://asreview.readthedocs.io/en/stable/lab/validation.html",
+        "tool_refs": [
+          "turn579270007view2",
+          "turn222074009view1"
+        ],
+        "read_scope": "验证 reviews 页面入口与用途；未执行验证实验"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view4",
+      "turn253107733view7",
+      "turn579270007view1",
+      "turn964907993view2",
+      "turn579270007view2",
+      "turn222074009view1"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "采用人工相关性队列作为研究人员工具，不让筛选排序直接改用户路线。",
+      "输出 screening_labels.csv、scope_version、停止理由、未读数量与验证状态。"
+    ],
+    "proposed_acceptance": [
+      "改标签后旧结论标待复核；导出仍保留排除项；记录版本可还原当时已读池。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D06",
+    "product": "Dovetail",
+    "title": "从原始访谈片段到可批准、可反查的结论",
+    "url": "https://docs.dovetail.com/help/projects/highlights",
+    "kind": "official_product_documentation",
+    "claims": [
+      "公开文档展示人工/AI 高亮、建议批准或拒绝、标签，以及回答的引用和来源预览。"
+    ],
+    "public_operations": [
+      "选择原文生成高亮，把片段连接标签；人工批准或拒绝 AI 建议。",
+      "从高亮回到原始记录，组合片段成分析输出。",
+      "展开回答引用及源材料预览检查依据。"
+    ],
+    "applicable_touchpoints": [
+      "把用户说过的话与系统推断分开，结论附上原话位置。",
+      "复核争议陈述时同时保留不同说法和时间，不由模型强行统一。",
+      "用户纠正某条片段解释后，使相关建议进入复核队列。"
+    ],
+    "mapped_skills": [
+      "poju-neutral-interview",
+      "poju-reconcile-accounts",
+      "poju-map-issue-evidence",
+      "poju-maintain-case-memory",
+      "poju-verify-evidence",
+      "poju-review-outcomes"
+    ],
+    "license_or_unknown": {
+      "status": "公开操作说明；未取得内部代码复用许可",
+      "adoption_route": "独立实现本项目的可回查证据片段、人工接受/拒绝和更正链。"
+    },
+    "limitations": [
+      "当前 AI highlights 针对文本/转录，不能据此声称 Word/PDF 全部同等支持。",
+      "某些文档高亮不能直接调整范围，需要删除重建；项目角色限制访问。",
+      "引用可追溯不等于解释真实，进度面板也不是正确性证明。"
+    ],
+    "read_scope": "高亮创建、AI 建议批准/拒绝、标签、分享和文档限制；展开引用、源预览和工作进度展示；未操作真实账户",
+    "evidence_pages": [
+      {
+        "url": "https://docs.dovetail.com/help/projects/highlights",
+        "tool_refs": [
+          "turn249453290view7",
+          "turn253107733view8"
+        ],
+        "read_scope": "高亮创建、AI 建议批准/拒绝、标签、分享和文档限制"
+      },
+      {
+        "url": "https://docs.dovetail.com/help/chat/verify-answers",
+        "tool_refs": [
+          "turn249453290view8",
+          "turn253107733view9"
+        ],
+        "read_scope": "展开引用、源预览和工作进度展示；未操作真实账户"
+      }
+    ],
+    "tool_refs": [
+      "turn249453290view7",
+      "turn253107733view8",
+      "turn249453290view8",
+      "turn253107733view9"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "建立 claim→excerpt→source 的引用链以及反对片段；用户更正写为新版本。",
+      "按原材料访问权限控制派生片段；删除来源后派生建议标待处理。"
+    ],
+    "proposed_acceptance": [
+      "每条推断能点回原文；拒绝某高亮后不再被当作已确认事实；原文删除/权限撤销有可观察失效状态。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D07",
+    "product": "Insight Maker / simulation",
+    "title": "存量流量、循环查找与情景试跑",
+    "url": "https://insightmaker.com/help",
+    "kind": "official_product_docs_and_open_source_engine",
+    "claims": [
+      "官方教程给出存量/流量、自动列出反馈循环及多次敏感性试跑；官方链接的 simulation 库提供模型和模拟接口。"
+    ],
+    "public_operations": [
+      "给存量设初始值、流量设速率并指定时间单位。",
+      "用 Identify Loops 列出模型中的循环及组件。",
+      "改变初始值或参数重复模拟并导出结果；随机抽样需区分每步重抽与每次试跑固定。"
+    ],
+    "applicable_touchpoints": [
+      "把待联系名单、等待回复、预约和已完成跟进分开，观察拥堵出现在哪一段。",
+      "把可用时间、待办增加速度与完成速度画成明确单位的模型。",
+      "比较几种收款等待/工作量情景，输出触发减量或延期的观察信号。"
+    ],
+    "mapped_skills": [
+      "poju-map-causal-loops",
+      "poju-scenario-planning",
+      "poju-stress-test-paths",
+      "poju-manage-runway",
+      "poju-redesign-cost-structure",
+      "poju-restore-working-order",
+      "poju-backcast-path"
+    ],
+    "license_or_unknown": {
+      "status": "simulation 引擎 AGPL-3.0-or-later；未对全部 Insight Maker 资产作同许可推定",
+      "evidence": "已读 scottfr/simulation 的 LICENSE 明示 AGPL 3 或以后版本。",
+      "adoption_route": "本项目可先独立实现最小存量/流量模型；采用引擎代码前决定与项目部署/分发方式匹配的许可方案。"
+    },
+    "limitations": [
+      "循环图和模拟只表达输入假设，不识别真实因果。",
+      "未经校准的模拟区间不能标真实世界置信区间。",
+      "官方 Simulation Modeling Skill ZIP 入口已找到，内容类型不被读取工具支持；未读 ZIP、未安装、未复用。"
+    ],
+    "read_scope": "帮助页与官方教程/Skill/代码入口；存量、初始值与转运存量公开说明；Identify Loops 操作；多次试跑、随机参数与固定取值、结果导出；公开源码入口；未将所有组件许可混为一谈；README 模型对象、Stock/Flow、simulate、时间单位及 JSON 导入说明；AGPL-3.0-or-later 许可头",
+    "evidence_pages": [
+      {
+        "url": "https://insightmaker.com/help",
+        "tool_refs": [
+          "turn253107733view4",
+          "turn541734950view2"
+        ],
+        "read_scope": "帮助页与官方教程/Skill/代码入口"
+      },
+      {
+        "url": "https://insightmaker.com/docs/stocks",
+        "tool_refs": [
+          "turn276531698view0"
+        ],
+        "read_scope": "存量、初始值与转运存量公开说明"
+      },
+      {
+        "url": "https://insightmaker.com/docs/identifyloops",
+        "tool_refs": [
+          "turn276531698view1"
+        ],
+        "read_scope": "Identify Loops 操作"
+      },
+      {
+        "url": "https://insightmaker.com/docs/sensitivitytesting",
+        "tool_refs": [
+          "turn276531698view2"
+        ],
+        "read_scope": "多次试跑、随机参数与固定取值、结果导出"
+      },
+      {
+        "url": "https://insightmaker.com/docs/open",
+        "tool_refs": [
+          "turn253107733view5",
+          "turn541734950view3"
+        ],
+        "read_scope": "公开源码入口；未将所有组件许可混为一谈"
+      },
+      {
+        "url": "https://github.com/scottfr/simulation",
+        "tool_refs": [
+          "turn276531698view4"
+        ],
+        "read_scope": "README 模型对象、Stock/Flow、simulate、时间单位及 JSON 导入说明"
+      },
+      {
+        "url": "https://github.com/scottfr/simulation/blob/main/LICENSE",
+        "tool_refs": [
+          "turn663648852view7",
+          "turn579270007view3"
+        ],
+        "read_scope": "AGPL-3.0-or-later 许可头"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view4",
+      "turn541734950view2",
+      "turn276531698view0",
+      "turn276531698view1",
+      "turn276531698view2",
+      "turn253107733view5",
+      "turn541734950view3",
+      "turn276531698view4",
+      "turn663648852view7",
+      "turn579270007view3"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "生成 dynamics_model.json：每项变量的单位、来源、初值、延迟、方程、假设和可观测指标。",
+      "输出多个情景和参数变化结果，再设计实际的小验证；不直接用模型取代生活决策。"
+    ],
+    "proposed_acceptance": [
+      "单位不一致、流出为负及缺时间尺度时阻止运行；模型结果明确标模拟；真实数据与模拟曲线分开。"
+    ],
+    "candidate_skill_entry": {
+      "url": "https://insightmaker.com/downloads/simulation-modeling-skill.zip",
+      "tool_ref": "turn276531698view3",
+      "status": "discovered_not_read",
+      "reason": "工具返回 application/zip 不支持；未解压、未核内容/许可。"
+    },
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D08",
+    "product": "Vensim",
+    "title": "显式建模等待时间与批量敏感性试跑",
+    "url": "https://www.vensim.com/documentation/sensitivity.html",
+    "kind": "official_product_documentation",
+    "claims": [
+      "官方文档给出敏感性向导、参数清单、试跑与结果图；信息时滞函数明确需要时间单位并有版本限制。"
+    ],
+    "public_operations": [
+      "在敏感性向导选择变化参数，保存配置后批量试跑、查看结果。",
+      "用显式的初始值和延迟时间建模输入到可见结果的等待。",
+      "对延迟变化的行为检查何时保留或丢弃输入。"
+    ],
+    "applicable_touchpoints": [
+      "团队交接完成并不等于外部已经采纳；用等待阶段解释反馈迟到。",
+      "比较催促频率、处理能力与工作积压，防止只增加提醒造成新拥堵。"
+    ],
+    "mapped_skills": [
+      "poju-map-causal-loops",
+      "poju-scenario-planning",
+      "poju-stress-test-paths",
+      "poju-repair-coordination",
+      "poju-manage-runway"
+    ],
+    "license_or_unknown": {
+      "status": "未取得实现源码复用许可",
+      "adoption_route": "以公开函数语义和向导流程为操作参照，独立实现所需模型或使用授权产品。"
+    },
+    "limitations": [
+      "Information Delay 在 PLE/PLE Plus 不可用，不能把免费版本当全部能力可用。",
+      "参数及时间尺度未经实际数据校正时，只能作假设比较。"
+    ],
+    "read_scope": "敏感性向导、配置、结果及导出说明；Information Delay 参数、单位、行为与 PLE/PLE Plus 限制",
+    "evidence_pages": [
+      {
+        "url": "https://www.vensim.com/documentation/sensitivity.html",
+        "tool_refs": [
+          "turn361799589view7"
+        ],
+        "read_scope": "敏感性向导、配置、结果及导出说明"
+      },
+      {
+        "url": "https://vensim.com/documentation/fn_delay_information.html",
+        "tool_refs": [
+          "turn663648852view6"
+        ],
+        "read_scope": "Information Delay 参数、单位、行为与 PLE/PLE Plus 限制"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view7",
+      "turn663648852view6"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "在行动计划里加入 started_at、expected_lag、earliest_observable、timeout_signal，区分未发生和尚不可观察。",
+      "将外部等待阶段交给状态跟踪，不因短期没反馈自动判用户失败。"
+    ],
+    "proposed_acceptance": [
+      "未到最早可观察日期不会判失败；延迟改变触发情景复算；重试不会把同一结果算两次。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D09",
+    "product": "Metaculus",
+    "title": "预先写清事件、修订预测与结算规则",
+    "url": "https://www.metaculus.com/faq/",
+    "kind": "official_product_rules_and_help",
+    "claims": [
+      "官方 FAQ 将问题的关闭与结算时间、预测修订、事件判定和含糊/取消状态分开说明。"
+    ],
+    "public_operations": [
+      "定义可判定事件、截止时间、结果来源和结算规则。",
+      "在关闭前提交/更新预测，保留不同时间的判断。",
+      "出现结果后按规则结算；含糊或取消与真实命中/未命中分开。"
+    ],
+    "applicable_touchpoints": [
+      "把“我能否进步”拆成可观测事件，如某期限前是否得到面试/是否完成试行。",
+      "记下当时知道什么、选择什么、新证据何时改变判断，再比较实际结果。",
+      "积累多次同类可结算事件检查过度自信，而非为单个人生做一个命运分。"
+    ],
+    "mapped_skills": [
+      "poju-calibrate-forecasts",
+      "poju-replay-decisions",
+      "poju-review-outcomes",
+      "poju-attribute-outcome-changes",
+      "poju-use-reference-classes",
+      "poju-value-information",
+      "poju-review-score-profiles"
+    ],
+    "license_or_unknown": {
+      "status": "公开平台规则；未确认代码、数据或预测聚合器的复用权利",
+      "adoption_route": "独立实现私有的预测/决策记录和透明计分，不复刻未公开聚合算法；API 文档仍有状态限制，未声称已接入。"
+    },
+    "limitations": [
+      "预测事件结果不等于估计采取行动的因果效果。",
+      "一次命中不代表稳定预测能力；当前规则不能用旧积分机制代替。",
+      "模型不能单方面把无法确认事件结算成成功。"
+    ],
+    "read_scope": "问题类型、预测修订、关闭/结算、含糊与取消、当前评分与 API 状态；未拉取用户数据",
+    "evidence_pages": [
+      {
+        "url": "https://www.metaculus.com/faq/",
+        "tool_refs": [
+          "turn361799589view8",
+          "turn541734950view6",
+          "turn437740535view7",
+          "turn579270007view7",
+          "turn253107733view10"
+        ],
+        "read_scope": "问题类型、预测修订、关闭/结算、含糊与取消、当前评分与 API 状态；未拉取用户数据"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view8",
+      "turn541734950view6",
+      "turn437740535view7",
+      "turn579270007view7",
+      "turn253107733view10"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "增加 forecast_ledger.json：事件定义、判定来源、原始概率或范围、修订时间、信息快照、关闭与结算状态。",
+      "结果层与决策质量层分开：好运不会把无依据决策追认为正确。"
+    ],
+    "proposed_acceptance": [
+      "关闭后不能倒填为当时预测；判定冲突进入 ambiguous；取消样本不计命中；每次修订保留原记录。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D10",
+    "product": "Loomio",
+    "title": "把建议、异议与最终决定留在同一记录",
+    "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals",
+    "kind": "official_product_docs_and_open_source",
+    "claims": [
+      "官方提案流程按询问目的区分征求建议、试探方向、同意试行和共识；回答可修改，结束后发布决定/下一步。"
+    ],
+    "public_operations": [
+      "先选择与当前决策权相符的提案类型，定义问题及响应选项。",
+      "参与者选择立场并说明理由，在开放期间可更改回答。",
+      "处理具体异议和修订方案，关闭后记录 outcome。"
+    ],
+    "applicable_touchpoints": [
+      "用户与同事明确谁负责决定、谁提供建议、谁有受影响的约束。",
+      "试行前收集有理由的风险/伤害异议，决定减小范围、加护栏或停止。",
+      "将商定责任、下一步与复查点接到执行记录，保留未解决分歧。"
+    ],
+    "mapped_skills": [
+      "poju-map-stakeholders",
+      "poju-design-shared-rules",
+      "poju-negotiate-interests",
+      "poju-repair-coordination",
+      "poju-stage-commitments",
+      "poju-roles-council",
+      "poju-clarify-values"
+    ],
+    "license_or_unknown": {
+      "status": "AGPL-3.0",
+      "evidence": "官方仓库标 AGPL-3.0；已打开 LICENSE.txt。",
+      "adoption_route": "先独立实现本项目的建议/异议/决策记录；若直接采用服务端代码，再按部署方式满足许可。"
+    },
+    "limitations": [
+      "投票结果不自动给予外部操作授权。",
+      "同意试行不等于每个人最偏好此方案；AI 角色讨论不能冒充真实当事人同意。",
+      "本轮未创建群组、邀请、提案或发送通知。"
+    ],
+    "read_scope": "讨论、提案与决定记录的总体流程；提案类型、回答修改与 outcome；同意试行、具体异议与修订方式；README、搜索记录用途与 AGPL-3.0 标识；官方 LICENSE.txt 的许可文件入口；未做逐条法律解释",
+    "evidence_pages": [
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/overview",
+        "tool_refs": [
+          "turn253107733view6",
+          "turn541734950view4"
+        ],
+        "read_scope": "讨论、提案与决定记录的总体流程"
+      },
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals",
+        "tool_refs": [
+          "turn276531698view5",
+          "turn663648852view1",
+          "turn222074009view3"
+        ],
+        "read_scope": "提案类型、回答修改与 outcome"
+      },
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals/consent",
+        "tool_refs": [
+          "turn276531698view6",
+          "turn663648852view2"
+        ],
+        "read_scope": "同意试行、具体异议与修订方式"
+      },
+      {
+        "url": "https://github.com/loomio/loomio",
+        "tool_refs": [
+          "turn579270007view0",
+          "turn964907993view0"
+        ],
+        "read_scope": "README、搜索记录用途与 AGPL-3.0 标识"
+      },
+      {
+        "url": "https://github.com/loomio/loomio/blob/master/LICENSE.txt",
+        "tool_refs": [
+          "turn222074009view0"
+        ],
+        "read_scope": "官方 LICENSE.txt 的许可文件入口；未做逐条法律解释"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view6",
+      "turn541734950view4",
+      "turn276531698view5",
+      "turn663648852view1",
+      "turn222074009view3",
+      "turn276531698view6",
+      "turn663648852view2",
+      "turn579270007view0",
+      "turn964907993view0",
+      "turn222074009view0"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "建立 shared_decision_record：决策权人、被咨询人、议题、选项、理由、异议、修订、决定与下一步。",
+      "外部执行仍需具体操作范围的真实授权，不能拿内部投票当发信/提交许可。"
+    ],
+    "proposed_acceptance": [
+      "建议与正式决定状态不同；未解决异议不会消失；授权人和决定人可追溯；复查点能生成后续任务。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "E03",
+    "product": "LlamaIndex",
+    "title": "CitationQueryEngine example",
+    "url": "https://developers.llamaindex.ai/python/examples/query_engine/citation_query_engine/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn708945358view1",
+      "turn692830769view1",
+      "turn622578861view5"
+    ],
+    "read_scope": "notebook setup/chunk granularity/source_nodes inspection and core license",
+    "license_or_unknown": "MIT core; model/API services separate",
+    "claims": [
+      "可控制引用片段粒度，回答返回source_nodes以检查实际来源。",
+      "引用编号与片段存在不认证主张正确，仍需语义与版本核验。"
+    ],
+    "mapped_skills": [
+      "poju-ground-retrieval",
+      "poju-check-evidence-coverage",
+      "poju-verify-evidence"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E14",
+    "product": "Promptfoo",
+    "title": "Assertions and metrics",
+    "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view4",
+      "turn858843881view5",
+      "turn622578861view11"
+    ],
+    "read_scope": "deterministic/model-graded assertions, named metrics, repository MIT label",
+    "license_or_unknown": "MIT core; selected model providers separate",
+    "claims": [
+      "将JSON结构、内容约束和模型判断分开；支持自定义Python/JavaScript检查及命名指标。",
+      "用场景输入和真实返回比较方法改动；代码检查不能认证人生效果。"
+    ],
+    "mapped_skills": [
+      "poju-evaluate-skill-system",
+      "poju-test-agent-outcomes",
+      "poju-review-score-profiles"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E15",
+    "product": "Langfuse",
+    "title": "Online/offline eval and trace-to-dataset loop",
+    "url": "https://langfuse.com/docs/evaluation/overview",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view5",
+      "turn544044839view3"
+    ],
+    "read_scope": "evaluation overview and license exception from repository",
+    "license_or_unknown": "MIT except ee folders; hosted offering terms separate",
+    "claims": [
+      "线上轨迹、人工标注与自定义评分可转为离线数据集和版本实验。",
+      "每条得分绑定具体输入/产物/工具轨迹，满意度和真实采用另列。"
+    ],
+    "mapped_skills": [
+      "poju-evaluate-skill-system",
+      "poju-test-agent-outcomes",
+      "poju-review-outcomes"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "S06",
+    "title": "DoWhy causal inference workflow",
+    "url": "https://github.com/py-why/dowhy",
+    "product": "DoWhy",
+    "kind": "official_repository",
+    "citation_ref": "turn476655019view2",
+    "claims": [
+      "明确模型、识别、估计与反驳的不同步骤；没有满足假设的数据不能由因果图自动确认个人效果。"
+    ],
+    "read_scope": "README方法和许可说明；未运行估计",
+    "license_or_unknown": "MIT",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]
