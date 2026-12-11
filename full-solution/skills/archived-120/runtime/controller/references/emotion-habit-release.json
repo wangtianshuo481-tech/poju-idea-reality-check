@@ -1,0 +1,190 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "previous_method_count": 104,
+  "new_methods": [
+    "poju-provide-emotional-support",
+    "poju-build-goal-linked-habits"
+  ],
+  "updated_existing_methods": [
+    "poju-project-context",
+    "poju-evaluate-skill-system",
+    "poju-core-skill-architecture",
+    "poju-compose-personal-methods",
+    "poju-choose-companion-intervention",
+    "poju-restore-action-capacity",
+    "poju-reconnect-after-interruption",
+    "poju-build-learning-loop",
+    "poju-diagnose-bottleneck",
+    "poju-review-outcomes",
+    "poju-deliver-next-step",
+    "poju-orchestrate-skill-system",
+    "poju-test-agent-outcomes",
+    "poju-breakthrough-dialogue",
+    "poju-set-action-triggers",
+    "poju-register-research-sources",
+    "poju-motivation-dialogue",
+    "poju-organize-avatar-context",
+    "poju-check-skill-handoff",
+    "poju-coordinate-avatars",
+    "poju-contract-stage-goals"
+  ],
+  "expected_method_count": 106,
+  "source_records": 73,
+  "copied_skill_texts": 5,
+  "copied_upstream_code": false,
+  "shared_envelope": "poju.skill-envelope.v1",
+  "new_fields_optional": true,
+  "production_integration_verified": false,
+  "real_user_effects_verified": false,
+  "update_policy": "preserve all prior method identities, historical resources and optional payload compatibility",
+  "resources_by_method": {
+    "poju-project-context": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-evaluate-skill-system": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-core-skill-architecture": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-compose-personal-methods": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-choose-companion-intervention": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-restore-action-capacity": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-reconnect-after-interruption": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-build-learning-loop": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json",
+      "references/upstream-notices.md",
+      "references/upstream/t-s03/LICENSE.txt",
+      "references/upstream/t-s03/original_SKILL.md.txt",
+      "references/upstream/t-s03/source.json"
+    ],
+    "poju-diagnose-bottleneck": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-review-outcomes": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-deliver-next-step": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-orchestrate-skill-system": [
+      "references/companion-method-contracts.json",
+      "references/emotion-habit-contract.md",
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json",
+      "references/system_registry.json",
+      "scripts/companion_flow.py",
+      "scripts/skill_system_runtime.py",
+      "scripts/test_companion_flow.py",
+      "scripts/test_emotion_habit_integration.py"
+    ],
+    "poju-test-agent-outcomes": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-breakthrough-dialogue": [
+      "references/companion-method-contracts.json",
+      "references/companion-release.json",
+      "references/emotion-habit-contract.md",
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json",
+      "references/emotion-habit-release.json",
+      "references/emotion-habit-sources.json",
+      "references/phases.json",
+      "references/registry.json",
+      "references/roles.json",
+      "references/routing-policy.json",
+      "scripts/audit_emotion_habit_release.py",
+      "scripts/poju_runtime.py",
+      "scripts/query_emotion_habit_sources.py",
+      "scripts/sync_companion_catalog.py",
+      "scripts/sync_emotion_habit_catalog.py",
+      "scripts/test_catalog_integrity.py",
+      "scripts/test_runtime.py"
+    ],
+    "poju-set-action-triggers": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-register-research-sources": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json",
+      "references/emotion-habit-sources.json"
+    ],
+    "poju-motivation-dialogue": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-organize-avatar-context": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-check-skill-handoff": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-coordinate-avatars": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-contract-stage-goals": [
+      "references/emotion-habit-operation.md",
+      "references/emotion-habit-provenance.json"
+    ],
+    "poju-provide-emotional-support": [
+      "assets/support-record.json",
+      "references/emotion-habit-contract.md",
+      "references/method.md",
+      "references/provenance.json",
+      "references/upstream-notices.md",
+      "references/upstream/t-s01/LICENSE.txt",
+      "references/upstream/t-s01/original_SKILL.md.txt",
+      "references/upstream/t-s01/source.json",
+      "scripts/check_support_record.py",
+      "scripts/test_support_record.py"
+    ],
+    "poju-build-goal-linked-habits": [
+      "assets/habit-record.json",
+      "references/emotion-habit-contract.md",
+      "references/method.md",
+      "references/provenance.json",
+      "references/upstream-notices.md",
+      "references/upstream/t-s02/LICENSE.txt",
+      "references/upstream/t-s02/original_SKILL.md.txt",
+      "references/upstream/t-s02/source.json",
+      "references/upstream/t-s10/LICENSE.txt",
+      "references/upstream/t-s10/original_SKILL.md.txt",
+      "references/upstream/t-s10/source.json",
+      "references/upstream/t-s11/LICENSE.txt",
+      "references/upstream/t-s11/original_SKILL.md.txt",
+      "references/upstream/t-s11/source.json",
+      "scripts/check_habit_record.py",
+      "scripts/test_habit_record.py"
+    ]
+  },
+  "method_count": 106,
+  "independent_entries": 84,
+  "embedded_entries": 22,
+  "common_contract_count": 106,
+  "legacy_source_records": 66,
+  "source_count": 73
+}

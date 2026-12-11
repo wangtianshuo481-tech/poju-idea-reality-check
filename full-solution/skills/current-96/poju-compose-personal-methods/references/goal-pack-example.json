@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "pack_id": "growth-research-demo",
+  "goal": "为一个新AI产品建立可追溯获客方案（合成演示）",
+  "context_refs": [
+    {
+      "ref": "synthetic-current-product-goal",
+      "revision": "demo-1"
+    }
+  ],
+  "capabilities": [
+    {
+      "key": "growth-evidence",
+      "goal_need": "目标驱动的多源方法检索",
+      "method_key": "growth-evidence",
+      "status": "ready_to_try"
+    },
+    {
+      "key": "creative-funnel-match",
+      "goal_need": "推广素材与入口配对",
+      "method_key": "creative-funnel-match",
+      "status": "ready_to_try"
+    },
+    {
+      "key": "growth-timeline-audit",
+      "goal_need": "增长时间线与指标核对",
+      "method_key": "growth-timeline-audit",
+      "status": "ready_to_try"
+    }
+  ],
+  "methods": [
+    {
+      "method_key": "growth-evidence",
+      "title": "目标驱动的多源方法检索",
+      "summary": "将获客目标分成能力缺口，先复用私有方法，再查原始资料和反例。",
+      "triggers": [
+        "获客研究",
+        "多源检索",
+        "能力覆盖"
+      ],
+      "tags": [
+        "获客",
+        "研究",
+        "证据"
+      ],
+      "inputs": [
+        "当前目标与受众",
+        "资源与范围",
+        "已有方法索引"
+      ],
+      "outputs": [
+        "能力覆盖表",
+        "带出处与缺口的证据包"
+      ],
+      "steps": [
+        {
+          "id": "step-1",
+          "instruction": "先检索已获准的本人方法，核输入输出和适用前提。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-2",
+          "instruction": "按实际缺口搜原始发布、论文、技术、模板、访谈和反例，展开同义词并去重。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-3",
+          "instruction": "记录读取层级、日期和支持的内容，按覆盖与预算推进，不宣称穷尽全网。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        }
+      ],
+      "constraints": [
+        "搜索片段不当已读正文",
+        "个人原文不作为公共搜索关键词"
+      ],
+      "tool_requirements": [
+        "web-search"
+      ],
+      "evidence": [
+        {
+          "id": "scope-input",
+          "source_ref": "合成示例；对应2026-12-03用户提出的研究、适配、存包、再使用工作方式",
+          "locator": "本示例目标与操作约定，非现实用户档案",
+          "read_status": "read",
+          "reuse_basis": "owned_material",
+          "checked_at": "2026-12-03",
+          "review_after": null,
+          "volatility": "stable"
+        }
+      ]
+    },
+    {
+      "method_key": "creative-funnel-match",
+      "title": "推广素材与入口配对",
+      "summary": "逐条核对话题、CTA和承接页，区分直接链接、同品牌推定与未确定。",
+      "triggers": [
+        "推广素材",
+        "广告入口",
+        "落地页配对"
+      ],
+      "tags": [
+        "获客",
+        "素材",
+        "落地页"
+      ],
+      "inputs": [
+        "原始推广页面",
+        "候选承接地址"
+      ],
+      "outputs": [
+        "素材记录",
+        "入口与门槛对照"
+      ],
+      "steps": [
+        {
+          "id": "step-1",
+          "instruction": "打开可得原始内容，记录作者、日期、话题、结果展示与原始地址。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-2",
+          "instruction": "解析真实CTA，跟随只读目标页，核免费结果、账户门槛、历史优惠和收费衔接。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-3",
+          "instruction": "无法核原帖跳转时标同品牌推定；未观看视频和未跑通体验分别说明。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        }
+      ],
+      "constraints": [
+        "不把同名产品拼成同一漏斗",
+        "不因免费标签推断无限免费"
+      ],
+      "tool_requirements": [
+        "web-search"
+      ],
+      "evidence": [
+        {
+          "id": "scope-input",
+          "source_ref": "合成示例；对应2026-12-03用户提出的研究、适配、存包、再使用工作方式",
+          "locator": "本示例目标与操作约定，非现实用户档案",
+          "read_status": "read",
+          "reuse_basis": "owned_material",
+          "checked_at": "2026-12-03",
+          "review_after": null,
+          "volatility": "stable"
+        }
+      ]
+    },
+    {
+      "method_key": "growth-timeline-audit",
+      "title": "增长时间线与指标核对",
+      "summary": "将发布、分发、入口和经营事件按可核日期重建，保留对象、分母和前置资源。",
+      "triggers": [
+        "增长历史",
+        "每月用户",
+        "商业模式比较"
+      ],
+      "tags": [
+        "获客",
+        "增长",
+        "时间线"
+      ],
+      "inputs": [
+        "产品原始发布与回顾",
+        "明确的增长问题"
+      ],
+      "outputs": [
+        "有出处的事件时间线",
+        "可迁移条件与未知"
+      ],
+      "steps": [
+        {
+          "id": "step-1",
+          "instruction": "先列增长前已有的用户、社区、合作、预算与产品基础。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-2",
+          "instruction": "按原文日期整理发布、入口变化和经营事件；日期未知就保留未知。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-3",
+          "instruction": "分开记录注册、活跃、付费、播放、安装、运行、ARR、商机和收入，不擅自换算月新增。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        },
+        {
+          "id": "step-4",
+          "instruction": "解释可能机制并保留因果限制，再适配当前用户资源与交付。",
+          "source_ids": [],
+          "origin": "original_proposal"
+        }
+      ],
+      "constraints": [
+        "商机不等于收入",
+        "累计使用量不等于新增人",
+        "一方自报不等于独立实验"
+      ],
+      "tool_requirements": [
+        "web-search"
+      ],
+      "evidence": [
+        {
+          "id": "scope-input",
+          "source_ref": "合成示例；对应2026-12-03用户提出的研究、适配、存包、再使用工作方式",
+          "locator": "本示例目标与操作约定，非现实用户档案",
+          "read_status": "read",
+          "reuse_basis": "owned_material",
+          "checked_at": "2026-12-03",
+          "review_after": null,
+          "volatility": "stable"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-expand-options",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "U05",
+      "title": "发现并构造新选择",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-expand-options",
+      "trigger": "现有A/B都受阻",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "搜索替代入口、对象、载体、时序与交易安排；每个候选写实际改变哪项限制"
+      ],
+      "artifact": "搜索替代入口、对象、载体、时序与交易安排；每个候选写实际改变哪项限制",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "换标题、无权批准、靠缺失资金的方案不得称可行"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U05",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "expand-options、reframe-problem",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AO01",
+      "title": "Herbert A. Simon（赫伯特·西蒙）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-expand-options",
+      "trigger": "选择项往往尚不存在于决策者眼前；先搜索/构造选择，依清楚的目标门槛与资源预算决定何时行动。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "把“比较现有A/B”改成“发现至少一条当前未列入的可行路径”，显示接受门槛、搜索成本和下一轮触发。"
+      ],
+      "artifact": "候选生成记录：新选择/发现渠道/可行条件/门槛/何时继续搜索。",
+      "observations": [
+        "同一处境及预算，与有检索工具的通用Agent比较实际新增可行选择及采用后的阶段结果；不要按建议数量取胜。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "满意化不等于把目标降低；观察到组织使用有限理性不能证明某条建议最优。本人亦说明案例研究的可归纳性和形式检验仍有限。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO01",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf",
+          "kind": "原作者理论与实地研究回顾；不是破局AI效果试验",
+          "read_scope": "原始文献关键段落已读：问题表征、搜索/满意化、组织分工及证据局限"
+        }
+      ],
+      "mechanism": "选择项往往尚不存在于决策者眼前；先搜索/构造选择，依清楚的目标门槛与资源预算决定何时行动。",
+      "limits": "满意化不等于把目标降低；观察到组织使用有限理性不能证明某条建议最优。本人亦说明案例研究的可归纳性和形式检验仍有限。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "B01",
+      "title": "孙子，传统题署孙武；《孙子兵法·虚实》正文及部分历代注",
+      "kind": "additional_thought_line",
+      "enabled": true,
+      "owner": "poju-expand-options",
+      "trigger": "路径和布局随条件调整，分散或集中会改变局部条件",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "不只增加用户投入；比较替代入口、需求场景、时间和资源位置，交一份可行条件明确的路径"
+      ],
+      "artifact": "不只增加用户投入；比较替代入口、需求场景、时间和资源位置，交一份可行条件明确的路径",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "军事关系不等同日常协作；不迁移欺骗、强迫或把客户/同事当敌人。本文未核实孙武生平与成书争议"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "七条思想线索第1行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "version": "2026-11-30.continuous-companion-v1",
+  "checked_date": "2026-11-30",
+  "scope": "本职责相关研究与机制改编；原始论文/产品效果不等于本系统效果。",
+  "reading_levels": "逐项如实记录；selected/abstract/notes不称全文；检索命中不等于读完或已获许可。",
+  "sources": [
+    {
+      "id": "A02",
+      "type": "product",
+      "title": "WorkBuddy 自动化",
+      "url": "https://cloud.tencent.com/document/product/1831/134399",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "定时触发、运行记录、结果与通知分离",
+      "limits_and_reuse": "不把本地客户端配置当全天云端服务",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A03",
+      "type": "product",
+      "title": "WorkBuddy 项目与运行模式",
+      "url": "https://cloud.tencent.com/document/product/1831/138797",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "共同项目资料、任务上下文、本地与云端边界",
+      "limits_and_reuse": "不推定个人记忆跨所有账号共享",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A05",
+      "type": "skill_listing",
+      "title": "WorkBuddy Local Whisper",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/Local-Whisper",
+      "read_level": "listing_body",
+      "adopted_mechanism": "离线转写与后续行动分开",
+      "limits_and_reuse": "仅产品介绍，未取得该分发包和包内许可；未安装",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A12",
+      "type": "technical_doc",
+      "title": "Apple watchOS apps",
+      "url": "https://developer.apple.com/documentation/watchos-apps.md",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "短交互、通知动作、Siri/AppIntents、独立应用选项",
+      "limits_and_reuse": "不把文档中的能力当成已经开发",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A13",
+      "type": "technical_doc",
+      "title": "Apple WatchKit background execution",
+      "url": "https://developer.apple.com/documentation/watchkit/background-execution.md",
+      "read_level": "complete_short_document",
+      "adopted_mechanism": "后台时间有限，按正当场景使用会话",
+      "limits_and_reuse": "不伪装健身/音频获得无限后台",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A14",
+      "type": "technical_doc",
+      "title": "Wear OS development principles",
+      "url": "https://developer.android.com/training/wearables/principles",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "秒级关键任务、断网处理、合适界面、跨设备接续",
+      "limits_and_reuse": "不是整套手机界面的移植",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A15",
+      "type": "technical_doc",
+      "title": "Wear OS ongoing activities",
+      "url": "https://developer.android.com/training/wearables/notifications/ongoing-activity",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "真实持续任务状态、停止和返回入口",
+      "limits_and_reuse": "短语音/推广不应滥用持续活动界面",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A16",
+      "type": "technical_doc",
+      "title": "LangGraph persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "read_level": "complete_main_body",
+      "adopted_mechanism": "会话checkpoint与跨会话store分开，磁盘存储才跨重启",
+      "limits_and_reuse": "旧durable-execution网址已重定向，按当前API核接入",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A17",
+      "type": "technical_doc",
+      "title": "LangGraph interrupts",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "同一thread续接，恢复会重跑节点，外部副作用幂等",
+      "limits_and_reuse": "不强制用户批准每个普通可逆动作",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A18",
+      "type": "technical_doc",
+      "title": "Temporal activity idempotency",
+      "url": "https://docs.temporal.io/activity-definition",
+      "read_level": "idempotency_section",
+      "adopted_mechanism": "成功未回报会重试，逻辑动作键与回执核对",
+      "limits_and_reuse": "参考代码未引入Temporal服务",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    }
+  ]
+}

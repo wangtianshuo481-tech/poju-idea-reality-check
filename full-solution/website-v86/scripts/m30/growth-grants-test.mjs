@@ -1,0 +1,48 @@
+// M7 source permission regression. All owners, records and work here are synthetic and in-memory.
+import assert from 'node:assert/strict';
+import {createUnifiedHost} from '../b34/unified-host.mjs';
+const h=await createUnifiedHost({owner:'growth-recipient'});
+let checks=0,serial=0;
+const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;};
+const author='growth-author',recipient='growth-recipient',sourceVersion='growth-source-version',copyVersion='growth-copy-version',grantId='growth-source-grant';
+try{
+ const made=await h.ok('POST','/guidance',{title:'Synthetic permission check',goal:'Only synthetic work',learning:true,generate:false},{idem:'growth-grant-plan'}),planId=made.plan.id;
+ const {stepId}=await h.ok('POST','/guidance/'+planId+'/steps',{instruction:'独立提交合成作品。',why:'只核对新复练的来源权限',fields:['result'],doneWhen:'人工核对合成作品。',rule:'human_review',kind:'try'});
+ await h.ok('POST','/guidance/'+planId+'/attempts',{stepId,fields:{result:'这是一份完全合成的作品，不包含真实个人资料。'},materialIds:[],aiDrafted:false},{idem:'growth-grant-attempt'});
+ const view=await h.ok('GET','/guidance/'+planId),step=view.steps[0],attempt=step.attempts[0];
+ const insert=(owner,kind,id,data)=>h.sql.prepare('INSERT INTO u_records (owner,kind,id,parent_id,case_id,version,state,demo,created_at,updated_at,deleted_at,last_op,data) SELECT ?,?,?,parent_id,case_id,1,?,demo,created_at,updated_at,NULL,last_op,? FROM u_records WHERE owner=? AND kind=? AND id=?').run(owner,kind,id,data.state??'',JSON.stringify(data),recipient,'guidance_step',stepId);
+ insert(author,'skill_version',sourceVersion,{state:'published'});
+ insert(author,'skill_share_grant',grantId,{skillVersionId:sourceVersion,recipient,allowedActions:['open','start'],materialIds:[],expiresAt:'2099-01-01T00:00:00.000Z',revokedAt:null});
+ insert(recipient,'skill_version',copyVersion,{state:'published',guidance:{materials:[]},sharedFrom:{authorOwner:author,grantId,versionId:sourceVersion}});
+ const stepData=JSON.parse(h.sql.prepare('SELECT data FROM u_records WHERE owner=? AND kind=? AND id=?').get(recipient,'guidance_step',stepId).data);
+ stepData.ref={installId:null,skillVersionId:copyVersion,stepId:'synthetic-original-step'};
+ h.sql.prepare('UPDATE u_records SET data=? WHERE owner=? AND kind=? AND id=?').run(JSON.stringify(stepData),recipient,'guidance_step',stepId);
+ const body={version:view.plan.version,stepVersion:step.version,stepId,attemptId:attempt.id,feedbackId:attempt.feedback[0].id,title:'本人设置合成复练',context:'这是一个完全合成的新情境，不使用原作者资料。',task:'根据合成的新输入，独立列出约束条件和可逆行动。',criterion:'由本人逐项人工核对约束、证据和停止条件是否清楚。',difference:'新情境改变了输入和约束，所有数据和作品都只用于隔离测试。'};
+ const update=(owner,kind,id,patch)=>{const row=h.sql.prepare('SELECT data FROM u_records WHERE owner=? AND kind=? AND id=?').get(owner,kind,id),data={...JSON.parse(row.data),...patch};h.sql.prepare('UPDATE u_records SET data=?,version=version+1 WHERE owner=? AND kind=? AND id=?').run(JSON.stringify(data),owner,kind,id);};
+ const count=()=>h.sql.prepare("SELECT COUNT(*) n FROM u_records WHERE owner=? AND kind='guidance_plan' AND json_extract(data,'$.practiceFrom') IS NOT NULL").get(recipient).n;
+ const post=()=>h.http('POST','/guidance/'+planId+'/practice',body,{idem:'growth-grants-'+(++serial)});
+ const initial=count();
+ update(author,'skill_version',sourceVersion,{state:'withdrawn'});
+ eq((await post()).status,409,'author withdrawal stops NEW practice, although recipient raw copy remains published');
+ eq(count(),initial,'withdrawal creates no derived plan');
+ update(author,'skill_version',sourceVersion,{state:'published'});
+ update(author,'skill_share_grant',grantId,{revokedAt:new Date().toISOString()});
+ eq((await post()).status,409,'revoked grant stops new practice');
+ eq(count(),initial,'revocation creates no derived plan');
+ update(author,'skill_share_grant',grantId,{revokedAt:null});
+ h.faults.beforeBatch=()=>{h.faults.beforeBatch=null;update(author,'skill_version',sourceVersion,{state:'withdrawn'});};
+ eq((await post()).status,409,'author version race is checked atomically');
+ eq(count(),initial,'author race rolls back all derived records');
+ update(author,'skill_version',sourceVersion,{state:'published'});
+ h.faults.beforeBatch=()=>{h.faults.beforeBatch=null;update(author,'skill_share_grant',grantId,{revokedAt:new Date().toISOString()});};
+ eq((await post()).status,409,'grant revocation race is checked atomically');
+ eq(count(),initial,'grant race rolls back all derived records');
+ update(author,'skill_share_grant',grantId,{revokedAt:null});
+ const allowed=await post();eq(allowed.status,200,'live source and grant permit user-authored new practice');
+ eq(count(),initial+1,'permitted creation produces exactly one derived plan');
+ const restoredSource=h.sql.prepare('SELECT data FROM u_records WHERE owner=? AND kind=? AND id=?').get(recipient,'guidance_step',stepId);
+ eq(JSON.parse(restoredSource.data).ref.skillVersionId,copyVersion,'source task remains unchanged');
+ eq(h.sql.prepare('SELECT COUNT(*) n FROM u_ledger').get().n,0);
+ eq(h.sql.prepare('SELECT COUNT(*) n FROM u_jobs').get().n,0);
+ console.log(JSON.stringify({checks,realProviderCalls:0,networkRequests:0,productionWrites:0}));
+}finally{h.cleanup();}

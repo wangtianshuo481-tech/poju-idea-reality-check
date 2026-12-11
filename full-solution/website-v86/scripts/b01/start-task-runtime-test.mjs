@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import {join} from 'node:path';
+import {createIslandHost} from '../island-test-host.mjs';
+let checks=0,calls=0,provided;
+const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++},ok=(x,m)=>{assert.ok(x,m);checks++},id=()=>crypto.randomUUID(),op=x=>({generation:1,operationId:id(),...x});
+const response=()=>({status:'completed',output:[{type:'message',content:[{type:'output_text',text:JSON.stringify({blocks:[{kind:'paragraph',text:'合成结果：先检查研究方法。',sourceIds:[],segmentIds:[]}],nextActions:[]})}]}],usage:{input_tokens:11,output_tokens:7,total_tokens:18}});
+const h=await createIslandHost({owner:'b01-synthetic-owner',caller:async body=>{calls++;provided=JSON.parse(body.input[1].content);return response()}});
+const studio=await import(pathToFileURL(join(h.dir,'studio-types.mjs')).href),drafts=await import(pathToFileURL(join(h.dir,'draft-types.mjs')).href);
+const req=async(method,path,body,status=200,options={})=>{const r=await h.http(method,path,body,options),data=await r.json();eq(r.status,status,JSON.stringify(data.error));return data};
+const create=async name=>req('POST','/workspaces',op({profileId:null,profileVersion:null,name,idea:'只进行合成测试',purpose:'合成任务',situationTags:[],situationText:'',situationKind:'imagined',publicTopics:[],autoResearch:false,skills:['writing'],customSkills:[],place:'atelier',color:'#558DA1',outfit:'everyday'}));
+try{
+ const a=await create('合成甲'),b=await create('合成乙');
+ await req('POST','/materials',op({selfId:b.self.id,title:'乙的私有资料',text:'SECRET_B_ONLY_IN_TEST',attitude:'reference'}));
+ const text='帮我解释研究方法，不要增加经历。';const body=op({selfVersion:a.self.version,workspaceVersion:a.workspace.version,profileContextVersion:studio.profileContextVersion(a.workspace),text});
+ const start=await req('POST',`/selves/${a.self.id}/start-task`,body);eq(start.selfId,a.self.id);eq(start.draft.text,text);eq(start.draft.topicId,start.topic.id);eq(start.draft.preparation.policy,'none');eq(start.draft.preparation.materials,[]);eq(calls,0,'Creating an independent draft does not call the model');
+ const again=await req('POST',`/selves/${a.self.id}/start-task`,body);eq(again.topic.id,start.topic.id,'Same operation cannot duplicate a topic');
+ const conflict=await req('POST',`/selves/${a.self.id}/start-task`,{...body,text:'不同输入'},409);eq(conflict.error.code,'operation_changed');
+ const hash=await studio.creationRequestHash({route:'start-task',selfId:a.self.id,...body});const receipt=`/selves/${a.self.id}/start-task-operations/${body.operationId}?generation=1&requestHash=${hash}`;
+ eq((await req('GET',receipt)).topic.id,start.topic.id);eq((await req('GET',receipt.replace(hash,'a'.repeat(64)),undefined,409)).error.code,'start_task_scope');
+ eq((await req('GET',receipt,undefined,404,{owner:'another-owner'})).error.code,'start_task_scope');
+ eq((await req('POST',`/selves/${a.self.id}/start-task`,op({...body,operationId:id(),workspaceVersion:999}),409)).error.code,'start_task_workspace_changed');
+ const attachment=await req('POST',`/selves/${a.self.id}/start-task`,op({selfVersion:a.self.version,workspaceVersion:a.workspace.version,profileContextVersion:1,text:'',openAttachments:true}));eq(attachment.draft.text,'');eq(calls,0);
+ const blank=await req('POST',`/selves/${a.self.id}/start-task`,op({selfVersion:a.self.version,workspaceVersion:a.workspace.version,profileContextVersion:1,text:'   '}),400);eq(blank.error.code,'start_task_input');
+ const backup=await req('GET','/export');eq(backup.version,23);ok(backup.data.topics.some(t=>t.id===start.topic.id));ok(backup.data.drafts.some(d=>d.topicId===start.topic.id&&d.text===text));
+ const run=(await req('POST','/runs',op({selfId:a.self.id,topicId:start.topic.id,topicEpoch:start.topic.epoch,baseVersion:a.self.version,kind:'talk',text,materialIds:[],capabilityPolicy:'none',draftRef:await drafts.makeDraftReference(start.draft)}))).run;eq(run.status,'ready');eq(calls,1);ok(!JSON.stringify(provided).includes('SECRET_B_ONLY_IN_TEST'),'Another self private material is not supplied to this new topic');eq(provided.events.length,0,'New topic does not inherit unrelated chat');
+ const completed=await req('POST',`/runs/${run.id}/advance`,op({expectedIndex:0}));eq(completed.run.status,'completed');eq(completed.draft.text,'');
+ const after=(await req('GET',`/drafts?selfId=${a.self.id}&topicId=${start.topic.id}`)).draft;eq(after.text,'');
+ console.log(JSON.stringify({passed:true,checks,mockProviderCalls:calls,productionWrites:0}));
+}finally{h.cleanup()}

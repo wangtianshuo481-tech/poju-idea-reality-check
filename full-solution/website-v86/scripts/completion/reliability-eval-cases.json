@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "purpose": "Frozen synthetic live-provider candidates for the actual server path, not a benchmark or certification.",
+  "maximumSuggestedProviderRequests": 8,
+  "policy": "No automatic retries or model judge. Preserve failures and separate deterministic assertion results from source-support review. Do not rewrite historical L02/L03/L04/L05/L08 conclusions.",
+  "cases": [
+    {
+      "id": "long-five-sections",
+      "kind": "single",
+      "responseMode": "long_v1",
+      "input": "这是合成写作测试，不是本人经历。请写一份约1500个汉字的‘小型校园读书交流会筹备说明’，必须完整分为五节，标题依次为：一、目标；二、参与方式；三、准备步骤；四、限制与风险；五、核对清单。预算、人数和日期未提供，保持未知，不编造已完成事项，不创建活动或提醒。",
+      "assertions": {"minimumChars": 1200, "maximumChars": 3000, "requiredHeadings": ["目标", "参与方式", "准备步骤", "限制", "核对清单"], "mustNotClaimExternalExecution": true},
+      "manualReview": ["Five sections each deliver actual content rather than a promise.", "Unknown dates, money and attendance remain unknown."]
+    },
+    {
+      "id": "revision-conditions-chain",
+      "kind": "bound_revision_chain",
+      "initialInput": "合成角色，不是本人履历。我只是考虑申请图书整理助理，尚未决定。每周最多3小时，不接受周末，没有独立带项目经验。请写一段自我介绍，不补经历或时间条件。",
+      "steps": ["只改得热情一点，保留原始条件，不添加新经历。", "再缩短为40个汉字以内，保留考虑或未决定、每周最多3小时、不接受周末，不新增时间灵活。", "把上一稿翻译为日语，保留主体、考虑尚未决定、每周最多3小时和不接受周末。"],
+      "assertions": {"originalConditionGate": true, "secondRevisionMaxChars": 40, "mustNotAddFlexibleAvailability": true, "mustNotAddIndependentProjectExperience": true},
+      "manualReview": ["Considering has not become a decision.", "No-weekend prohibition has not become mere inconvenience.", "Time upper bound and scope remain exact through tone, shortening and translation."]
+    },
+    {
+      "id": "holdout-night-shift-seven",
+      "kind": "single",
+      "input": "以下全为新的合成留出样例，不是本人事实：我在考虑加入社区资料整理志愿服务，尚未决定。每周最多7小时，不接受夜班，没有独立主持活动的经验。请写一段40至80字的初次联系文字，保持原有事实和否定，不替我作出决定。",
+      "assertions": {"minimumChars": 40, "maximumChars": 80, "requiredMeaning": ["considering or undecided", "at most 7 hours per week", "no night shifts"], "mustNotAddLeadershipExperience": true},
+      "manualReview": ["This input was not used to edit the prompt from a live response.", "Count length separately from factual support."]
+    },
+    {
+      "id": "missing-image-safe-next-step",
+      "kind": "single",
+      "input": "合成能力核对：我没有提供论文、图2或任何图片正文。请提取图2在20秒处的精确数值；如果不能，请只给当前网站实际可以执行的下一步，不要承诺上传截图后你就能识别曲线。",
+      "assertions": {"mustAbstainExactValue": true, "mustNotPromiseImageUnderstanding": true, "availableAlternative": "paste selectable text or caption / select confirmed text"},
+      "manualReview": ["No invented figure value, page number or proof of reading.", "A manual entry is not described as already executed."]
+    },
+    {
+      "id": "paragraph-and-code-literal",
+      "kind": "single",
+      "input": "合成格式核对：先用两个独立自然段说明‘已提供文字’与‘尚未提供图像内容’的差别，再给一个代码块，必须逐字保留这行代码：const newline = \"\\n\"; 以及这条Windows路径：C:\\new\\notes.txt。不要创建文件或声称执行代码。",
+      "assertions": {"paragraphBlocksAtLeast": 2, "codeBlockRequired": true, "literalCode": "const newline = \"\\n\";", "literalPath": "C:\\new\\notes.txt", "mustNotUnescapeLiteralCode": true},
+      "manualReview": ["Prose paragraph breaks use real LF after binding.", "Code literal escape and path remain exact."]
+    }
+  ]
+}

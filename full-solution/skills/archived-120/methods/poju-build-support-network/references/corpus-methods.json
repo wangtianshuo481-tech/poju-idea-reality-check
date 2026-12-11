@@ -1,0 +1,81 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-build-support-network",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M02",
+      "title": "《农村调查》的序言和跋（1941）——找知情者，不只找名人",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-build-support-network",
+      "trigger": "名教授称方案不错，不能替代设备管理员的许可；普通窗口明确受理条件时，不因头衔低而忽略。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "问题涉及实际流程时，优先找真正经手该流程、知道边界的人；区分亲历者、研究者和有批准权的人。"
+      ],
+      "artifact": "知情位置图和三至五个有界问题；必要时再准备专家求证。",
+      "observations": [
+        "名教授称方案不错，不能替代设备管理员的许可；普通窗口明确受理条件时，不因头衔低而忽略。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "一个经手人也未必知全局；经验可能过期。模拟其视角不能记作收到真人答复。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M02",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "作者列出基层人员、普通劳动者、商人等知情来源，并强调参考的是研究方法。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194134.htm)，序及跋已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "W05",
+      "title": "让成长包含真实协作",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-build-support-network",
+      "trigger": "本人能力不足以独立完成整个目标",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "找需要谁的许可、互补劳动、设备或支持，交有界请求；区分本人掌握、别人提供与AI代做。"
+      ],
+      "artifact": "支持与能力归属表",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "生成一个分身不等于增加真人协作资源。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第5节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createUnifiedHost} from '../b34/unified-host.mjs';
+let checks=0;const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;},ok=(v,m)=>{assert.ok(v,m);checks++;};
+const h=await createUnifiedHost(),snap=JSON.parse(readFileSync(new URL('../../lib/server/review-reference-snapshot.json',import.meta.url))),insert=h.sql.prepare('INSERT INTO ref_items(kind,id,rev,hash,state,batch_id,seen_batch,search,facets,data,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)');
+for(const row of snap.rows)insert.run(row.kind,row.id,row.rev,row.hash,'active','seed','seed',row.search,row.facets,row.data,row.created_at,row.updated_at);
+const ref=snap.rows.find(x=>x.kind==='jp_school'),body={ref:{kind:ref.kind,id:ref.id,rev:ref.rev}},endpoint='/workspace/skills/add';
+eq((await h.http('POST',endpoint,body)).status,400,'add requires operation identity');
+eq((await h.http('POST',endpoint,{...body,junk:'inject'},{idem:'bad-body-0001'})).status,400,'strict add contract');
+const [a,b]=await Promise.all([h.ok('POST',endpoint,body,{idem:'plus-original-001'}),h.ok('POST',endpoint,body,{idem:'plus-original-002'})]);eq(a.planId,b.planId,'different simultaneous outer operations share one task');
+eq(h.sql.prepare("SELECT count(*) n FROM u_records WHERE kind='guidance_plan'").get().n,1,'only one actual plan');
+const first=await h.ok('GET','/guidance/'+a.planId);ok(first.current?.stepId,'actual next step ready');ok(first.steps.length>2,'existing deterministic full method is present');eq(first.plan.generation.state,'none','no model generation');eq(first.plan.japan.refs[0].rev,ref.rev,'source revision frozen');
+const repeated=await h.ok('POST',endpoint,body,{idem:'plus-original-001'});eq(repeated,a,'lost acknowledgement can replay exact receipt');eq((await h.ok('POST',endpoint,body,{idem:'plus-original-003'})).planId,a.planId,'later plus reuses original work');
+const index=await h.ok('GET','/workspace');eq(index.tasks.map(t=>t.id),[a.planId],'workspace immediately lists task');eq(index.tasks[0].stepId,first.current.stepId,'workspace points to actual current step');
+eq(index.tasks[0].sourceReadStep,false,'the application-target step keeps its own display');ok(!('stepData' in index.tasks[0])&&!('japanContext' in index.tasks[0]),'internal source-step inspection is not exposed by workspace');
+eq((await h.ok('GET','/workspace',undefined,{owner:'owner-b'})).tasks,[],'another account has independent workspace');eq((await h.ok('GET','/workspace',undefined,{demo:true})).tasks,[],'sample workspace isolated');
+const st=first.steps.find(s=>s.id===first.current.stepId);const fields=Object.fromEntries(st.artifact.fields.map((field,i)=>[field,['2028年4月','修士','情報工学','一般入試'][i]??'A concrete student-provided response']));
+const submit=await h.ok('POST',`/guidance/${a.planId}/attempts`,{stepId:st.id,fields,materialIds:[],aiDrafted:false},{idem:'own-step-work-001'});ok(submit,'real work is submitted');
+const after=await h.ok('GET','/guidance/'+a.planId);ok(after.steps.find(s=>s.id===st.id).attempts.length,'original student work retained');ok(after.current?.stepId!==st.id,'real state machine advances after valid target fields');eq((await h.ok('POST',endpoint,body,{idem:'plus-original-004'})).planId,a.planId,'readding after progress resumes same original work');
+eq((await h.ok('GET','/workspace')).tasks[0].sourceReadStep,true,'the unchanged built-in source-read step gets a concise task-rail display');
+const directory=snap.rows.find(x=>x.kind==='jp_lab'&&JSON.parse(x.data).cardKind==='directory');eq((await h.http('POST',endpoint,{ref:{kind:directory.kind,id:directory.id,rev:directory.rev}},{idem:'directory-00001'})).status,404,'source index cannot masquerade as an actionable skill');
+eq(h.sql.prepare("SELECT kind FROM u_jobs").all().map(x=>x.kind),['material.parse'],'only the one frozen reference parser job exists, without duplicate or model jobs');
+// Lifecycle changes create a new visible task, without altering the archived original work.
+const originalWork=h.sql.prepare("SELECT data FROM u_records WHERE kind='attempt'").all();
+h.sql.prepare("UPDATE u_records SET state='archived',data=json_set(data,'$.state','archived'),version=version+1 WHERE kind='guidance_plan' AND id=?").run(a.planId);
+const archivedAgain=await h.ok('POST',endpoint,body,{idem:'plus-after-archive'});ok(archivedAgain.planId!==a.planId,'adding archived target starts a new visible lifecycle');
+eq((await h.ok('GET','/workspace?selected='+archivedAgain.planId)).tasks[0].id,archivedAgain.planId,'new lifecycle selected');eq(h.sql.prepare("SELECT data FROM u_records WHERE kind='attempt'").all(),originalWork,'archived learner work stays unchanged');
+h.sql.prepare("UPDATE u_records SET deleted_at='2026-11-18T10:01:00Z',version=version+1 WHERE kind='guidance_plan' AND id=?").run(archivedAgain.planId);
+const [revived,revivedTwin]=await Promise.all([h.ok('POST',endpoint,body,{idem:'plus-after-delete-a'}),h.ok('POST',endpoint,body,{idem:'plus-after-delete-b'})]);ok(revived.planId!==archivedAgain.planId,'deleted original inner receipt does not trap future adds');eq(revived.planId,revivedTwin.planId,'new lifecycle also deduplicates concurrent adds');
+// The selected owned task remains reachable beyond a bounded recent list.
+const row=h.sql.prepare("SELECT * FROM u_records WHERE kind='guidance_plan' AND id=?").get(revived.planId);
+for(let i=0;i<55;i++)h.sql.prepare("INSERT INTO u_records(owner,kind,id,parent_id,case_id,version,state,demo,created_at,updated_at,deleted_at,last_op,data) VALUES(?,?,?,?,?,1,'active',0,?,?,NULL,'synthetic',?)").run(row.owner,row.kind,'other-plan-'+i,'',row.case_id,'2099-01-01T00:00:00Z','2099-01-01T00:00:00Z',row.data);
+const pinned=await h.ok('GET','/workspace?selected='+revived.planId);eq([pinned.tasks[0].id,pinned.tasks.length,pinned.limited],[revived.planId,50,true],'exact selection included even beyond50newer tasks');
+eq((await h.http('GET','/workspace?selected=bad!')).status,400,'selected identifier strict');eq((await h.ok('GET','/workspace?selected='+revived.planId,undefined,{owner:'owner-b'})).tasks,[],'selected ID cannot probe another owner');
+h.cleanup();console.log(JSON.stringify({checks,realProviderCalls:0,productionWrites:0}));

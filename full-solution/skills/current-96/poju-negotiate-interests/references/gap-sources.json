@@ -1,0 +1,146 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B04",
+  "sources": [
+    {
+      "id": "E08",
+      "title": "Edmondson，1999：团队心理安全与学习行为",
+      "url": "https://journals.sagepub.com/doi/10.2307/2666999",
+      "kind": "研究",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "原刊检索摘要；未取得全文评审",
+      "finding": "团队心理安全与学习行为有关，研究基于组织团队的现场数据。",
+      "proposed_use": "把是否能安全提出问题、是否可获得支持，列为沟通路径的条件。",
+      "limits": "关联研究不保证发声安全；不能由AI判断某个雇主不会报复。",
+      "retrieval_keys": [
+        "papers_states"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E09",
+      "title": "Frazier等，2017：心理安全的元分析与扩展",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/peps.12183",
+      "kind": "研究",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "出版社摘要，正文与效应表未审读",
+      "finding": "研究聚合不同层次样本，并考察研究设计和国家文化等条件。",
+      "proposed_use": "把组织层面的气氛和某一次个人沟通的具体后果分开；保留环境与权力变量。",
+      "limits": "不能从总体相关直接推导某用户应该正面交涉。",
+      "retrieval_keys": [
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P12",
+      "title": "Acas：工作问题的非正式、正式及支持渠道",
+      "url": "https://www.acas.org.uk/how-to-raise-a-problem-at-work",
+      "kind": "公共指导",
+      "gaps": [
+        "B04",
+        "B03"
+      ],
+      "reading_scope": "官方指南关于政策、严重问题、正式渠道与支持的选段",
+      "finding": "处理路径可包括非正式沟通、正式申诉和代表支持。",
+      "proposed_use": "先考虑安全、权力和现行制度，再准备事实材料与沟通方式。",
+      "limits": "英国劳动场景；其他国家程序、期限与权利必须另核。不能保证避免不利后果。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P13",
+      "title": "Donella Meadows：系统干预的杠杆点",
+      "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B05",
+        "B04"
+      ],
+      "reading_scope": "原文开头、干预层次及时滞选段",
+      "finding": "反馈、信息、规则、目标和系统结构都是观察角度；作者明确反对将清单当通用配方。",
+      "proposed_use": "为干预写出作用链、时滞、反弹与能否改变条件，不只列策略名。",
+      "limits": "系统图与层次表不是识别真实因果或预测未来的证明。",
+      "retrieval_keys": [
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G15",
+      "title": "samber/cc-skills · influence-and-negotiation",
+      "url": "https://github.com/samber/cc-skills/blob/50a33836b20f690c668af557bd9ef9d07a8c7ef2/skills/influence-and-negotiation/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B04",
+        "B03"
+      ],
+      "reading_scope": "职责、模式、依赖与开头路由选读；28353字符主文未全文审读；根LICENSE",
+      "finding": "包含协商准备、替代方案、相关人和沟通情境的路由。",
+      "proposed_use": "作为已有谈判方法的场景目录，按权力、后果和安全重新筛选。",
+      "limits": "MIT；不照搬绝对话术、永不妥协规则或对对方动机的确定分类。依赖文档未全读，尚不能推荐整包。",
+      "retrieval_keys": [
+        "skill_negotiation"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "16230836b947eccd76e318b87d3aa365100af66d",
+      "source_characters": 28352,
+      "license_url": "https://github.com/samber/cc-skills/blob/50a33836b20f690c668af557bd9ef9d07a8c7ef2/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "待扩读；择要场景参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G16",
+      "title": "fatihguner/foreman · mentoring-and-coaching",
+      "url": "https://github.com/fatihguner/foreman/blob/0700130bac7f054647873f98a8ad42f6a15f8316/plugins/foreman/skills/mentoring-and-coaching/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "职责、关系规则与导师框架前段选读；16976字符主文未全文审读；根LICENSE",
+      "finding": "明确支持范围、节奏、冲突处理和导师权力滥用。",
+      "proposed_use": "补双方可接受的支持约定、退出、替代支持者和反馈用途。",
+      "limits": "MIT；“先证明值得培养”等筛选视角不宜用于处境困难的用户；上游书文与第三方内容另有权利。",
+      "retrieval_keys": [
+        "skill_mentoring"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "3c9f35f65f7300946f0ed341e8c68fb4df63f3a1",
+      "source_characters": 16976,
+      "license_url": "https://github.com/fatihguner/foreman/blob/0700130bac7f054647873f98a8ad42f6a15f8316/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；保留关系边界",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

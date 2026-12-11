@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-20",
+  "groups": {
+    "final-core": [
+      {
+        "file": "scripts/batch34/continuity-api-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":541,\"materials\":506,\"historyTurns\":55,\"realApi\":true,\"syntheticModelCalls\":8,\"realModelCalls\":0,\"networkRequests\":0,\"productionWrites\":0}"
+      },
+      {
+        "file": "scripts/batch1/backup-continuity-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":132,\"failures\":[],\"stages\":[{\"label\":\"legal historical graph enters export after A→B→A\",\"completed\":true},{\"label\":\"same owner clears and restores IDs, versions, relations, then continues\",\"completed\":true},{\"label\":\"cross owner cannot carry historical method authority\",\"completed\":true},{\"label\":\"removing a platform method is only a future configuration change\",\"completed\":true},{\"label\":\"personal background permission cannot be restored as historical authority\",\"completed\":true},{\"label\":\"shared background permission cannot be restored as historical authority\",\"completed\":true},{\"label\":\"pure saved work without a method has the same restore continuity\",\"completed\":true},{\"label\":\"owned method withdrawal cannot acquire authority from an older backup\",\"completed\":true},{\"label\":\"restored proof fails permanently after later background withdrawal\",\"completed\":true},{\"label\":\"old pure backup cannot reset later local background withdrawal\",\"completed\":true},{\"label\":\"old pure backup cannot reset later shared background withdrawal\",\"completed\":true},{\"label\":\"a failed context CAS cannot invalidate a valid backup fingerprint\",\"completed\":true},{\"label\":\"a concurrent privacy commit cannot re-create a prepared restore proof\",\"completed\":true},{\"label\":\"forged grant identity cannot recover authority\",\"completed\":true},{\"label\":\"unavailable guide revision cannot recover authority\",\"completed\":true},{\"label\":\"structurally valid modified artifact graph cannot recover authority\",\"completed\":true}],\"usedPreSwitchArchiveToIsolateA03\":false,\"syntheticProviderCalls\":28,\"realProviderCalls\":0,\"networkRequests\":0,\"realSQLiteTransactions\":true,\"productionWrites\":0,\"notCovered\":[\"real sign-in/browser/multiple physical devices\",\"real provider output quality\",\"shared method withdrawal and source-material revocation\",\"server-state loss / backup portability across server replacement\"]}"
+      },
+      {
+        "file": "scripts/batch1/artifact-continuity-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":70,\"realApi\":true,\"isolatedDatabase\":true,\"guideSequence\":[\"meeting-followup\",\"lab-outreach\",\"meeting-followup\"],\"manualRevisions\":[1,2],\"syntheticModelCalls\":4,\"realModelCalls\":0,\"networkRequests\":0,\"productionWrites\":0}"
+      },
+      {
+        "file": "scripts/batch1/task-materials-api-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":117,\"syntheticModelCalls\":6,\"realModelCalls\":0,\"productionWrites\":0,\"scope\":\"Actual v2 upload/parse/start/attach/generation/citation/artifact APIs; scoped permission, owner, CAS, idempotency, withdrawal and race.\"}"
+      },
+      {
+        "file": "scripts/m28/context-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":65,\"syntheticProviderCalls\":5,\"realProviderCalls\":0}"
+      },
+      {
+        "file": "scripts/m26/delivery-races-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":15,\"syntheticModelReplies\":7,\"realProviderCalls\":0,\"productionWrites\":0}"
+      }
+    ],
+    "final-ui": [
+      {
+        "file": "scripts/batch34/ui-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":18,\"actualComponentCallbacks\":true,\"realModelCalls\":0,\"networkRequests\":0,\"productionWrites\":0,\"browserAcceptance\":false}"
+      },
+      {
+        "file": "scripts/batch2/start-draft-ui-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":115,\"actualReactHandlers\":true,\"actualShelfWriteAndJournal\":true,\"realProviderCalls\":0,\"networkRequests\":0,\"productionWrites\":0,\"humanAcceptance\":\"deferred-by-user\"}"
+      },
+      {
+        "file": "scripts/batch2/task-navigation-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":129,\"actualReactHandlers\":true,\"disposableDOM\":true,\"realModelCalls\":0,\"networkRequests\":0,\"productionWrites\":0,\"physicalDeviceOrAssistiveTechnologyAcceptance\":false}"
+      },
+      {
+        "file": "scripts/batch1/chat-recovery-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":103,\"actualReactHandlers\":true,\"realReceiptAPI\":true,\"realProviderCalls\":0,\"productionWrites\":0,\"networkRequests\":0}"
+      }
+    ],
+    "final-flow": [
+      {
+        "file": "scripts/batch2/initial-method-api-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":87,\"syntheticModelCalls\":3,\"realModelCalls\":0,\"networkRequests\":0,\"productionWrites\":0,\"creationRaceActuallyInjected\":true}"
+      },
+      {
+        "file": "scripts/batch2/first-task-chain-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":96,\"realApi\":true,\"isolatedSQLite\":true,\"syntheticProviderCalls\":3,\"realProviderCalls\":0,\"networkRequests\":0,\"productionWrites\":0,\"taskKinds\":[\"ordinary-work\",\"research\",\"learning\"],\"localExports\":[\"txt\",\"md\",\"docx\"],\"realModelQuality\":\"not-tested\",\"humanAcceptance\":\"deferred-by-user\"}"
+      },
+      {
+        "file": "scripts/batch2/start-method-picker-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":48,\"actualReactHandlers\":true,\"readOnlyAPI\":true,\"realModelCalls\":0,\"productionWrites\":0,\"networkRequests\":0}"
+      }
+    ],
+    "final-locale": [
+      {
+        "file": "scripts/batch34/i18n-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":575,\"languages\":24,\"newMessages\":23}"
+      },
+      {
+        "file": "scripts/b33/i18n-test.mjs",
+        "ok": true,
+        "output": "{\"passed\":true,\"checks\":249,\"catalogKeys\":10721,\"uiFiles\":122,\"serverFiles\":234,\"sampleEnglishError\":\"Please describe the situation (at least a few characters); up to 6 materials.\",\"realProviderCalls\":0,\"networkRequests\":0}"
+      },
+      {
+        "file": "scripts/b18/access-policy-test.mjs",
+        "ok": true,
+        "output": "{\"checks\":1015}"
+      }
+    ]
+  },
+  "userAcceptance": "deferred",
+  "realModelCalls": 0,
+  "productionDataTestWrites": 0
+}

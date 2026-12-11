@@ -1,0 +1,27 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),fixture=resolve(root,'components/studio-app-test.mjs');
+const source=readFileSync(fixture,'utf8'),cut=source.indexOf('const h=harness();let world=w(),tree=h.render(world);');if(cut<0)throw Error('Harness boundary missing');
+const prefix=source.slice(0,cut).replaceAll('import.meta.url',JSON.stringify(pathToFileURL(fixture).href)).replace('const context={exports:{}','const context={window:{addEventListener(){},removeEventListener(){}},exports:{}');
+const tests=String.raw`
+let calls=0,entered1,release1,entered2,release2;
+const wait1=new Promise(r=>entered1=r),gate1=new Promise(r=>release1=r),wait2=new Promise(r=>entered2=r),gate2=new Promise(r=>release2=r);
+const output=text=>({status:'completed',output:[{type:'message',content:[{type:'output_text',text:JSON.stringify({blocks:[{kind:'paragraph',text,sourceIds:[],segmentIds:[]}],nextActions:[]})}]}]});
+const host=await createIslandHost({owner:'b04-stop-ui',caller:async()=>{calls++;if(calls===1){entered1();await gate1;return output('旧方向的迟到结果');}if(calls===2){entered2();await gate2;return output('新方向的结果');}throw Error('unexpected');}});
+try{
+ const op=value=>({generation:1,operationId:crypto.randomUUID(),...value});const task=(await host.call('POST','/temporary-tasks',op({text:'写完整计划'}))).task,world=await host.call('GET','/world?topics=1'),h=harness(),Component=h.load('./temporary-task-workspace.tsx').TemporaryTaskWorkspace;
+ const request=async(path,body,method)=>{const r=await host.http(body?(method??'POST'):'GET',path.replace(/^\/api/,''),body),v=await r.json();if(!r.ok)throw Error(v.error.message);return v;},props={world,taskId:task.id,request,onIntentConsumed(){},onUpdate(){},DocumentInput:()=>null};
+ let tree=h.child(Component,props);h.effects().find(fn=>fn.toString().includes('hydrated.current = false'))();await until(()=>h.states[0]?.id===task.id);tree=h.rerenderChild(Component,props);find(tree,n=>n.type==='form'&&n.props.className==='temporary-composer').props.onSubmit({preventDefault(){}});await wait1;
+ tree=h.rerenderChild(Component,props);h.effects().find(fn=>fn.toString().includes('setInterval'))();await [...h.intervals.values()].at(-1).fn();await until(()=>h.states[0]?.run?.status==='planning');const planningTask=structuredClone(h.states[0]);
+ tree=h.rerenderChild(Component,props);find(tree,n=>n.props?.id==='temporary-input').props.onChange({target:{value:'先带我一起修改'}});tree=h.rerenderChild(Component,props);
+ const stop=find(tree,n=>n.type==='button'&&Array.isArray(n.props.children)&&String(n.props.children.at(-1)).includes('停止'));ok(stop,'Visible stop is available while generation is running');stop.props.onClick();await until(()=>h.states[0]?.run?.status==='cancelled');
+ tree=h.rerenderChild(Component,props);const send=find(tree,n=>n.type==='button'&&n.props.type==='submit');ok(send&&!send.props.disabled,'Confirmed stop immediately unlocks the changed direction');eq(find(tree,n=>n.props?.id==='temporary-input').props.value,'先带我一起修改');
+ find(tree,n=>n.type==='form'&&n.props.className==='temporary-composer').props.onSubmit({preventDefault(){}});await wait2;tree=h.rerenderChild(Component,props);find(tree,n=>n.props?.id==='temporary-input').props.onChange({target:{value:'随后又输入的新文字'}});release1();await until(()=>calls===2);await new Promise(r=>setTimeout(r,10));
+ eq(h.states[2],true,'The old request cannot unlock the newer in-flight request');eq(h.states[1],'随后又输入的新文字','The old response cannot clear later input');
+ release2();await until(()=>h.states[0]?.run?.status==='completed');eq(h.states[1],'随后又输入的新文字','The new completion also preserves text typed afterwards');eq(calls,2);
+ const bounded=harness(),BoundedComponent=bounded.load('./temporary-task-workspace.tsx').TemporaryTaskWorkspace;let statusReads=0;const boundedProps={...props,request:async()=>{statusReads++;return {ownerKey:world.ownerKey,generation:world.generation,task:planningTask};}};bounded.child(BoundedComponent,boundedProps);bounded.effects().find(fn=>fn.toString().includes('hydrated.current = false'))();await until(()=>bounded.states[0]?.run?.status==='planning');bounded.rerenderChild(BoundedComponent,boundedProps);bounded.effects().find(fn=>fn.toString().includes('setInterval'))();const tick=[...bounded.intervals.values()][0].fn;for(let i=0;i<36;i++)tick();await new Promise(r=>setTimeout(r,10));eq(bounded.intervals.size,0,'Automatic status polling stops after a bounded interval');ok(String(bounded.states[4]).includes('自动刷新已暂停'),'The user sees that automatic refresh paused');ok(!!find(bounded.rerenderChild(BoundedComponent,boundedProps),n=>n.type==='button'&&n.props.children==='核对当前状态'),'Manual status checking remains available');ok(statusReads<=36,'Polling never resends the task');
+ console.log(JSON.stringify({passed:true,checks,scope:'Controlled React handlers and actual HTTP/SQLite: immediate redirect after confirmed stop and old callback isolation',realProviderCalls:0,productionWrites:0}));
+}finally{release1();release2();host.cleanup();}
+`;
+mkdirSync(resolve(root,'outputs/b04'),{recursive:true});const output=resolve(root,'outputs/b04/temporary-stop-redirect-ui.generated.mjs');writeFileSync(output,"import {createIslandHost} from '"+pathToFileURL(resolve(root,'scripts/island-test-host.mjs')).href+"';\n"+prefix+'\n'+tests);await import(pathToFileURL(output).href);

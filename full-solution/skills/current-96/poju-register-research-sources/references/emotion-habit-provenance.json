@@ -1,0 +1,92 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-register-research-sources",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO10",
+      "id": "EMO10",
+      "title": "Attachment, loneliness, and social support as moderators of conversational AI–based mental health outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720182/",
+      "reading_scope": "原文样本、干预、统计、局限、利益冲突；另核原登记PDF。",
+      "limitation": "预注册称谓与原登记不符；64.4%随访、自报、剂量/个性化不同、商业利益；正文未明示ITT/缺失处理，补充件未读。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO11",
+      "id": "EMO11",
+      "title": "Testing an AI emotional support companion for university students psychological wellbeing and mental health — ISRCTN61075527",
+      "url": "https://www.isrctn.com/pdf/ISRCTN61075527",
+      "reading_scope": "原始注册PDF：状态勾选、登记/入组日期、干预、结局与样本。",
+      "limitation": "论文写数据收集始于2025-04-10；日期与注册表述需作者澄清，不据此指控造假。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H16",
+      "id": "H16",
+      "title": "Can reminder emails compel Americans to save? A two-million-person megastudy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12477529/",
+      "reading_scope": "原文方法、结果、讨论；出版方检索页提示2026勘误但勘误未打开",
+      "limitation": "2026勘误内容未核；不采用总增量、总金额或精确效果数值，不当富人习惯因果证明。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R09",
+      "id": "T-R09",
+      "title": "EVA — sonsuhyune/EVA",
+      "url": "https://github.com/sonsuhyune/EVA",
+      "reading_scope": "README及ALI/dpo_peft_qwen.py实际训练代码；EVAD_sample.json仅文件页元数据/入口，未核完整样例。",
+      "limitation": "情绪确认偏好不等于长期行为改变；许可和上游数据权限未核，未运行；不应直接进入商业生产训练。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-C12",
+      "id": "T-C12",
+      "title": "need-a-hug — lonelymoon87/need-a-hug（仅候选）",
+      "url": "https://github.com/lonelymoon87/need-a-hug",
+      "reading_scope": "仅README及其Skill路径说明；原始skills/need-a-hug/SKILL.md未成功取得，第三方镜像不计一手正文。",
+      "limitation": "未核实际Skill正文、原始许可或效果，不能算已读Skill或可直接复用组件。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T02",
+      "id": "T02",
+      "title": "火山引擎：通过指令控制语音表现",
+      "url": "https://docs.volcengine.com/docs/real-time-communication/control-voice-expression-with-instructions?lang=zh",
+      "reading_scope": "索引摘要及文档页面；正文关键段未完整提取",
+      "limitation": "正文受动态页面限制；不声称已核全部参数、模型兼容或产品效果。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T03",
+      "id": "T03",
+      "title": "火山引擎：音频情感标签Inline Tag最佳实践",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/audio-emotion-tag-inline-best-practices?lang=zh",
+      "reading_scope": "索引摘要、文档标题与更新时间；正文JS受限",
+      "limitation": "未核全文，不采用索引中的标签总数作接口保证。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:C01",
+      "id": "C01",
+      "title": "Self-compassion increases self-improvement motivation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22645164/",
+      "reading_scope": "出版方与PubMed索引摘要；打开正文/PDF受限",
+      "limitation": "本轮未核完整方法与全文，不作为中心效果数字。",
+      "transformation_status": "registered_not_adopted"
+    },
+    {
+      "source_id": "emotion-habits-20261129:C02",
+      "id": "C02",
+      "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/",
+      "reading_scope": "原始期刊/PMC索引摘要；全文遇captcha/超时",
+      "limitation": "本轮未核全文；不当所有情绪识别技术无效的证明。",
+      "transformation_status": "registered_not_adopted"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-diagnose-bottleneck",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M04",
+      "title": "《矛盾论》（1937）——区分问题性质，寻找当前关键限制",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-diagnose-bottleneck",
+      "trigger": "资金与正式资格均缺时，只补一个仍不可执行，必须显示组合条件；条件变化后重新判断主次。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "把事实阻塞、主观担忧、规则、资源和利益冲突分开；保留竞争解释。不得规定所有用户必须只有一个根因；几个互补条件可能同时必要。"
+      ],
+      "artifact": "限制关系图、候选关键限制、能区分解释的证据。",
+      "observations": [
+        "资金与正式资格均缺时，只补一个仍不可执行，必须显示组合条件；条件变化后重新判断主次。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "哲学范畴不是自动计算器；不能只因命名“主要矛盾”就跳过核查，也不能把一般协作矛盾敌我化。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M04",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "特殊性、主要矛盾、主要方面与转化条件。[英译原文](https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm)，第III—VI部分关键段已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AA09",
+      "title": "何塞·黎刹",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-diagnose-bottleneck",
+      "trigger": "把“懒惰”当作待解释的结果：查报酬、权利、安全、强迫劳动、交易约束和制度，而非先做性格归因",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "遇到不行动先列至少两类解释：行动回报/安全被压低 vs 信息/能力不足；找能区分解释的证据，再选技能或外部条件干预。"
+      ],
+      "artifact": "遇到不行动先列至少两类解释：行动回报/安全被压低 vs 信息/能力不足；找能区分解释的证据，再选技能或外部条件干预。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "论战文章中的历史/气候论断并非都符合现代科学；不迁移当时族群概括。后世de Dios论文书目和摘要已核实，全文502未读。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA09",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://sea.theanarchistlibrary.org/library/jose-rizal-the-indolence-of-the-filipino-en",
+          "kind": "历史原著译文；后世研究入口",
+          "read_scope": "原著英文译文第一至第四部分关键因果段已读；Gutenberg原站503，采用注明来自Gutenberg的转录"
+        }
+      ],
+      "mechanism": "把“懒惰”当作待解释的结果：查报酬、权利、安全、强迫劳动、交易约束和制度，而非先做性格归因",
+      "limits": "论战文章中的历史/气候论断并非都符合现代科学；不迁移当时族群概括。后世de Dios论文书目和摘要已核实，全文502未读。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

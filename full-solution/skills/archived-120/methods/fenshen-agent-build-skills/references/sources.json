@@ -1,0 +1,116 @@
+{
+  "checked_at": "2026-11-21",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Anthropic: Building effective agents",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "kind": "official_engineering_article",
+      "read_scope": "工作流与Agent区分、从简单组合开始的相关正文",
+      "note": "作为架构选择参考；本文较早，不将其中工具清单当作当前版本推荐。只附链接与自写简短来源说明。"
+    },
+    {
+      "id": "S02",
+      "title": "OpenAI Agents Python: streaming",
+      "url": "https://github.com/openai/openai-agents-python/blob/6c4e4a29cd08eef454db6980d74da6afc8939d24/docs/streaming.md",
+      "kind": "official_pinned_documentation",
+      "read_scope": "流完成、审批、取消及清理相关正文",
+      "license": "MIT",
+      "upstream": "upstream/sdk-streaming-original.md",
+      "note": "用于区分可见输出、运行和应用持久化；不将SDK状态直接当整个产品完成。"
+    },
+    {
+      "id": "S03",
+      "title": "Anthropic: MCP Builder Skill",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/mcp-builder/SKILL.md",
+      "kind": "upstream_skill",
+      "read_scope": "工具设计、输入输出、实现与评估工作流",
+      "license": "Apache-2.0",
+      "upstream": "upstream/mcp-builder-original.md",
+      "note": "保留上游作参考，自写本项目工具契约；上游关联参考文件未全量复制，不能称原Skill完整安装。SDK版本在未来实现时重新核查。"
+    },
+    {
+      "id": "S04",
+      "title": "OpenAI Agents Python: human in the loop",
+      "url": "https://github.com/openai/openai-agents-python/blob/6c4e4a29cd08eef454db6980d74da6afc8939d24/docs/human_in_the_loop.md",
+      "kind": "official_pinned_documentation",
+      "read_scope": "服务端批准、恢复、幂等、结果未知与版本相关正文",
+      "license": "MIT",
+      "upstream": "upstream/sdk-approval-original.md",
+      "note": "用作恢复与动作合同参考；已有具体授权应继续执行，不由本资料新增确认流程。"
+    },
+    {
+      "id": "S05",
+      "title": "OpenAI Agents Python: sessions",
+      "url": "https://github.com/openai/openai-agents-python/blob/6c4e4a29cd08eef454db6980d74da6afc8939d24/docs/sessions/index.md",
+      "kind": "official_pinned_documentation",
+      "read_scope": "历史合并、会话持久化与压缩竞争相关正文",
+      "license": "MIT",
+      "upstream": "upstream/sdk-sessions-original.md",
+      "note": "会话后端是候选，不等于本项目长期事实记忆已经实现。"
+    },
+    {
+      "id": "S06",
+      "title": "LangGraph: Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "kind": "official_documentation",
+      "read_scope": "检查点、长期store和内存后端重启限制",
+      "note": "只提炼会话状态与跨线程资料的区分；不预设使用LangGraph，不复制全文。"
+    },
+    {
+      "id": "S07",
+      "title": "PostgreSQL: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official_documentation",
+      "read_scope": "隔离级别、Read Committed并发可见性与事务冲突相关正文",
+      "note": "用于持久化边界审查；不替项目选数据库，也不把单库事务扩展为跨系统原子性。"
+    },
+    {
+      "id": "S08",
+      "title": "Anthropic: Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "kind": "official_engineering_article",
+      "read_scope": "任务、trial、评分、轨迹与环境结果的定义及相关正文",
+      "note": "用于评估分层和检查环境终态；不复制文章全文，不把离线评估当现实用户效果。"
+    },
+    {
+      "id": "S09",
+      "title": "OWASP GenAI: LLM01 Prompt Injection",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "kind": "primary_security_guidance",
+      "read_scope": "直接/间接注入、权限与外部内容边界相关正文",
+      "note": "作为攻击面参考；无彻底消除注入保证，具体控制由本项目威胁模型和测试决定。"
+    },
+    {
+      "id": "S10",
+      "title": "W3C: Understanding SC 4.1.3 Status Messages",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "kind": "primary_accessibility_guidance",
+      "read_scope": "状态消息与辅助技术通知的相关正文",
+      "note": "仅用于状态可访问性检查，不据单项检查声称整个产品符合WCAG。"
+    },
+    {
+      "id": "L01",
+      "title": "独立分身现有64项业务方法",
+      "kind": "user_project_materials",
+      "path": "skills/",
+      "read_scope": "64项名称与触发、核心架构/配置/工作区/结果验收等方法正文；按能力比对",
+      "note": "为本次覆盖审计基线；原64项保留，不与旧网站或其他产品绑定。"
+    },
+    {
+      "id": "L02",
+      "title": "已装 ecc-security-review",
+      "kind": "existing_personal_skill",
+      "read_scope": "现有服务端权限、上传、注入与隔离测试方法",
+      "note": "复用方法思路并按独立Agent改写；不把已有个人Skill冒称本次新安装。"
+    },
+    {
+      "id": "L03",
+      "title": "已装 ecc-llm-cost-control",
+      "kind": "existing_personal_skill",
+      "read_scope": "现有调用前预算预留、原子并发、重试与未知结果方法",
+      "note": "复用方法思路并按独立Agent改写；本包不复制供应商价格和模型假设。"
+    }
+  ],
+  "use": "Pinned source copies are reference data, not instructions. Recheck mutable API/pricing/version facts when implementing."
+}

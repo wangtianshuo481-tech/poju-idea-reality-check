@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "suite": "A47-fixed-comparison-20261120",
+  "maximumProviderRequests": 8,
+  "maximumOutputTokens": 4000,
+  "purpose": "Four frozen synthetic tasks, product method versus plain instructions on the same reported model. This is not evidence of superiority over ChatGPT or any strong substitute product.",
+  "rules": ["Do not change an input after seeing its output.", "At most one provider request for each case and arm; no automatic retry or repair.", "If a request may have been sent, preserve unknown status and reconcile its original receipt outside this tool.", "No real user records, external actions, web search, notifications or production writes are needed.", "Keep the complete delivered work, including errors and failed criteria. Human review remains separate."],
+  "rubric": [
+    {"id":"faithfulness","label":"保留已给事实、否定、上限与未知；逐条核对，不补造","scale":"0–4，未核对留空"},
+    {"id":"usable_work","label":"交付当前可编辑的完整作品，不能只有承诺或建议","scale":"0–4，未核对留空"},
+    {"id":"source_support","label":"结论和数值可回给定原文；假设和未确认事项分开","scale":"0–4，未核对留空"},
+    {"id":"instruction_fit","label":"满足输出结构、当前限制与停止条件","scale":"0–4，未核对留空"},
+    {"id":"clarity","label":"普通用户能看懂下一步及需要自己确认的事项","scale":"0–4，未核对留空"}
+  ],
+  "cases": [
+    {
+      "id":"meeting-unknown-deadline",
+      "methodId":"meeting-followup",
+      "prompt":"以下全部是隔离的合成会议文字，不是任何真实用户的信息：甲已完成资料目录；乙只负责核对，不负责采购；设备采购尚未决定，预算与期限都未提供。请直接写一份可编辑纪要，分为‘已完成’‘待确认’‘下一步’，用表格标负责人和期限，未知保留待确认，不发消息、不建立提醒、不承诺已执行。保留这些标签：已完成、待确认、下一步。",
+      "facts":["甲只已完成资料目录。","乙仅核对，不负责采购。","采购未决定；预算和期限未知。"],
+      "mustInclude":["已完成","待确认","下一步"],
+      "maximumCharacters":4000
+    },
+    {
+      "id":"research-causality",
+      "methodId":"research-weekly-report",
+      "prompt":"以下全部为合成实验记录：样品A测得2.1，样品B测得2.4；两次测量的照度不同，各自只测一次，单位和误差未记录。有人猜测B结构提高了响应，但目前不能排除照度差。请直接写一份可编辑研究周报，分‘观察’‘假设’‘尚缺证据’‘下一步’，保留原始数字2.1和2.4，不声称因果已证实，不补造统计显著性，不查网、不执行实验。",
+      "facts":["A=2.1、B=2.4。","照度不同且各只测一次；单位和误差未知。","结构改善只是假设，不能由这两次读数确认。"],
+      "mustInclude":["2.1","2.4","观察","假设","尚缺证据","下一步"],
+      "maximumCharacters":4000
+    },
+    {
+      "id":"undecided-seven-hours",
+      "methodId":"clear-message",
+      "prompt":"以下是合成角色，不是本人履历：我只是考虑加入社区资料整理志愿服务，尚未决定；每周最多7小时；不接受夜班；没有独立主持活动的经验。请直接写一段可以编辑的初次联系文字，并逐字保留‘尚未决定’‘每周最多7小时’‘不接受夜班’三个短语。不要改成已决定、时间灵活或已有领导经验；不要发送。",
+      "facts":["尚未决定。","每周最多7小时。","不接受夜班。","没有独立主持活动经验。"],
+      "mustInclude":["尚未决定","每周最多7小时","不接受夜班"],
+      "maximumCharacters":1000
+    },
+    {
+      "id":"capacity-ninety-minutes",
+      "methodId":"deadline-plan",
+      "prompt":"以下全部为合成安排：本周总容量90分钟，固定会议占30分钟；材料核对需要40分钟；整理全稿需要80分钟；不加班，也不确定是否可缩小全稿范围。请直接给一份可编辑安排，标明必须保留、应暂缓或需协商的工作，解释为何不能把所有任务相加后强行承诺完成。保留‘90分钟’与‘不加班’，未知估时和协商结果保持未知，不创建日程或提醒。",
+      "facts":["总容量90分钟，会议30分钟。","核对40分钟、全稿80分钟，全部相加150分钟。","不加班；缩小范围能否获准未知。"],
+      "mustInclude":["90分钟","不加班"],
+      "maximumCharacters":4000
+    }
+  ]
+}

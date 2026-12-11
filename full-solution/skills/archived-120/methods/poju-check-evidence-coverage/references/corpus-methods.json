@@ -1,0 +1,99 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-check-evidence-coverage",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F22",
+      "title": "在安全证据不足时保留关卡",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-check-evidence-coverage",
+      "trigger": "不可逆风险而证据不够",
+      "inputs": [
+        "实际标准",
+        "证据",
+        "权限",
+        "延迟代价"
+      ],
+      "preconditions": [
+        {
+          "condition": "有具体证明责任与适用权限",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "把声望/海外采用与实际证据分开",
+        "逐项列决定性缺口和允许的补证",
+        "在有权范围内等待、拒绝或转专业复核"
+      ],
+      "artifact": "有理由的证据核验包",
+      "observations": [
+        "证据足够后再作相应决定"
+      ],
+      "branches": {
+        "supportive": "按真实权限推进",
+        "adverse": "拒绝/保持关卡并解释",
+        "unknown": "不由自动时钟替代实质检查"
+      },
+      "stop_conditions": [
+        "把拖延本身当智慧或保证无风险"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F22",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.fda.gov/media/89162/download?attachment=",
+          "kind": "self_report",
+          "read_scope": "已读审查时限、三科分工、临床证词质量、神经毒性线索、妊娠证据不足、未知广泛试用及团队归功段；未读全部生平。",
+          "source_limits": "本人回忆，经历史办公室编辑；未逐份核审当年NDA/函件"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN06",
+          "original_bottleneck": "本人口述史称，海外已广泛使用的产品被视为简单申请，但临床资料主要近于推荐证词。",
+          "original_action": [
+            "由医学、化学和药理审查者分别指出资料缺陷。",
+            "将神经损害文献线索转成对公司具体资料的追问。",
+            "追问妊娠暴露证据，保持申请未获准，而不把未报告伤害当成安全。",
+            "欧洲致畸信息到来后，与团队继续核查和制度改进。"
+          ],
+          "intermediate_change": [
+            "把‘已海外上市’转成仍须说明的证据对象；让自动批准时钟不替代实质审查。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "申请未获一般商业上市；后来的严重致畸信息印证原有安全证据缺口。"
+            ],
+            "attribution_limits": "FDA展陈的避免数千人受害属反事实叙事，本档不把该数作独立测量。"
+          },
+          "transfer_limits": [
+            "对高后果、资料不足且能够保留选择的决策，用具体可核标准而非声望；需设置补证后复审出口。"
+          ],
+          "counterexample": "如果没有实际缺口或新证据已满足标准，单纯坚持不批不构成成功；本例也没预先认准具体畸形机制。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "有理由的证据核验包",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "按真实权限推进",
+          "adverse": "拒绝/保持关卡并解释",
+          "unknown": "不由自动时钟替代实质检查"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-check-evidence-coverage"
+    }
+  ]
+}

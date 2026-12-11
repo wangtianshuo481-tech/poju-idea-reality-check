@@ -1,0 +1,262 @@
+{
+  "version": "2026-11-30.scene-execution-v1",
+  "old_method_content_count": 108,
+  "new_operator_names": [
+    "poju-operate-real-world-scenarios",
+    "poju-run-outreach-conversations",
+    "poju-coordinate-meetings-and-promises",
+    "poju-prepare-and-track-applications",
+    "poju-run-adaptive-practice",
+    "poju-make-editable-deliverables",
+    "poju-coordinate-daily-capacity",
+    "poju-run-receipt-workflows",
+    "poju-build-decision-workspaces"
+  ],
+  "method_operation_hooks": [
+    {
+      "name": "poju-breakthrough-dialogue",
+      "routes": [
+        "poju-operate-real-world-scenarios",
+        "poju-make-editable-deliverables"
+      ],
+      "scenario_ids": [
+        "S008-1",
+        "S008-2",
+        "S008-3"
+      ]
+    },
+    {
+      "name": "poju-orchestrate-skill-system",
+      "routes": [
+        "poju-operate-real-world-scenarios",
+        "poju-run-receipt-workflows"
+      ],
+      "scenario_ids": [
+        "S060-1",
+        "S060-2",
+        "S060-3"
+      ]
+    },
+    {
+      "name": "poju-core-skill-architecture",
+      "routes": [
+        "poju-operate-real-world-scenarios",
+        "poju-run-receipt-workflows"
+      ],
+      "scenario_ids": [
+        "S028-1",
+        "S028-2",
+        "S028-3"
+      ]
+    },
+    {
+      "name": "poju-deliver-next-step",
+      "routes": [
+        "poju-make-editable-deliverables",
+        "poju-run-outreach-conversations",
+        "poju-coordinate-daily-capacity"
+      ],
+      "scenario_ids": [
+        "S031-1",
+        "S031-2",
+        "S031-3"
+      ]
+    },
+    {
+      "name": "poju-verify-tool-capabilities",
+      "routes": [
+        "poju-run-receipt-workflows"
+      ],
+      "scenario_ids": [
+        "S102-1",
+        "S102-2",
+        "S102-3"
+      ]
+    },
+    {
+      "name": "poju-check-skill-handoff",
+      "routes": [
+        "poju-run-receipt-workflows",
+        "poju-make-editable-deliverables"
+      ],
+      "scenario_ids": [
+        "S018-1",
+        "S018-2",
+        "S018-3"
+      ]
+    },
+    {
+      "name": "poju-recover-skill-runs",
+      "routes": [
+        "poju-run-receipt-workflows",
+        "poju-coordinate-daily-capacity"
+      ],
+      "scenario_ids": [
+        "S070-1",
+        "S070-2",
+        "S070-3"
+      ]
+    },
+    {
+      "name": "poju-connect-opportunity-feedback",
+      "routes": [
+        "poju-prepare-and-track-applications",
+        "poju-run-outreach-conversations",
+        "poju-coordinate-meetings-and-promises"
+      ],
+      "scenario_ids": [
+        "S107-1",
+        "S107-2",
+        "S107-3"
+      ]
+    },
+    {
+      "name": "poju-build-adoption-path",
+      "routes": [
+        "poju-run-outreach-conversations",
+        "poju-coordinate-meetings-and-promises",
+        "poju-make-editable-deliverables"
+      ],
+      "scenario_ids": [
+        "S010-1",
+        "S010-2",
+        "S010-3"
+      ]
+    },
+    {
+      "name": "poju-build-learning-loop",
+      "routes": [
+        "poju-run-adaptive-practice",
+        "poju-coordinate-daily-capacity"
+      ],
+      "scenario_ids": [
+        "S011-1",
+        "S011-2",
+        "S011-3"
+      ]
+    },
+    {
+      "name": "poju-build-goal-linked-habits",
+      "routes": [
+        "poju-coordinate-daily-capacity",
+        "poju-run-adaptive-practice"
+      ],
+      "scenario_ids": [
+        "S106-1",
+        "S106-2",
+        "S106-3"
+      ]
+    },
+    {
+      "name": "poju-build-support-network",
+      "routes": [
+        "poju-run-outreach-conversations",
+        "poju-coordinate-meetings-and-promises",
+        "poju-coordinate-daily-capacity"
+      ],
+      "scenario_ids": [
+        "S013-1",
+        "S013-2",
+        "S013-3"
+      ]
+    },
+    {
+      "name": "poju-review-outcomes",
+      "routes": [
+        "poju-run-receipt-workflows",
+        "poju-build-decision-workspaces"
+      ],
+      "scenario_ids": [
+        "S084-1",
+        "S084-2",
+        "S084-3"
+      ]
+    },
+    {
+      "name": "poju-provide-emotional-support",
+      "routes": [
+        "poju-make-editable-deliverables",
+        "poju-coordinate-daily-capacity"
+      ],
+      "scenario_ids": [
+        "S105-1",
+        "S105-2",
+        "S105-3"
+      ]
+    },
+    {
+      "name": "poju-clarify-values",
+      "routes": [
+        "poju-build-decision-workspaces"
+      ],
+      "scenario_ids": [
+        "S019-1",
+        "S019-2",
+        "S019-3"
+      ]
+    },
+    {
+      "name": "poju-calibrate-forecasts",
+      "routes": [
+        "poju-build-decision-workspaces",
+        "poju-run-receipt-workflows"
+      ],
+      "scenario_ids": [
+        "S014-1",
+        "S014-2",
+        "S014-3"
+      ]
+    },
+    {
+      "name": "poju-attribute-outcome-changes",
+      "routes": [
+        "poju-build-decision-workspaces",
+        "poju-run-receipt-workflows"
+      ],
+      "scenario_ids": [
+        "S003-1",
+        "S003-2",
+        "S003-3"
+      ]
+    },
+    {
+      "name": "poju-audit-assumptions",
+      "routes": [
+        "poju-build-decision-workspaces",
+        "poju-prepare-and-track-applications",
+        "poju-run-outreach-conversations"
+      ],
+      "scenario_ids": [
+        "S004-1",
+        "S004-2",
+        "S004-3"
+      ]
+    },
+    {
+      "name": "poju-hypothesis-discrimination",
+      "routes": [
+        "poju-build-decision-workspaces",
+        "poju-run-receipt-workflows"
+      ],
+      "scenario_ids": [
+        "S048-1",
+        "S048-2",
+        "S048-3"
+      ]
+    },
+    {
+      "name": "poju-verify-evidence",
+      "routes": [
+        "poju-build-decision-workspaces",
+        "poju-make-editable-deliverables"
+      ],
+      "scenario_ids": [
+        "S101-1",
+        "S101-2",
+        "S101-3"
+      ]
+    }
+  ],
+  "load_rule": "resolve_current_personal_frontmatter_name; old embedded snapshots do not override this execution layer",
+  "live_integration_status": "not_configured_or_executed_by_this_work"
+}

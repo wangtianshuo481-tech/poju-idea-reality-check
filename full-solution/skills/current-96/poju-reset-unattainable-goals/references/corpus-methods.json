@@ -1,0 +1,165 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-reset-unattainable-goals",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F23",
+      "title": "阶段完成后重估角色与退出",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-reset-unattainable-goals",
+      "trigger": "旧角色已完成或成本变化",
+      "inputs": [
+        "本人目标",
+        "成果",
+        "新条件",
+        "不可逆承诺"
+      ],
+      "preconditions": [
+        {
+          "condition": "退出与新路径代价可核或标未知",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "区分继续角色与继续真正目标",
+        "比较保全成果、交接、暂停、转向",
+        "制作能保留选择的退出/切换方案"
+      ],
+      "artifact": "角色切换与成果保全计划",
+      "observations": [
+        "本人目标匹配且代价可接受"
+      ],
+      "branches": {
+        "supportive": "实施有授权部分",
+        "adverse": "维持或改阶段",
+        "unknown": "先补关键条件不浪漫化退出"
+      },
+      "stop_conditions": [
+        "把范蠡故事当可审计收益公式"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F23",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://zh.wikisource.org/wiki/史記/卷129",
+          "kind": "primary",
+          "read_scope": "已读计然段与范蠡在陶经商、十九年三致千金的完整相关段",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/史記/卷041",
+          "kind": "primary",
+          "read_scope": "已读范蠡与文种分工、离越、赴齐/陶、父子经营及救子失败的叙事",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_fanli_trade",
+          "original_bottleneck": "叙述中的政治角色已完成；其后在齐、陶经营。不能补写未有来源的完整贫富曲线。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "书中记其离越、改名赴齐，再至陶。",
+              "claim_type": "ancient_author_account",
+              "sources": [
+                "H06",
+                "H07"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "将陶的交通交易位置作为经营条件，家庭共同经营并候时交易。",
+              "claim_type": "ancient_author_account",
+              "sources": [
+                "H06",
+                "H07"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "史家记财富多次积累/分散及子孙延续。",
+              "claim_type": "ancient_author_account",
+              "sources": [
+                "H06"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "仅在史家叙述中：由政治身份转入家庭经营，再选择商贸通路。"
+          ],
+          "actual_endpoint": {
+            "author_account": "卷129称十九年三致千金；卷41称陶朱公累积财富。",
+            "independently_observed": "本次未找到同时代账簿或独立可审计履历，不计已确认现实成功。"
+          },
+          "transfer_limits": [
+            "只可做启发式提问来源；现代方案必须重新收集市场、现金流、合规与退出成本证据。"
+          ],
+          "counterexample": {
+            "within_same_account": "卷41中的救子失败属于同一史家叙述，不能用商业声望覆盖其全部判断。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "角色切换与成果保全计划",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "实施有授权部分",
+          "adverse": "维持或改阶段",
+          "unknown": "先补关键条件不浪漫化退出"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-reset-unattainable-goals"
+    },
+    {
+      "id": "R02",
+      "original_case_id": "A02",
+      "title": "Dyson汽车项目退出",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-reset-unattainable-goals",
+      "trigger": "能做出原型但商业条件或继续成本不成立",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "分开工程能力、真实需求、未来代价和本人决定权限。",
+        "比较继续、缩小、暂停、退出；不因沉没投入强迫继续，也不因名企退出鼓励放弃。",
+        "设复看窗口、预算和切换条件，保留可转移成果；分别核宣布、协商、执行和验收。"
+      ],
+      "artifact": "证据缺口表、决定记录、成果保全与待执行清单",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "缺可承担退路、退出不可逆或代价未知时先补信息/缩小承诺；系统不自行解除合同。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "A02 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

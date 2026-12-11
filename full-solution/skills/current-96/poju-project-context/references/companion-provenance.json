@@ -1,0 +1,83 @@
+{
+  "version": "2026-11-28.companion-v2",
+  "authorship": "Project-authored procedures and code; public mechanisms referenced, no upstream code copied in this release",
+  "sources": [
+    {
+      "id": "E04",
+      "category": "心理与行为研究",
+      "title": "The Behaviour Change Wheel / COM-B (Michie et al., 2011)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/",
+      "checked_date": "2026-11-28",
+      "reading_scope": "摘要、行为系统定义及设计方法段落",
+      "evidence_type": "框架开发与可编码性研究",
+      "applicable_mechanism": "把行动困难区分为能力、机会和动机，尤其查外部条件",
+      "existing_skill_mapping": "restore-action-capacity; diagnose-bottleneck; build-active-options",
+      "limitation": "不是诊断量表；不能由未完成任务推断缺意志或心理疾病",
+      "reuse_or_license": "参考研究；不复制原文或代码",
+      "verification_status": "已核阅相关内容",
+      "web_reference": "turn464809494view0"
+    },
+    {
+      "id": "T01",
+      "category": "技术与评测",
+      "title": "Agent Skills Specification",
+      "url": "https://agentskills.io/specification",
+      "checked_date": "2026-11-28",
+      "reading_scope": "格式、正文、脚本/参考资料、渐进加载条款",
+      "evidence_type": "官方规范",
+      "applicable_mechanism": "先发现相关方法，再实际加载正文和必要资源；记录真实加载",
+      "existing_skill_mapping": "orchestrate-skill-system; check-skill-handoff",
+      "limitation": "格式没有自动提供日程、记忆、模型执行或协同运行时",
+      "reuse_or_license": "参考研究；不复制原文或代码",
+      "verification_status": "已核阅相关内容",
+      "web_reference": "turn563111846view3"
+    },
+    {
+      "id": "T08",
+      "category": "技术与评测",
+      "title": "Building Effective Agents (Anthropic, 2024)",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "checked_date": "2026-11-28",
+      "reading_scope": "文章开篇与工作流/Agent架构说明；未复现所有示例",
+      "evidence_type": "厂商工程经验",
+      "applicable_mechanism": "可明确约束的环节用工作流，开放推理按需要交模型",
+      "existing_skill_mapping": "core-skill-architecture; orchestrate-skill-system",
+      "limitation": "工程经验不是用户破局效果试验；旧文示例API须按当前环境再核",
+      "reuse_or_license": "参考研究；不复制原文或代码",
+      "verification_status": "已核阅相关内容",
+      "web_reference": "turn268931346view3"
+    },
+    {
+      "id": "G04",
+      "category": "GitHub方法与代码",
+      "title": "ATaiIsHere/mochi-quest",
+      "url": "https://github.com/ATaiIsHere/mochi-quest/blob/main/skills/mochi-quest/SKILL.md",
+      "checked_date": "2026-11-28",
+      "reading_scope": "真实路径Skill全文、README及scheduler.ts源码；README旧路径404后已找到真实路径",
+      "evidence_type": "公开方法+调度源码；未运行",
+      "applicable_mechanism": "目标→周期计划→日反馈→重规划事件→下次启动补处理",
+      "existing_skill_mapping": "set-action-triggers; review-outcomes; orchestrate-skill-system",
+      "limitation": "服务端发事件/标记，真正AI重规划仍需Agent接手；无全局每日任务限额；奖励、体重阈值不直接迁移",
+      "reuse_or_license": "Skill声明MIT；根完整LICENSE未找到，视为许可声明待补核",
+      "verification_status": "已核阅相关内容",
+      "web_reference": ""
+    },
+    {
+      "id": "M04",
+      "category": "访谈博客与视频",
+      "title": "The Runtime Behind Production Deep Agents (LangChain, 2026-04-20)",
+      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+      "checked_date": "2026-11-28",
+      "reading_scope": "关键结论、持久执行与长运行架构相关段落",
+      "evidence_type": "上游工程团队技术博客",
+      "applicable_mechanism": "提示/工具/Skills之下仍需持久执行、记忆、隔离和可观察性",
+      "existing_skill_mapping": "core-skill-architecture; orchestrate-skill-system",
+      "limitation": "厂商工程说明；不证明需要同时采用所有框架，更不证明人生效果",
+      "reuse_or_license": "参考研究；不复制原文或代码",
+      "verification_status": "已核阅相关内容",
+      "web_reference": "turn151380437view0"
+    }
+  ],
+  "unread_candidates_not_adopted": true,
+  "product_effect_not_certified": true
+}

@@ -1,0 +1,296 @@
+{
+  "schema_version": "poju.gap14.release.v1",
+  "version": "2026-11-28.gap14-v1",
+  "previous_methods": 100,
+  "methods": 102,
+  "previous_independent": 72,
+  "independent": 80,
+  "embedded": 22,
+  "new_capabilities": [
+    "poju-restore-action-capacity",
+    "poju-explore-possible-selves"
+  ],
+  "existing_methods_given_independent_entry": [
+    "poju-set-action-triggers",
+    "poju-redesign-access-path",
+    "poju-negotiate-interests",
+    "poju-map-causal-loops",
+    "poju-build-adoption-path",
+    "poju-reset-unattainable-goals"
+  ],
+  "upgraded_existing_methods": [
+    "poju-set-action-triggers",
+    "poju-redesign-access-path",
+    "poju-build-support-network",
+    "poju-negotiate-interests",
+    "poju-map-causal-loops",
+    "poju-build-adoption-path",
+    "poju-reset-unattainable-goals",
+    "poju-review-outcomes",
+    "poju-orchestrate-skill-system",
+    "poju-verify-tool-capabilities",
+    "poju-test-agent-outcomes",
+    "poju-evaluate-skill-system"
+  ],
+  "workflows": [
+    {
+      "gap_id": "C01",
+      "method": "poju-restore-action-capacity",
+      "title": "恢复当下行动容量",
+      "scope": "new_capability",
+      "source_ids": [
+        "E01",
+        "E02",
+        "P01",
+        "P02",
+        "P11",
+        "G02",
+        "G03",
+        "G05",
+        "V02",
+        "V03",
+        "V11",
+        "V13"
+      ]
+    },
+    {
+      "gap_id": "C02",
+      "method": "poju-explore-possible-selves",
+      "title": "试行可能的身份与方向",
+      "scope": "new_capability",
+      "source_ids": [
+        "E03",
+        "E21",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P17",
+        "P18",
+        "G01",
+        "G09",
+        "V01",
+        "V06",
+        "Q02"
+      ]
+    },
+    {
+      "gap_id": "B01",
+      "method": "poju-set-action-triggers",
+      "title": "改造环境与行动触发",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E04",
+        "P02",
+        "P19",
+        "G03",
+        "G05",
+        "G06",
+        "G08",
+        "G11",
+        "G12",
+        "G13",
+        "V07",
+        "V08",
+        "V09",
+        "V10"
+      ]
+    },
+    {
+      "gap_id": "B02",
+      "method": "poju-redesign-access-path",
+      "title": "走完资源申请与取得",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E05",
+        "E06",
+        "E18",
+        "E19",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P17",
+        "G17",
+        "K01",
+        "K02",
+        "K03",
+        "Q02",
+        "Q05",
+        "Q06"
+      ]
+    },
+    {
+      "gap_id": "B03",
+      "method": "poju-build-support-network",
+      "title": "建立有边界的持续支持",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E07",
+        "E08",
+        "E09",
+        "P11",
+        "P12",
+        "G16",
+        "V06"
+      ]
+    },
+    {
+      "gap_id": "B04",
+      "method": "poju-negotiate-interests",
+      "title": "按权力与后果选择沟通路径",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E08",
+        "E09",
+        "P12",
+        "P13",
+        "G15",
+        "G16"
+      ]
+    },
+    {
+      "gap_id": "B05",
+      "method": "poju-map-causal-loops",
+      "title": "观察系统时滞与反弹",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "P13",
+        "P14",
+        "E15",
+        "E13",
+        "K05",
+        "K06",
+        "Q06",
+        "V07",
+        "V10"
+      ]
+    },
+    {
+      "gap_id": "B06",
+      "method": "poju-build-adoption-path",
+      "title": "把机会与成果接到真实采用",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E10",
+        "P15",
+        "P16",
+        "P18",
+        "P20",
+        "G06",
+        "G17",
+        "Q02",
+        "Q06"
+      ]
+    },
+    {
+      "gap_id": "B07",
+      "method": "poju-reset-unattainable-goals",
+      "title": "切换路径与保全成果",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E11",
+        "P14",
+        "P16",
+        "G01",
+        "G07",
+        "V05",
+        "V15",
+        "Q05"
+      ]
+    },
+    {
+      "gap_id": "B08",
+      "method": "poju-review-outcomes",
+      "title": "分清成果能力代价与维持",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E01",
+        "E10",
+        "E12",
+        "E15",
+        "E18",
+        "E20",
+        "E22",
+        "P10",
+        "P20",
+        "G09",
+        "T02",
+        "T03",
+        "K09",
+        "K10"
+      ]
+    },
+    {
+      "gap_id": "D01",
+      "method": "poju-orchestrate-skill-system",
+      "title": "调度真实版本与产物",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E14",
+        "G10",
+        "G14",
+        "T02",
+        "T03",
+        "T06",
+        "K04",
+        "K08"
+      ]
+    },
+    {
+      "gap_id": "D02",
+      "method": "poju-verify-tool-capabilities",
+      "title": "核对真实执行与回执",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T07",
+        "T08",
+        "G05",
+        "G10",
+        "K01",
+        "K02",
+        "K04",
+        "K07"
+      ]
+    },
+    {
+      "gap_id": "D03",
+      "method": "poju-test-agent-outcomes",
+      "title": "设计整套系统与GPT效果比较",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E05",
+        "E13",
+        "E14",
+        "E17",
+        "E20",
+        "T03",
+        "T06",
+        "P20"
+      ]
+    },
+    {
+      "gap_id": "D04",
+      "method": "poju-evaluate-skill-system",
+      "title": "验证支持对谁何时有用",
+      "scope": "existing_method_upgrade",
+      "source_ids": [
+        "E01",
+        "E15",
+        "E16",
+        "E17",
+        "T09",
+        "T10",
+        "G14",
+        "Q03",
+        "Q04"
+      ]
+    }
+  ],
+  "effect_validation": "No real-user effect trial or deployed application integration is claimed.",
+  "source_catalog_date": "2026-11-28"
+}

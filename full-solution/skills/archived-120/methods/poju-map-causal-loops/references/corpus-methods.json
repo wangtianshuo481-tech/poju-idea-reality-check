@@ -1,0 +1,89 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-map-causal-loops",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "AO03",
+      "title": "Donella H. Meadows（多内拉·梅多斯）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-map-causal-loops",
+      "trigger": "破局不只增大投入；可改变反馈到达的位置、决策规则、系统结构或目标，从而改变行为产生方式。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "逐条路径注明究竟改了参数、信息、规则、资源关系还是目标；找实际有权操作这个位置的人或通道。"
+      ],
+      "artifact": "干预点卡：旧循环/拟改变的连接/操作权/代价/副作用/反馈信号。",
+      "observations": [
+        "检验该连接是否真实改变、是否引发反向反应；不是给“范式改变”措辞高分。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "作者明确把顺序写成暂定、例外很多；“改变观念”未必可实施，杠杆越高可能阻力越大。文章举例不能直接当本产品效果数据。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO03",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+          "kind": "系统思想原文与例证；非统一效果量验证",
+          "read_scope": "原始文章关键段落已读：12层级清单、信息流、规则、系统目标、最后限定"
+        }
+      ],
+      "mechanism": "破局不只增大投入；可改变反馈到达的位置、决策规则、系统结构或目标，从而改变行为产生方式。",
+      "limits": "作者明确把顺序写成暂定、例外很多；“改变观念”未必可实施，杠杆越高可能阻力越大。文章举例不能直接当本产品效果数据。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "B04",
+      "title": "Karl Marx，《关于费尔巴哈的提纲》，1845原稿版本英译",
+      "kind": "additional_thought_line",
+      "enabled": true,
+      "owner": "poju-map-causal-loops",
+      "trigger": "认识与实际活动、社会关系相联",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "不把用户看成孤立性格；同时研究关系、制度、生产/资源安排，观察行动是否改变处境"
+      ],
+      "artifact": "不把用户看成孤立性格；同时研究关系、制度、生产/资源安排，观察行动是否改变处境",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "不同版本须区分：1845原稿与Engels后期编辑本。哲学断言不等于产品效果数据"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "七条思想线索第4行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false
+    }
+  ]
+}

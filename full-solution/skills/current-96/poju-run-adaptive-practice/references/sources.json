@@ -1,0 +1,141 @@
+[
+  {
+    "id": "L07",
+    "title": "fsrs-rs optimizer and scheduler",
+    "url": "https://github.com/open-spaced-repetition/fsrs-rs",
+    "ref_id": "turn242386284view4",
+    "kind": "open_source",
+    "product": "FSRS",
+    "claims": [
+      "Rust实现可由已有MemoryState、间隔天数和目标保持率给下一复习状态。",
+      "可从真实复习日志优化参数；不等于本人已掌握或迁移到现实任务。"
+    ],
+    "read_scope": "README、调度与日志优化示例；未编译复现",
+    "license_or_unknown": "BSD-3-Clause（仓库当前标示；采用时固定提交并保留许可）",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L08",
+    "title": "Deck options: FSRS and workload",
+    "url": "https://docs.ankiweb.net/manual/deck-options",
+    "ref_id": "turn510251424view9",
+    "kind": "official_manual",
+    "product": "Anki",
+    "claims": [
+      "FSRS目标保持率与复习负担有取舍，提供工作量模拟。",
+      "遗忘应按Again记录，不应当Hard；更改参数是否立即重排可选。"
+    ],
+    "read_scope": "FSRS、Desired Retention、参数/重排与Simulator正文；非整个Anki手册",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L09",
+    "title": "A Trainable Spaced Repetition Model for Language Learning",
+    "url": "https://research.duolingo.com/papers/settles.acl16.pdf",
+    "ref_id": "turn950020594view3",
+    "kind": "primary_paper",
+    "product": "Duolingo HLR",
+    "claims": [
+      "2016年论文提出半衰期回归，用学习历史估计词/概念记忆并安排复习。",
+      "它的语言回忆预测与学习活动结果不能转换成本产品人生改善率。"
+    ],
+    "read_scope": "已打开11页论文；主要读取摘要、系统与模型结构，未独立复现",
+    "license_or_unknown": "论文著作权ACL；此处仅机制转述，未复制原文或确认代码许可",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L14",
+    "title": "Practice and chat-based roleplays",
+    "url": "https://support.yoodli.ai/en/articles/9550465-practice-with-yoodli",
+    "ref_id": "turn242386284view5",
+    "kind": "official_help",
+    "product": "Yoodli",
+    "claims": [
+      "情境/角色/面试问题驱动模拟，停止后保存记录并获得反馈；支持屏幕示范及本人复做。",
+      "另有文字实时对话模式，保留转录和反馈；官方注明并非长篇邮件回复练习。"
+    ],
+    "read_scope": "2026-08-27 Practice及2026-07-07 Chat正文；未实机测评",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [
+      {
+        "url": "https://support.yoodli.ai/en/articles/15862405-create-chat-based-roleplays",
+        "ref_id": "turn242386284view6"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L18",
+    "title": "Khan Academy tutor and teaching assistant",
+    "url": "https://www.khanmigo.ai/",
+    "ref_id": "turn950020594view4",
+    "kind": "official_product",
+    "product": "Khanmigo",
+    "claims": [
+      "对学习者采用引导求解，教师侧可准备目标、题目与量规等。",
+      "公开列出地区、账户与未成年人接入条件，不能默认全球用户可直接接入。"
+    ],
+    "read_scope": "官网功能与FAQ；未查内部提示词或SDK，不采用营销比较断言",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "S10",
+    "title": "US20120322043A1 Adaptively-spaced repetition learning",
+    "url": "https://patents.google.com/patent/US20120322043A1/en",
+    "product": "adaptive learning patent disclosure",
+    "kind": "patent_publication",
+    "citation_ref": "turn485627585view0",
+    "claims": [
+      "公开方案将实际回答、复习间隔与可用学习片段相连；本项目只作为技术背景，不移用其效果承诺。"
+    ],
+    "read_scope": "书目信息、Definitions/Description中可变时段和回答反馈机制；未逐项审完全部权利要求",
+    "license_or_unknown": "公开披露不是实施许可；实际算法另取已核许可FSRS或正式接口",
+    "verification_status": "primary_publication_sections_read",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S14",
+    "title": "FSRS Rust inference source snapshot",
+    "url": "https://github.com/open-spaced-repetition/fsrs-rs/blob/e5d5a43b76df4fcc550247203ac53627d0720599/src/inference.rs",
+    "product": "FSRS",
+    "kind": "licensed_source_file",
+    "claims": [
+      "本轮保存明确提交的完整推断文件及BSD许可；该文件引用同仓库模型、数据与训练模块，不是独立可运行crate。"
+    ],
+    "read_scope": "完整文件取得；复核MemoryState、推断和依赖边界，未逐个测试或编译全部函数",
+    "license_or_unknown": "BSD-3-Clause",
+    "verification_status": "file_downloaded_and_selected_code_reviewed",
+    "git_blob_sha": "ae38a683ca180fcd3b0f6689f41442094daf636c",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]

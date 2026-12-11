@@ -1,0 +1,136 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-redesign-cost-structure",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F13",
+      "title": "保持核心目标并改成本架构",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-redesign-cost-structure",
+      "trigger": "原方案太贵或依赖稀缺设备",
+      "inputs": [
+        "核心质量目标",
+        "全成本",
+        "替代设计",
+        "约束"
+      ],
+      "preconditions": [
+        {
+          "condition": "能定义不可牺牲的质量与风险底线",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "区分核心结果与原实现方式",
+        "比较结构、材料、流程和供给来源",
+        "用多结果标准核质量、成本、时间和维护"
+      ],
+      "artifact": "质量—成本—可交付比较",
+      "observations": [
+        "目标质量与可及性同时有相应证据"
+      ],
+      "branches": {
+        "supportive": "有限采用并继续观察",
+        "adverse": "承认取舍或撤回",
+        "unknown": "不把无显著差异等同已证明等效"
+      },
+      "stop_conditions": [
+        "只压单价而隐藏维护或伤害"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F13",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.changcataract.com/wp-content/uploads/2018/09/PHACOvsSICSAJOJan2007.pdf",
+          "kind": "empirical_study",
+          "read_scope": "已读这些正文、图表和讨论部分；不提取手术操作步骤。",
+          "source_limits": "实施者/专家研究；不是普通术者或所有贫困人群的独立服务评估"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN09",
+          "original_bottleneck": "原论文提出，昂贵设备、耗材、维护、培训和成熟病变限制贫困地区服务。",
+          "original_action": [
+            "从可及性瓶颈重定比较目标，不把设备先进程度等同有效服务。",
+            "108名连续符合条件患者随机分组；使用盲于分组的视力评估者。",
+            "同时记录六个月结果、时间与当时耗材/设备成本。",
+            "用其他地区试验的系统综述校正‘全面等效’叙事。"
+          ],
+          "intermediate_change": [
+            "比较从单一术式声誉转为可核的质量—时间—成本关系。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "六个月两组达到最佳矫正视力20/60者均约98%；该阈值差异不显著。",
+              "原研究当时耗材成本约15美元对70美元，病例加周转时间9.0对15.5分钟。"
+            ],
+            "attribution_limits": "均为该地/时期和专家条件；无显著差异不是严格等效证明，也不能把耗材费当完整社会成本。"
+          },
+          "transfer_limits": [
+            "先定可接受质量、统计把握度和完整成本范围；再试验本地术者与维护体系，不能照搬历史美元数。"
+          ],
+          "counterexample": "若目标是更高裸眼视力、复杂合并病或不同术者，低资源方案未必占优；降低成本不自动代表总效果更好。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "质量—成本—可交付比较",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "有限采用并继续观察",
+          "adverse": "承认取舍或撤回",
+          "unknown": "不把无显著差异等同已证明等效"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-adoption-path"
+    },
+    {
+      "id": "P03",
+      "title": "US1781541A：功能与实现分离",
+      "kind": "patent_design_question",
+      "enabled": true,
+      "owner": "poju-redesign-cost-structure",
+      "trigger": "原架构带来成本或资源门槛",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "保留功能与质量约束，比较不同实现关系、维护与能源/资源条件；检验实际可用性。"
+      ],
+      "artifact": "结构比较与验证问题",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "未制造验证不宣称安全、便宜、商业可行或自由实施。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "四件已打开的技术专利第3行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false,
+      "source_note": "原报告只读相关说明/权利要求片段；未核当前权利状态与全部家族，不作自由实施判断。"
+    }
+  ]
+}

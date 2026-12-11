@@ -1,0 +1,121 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-test-independent-performance",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F21",
+      "title": "实际回访检验会做是否会用",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-test-independent-performance",
+      "trigger": "训练/交付完成但使用未发生",
+      "inputs": [
+        "任务",
+        "产物",
+        "真实环境",
+        "行为",
+        "负担"
+      ],
+      "preconditions": [
+        {
+          "condition": "可观察使用而非只听满意表达",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "回到实际环境观察采用与阻碍",
+        "区分知道、会做、愿做、可做和持续使用",
+        "重设环境/工具/流程再检查"
+      ],
+      "artifact": "真实使用观察与最小修订",
+      "observations": [
+        "独立使用或目标状态有变化"
+      ],
+      "branches": {
+        "supportive": "保留并减少支持",
+        "adverse": "核任务价值或环境限制",
+        "unknown": "缺行为观察不推定有效"
+      },
+      "stop_conditions": [
+        "打卡或答对题被当现实采用"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F21",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://bulletin.ids.ac.uk/index.php/idsbo/article/view/3025/PDF",
+          "kind": "primary",
+          "read_scope": "已读pp.145–149，尤其L82–125：抽样复做、混淆纠正、会做未用、当地疾病分类、男性和教师信任"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-06",
+          "original_bottleneck": "技术有效并不等于家庭可及；早期监测发现部分配制错误，而且不少会配制的母亲在发病时不用。",
+          "original_action": [
+            "面对面示范后，由监测者隔一段时间要求受教者独立复做并检测样本，把教学质量与报酬连接。",
+            "发现记忆混淆后简化表达；对会做却不用的问题追加定性调查。",
+            "按当地疾病分类重新表述适用情境，纳入男性家庭决策者，并让卫生员亲见治疗实践。",
+            "将研究部门与执行部门持续对接；另比较个别与小组培训的成本、保留及实际使用。"
+          ],
+          "intermediate_change": [
+            "错误被定位为表达/记忆问题，而非笼统归责受教者。",
+            "未使用被拆为语言、资源解释、家庭许可与教师信任等可测试原因。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "参与者论文记录消息和教学的实际调整；1988原始评价摘要提供成本与使用的比较，显示规模化可以省费用，也可能保留低使用的问题。",
+            "numbers": [
+              {
+                "value": "8.51 对 15.34",
+                "unit": "塔卡/受教母亲，小组对个别教学田野成本",
+                "source_id": "E12",
+                "interpretation": "原文摘要中的训练成本，不是总卫生系统成本"
+              },
+              {
+                "value": "4.1% 对 4.5%",
+                "unit": "随访中最近两周全部腹泻事件的方案使用比例，小组对个别",
+                "source_id": "E12",
+                "interpretation": "两组差异不显著，但均很低；不能据此声称已经解决采用问题"
+              }
+            ],
+            "causal_limit": "不把全国儿童死亡下降或后来的全国ORT使用率全归因于BRAC。具体消息修改的独立因果增益，本轮未取得。"
+          },
+          "transfer_limits": [
+            "将能力复现、实际使用和最终受益分开采样。",
+            "回访者须能记录坏结果并推动改动；薪酬绑定指标时同时监控造假、排除难教对象和安全偏差。",
+            "涉及专业风险的简化必须由专业机构验证，不能凭便于记忆自行删掉技术要求。"
+          ],
+          "counterexample": {
+            "type": "documented_know_do_gap",
+            "content": "会正确配制的家庭仍不用；更廉价的小组教学在该随访中没有呈现更高使用。",
+            "source_ids": [
+              "E11",
+              "E12"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "真实使用观察与最小修订",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "保留并减少支持",
+          "adverse": "核任务价值或环境限制",
+          "unknown": "缺行为观察不推定有效"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-test-independent-performance"
+    }
+  ]
+}
