@@ -20,7 +20,7 @@
   https://services.onetcenter.org/reference/mnm/career/skills
   读取 官方Skills接口L360–412；未调用受保护API
 - LIFE012 CareerOneStop Skill gaps between two occupations API
-  https://api.careeronestop.org/api-explorer/home/index/Skillgap_GetSkillGapOccupationsByOnetCodes
+  https://api.careeronestop.org/api-explorer/home/user/Skillgap_GetSkillGapOccupationsByOnetCodes
   读取 官方API explorer页面与响应字段；未注册或调用API
 - LIFE015 Forage How tasks work
   https://eabforage.zendesk.com/hc/en-us/articles/45260139568535-How-tasks-work

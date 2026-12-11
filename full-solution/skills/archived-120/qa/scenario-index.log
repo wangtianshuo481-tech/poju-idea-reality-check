@@ -1,11 +1,1 @@
-test_all_original_methods_keep_baseline_and_extensions (__main__.LookupChecks.test_all_original_methods_keep_baseline_and_extensions) ... ok
-test_gap_and_platform_scope (__main__.LookupChecks.test_gap_and_platform_scope) ... ok
-test_local_operation_separate_from_account_connection (__main__.LookupChecks.test_local_operation_separate_from_account_connection) ... ok
-test_old_and_new_source_and_unknown (__main__.LookupChecks.test_old_and_new_source_and_unknown) ... ok
-test_query_is_bounded_and_no_execution_claim (__main__.LookupChecks.test_query_is_bounded_and_no_execution_claim) ... ok
-test_source_roles_keep_candidates_and_business_limits (__main__.LookupChecks.test_source_roles_keep_candidates_and_business_limits) ... ok
-
-----------------------------------------------------------------------
-Ran 6 tests in 0.062s
-
-OK
+Removed for public release.

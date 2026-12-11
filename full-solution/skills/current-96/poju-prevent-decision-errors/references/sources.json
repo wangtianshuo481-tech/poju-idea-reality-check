@@ -6,5 +6,5 @@
   {"id":"sec_market_access","url":"https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions/divisionsmarketregfaq-0","kind":"official staff guidance","use":"事前总暴露、错误参数、重复及授权检查的机制启发","limit":"证券市场专用要求，不自动成为本产品适用法规"},
   {"id":"nasa_fmeca","url":"https://standards.nasa.gov/node/12367","kind":"engineering guidance","use":"失效模式、后果、现有防护和持续更新","limit":"工程对象不能直接套成个人风险概率"},
   {"id":"sre_error_budget","url":"https://sre.google/workbook/error-budget-policy/","kind":"official engineering practice","use":"按观测结果调整探索与可靠性投入，避免惩罚式复盘","limit":"服务错误预算不是允许伤害、侵权或突破用户底线的额度"},
-  {"id":"launchdarkly_guarded","url":"https://launchdarkly.com/docs/home/releases/managing-guarded-rollouts","kind":"official product documentation","use":"分阶段暴露、监测、停止与恢复","limit":"人生动作常不可逆；样本不足不代表已安全"}
+  {"id":"launchdarkly_guarded","url":"https://launchdarkly.com/docs/home/user/managing-guarded-rollouts","kind":"official product documentation","use":"分阶段暴露、监测、停止与恢复","limit":"人生动作常不可逆；样本不足不代表已安全"}
 ]
