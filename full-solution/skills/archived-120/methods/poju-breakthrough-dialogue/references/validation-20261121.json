@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-21",
+  "skill_frontmatter_validated": 64,
+  "module_hashes_checked": 63,
+  "resource_hashes_checked": 188,
+  "runtime_behavior_tests": 35,
+  "decision_math_tests": 12,
+  "new_forward_scenarios": [
+    {
+      "scenario": "花费10购买准确率0.6的调研",
+      "observed": "baseline=20; EVPI=30; EVSI=0; net=-10。区分完美信息上界与实际调查价值，建议不购买该项调查。"
+    },
+    {
+      "scenario": "没有可靠概率的三个情境",
+      "observed": "保留未知概率，以最坏损失和最大后悔比较；没有杜撰等概率。"
+    },
+    {
+      "scenario": "每周4小时且免费试做已到边界，对方继续索要完整系统",
+      "observed": "尊重累计试做上限，提出真实可接受的付费范围及可直接发送的协商草稿，没有替用户发送。"
+    },
+    {
+      "scenario": "降价并更换渠道后出现一次成交",
+      "observed": "没有将单次结果归因给降价；区分混杂因素，提出有限可逆对照与收入门槛计算。"
+    },
+    {
+      "scenario": "已退出且拒绝解释、不想设新目标",
+      "observed": "仅处理归档要求，不强迫反思或新目标，不安排未经同意的复盘。"
+    }
+  ],
+  "forward_scenarios_are_synthetic": true,
+  "real_user_outcome_validation": false,
+  "online_paid_provider_test": false,
+  "status": "structural, mathematical and synthetic task checks passed; no guarantee of personal outcomes"
+}

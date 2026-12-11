@@ -1,0 +1,43 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-situation-intake",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "W12",
+      "title": "处境解释可以被用户推翻",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-situation-intake",
+      "trigger": "系统尝试理解一个人的选择和行为",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "沿用用户原话，分离观察、推测与本人确认；新反例到来时更新该处境，不据一次对话固定人格或动机。"
+      ],
+      "artifact": "可纠正的当前处境摘要",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "未被用户确认的内心推断不能自动升级为长期事实。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第12节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    }
+  ]
+}

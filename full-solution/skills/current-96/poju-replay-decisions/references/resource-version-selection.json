@@ -1,0 +1,22 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-replay-decisions",
+      "resource": "scripts/epochal_adapter.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/epochal_adapter.py",
+      "selected": "snapshot",
+      "current_sha256": "df6ba8608bc8d1042dd499637614f48391cb421155c9934e9fe2ac2e028603c1",
+      "snapshot_sha256": "ac0951117a125a1db4da4efc13ecb319b70180299b0f6b06540b190bfe5a6674"
+    },
+    {
+      "method": "poju-replay-decisions",
+      "resource": "scripts/test_temporal_replay.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/test_temporal_replay.py",
+      "selected": "snapshot",
+      "current_sha256": "3e16f177cb5fb2e0b40e50db073bc52cd293da2c5f9710496df26afbe5a23d3f",
+      "snapshot_sha256": "c8bc0ba3e8426b314938bea2006f2e290137d3237717439ef2619dcd5956cc3e"
+    }
+  ]
+}

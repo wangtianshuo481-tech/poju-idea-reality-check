@@ -1,0 +1,46 @@
+{
+  "scope": "synthetic inputs only; no real learner, material rights or effects certified",
+  "request": {
+    "as_of": "2026-11-30",
+    "spec": {
+      "assessment_id": "SYN-A",
+      "case_revision": 1,
+      "scope_revision": 1,
+      "condition_id": "COND-1",
+      "subject_id": "SYN-PERSON",
+      "target_task_family": "一页结果解释",
+      "rubric_ref": "SYN-RUBRIC",
+      "allowed_support": [
+        "screen_reader"
+      ],
+      "training_task_ids": [
+        "T-PRACTICE"
+      ],
+      "retention_min_days": 7,
+      "practice_ended_on": "2026-11-20"
+    },
+    "attempts": [
+      {
+        "attempt_id": "SYN-ATT-1",
+        "assessment_id": "SYN-A",
+        "case_revision": 1,
+        "scope_revision": 1,
+        "condition_id": "COND-1",
+        "subject_id": "SYN-PERSON",
+        "task_id": "T-NEW",
+        "purpose": "heldout",
+        "status": "observed",
+        "passed": true,
+        "evidence_refs": [
+          "SYN-PROCESS-RECORD"
+        ],
+        "observed_on": "2026-11-25",
+        "known_on": "2026-11-25",
+        "support_used": [
+          "screen_reader"
+        ],
+        "artifact_actor": "person"
+      }
+    ]
+  }
+}

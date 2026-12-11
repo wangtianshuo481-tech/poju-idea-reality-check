@@ -1,0 +1,41 @@
+[
+  {
+    "repository": "kurtmckee/feedparser",
+    "path": "feedparser/api.py",
+    "commit": "a22c5521cbb109871f1a2318948581901bd47e26",
+    "blob_sha": "8b95ed5c979466a12c96c8ca9637b4c65013e77e",
+    "git_blob_verified": true,
+    "bytes": 14432,
+    "sha256": "9176ec41c9b09ee1f255ca1790ca0a250585c221efe5ee17e41627f23de81d88",
+    "license_present": true,
+    "source_url": "https://github.com/kurtmckee/feedparser/blob/a22c5521cbb109871f1a2318948581901bd47e26/feedparser/api.py",
+    "read_scope": "complete returned file; git blob hash checked",
+    "bundled_path": "references/upstream/kurtmckee__feedparser/feedparser/api.py.txt"
+  },
+  {
+    "repository": "kurtmckee/feedparser",
+    "path": "README.rst",
+    "commit": "a22c5521cbb109871f1a2318948581901bd47e26",
+    "blob_sha": "d0d4c41c828a9229c8bb339a9778a54537fc16f2",
+    "git_blob_verified": true,
+    "bytes": 1006,
+    "sha256": "ca3c45d14c6a7f9e642ef9d5691d6e3bd241343e3aa490a1c9e788b13cb66c5b",
+    "license_present": true,
+    "source_url": "https://github.com/kurtmckee/feedparser/blob/a22c5521cbb109871f1a2318948581901bd47e26/README.rst",
+    "read_scope": "complete returned file; git blob hash checked",
+    "bundled_path": "references/upstream/kurtmckee__feedparser/README.rst"
+  },
+  {
+    "repository": "digital-go-jp/jgrants-mcp-server",
+    "path": "jgrants_mcp_server/core.py",
+    "commit": "a3bd8d62076f83d897bd2d6ad8990d568637fc66",
+    "blob_sha": "e90f45c0e9a3acb92f43a91e5bedc08e75e146bb",
+    "git_blob_verified": true,
+    "bytes": 39562,
+    "sha256": "4620ec659aa1efd403b62970f8a4cef3d0e8291b0956fbafff2cf21d92b07d73",
+    "license_present": true,
+    "source_url": "https://github.com/digital-go-jp/jgrants-mcp-server/blob/a3bd8d62076f83d897bd2d6ad8990d568637fc66/jgrants_mcp_server/core.py",
+    "read_scope": "complete returned file; git blob hash checked",
+    "bundled_path": "references/upstream/digital-go-jp__jgrants-mcp-server/jgrants_mcp_server/core.py.txt"
+  }
+]

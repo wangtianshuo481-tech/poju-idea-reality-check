@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-orchestrate-skill-system",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:T-P07",
+      "id": "T-P07",
+      "title": "Artificial intelligence assisted service provisioning and modification for delivering message-based services",
+      "url": "https://patents.google.com/patent/US10834026B2/en",
+      "reading_scope": "题录、优先权、摘要、机器人/人工交接说明、独立权利要求1（行1800—1813）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R06",
+      "id": "T-R06",
+      "title": "Habitica — HabitRPG/habitica",
+      "url": "https://github.com/HabitRPG/habitica",
+      "reading_scope": "README、LICENSE完整混合许可、服务端任务计分路径和共享scoreTask实现主要逻辑。",
+      "limitation": "游戏奖励与真实目标成果不同；HP惩罚/连带压力未必适合受挫用户；未核全部依赖、资源来源和生产安全。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

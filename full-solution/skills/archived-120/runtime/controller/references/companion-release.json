@@ -1,0 +1,40 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "previous_method_count": 104,
+  "method_count": 106,
+  "new_concept_methods": [
+    "poju-provide-emotional-support",
+    "poju-build-goal-linked-habits"
+  ],
+  "updated_existing_methods": [
+    "poju-project-context",
+    "poju-evaluate-skill-system",
+    "poju-core-skill-architecture",
+    "poju-compose-personal-methods",
+    "poju-choose-companion-intervention",
+    "poju-restore-action-capacity",
+    "poju-reconnect-after-interruption",
+    "poju-build-learning-loop",
+    "poju-diagnose-bottleneck",
+    "poju-review-outcomes",
+    "poju-deliver-next-step",
+    "poju-orchestrate-skill-system",
+    "poju-test-agent-outcomes",
+    "poju-breakthrough-dialogue",
+    "poju-set-action-triggers",
+    "poju-register-research-sources",
+    "poju-motivation-dialogue",
+    "poju-organize-avatar-context",
+    "poju-check-skill-handoff",
+    "poju-coordinate-avatars",
+    "poju-contract-stage-goals"
+  ],
+  "independent_entries": 84,
+  "embedded_entries": 22,
+  "source_rows": 66,
+  "unadopted_candidates": 7,
+  "production_integration_verified": false,
+  "real_user_effects_verified": false,
+  "historical_resources_preserved": true,
+  "emotion_habit_source_records": 73
+}

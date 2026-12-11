@@ -1,0 +1,38 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-set-action-triggers",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:H02",
+      "id": "H02",
+      "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "reading_scope": "全文方法、结果、形成时间和局限相关段落",
+      "limitation": "11项高偏倚，约三分之一无对照；前后习惯评分变化不等于致富或普遍突破效果。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H04",
+      "id": "H04",
+      "title": "Psychology of Habit",
+      "url": "https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/wood.runger.2016.pdf",
+      "reading_scope": "作者大学公开稿；自动性、情境、干预与复发章节",
+      "limitation": "综述含当时有限或未发表研究；不把单项提醒发现泛化为所有提醒有害。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H05",
+      "id": "H05",
+      "title": "Creating Exercise Habits Using Incentives: The Trade-off Between Flexibility and Routinization",
+      "url": "https://www.robmislavsky.com/publications/21526-creating-exercise-habits-using-incentives-the-tradeoff-between-flexibility-and-routinization",
+      "reading_scope": "真实论文PDF方法、结果、讨论与局限；另核作者书目页",
+      "limitation": "单一公司、付费激励与工作场所健身房；不能推导所有稳定线索都无用。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

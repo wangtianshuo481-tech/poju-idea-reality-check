@@ -1,0 +1,20 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-choose-companion-intervention",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO04",
+      "id": "EMO04",
+      "title": "Establishing and Maintaining Long-Term Human-Computer Relationships",
+      "url": "https://dam-prod.media.mit.edu/x/files/pdfs/04.bickmore-picard-tochi.pdf",
+      "reading_scope": "46页作者稿的随机分组、关系行为、30天实验结果与随访相关段落。",
+      "limitation": "旧式动画/规则界面、小样本；不能把关系评价改善直接等同运动量或人生目标改善；不与相关工作联盟论文重复算独立样本。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

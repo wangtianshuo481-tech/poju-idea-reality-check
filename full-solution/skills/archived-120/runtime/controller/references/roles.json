@@ -1,0 +1,44 @@
+{
+  "事实调查": [
+    "poju-neutral-interview",
+    "poju-map-life-timeline",
+    "poju-reconcile-accounts"
+  ],
+  "规则与争点": [
+    "poju-map-issue-evidence",
+    "poju-verify-evidence"
+  ],
+  "中立评审": [
+    "poju-hypothesis-discrimination",
+    "poju-compare-options"
+  ],
+  "支持性引导": [
+    "poju-provide-emotional-support",
+    "poju-motivation-dialogue",
+    "poju-find-exceptions"
+  ],
+  "商业验证": [
+    "poju-map-stakeholders",
+    "poju-design-small-experiment"
+  ],
+  "职业转向": [
+    "poju-plan-career-transition",
+    "poju-manage-runway"
+  ],
+  "谈判与沟通": [
+    "poju-negotiate-interests",
+    "poju-rehearse-conversation"
+  ],
+  "风险与预测": [
+    "poju-premortem",
+    "poju-calibrate-forecasts"
+  ],
+  "历史经验": [
+    "poju-case-reconstruction",
+    "poju-transfer-case-mechanisms"
+  ],
+  "行动与复盘": [
+    "poju-deliver-next-step",
+    "poju-review-outcomes"
+  ]
+}

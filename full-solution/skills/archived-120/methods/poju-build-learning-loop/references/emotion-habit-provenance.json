@@ -1,0 +1,31 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-build-learning-loop",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:H11",
+      "id": "H11",
+      "title": "The 7 Habits of Highly Effective People 官方课程与AI Coach",
+      "url": "https://www.franklincovey.com/courses/the-7-habits/",
+      "reading_scope": "七项原则、课程应用及AI Coach功能说明；未读整书",
+      "limitation": "不等于富人的七个自动小动作；厂商宣称不能证明用户因而致富。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-S03",
+      "id": "T-S03",
+      "title": "Learning Coach — cheng-dp/learning-coach-skill",
+      "url": "https://github.com/cheng-dp/learning-coach-skill",
+      "reading_scope": "SKILL.md全文124行、README、LICENSE；链接08-practice-feedback.md访问失败。",
+      "limitation": "只是技能指令与文件约定，不包含自动运行的后端/提醒服务；不是实证学习效果。",
+      "transformation_status": "licensed_skill_adaptation"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [
+    "T-S03"
+  ],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

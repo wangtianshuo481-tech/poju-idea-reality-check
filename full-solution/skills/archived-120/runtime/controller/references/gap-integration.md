@@ -1,0 +1,7 @@
+# 14项职责的接入
+
+显式意图仅作为参考接口；真实宿主可用模型或其他分类器选择，必须提供实际调用证据。restore_capacity对应当下容量；explore_identity对应方向试行；access_resources对应申请取得；support_network对应持续支持；power_communication对应有后果的沟通；intervention_review对应时滞反弹；adoption_path对应采用；switch_path对应过渡；outcome_profile对应分层复盘；effect_comparison对应现实三组设计；support_effects对应支持异质性。原有倾诉、直接交付、暂停等意图保留。
+
+按registry选方法，读取modules中对应主文与必要资源。不同时加载102项。developer方法仅用于开发/评价场景，不强加到普通求助。当前14项主责独立正文与内嵌正文对齐；资源以实际读取的文件/哈希为准。
+
+使用poju-orchestrate-skill-system的audit_gap_catalog.py核存储对应；使用其validate_gap_record.py核显式记录矛盾。它们不认证实际加载、身份、权限、回执或真实效果。由可信宿主绑定并执行，当前仅提供参考。

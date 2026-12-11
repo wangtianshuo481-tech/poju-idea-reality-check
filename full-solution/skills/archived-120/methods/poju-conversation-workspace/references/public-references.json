@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-10-26",
+  "status": "公开参考，未登录试用，未选择框架或导入第三方产品",
+  "sources": [
+    {"url":"https://cumora.ai/","read_scope":"首页角色、独立记忆、聊天协作与预览状态","limit":"宣传能力不是用户效果"},
+    {"url":"https://github.com/yetone/cumora","read_scope":"公开仓库身份与MIT标示","limit":"没有审计全部源码，不能直接推导迁移或品牌界面复用"},
+    {"url":"https://github.com/yetone/cumora/blob/main/docs/COORDINATION.md","read_scope":"共享工作去重、运行协调与复杂度片段","limit":"生产配置与效果未核"},
+    {"url":"https://today.ai/articles/capabilities","read_scope":"记忆纠改、建议与通知区别、计划和云端/本机执行边界","limit":"官方说明并非运行测试"},
+    {"url":"https://docs.langchain.com/oss/python/concepts/memory","read_scope":"线程状态、跨会话记忆与长上下文限制","limit":"技术参考，不指定必须使用LangGraph；命名空间不是授权"}
+  ]
+}

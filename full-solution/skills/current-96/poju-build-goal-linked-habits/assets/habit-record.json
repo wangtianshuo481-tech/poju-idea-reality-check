@@ -1,0 +1,28 @@
+{
+  "schema_version": "poju.goal-habit.v1",
+  "goal_ref": "synthetic-goal-1",
+  "goal_version": 1,
+  "behavior_id": "measurement-check",
+  "user_chosen": true,
+  "behavior_kind": "repeated_behavior",
+  "bottleneck": "follow_through",
+  "lifecycle": "trial",
+  "behavior": "测量结束前核对必要条件和文件标识",
+  "useful_change": "减少记录缺项，保留可用数据",
+  "cue": "本次测量结束、关闭记录窗口前",
+  "small_version": "核样本ID、单位和保存位置",
+  "normal_version": "按现场模板核样本、条件、单位、文件名和保存位置",
+  "fallback": "时间不足先保存原始记录并标明待核字段，后续在允许时间补核",
+  "review_condition": "下一批测量反馈或发现新错误时重查模板；无收益时调整",
+  "events": [
+    {
+      "event_id": "synthetic-e1",
+      "opportunity_id": "synthetic-m1",
+      "status": "completed",
+      "opportunity_occurred": true,
+      "basis": "user_report",
+      "source_ref": "synthetic-user-report-1",
+      "observed_at": "2026-11-28T14:00:00+09:00"
+    }
+  ]
+}

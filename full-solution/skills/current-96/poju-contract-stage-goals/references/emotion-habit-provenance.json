@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-contract-stage-goals",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:H02",
+      "id": "H02",
+      "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "reading_scope": "全文方法、结果、形成时间和局限相关段落",
+      "limitation": "11项高偏倚，约三分之一无对照；前后习惯评分变化不等于致富或普遍突破效果。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H15",
+      "id": "H15",
+      "title": "Behavior Change",
+      "url": "https://katherinemilkman.squarespace.com/s/behavior-change-annurev-psych-031626-111545.pdf",
+      "reading_scope": "作者公开28页稿的阶段、跟进、习惯与限制章节；PubMed核在线先行书目",
+      "limitation": "综合框架非破局AI实测；作者指出效应异质、发表偏倚及跨阶段综合干预证据不足。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

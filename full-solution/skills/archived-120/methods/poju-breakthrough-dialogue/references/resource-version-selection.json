@@ -1,0 +1,30 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "references/routing-policy.json",
+      "snapshot_variant": "references/snapshot-variants/references/routing-policy.json",
+      "selected": "snapshot",
+      "current_sha256": "7d48e3b8306bf92d125983c7cc41b2fee3d0ac8015d4b8f2472e54bb86759202",
+      "snapshot_sha256": "b54b982d8fa75c6a2df3b6c74b3754bd45d44c0b5002122f5580a3fa19e9a3e2"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "scripts/poju_runtime.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/poju_runtime.py",
+      "selected": "snapshot",
+      "current_sha256": "fc504a598e2f2c68c60b9e1bb9768c99bdfac524790f31640cec0c7e030d86c9",
+      "snapshot_sha256": "fb9fde5f0842a966a839d58027bebc526a3a9877b9053b6a4447495e4d00a1d0"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "scripts/test_catalog_integrity.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/test_catalog_integrity.py",
+      "selected": "current_retained",
+      "current_sha256": "bb46853533f95658e7fb7bca3979a6b27ccf5090f0e69d99285a1cbcdb60761a",
+      "snapshot_sha256": "ccd8f12ba71a5fd1998f4bd5181e7aaf291e480da7b49ebeec18c02895167499"
+    }
+  ]
+}

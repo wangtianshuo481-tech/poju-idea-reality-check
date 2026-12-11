@@ -1,0 +1,42 @@
+{
+  "kind": "internal_browser_qa",
+  "environment": "managed local preview; 27 existing migrations applied only to local D1",
+  "productionWrites": 0,
+  "realProviderCalls": 0,
+  "humanAcceptance": "pending_per_user",
+  "page": "http://127.0.0.1:4173/",
+  "checks": [
+    {
+      "case": "Japanese via 日语 alias",
+      "result": "passed; original unsent draft preserved"
+    },
+    {
+      "case": "Arabic via 阿拉伯语 alias",
+      "result": "passed; RTL interface with unchanged original draft"
+    },
+    {
+      "case": "Mixed Chinese/Japanese/Arabic/URL input under RTL",
+      "result": "passed after fix; textarea dir=auto, computed direction=ltr, textAlign=start, unicodeBidi=plaintext"
+    },
+    {
+      "case": "Material chooser",
+      "result": "multiple file input and URL declaration controls observed; no real upload, URL retrieval or AI submission"
+    },
+    {
+      "case": "Restore Chinese",
+      "result": "passed; original unsent draft preserved"
+    },
+    {
+      "case": "Local AI not configured",
+      "result": "honest unavailable state; start disabled; production service not tested in this check"
+    }
+  ],
+  "screenshot": "batch59/verified-workspace.jpg",
+  "screenshotSha256": "59ceefb93d3d08265aead675dfbc3f40df462658f5abf9e48f283d7100e9d2bc",
+  "limitations": [
+    "not human usability acceptance",
+    "not physical phone or screen reader testing",
+    "not native speaker review",
+    "not live model quality comparison"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-restore-action-capacity",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO01",
+      "id": "EMO01",
+      "title": "AI can help people feel heard, but an AI label diminishes this impact",
+      "url": "https://pdfs.semanticscholar.org/32be/fd3b5faf6c31c981f39dd05f71000962b27a.pdf",
+      "reading_scope": "原始PNAS论文PDF的2×2设计、参与者筛选、主要结果与讨论；未逐项核补充材料。",
+      "limitation": "美国英语、单次文字回应；人类对照为普通参与者，不是专业治疗；未验证长期成长，标签效果不构成隐瞒AI身份的理由。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H15",
+      "id": "H15",
+      "title": "Behavior Change",
+      "url": "https://katherinemilkman.squarespace.com/s/behavior-change-annurev-psych-031626-111545.pdf",
+      "reading_scope": "作者公开28页稿的阶段、跟进、习惯与限制章节；PubMed核在线先行书目",
+      "limitation": "综合框架非破局AI实测；作者指出效应异质、发表偏倚及跨阶段综合干预证据不足。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

@@ -1,0 +1,18 @@
+.rd-page { max-width: 49rem; }
+.rd-heading { margin-bottom: 1.3rem; }
+.rd-heading > a { font-size: .88rem; }
+.rd-heading h1 { margin:.55rem 0; font-size:clamp(1.75rem,3vw,2.5rem); line-height:1.2; letter-spacing:-.02em; }
+.rd-heading p { margin: .35rem 0; }
+.rd-toolbar, .rd-roles { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem; }
+.rd-toolbar { justify-content:space-between; margin-bottom:.9rem; }
+.rd-roles button[aria-pressed="true"] { color:var(--accent); background:var(--soft); border-color:currentColor; font-weight:650; }
+.rd-panel { min-width:0; }
+.rd-panel > h2 { margin:0 0 .7rem; }
+.rd-panel .ug-teacher-return { margin:0 0 1rem; }
+.rd-compose > button { justify-self:start; }
+.rd-delivery h3 { margin:0 0 .5rem; }
+.rd-history { margin-top:1rem; }
+.rd-history > summary { margin-bottom:.45rem; }
+.rd-next { margin:.85rem 0 .25rem; }
+.rd-panel .ug-pre { overflow-wrap:anywhere; }
+@media (max-width:420px) { .rd-toolbar { align-items:flex-start; gap:.7rem; } }

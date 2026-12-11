@@ -1,0 +1,6 @@
+[
+  {"id":"INC01","title":"Declaring language in HTML","url":"https://www.w3.org/International/questions/qa-html-language-declarations.en","read_at":"2026-11-26","read_scope":"language declaration and BCP 47","supports":"language tags and per-span language","limit":"not user nationality, jurisdiction or translation quality"},
+  {"id":"INC02","title":"Structural markup and right-to-left text in HTML","url":"https://www.w3.org/International/questions/qa-html-dir","read_at":"2026-11-26","read_scope":"quick answer and document direction","supports":"language and direction handled separately","limit":"needs rendered interaction checks"},
+  {"id":"INC03","title":"Unicode CLDR Part 1 Core, version 49","url":"https://www.unicode.org/reports/tr35/tr35-79/tr35.html","read_at":"2026-11-26","read_scope":"summary and likely-subtags","supports":"locale formats and heuristic defaults","limit":"heuristics may change; not identity evidence"},
+  {"id":"INC04","title":"NIST AI RMF 1.0 section 3","url":"https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/","read_at":"2026-11-26","read_scope":"section 3","supports":"context-sensitive reliability, fairness and tradeoffs","limit":"voluntary framework, revised framework in progress; not product efficacy"}
+]

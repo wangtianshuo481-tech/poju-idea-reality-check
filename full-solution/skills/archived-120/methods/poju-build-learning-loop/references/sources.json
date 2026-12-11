@@ -1,0 +1,19 @@
+[
+  {
+    "id": "IES-2007",
+    "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+    "type": "官方实践指南概述",
+    "read_scope": "已读官方页面推荐、证据分级和应用说明；未称完整PDF核读",
+    "used_for": "把学习间隔、示范与练习交替、提取和反馈设计作为可选学习安排的参考。",
+    "not_supported": "不提供本平台统一间隔、成功率、人生阈值或已验证效果。"
+  },
+  {
+    "id": "KR-2008",
+    "url": "https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf",
+    "type": "作者机构托管的原研究论文",
+    "read_scope": "已读摘要与引言/设计说明，未逐项重析结果数据；附录材料方法另读",
+    "methods_url": "https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_ScienceSupportingMaterial.pdf",
+    "used_for": "区分初次成功、延迟表现、自我预测与实际观察。",
+    "not_supported": "词汇任务研究不验证通用人生学习系统；本方法不继承原任务效果或样本阈值。"
+  }
+]

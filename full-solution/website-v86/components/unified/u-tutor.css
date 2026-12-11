@@ -1,0 +1,22 @@
+.ut-context-panel,.ut-tutor { min-width:0; border:1px solid var(--line); border-radius:10px; padding:1rem; margin-block:1rem; background:var(--surface); }
+.ut-context-panel summary { cursor:pointer; font-weight:600; font-size:.93rem; line-height:1.6; }
+.ut-context-fields { display:grid; gap:.8rem; margin-block:1rem; }
+.ut-context-fields label { display:grid; gap:.4rem; font-size:.88rem; line-height:1.5; }
+:is(.ut-context-fields,.ut-question) :is(textarea,input[type=number]) { box-sizing:border-box; width:100%; min-width:0; padding:.65rem .75rem; border:1px solid var(--line); border-radius:7px; font:inherit; color:var(--ink); background:var(--surface); }
+:is(.ut-context-fields,.ut-question) textarea { line-height:1.7; resize:vertical; }
+:is(.ut-context-panel,.ut-tutor) :is(button,input,textarea,a):focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.ut-tutor h3 { margin:0 0 .5rem; font-size:1.05rem; }
+.ut-question { display:grid; gap:.7rem; margin-block:1rem; }
+.ut-question>label:first-child { font-weight:600; font-size:.9rem; }
+.ut-thread { margin-block-start:1.5rem; }
+.ut-thread h4 { font-size:.96rem; }
+.ut-turn { border-top:1px solid var(--line); padding-block:1.1rem; }
+.ut-turn-head { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; font-size:.8rem; }
+.ut-prose { white-space:pre-wrap; overflow-wrap:anywhere; font:inherit; line-height:1.75; }
+.ut-answer { margin-block:.9rem; padding:.9rem 1rem; background:var(--surface); border-inline-start:3px solid var(--accent); }
+.ut-answer>p { margin-block:.5rem; font-size:.92rem; line-height:1.7; }
+.ut-turn details { margin-block:.65rem; font-size:.88rem; }
+.ut-turn summary { cursor:pointer; color:var(--muted); }
+.ut-turn blockquote { border-inline-start:2px solid var(--line); margin-inline:0; padding-inline-start:.8rem; white-space:pre-wrap; line-height:1.7; }
+.ut-turn blockquote footer { color:var(--muted); margin-block-start:.3rem; font-size:.8rem; }
+@media(max-width:640px) { .ut-answer { padding:.7rem; } .ut-context-panel,.ut-tutor { padding:.85rem; } }

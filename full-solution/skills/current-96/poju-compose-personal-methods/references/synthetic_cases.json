@@ -1,0 +1,58 @@
+{
+  "scope": "synthetic inputs only; no real learner, material rights or effects certified",
+  "request": {
+    "method_id": "SYN-METHOD",
+    "version": 1,
+    "case_revision": 1,
+    "current_case_revision": 1,
+    "scope_revision": 1,
+    "current_scope_revision": 1,
+    "purpose": "把任务说明转成产物检查表",
+    "inputs": [
+      "任务说明"
+    ],
+    "outputs": [
+      "可核对清单"
+    ],
+    "acceptance": [
+      "每项对应具体任务要求"
+    ],
+    "limits": [
+      "不执行外部动作"
+    ],
+    "stop_conditions": [
+      "缺任务说明先交回"
+    ],
+    "materials": [
+      {
+        "id": "SYN-M1",
+        "source_ref": "SYN-SOURCE",
+        "locator": "示例第一段",
+        "available": true,
+        "use_status": "allowed_for_named_scope"
+      }
+    ],
+    "steps": [
+      {
+        "id": "STEP1",
+        "instruction": "从任务中提取明确要求",
+        "source_ids": [
+          "SYN-M1"
+        ]
+      }
+    ],
+    "tool_requirements": [
+      {
+        "id": "text_reader",
+        "available": true,
+        "scope_authorized": true
+      }
+    ],
+    "training_examples": [
+      "EX-TRAIN"
+    ],
+    "heldout_examples": [
+      "EX-NEW"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_scope": "all synthetic example, not actual tool/user facts",
+  "context_revision": 1,
+  "scope": {
+    "account_id": "SYNTHETIC-ACCOUNT",
+    "item_id": "SYNTHETIC-ITEM",
+    "avatar_id": null
+  },
+  "inventory": {
+    "context_revision": 1,
+    "inventory_ref": "HOST-INV",
+    "tools": [
+      {
+        "tool_id": "draft",
+        "operations": [
+          "create"
+        ],
+        "available": true,
+        "compatible": true,
+        "dependencies_ready": true
+      }
+    ],
+    "method_bindings": []
+  },
+  "requirements": [
+    {
+      "requirement_id": "R1",
+      "tool_id": "draft",
+      "operation": "create",
+      "external_effect": false,
+      "operation_id": "OP1",
+      "input_fingerprint": "SHA-A"
+    }
+  ]
+}

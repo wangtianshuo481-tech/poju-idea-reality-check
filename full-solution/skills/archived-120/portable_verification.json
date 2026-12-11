@@ -1,0 +1,45 @@
+{
+  "content_integrity": {
+    "manifest_files_verified": 1392,
+    "canonical_main_files_verified": 119,
+    "canonical_resources_verified": 1150,
+    "python_files_syntax_checked": 128,
+    "catalog_phase_coverage_verified": true,
+    "current_runtime_catalog_matches": true
+  },
+  "portable_runtime_smoke": {
+    "canonical_methods_loaded": 119,
+    "explicit_intent_routes_checked": 9,
+    "pause_and_external_action_boundaries_checked": true,
+    "external_accounts_used": 0,
+    "model_calls": 0
+  },
+  "local_suites": [
+    {
+      "suite": "opportunity-signals",
+      "script": "methods/poju-track-opportunity-signals/scripts/test_signals.py",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "suite": "service-cases",
+      "script": "methods/poju-resolve-service-cases/scripts/test_service_cases.py",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "suite": "scenario-index",
+      "script": "methods/poju-operate-real-world-scenarios/scripts/test_lookup.py",
+      "returncode": 0,
+      "passed": true
+    },
+    {
+      "suite": "expanded-catalogue",
+      "script": "runtime/controller/scripts/test_research_expansion_catalog.py",
+      "returncode": 0,
+      "passed": true
+    }
+  ],
+  "main_application_tested": false,
+  "live_connectors_tested": false
+}

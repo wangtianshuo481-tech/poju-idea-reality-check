@@ -1,0 +1,13 @@
+.uci-panel{margin:14px 0;border:1px solid var(--line,#d9e0eb);border-radius:10px;background:var(--surface,#fff)}
+.uci-panel>summary{cursor:pointer;padding:10px 14px;font-weight:600}
+.uci-panel summary:focus-visible{outline:2px solid var(--accent,#4338ca);outline-offset:2px}
+.uci-body{padding:0 14px 10px;min-width:0}
+.uci-body p{margin:6px 0}
+.uci-receipt,.uci-confirm{border-top:1px solid var(--line,#d9e0eb);margin:10px 0;padding:8px 0}
+.uci-title,.uci-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.uci-actions{margin-top:8px}
+.uci-panel progress{width:100%;display:block;margin:4px 0 8px;accent-color:var(--accent,#4338ca)}
+.uci-conflicts{max-height:12rem;overflow:auto;overflow-wrap:anywhere;padding-inline-start:1.5em}
+.uci-history{margin-top:8px;font-size:.88em}
+.uci-history>summary{cursor:pointer;color:var(--muted,#526079)}
+.uci-status:empty{display:none}

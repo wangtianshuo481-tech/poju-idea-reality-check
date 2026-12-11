@@ -1,0 +1,10 @@
+[
+  {"id":"reason2000","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/","kind":"theoretical/practice article","use":"改变出错条件，并兼顾预防与容错","limit":"医疗及高可靠性讨论不直接证明人生助手效果"},
+  {"id":"baron1988","url":"https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf","kind":"experiments","use":"区分事前决策依据与事后结果","limit":"特定任务的评价偏差，不证明某选择永远正确"},
+  {"id":"buffett2024","url":"https://www.berkshirehathaway.com/letters/2024ltr.pdf","kind":"practitioner primary account","use":"承认判断会错，并及时纠正","limit":"单一投资组织经验，非全人群因果证据"},
+  {"id":"buffett2023","url":"https://www.berkshirehathaway.com/letters/2023ltr.pdf","kind":"practitioner primary account","use":"关注重大永久损失与长期存续","limit":"不搬运成每阶段必须盈利或拒绝一切风险"},
+  {"id":"sec_market_access","url":"https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions/divisionsmarketregfaq-0","kind":"official staff guidance","use":"事前总暴露、错误参数、重复及授权检查的机制启发","limit":"证券市场专用要求，不自动成为本产品适用法规"},
+  {"id":"nasa_fmeca","url":"https://standards.nasa.gov/node/12367","kind":"engineering guidance","use":"失效模式、后果、现有防护和持续更新","limit":"工程对象不能直接套成个人风险概率"},
+  {"id":"sre_error_budget","url":"https://sre.google/workbook/error-budget-policy/","kind":"official engineering practice","use":"按观测结果调整探索与可靠性投入，避免惩罚式复盘","limit":"服务错误预算不是允许伤害、侵权或突破用户底线的额度"},
+  {"id":"launchdarkly_guarded","url":"https://launchdarkly.com/docs/home/releases/managing-guarded-rollouts","kind":"official product documentation","use":"分阶段暴露、监测、停止与恢复","limit":"人生动作常不可逆；样本不足不代表已安全"}
+]

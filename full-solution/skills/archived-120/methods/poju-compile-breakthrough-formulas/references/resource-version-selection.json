@@ -1,0 +1,23 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "references/formula-contract.md",
+      "snapshot_variant": "references/snapshot-variants/references/formula-contract.md",
+      "selected": "current_retained",
+      "current_sha256": "8469ca2ac870242199d12ac0a9c9ab700627d04594d3bfb29b8d8f07d6813b3e",
+      "snapshot_sha256": "c61cff5147e581839c16cb468c8fca4e8b3f39360869a27a29763b57e5ea4238"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "scripts/find_formulas.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/find_formulas.py",
+      "selected": "merged_query_and_current_case_refinements",
+      "current_sha256": "900a4895dfc14f2aa9249436162127ef07241d12a27b78d830596b222211c9a6",
+      "snapshot_sha256": "a6364377d73bf4a4f440c810a1f337dcb11b7f338a45d3b0e0dc785ed5cf13af",
+      "merged_sha256": "14135aa95b64e007bc940723d89232677c9d8ea2872fe71141bf6ab65e72a986"
+    }
+  ]
+}

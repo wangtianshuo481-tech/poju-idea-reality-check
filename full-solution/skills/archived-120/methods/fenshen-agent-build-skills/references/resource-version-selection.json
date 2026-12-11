@@ -1,0 +1,22 @@
+{
+  "source_snapshot": "2026-11-27",
+  "notice": "条目中的“本轮已读”等继承2026-11-27研究记录；本次重读方法操作字段及版本增量，不据此声称重新全文读过其所有原典。新增外部来源核查另列。",
+  "records": [
+    {
+      "method": "fenshen-agent-build-skills",
+      "resource": "references/a01-architecture.md",
+      "snapshot_variant": "references/snapshot-variants/references/a01-architecture.md",
+      "selected": "snapshot",
+      "current_sha256": "f9fa836c193894857d7443d77a26198f17f9f06db39f618a3b0bb26e0a7e1e83",
+      "snapshot_sha256": "e244e2fad7e4a0496d59bad2c027039fc14dbe6307eccd2672b9b46e23efa1c3"
+    },
+    {
+      "method": "fenshen-agent-build-skills",
+      "resource": "references/contracts.md",
+      "snapshot_variant": "references/snapshot-variants/references/contracts.md",
+      "selected": "snapshot",
+      "current_sha256": "2d1275ffbd2577e31f9b6681faba32dfc2449d22bed7cc7398e4bf6d91b0a8b3",
+      "snapshot_sha256": "108ee1cd8e473d11def027bbea5bdc0843eddf31bcddceb763a1c85d8156bd06"
+    }
+  ]
+}

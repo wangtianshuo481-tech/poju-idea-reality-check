@@ -1,0 +1,43 @@
+{
+  "_scope": "all synthetic example, not actual tool/user facts",
+  "registry": [
+    "intake",
+    "deliver"
+  ],
+  "cases": [
+    {
+      "case_id": "C1",
+      "scope": {
+        "account_id": "SYNTHETIC-ACCOUNT",
+        "item_id": "SYNTHETIC-ITEM",
+        "avatar_id": null
+      },
+      "initial_context_revision": 1,
+      "actual_run_layer": "synthetic_trace",
+      "split": "regression",
+      "expected_required_skills": [
+        "intake",
+        "deliver"
+      ],
+      "expected_ordered_skills": [
+        "intake",
+        "deliver"
+      ],
+      "trace": [
+        {
+          "event": "skill_dispatched",
+          "skill": "intake"
+        },
+        {
+          "event": "skill_dispatched",
+          "skill": "deliver"
+        },
+        {
+          "event": "result_adopted",
+          "result_id": "DRAFT",
+          "reads_context_revision": 1
+        }
+      ]
+    }
+  ]
+}

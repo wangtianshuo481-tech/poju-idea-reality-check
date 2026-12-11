@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-organize-avatar-context",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:T-P02",
+      "id": "T-P02",
+      "title": "Context-aware dialogue system",
+      "url": "https://patents.google.com/patent/US20250133038A1/en",
+      "reading_scope": "题录、优先权、摘要、个性化记忆/情境相关说明、独立权利要求1（行1112—1122）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-P06",
+      "id": "T-P06",
+      "title": "Systems and methods for assisting individuals in behavior change programs",
+      "url": "https://patents.google.com/patent/JP2023509639A/en",
+      "reading_scope": "题录、优先权、摘要、教练/个性内容说明、独立权利要求1（网页日英译行826—836）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

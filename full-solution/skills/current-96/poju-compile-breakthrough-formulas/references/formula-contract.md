@@ -1,0 +1,13 @@
+# 公式编译与实际应用契约
+
+区分描述公式、变化测量、机制假说和决策程序。历史前后变化不能直接当作方法净因果效果。
+
+每项可用程序包含formula_id、source_claim_refs、source_read_level、trigger、required_conditions、actions、artifact_template、observations、branches、stop_conditions。branches必须含supportive、adverse和unknown。必要条件使用met/not_met/unknown/not_applicable。来源阅读层级仅metadata时，不能形成可用效果主张。
+
+真实前态、过程、后态及竞争解释保存在研究记录中，脚本不核验原文支持，不生成作品完整度或人物能力分。查到相同机制时增加实例、条件和反例，不复制为新Skill。新增机制卡与新增可调用Skill分别计数。
+
+产物模板只填有证据的输入。未知条件时先做判别问题和可独立准备，未满足条件时说明受阻项与可调整路径。合同额不是现金，合作意向不是承诺，已写好计划不是执行，用户未回复不是失败。
+
+检查器区分operation=compile_new与apply_existing。编制新式的原文阅读不足时返回needs_source_reading_for_new_formula。复用已登记公式时核真实目录ID与current_task_evidence_refs，保留历史来源尚未新核的说明；不要让每个普通草稿都必须重新研读历史原著。两种状态都不表示已经执行或方法已有因果验证。
+
+对每轮更新记录旧原型、具体增补、来源和验证状态。用其他国家、时代、领域的相近或失败过程反查，保留负面和未知；之后再检查当前客户实际表现。

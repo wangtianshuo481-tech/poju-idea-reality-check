@@ -1,0 +1,7 @@
+# Personal material skip and submission repair
+
+The personal-material action was an endless required loop: saving created the next required version immediately; deferring the action left it current. A second submission of unchanged text failed with an unhelpful validation message.
+
+Saving or deferring now enters review with a specific acknowledgement. A subsequent draft is offered separately and opens only after an explicit user choice. Skipped drafts remain locally recoverable within the same application target. Previously saved originals and all prior versions are preserved. Short nonempty personal notes are accepted; the arbitrary 12-character minimum and unchanged-text rejection are removed. Skip/help requests omit unsubmitted file/text payloads, and skipping does not validate a file. Empty completion, other-owner files, reference snapshots presented as personal work, version conflicts and unknown-write replay protections remain enforced.
+
+Validation: actual current request handlers with SQLite fixtures, including the exact reported text 有日语n2成绩和有留学经验, unchanged resubmission, N2, first skip without any material, later skip, file ownership, and preserved histories. React event harness checks that skip exits the form and that explicit resume recovers the unsent note. No production student actions or real model calls. This does not restore the still-missing cloud AI credentials.

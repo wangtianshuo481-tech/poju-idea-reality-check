@@ -1,0 +1,57 @@
+{
+  "snapshot": "R20261025",
+  "collected_date": "2026-10-25",
+  "classification": "internal_project",
+  "corpus_sha256": "1f91e61033ed328cfd4ac3c3379234b62a763fc7aa4e411c9dad7084646bf163",
+  "raw_web_extracts_included": false,
+  "stats": {
+    "research_date": "2026-10-25",
+    "queries": 96,
+    "candidate_urls": 1062,
+    "selected_source_pages": 279,
+    "obtained_pages": 237,
+    "limited_pages": 42,
+    "methods": 36,
+    "key_research_notes": 81,
+    "patent_publications": 32,
+    "patent_obtained": 30,
+    "product_component_records": 34,
+    "skill_designs": 12,
+    "source_groups": {
+      "核心论文": 44,
+      "认知与方法": 62,
+      "专利": 32,
+      "扩展技术论文": 93,
+      "技术文档": 15,
+      "科学发现": 5,
+      "推理模型": 3,
+      "认知证据补充": 6,
+      "技术规范": 4,
+      "产品方案": 9,
+      "通用Agent基线": 6
+    }
+  },
+  "interpretation": "候选URL不等于论文数；主要为摘要和页面相关段落；产品迁移为分析建议。",
+  "retrieval_indices": {
+    "candidates": [
+      {
+        "file": "candidates-1.json",
+        "sha256": "508935632bc67e25d04babc9e983f8a4fe2679c4e8aaa9ec92f5b7d7ab549708",
+        "bytes": 153563
+      },
+      {
+        "file": "candidates-2.json",
+        "sha256": "ee5efd857eba4548ac74f9ec0eb989e52d99a8e3376e0762fb5767d102747678",
+        "bytes": 113743
+      }
+    ],
+    "queries": [
+      {
+        "file": "queries.json",
+        "sha256": "acb51293f03f14bd5d1f3d1af33740fdc559c3671d2787f548208860f63a7440",
+        "bytes": 15738
+      }
+    ]
+  },
+  "original_analysis_json_sha256": "b8928cca583888e2f9e9c43d9e12edac90f4e7048ccce45a83eb97ee7d72861c"
+}

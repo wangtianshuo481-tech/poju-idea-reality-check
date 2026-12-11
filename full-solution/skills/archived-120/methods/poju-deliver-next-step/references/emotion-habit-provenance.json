@@ -1,0 +1,20 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-deliver-next-step",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:H03",
+      "id": "H03",
+      "title": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10463283.2024.2334563",
+      "reading_scope": "出版方被检索到的完整摘要与书目信息；abs/full两次打开403，OSF未访问成功",
+      "limitation": "本轮未读正文；不将执行意图等同习惯自动性，也不引用未核子组细节。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

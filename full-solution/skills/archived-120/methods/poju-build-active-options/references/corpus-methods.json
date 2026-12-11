@@ -1,0 +1,41 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-build-active-options",
+  "units": [
+    {
+      "id": "O02",
+      "title": "被动与主动选择",
+      "kind": "latest_order_agency_error_rule",
+      "enabled": true,
+      "owner": "poju-build-active-options",
+      "trigger": "当前依赖他人决定或没有合法入口",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "核可控、可影响、需支持与只能观察部分；做有界请求、入口核实和不依赖同一人的备选，配合理等待。"
+      ],
+      "artifact": "可用的入口材料与下一信号",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "不以勤奋、催促、冒险或发送数量代替主动选择。"
+      ],
+      "source_context": {
+        "document": "破局AI_秩序主动性与防错_研究及升级方案_20261127.md",
+        "sha256": "80bd37e8c67290e708ce9ff0418bbb2732c260930660dab7661eba61460adf08",
+        "locator": "被动与主动选择",
+        "reading_scope": "current user intent and existing method implementation"
+      },
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    }
+  ]
+}

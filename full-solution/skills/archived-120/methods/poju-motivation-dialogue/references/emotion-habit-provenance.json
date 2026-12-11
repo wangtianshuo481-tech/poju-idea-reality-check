@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-motivation-dialogue",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO08",
+      "id": "EMO08",
+      "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41886588/",
+      "reading_scope": "2026期刊原始摘要；另读2025作者预印本，明确分开版本，未冒充期刊全文。",
+      "limitation": "主要是意愿与判断，不等于长期真实关系结果；2025 arXiv v1仅2实验1604人，不能混数。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-S11",
+      "id": "T-S11",
+      "title": "life-coach — SkillMedev/skills（旧来源G08复核）",
+      "url": "https://github.com/SkillMedev/skills/blob/main/skills/life-coach/SKILL.md",
+      "reading_scope": "真实SKILL.md全文，经GitHub文件接口读取；根LICENSE；与旧来源矩阵G08对应。",
+      "limitation": "每次对话强制一个动作和期限、置信度必须≥7、默认90天/每周、先问永不建议等规则不能无条件迁移。",
+      "transformation_status": "licensed_skill_adaptation"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

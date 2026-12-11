@@ -1,0 +1,3 @@
+# v28 — Accept search while initial catalogue loads
+
+During the actual v27production desktop flow, typing and submitting a new query immediately after opening the library was ignored because Finder.search returned while the original request was loading. Removed this gate: the existing read controller aborts the obsolete initial query and loads the submitted filter, with no write or permission changes. The pager retains its separate double-click/loading guards. Added an actual Finder harness case submitting東京情報大学while initialloading:true; retained old pagination/race/retry tests. All v27workspace/roster/source/publication behaviour retained. Same original Site and audience. Subsequent production verification recorded in WORKLOG.

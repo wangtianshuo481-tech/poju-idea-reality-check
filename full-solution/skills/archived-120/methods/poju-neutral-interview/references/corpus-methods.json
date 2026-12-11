@@ -1,0 +1,42 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-neutral-interview",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "H01",
+      "title": "确认说话用途",
+      "kind": "earlier_human_understanding_method",
+      "enabled": true,
+      "owner": "poju-neutral-interview",
+      "trigger": "用户表达困扰，当前是想被听见、核查事实还是推进，尚不清楚",
+      "inputs": [
+        "当轮语境、用户意图、相关事实与反馈"
+      ],
+      "steps": [
+        "用一句话重述，再给最多一个会改变处理方式的问题。用户否认后立即纠正"
+      ],
+      "artifact": "用一句话重述，再给最多一个会改变处理方式的问题。用户否认后立即纠正",
+      "observations": [
+        "检查实际产物与下一信号"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "用户想暂停，或已经清楚说明希望做什么"
+      ],
+      "source_context": {
+        "document": "破局AI_人性理解与现实破局_深度研究报告.md",
+        "sha256": "cf776e58d20970ba73bcf4d7ec00d9563a57a8509749ed518b4412bc1578243e",
+        "locator": "第10节六张方法卡第1行",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-review-outcomes",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO02",
+      "id": "EMO02",
+      "title": "AI Companions Reduce Loneliness",
+      "url": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "reading_scope": "作者稿五项研究概览，研究3方法、失访与一周结果，研究4机制及总讨论。",
+      "limitation": "急性缓解不等于持久改善；纵向样本有付费激励及差异失访。中介不单凭相关分析确证因果。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H06",
+      "id": "H06",
+      "title": "Megastudies improve the impact of applied behavioural science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822539/",
+      "reading_scope": "全文摘要、方案比较、干预后效果和方法相关段落",
+      "limitation": "健身链自愿参与者；方案有多组件和比较偏差，签到不等于自动性或人生突破。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

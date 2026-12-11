@@ -1,0 +1,28 @@
+{
+  "_scope": "all synthetic example, not actual tool/user facts",
+  "stage_id": "S1",
+  "stage_title": "完成第一步",
+  "stage_version": 1,
+  "report_context_revision": 1,
+  "current_context_revision": 1,
+  "contract_confirmed": true,
+  "stage_target_achieved": true,
+  "all_budgeted_work_complete": true,
+  "work_progress_percent": 100,
+  "hard_gates_status": "passed",
+  "required_items_status": "passed",
+  "critical_unknown_count": 0,
+  "raw_metric": {
+    "baseline": 20,
+    "current": 30,
+    "target": 30,
+    "unit": "单位"
+  },
+  "parent_stage_share": 0.05,
+  "parent_plan_progress_percent": 5,
+  "parent_budget_frozen": true,
+  "previous_stage": {
+    "target_achieved": true
+  },
+  "next_step": "核对下一步所需条件"
+}

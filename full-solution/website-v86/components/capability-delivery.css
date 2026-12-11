@@ -1,0 +1,12 @@
+.cap-delivery{margin:16px 0;border:1px solid var(--st-border,#d8dce6);border-radius:12px;padding:12px;background:var(--st-paper,#fff);max-width:100%;overflow-wrap:anywhere}
+.cap-delivery>summary{cursor:pointer;font-weight:600;padding:4px;min-height:32px}
+.cap-delivery fieldset{border:0;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.cap-delivery label{display:grid;gap:6px;margin:10px 0}
+.cap-delivery select{width:100%;max-width:100%;min-height:44px;border:1px solid #b9c0d0;border-radius:8px;background:inherit;color:inherit;padding:8px}
+.cap-delivery label:has(input[type=checkbox]){display:flex;align-items:flex-start;gap:8px;line-height:1.6}
+.cap-delivery input[type=checkbox]{margin-top:6px;flex-shrink:0}
+.cap-delivery button{margin:6px 8px 6px 0;min-height:44px}
+.cap-delivery details details{margin:12px 0}
+.cap-delivery code{overflow-wrap:anywhere;white-space:normal;font-size:.85em}
+.cap-delivery [role=alert]{color:#a52727}
+.cap-delivery :focus-visible{outline:3px solid #3677c8;outline-offset:3px}
