@@ -1,0 +1,6297 @@
+[
+  {
+    "id": "SOC-S01",
+    "title": "有事件才出现的晨间简报",
+    "source_ids": [
+      "SOC002",
+      "SOC004"
+    ],
+    "owner_methods": [
+      "poju-connect-opportunity-feedback",
+      "poju-coordinate-daily-capacity"
+    ],
+    "input": "本人设定目标与投递时段",
+    "deliverable": "一条真实新机会、一个可做动作、一个未结事项",
+    "failure_or_boundary": "无变化日安静，不用无关行业新闻填充",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S01",
+    "inputs": "本人设定目标与投递时段",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "无变化日安静，不用无关行业新闻填充",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC002",
+        "role": "product_process_reference",
+        "read_scope": "官方文档L14–15、L51–108；未操作账号"
+      },
+      {
+        "source_id": "SOC004",
+        "role": "product_process_reference",
+        "read_scope": "官方文档L16–68；图片为产品演示"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "保存触发条件、范围、投递目标",
+        "failure_branch": "无变化日安静，不用无关行业新闻填充"
+      },
+      {
+        "order": 2,
+        "action": "干跑检查有事和无事两种日子",
+        "failure_branch": "无变化日安静，不用无关行业新闻填充"
+      },
+      {
+        "order": 3,
+        "action": "跨两次运行核状态后再启用",
+        "failure_branch": "无变化日安静，不用无关行业新闻填充"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S02",
+    "title": "公开机会页变化后再唤醒分析",
+    "source_ids": [
+      "SOC003"
+    ],
+    "owner_methods": [
+      "poju-connect-opportunity-feedback",
+      "poju-run-receipt-workflows"
+    ],
+    "input": "获准公开页面和上次版本",
+    "deliverable": "只报告真实变更与当前适用条件",
+    "failure_or_boundary": "页面读取失败不当机会消失；不把静态轮询等同推送",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S02",
+    "inputs": "获准公开页面和上次版本",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "页面读取失败不当机会消失；不把静态轮询等同推送",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC003",
+        "role": "product_process_reference",
+        "read_scope": "同一routine页L86–93；该锚点与SOC002同一来源"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "把确定性检查写成小脚本",
+        "failure_branch": "页面读取失败不当机会消失；不把静态轮询等同推送"
+      },
+      {
+        "order": 2,
+        "action": "持久化上次结果并检测变化",
+        "failure_branch": "页面读取失败不当机会消失；不把静态轮询等同推送"
+      },
+      {
+        "order": 3,
+        "action": "需要权限或异常时交回Agent",
+        "failure_branch": "页面读取失败不当机会消失；不把静态轮询等同推送"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S03",
+    "title": "会前15分钟补齐上次未结承诺",
+    "source_ids": [
+      "SOC005",
+      "SOC030"
+    ],
+    "owner_methods": [
+      "poju-coordinate-meetings-and-promises"
+    ],
+    "input": "日历当前会议与可读历史",
+    "deliverable": "有出处的未决事项和会议问题",
+    "failure_or_boundary": "会议取消或改期后旧简报失效",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S03",
+    "inputs": "日历当前会议与可读历史",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "会议取消或改期后旧简报失效",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC005",
+        "role": "product_process_reference",
+        "read_scope": "官方文档L23–63"
+      },
+      {
+        "source_id": "SOC030",
+        "role": "product_process_reference",
+        "read_scope": "官网L48–69、L83–113、L144–164；X制作人帖作发现"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核日历中的目标会议",
+        "failure_branch": "会议取消或改期后旧简报失效"
+      },
+      {
+        "order": 2,
+        "action": "拉取获准的历史与公开参会人信息",
+        "failure_branch": "会议取消或改期后旧简报失效"
+      },
+      {
+        "order": 3,
+        "action": "按预设提前量生成简报",
+        "failure_branch": "会议取消或改期后旧简报失效"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S04",
+    "title": "录屏示范报销后生成待核流程",
+    "source_ids": [
+      "SOC008"
+    ],
+    "owner_methods": [
+      "poju-operate-real-world-scenarios",
+      "poju-make-editable-deliverables"
+    ],
+    "input": "本人提供的示范及原收据",
+    "deliverable": "动作、表字段、判断点与缺失条件",
+    "failure_or_boundary": "看见按钮不代表能操作；缺金额不补造",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S04",
+    "inputs": "本人提供的示范及原收据",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "看见按钮不代表能操作；缺金额不补造",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC008",
+        "role": "product_process_reference",
+        "read_scope": "官方产品页L20–75；未观看其嵌入视频"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "读取用户提供的示范并标出处",
+        "failure_branch": "看见按钮不代表能操作；缺金额不补造"
+      },
+      {
+        "order": 2,
+        "action": "拆动作、输入及判断点",
+        "failure_branch": "看见按钮不代表能操作；缺金额不补造"
+      },
+      {
+        "order": 3,
+        "action": "澄清缺失后保存方法并试跑",
+        "failure_branch": "看见按钮不代表能操作；缺金额不补造"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S05",
+    "title": "一句长期语气反馈成为可改偏好",
+    "source_ids": [
+      "SOC013"
+    ],
+    "owner_methods": [
+      "poju-provide-emotional-support",
+      "poju-organize-avatar-context"
+    ],
+    "input": "本人反馈与适用范围",
+    "deliverable": "明确可修改的偏好条目",
+    "failure_or_boundary": "一次性请求不自动永久化；身份未核不改本人偏好",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S05",
+    "inputs": "本人反馈与适用范围",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "一次性请求不自动永久化；身份未核不改本人偏好",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC013",
+        "role": "product_process_reference",
+        "read_scope": "官方知识库L131–144"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "识别本次要求还是长期偏好",
+        "failure_branch": "一次性请求不自动永久化；身份未核不改本人偏好"
+      },
+      {
+        "order": 2,
+        "action": "显示持久化的偏好候选",
+        "failure_branch": "一次性请求不自动永久化；身份未核不改本人偏好"
+      },
+      {
+        "order": 3,
+        "action": "允许修改、关闭并传播更新",
+        "failure_branch": "一次性请求不自动永久化；身份未核不改本人偏好"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S06",
+    "title": "旧记忆纠错传播到接下来任务",
+    "source_ids": [
+      "SOC007",
+      "SOC012"
+    ],
+    "owner_methods": [
+      "poju-organize-avatar-context",
+      "poju-run-receipt-workflows"
+    ],
+    "input": "本人纠正和原始来源",
+    "deliverable": "当前事实版本及受影响任务清单",
+    "failure_or_boundary": "过去主题回忆不可充当精确日期证据",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S06",
+    "inputs": "本人纠正和原始来源",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "过去主题回忆不可充当精确日期证据",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC007",
+        "role": "product_process_reference",
+        "read_scope": "官方文档L14–28、L54–74"
+      },
+      {
+        "source_id": "SOC012",
+        "role": "product_process_reference",
+        "read_scope": "官方知识库L131–161；未读取私人日记"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "分开本人事实与团队共享信息",
+        "failure_branch": "过去主题回忆不可充当精确日期证据"
+      },
+      {
+        "order": 2,
+        "action": "显示来源并让用户修正",
+        "failure_branch": "过去主题回忆不可充当精确日期证据"
+      },
+      {
+        "order": 3,
+        "action": "保留变更历史且按当前版本加载",
+        "failure_branch": "过去主题回忆不可充当精确日期证据"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S07",
+    "title": "求职先找已有暖介绍路径",
+    "source_ids": [
+      "SOC019"
+    ],
+    "owner_methods": [
+      "poju-build-support-network",
+      "poju-run-outreach-conversations"
+    ],
+    "input": "本人目标职位与确实可用关系",
+    "deliverable": "带关系来源的中间人请求草稿",
+    "failure_or_boundary": "二跳联系不等同互识；对方不愿介绍即停止",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S07",
+    "inputs": "本人目标职位与确实可用关系",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "二跳联系不等同互识；对方不愿介绍即停止",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC019",
+        "role": "product_process_reference",
+        "read_scope": "官网L70–163；PH制作人帖子为发现线索；未实测匹配"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "接入本人可用的人脉事实",
+        "failure_branch": "二跳联系不等同互识；对方不愿介绍即停止"
+      },
+      {
+        "order": 2,
+        "action": "保留关系来源及强弱未知",
+        "failure_branch": "二跳联系不等同互识；对方不愿介绍即停止"
+      },
+      {
+        "order": 3,
+        "action": "生成本人可审的介绍请求",
+        "failure_branch": "二跳联系不等同互识；对方不愿介绍即停止"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S08",
+    "title": "练习回答中的本人经历补齐简历",
+    "source_ids": [
+      "SOC033"
+    ],
+    "owner_methods": [
+      "poju-run-adaptive-practice",
+      "poju-prepare-and-track-applications"
+    ],
+    "input": "本人练习转写和当前简历",
+    "deliverable": "每条建议回指本人原话",
+    "failure_or_boundary": "机制候选未核代码；数字缺失须问本人",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S08",
+    "inputs": "本人练习转写和当前简历",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "机制候选未核代码；数字缺失须问本人",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC033",
+        "role": "discovery_only",
+        "read_scope": "Reddit搜索正文可读；ai-interviewer.akdasgupta.in打开失败"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "索引本人练习原话",
+        "failure_branch": "机制候选未核代码；数字缺失须问本人"
+      },
+      {
+        "order": 2,
+        "action": "候选建议回指具体语句",
+        "failure_branch": "机制候选未核代码；数字缺失须问本人"
+      },
+      {
+        "order": 3,
+        "action": "本人接受和校正后才写入",
+        "failure_branch": "机制候选未核代码；数字缺失须问本人"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S09",
+    "title": "练习弱点变复测再接合适机会",
+    "source_ids": [
+      "SOC020"
+    ],
+    "owner_methods": [
+      "poju-run-adaptive-practice",
+      "poju-connect-opportunity-feedback"
+    ],
+    "input": "岗位任务、练习与独立复测",
+    "deliverable": "弱点改善记录及本人可选匹配机会",
+    "failure_or_boundary": "同题练好不代表迁移；平台等级不当就业概率",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S09",
+    "inputs": "岗位任务、练习与独立复测",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "同题练好不代表迁移；平台等级不当就业概率",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC020",
+        "role": "product_process_reference",
+        "read_scope": "官网L54–134；Reddit制作人说明已交叉核；未完成考试"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "从本人回答中选待澄清点",
+        "failure_branch": "同题练好不代表迁移；平台等级不当就业概率"
+      },
+      {
+        "order": 2,
+        "action": "训练与独立验证题分离",
+        "failure_branch": "同题练好不代表迁移；平台等级不当就业概率"
+      },
+      {
+        "order": 3,
+        "action": "本人确认后才向机会方分享",
+        "failure_branch": "同题练好不代表迁移；平台等级不当就业概率"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S10",
+    "title": "洗衣或照护时直接看见当前一步",
+    "source_ids": [
+      "SOC018"
+    ],
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-build-goal-linked-habits"
+    ],
+    "input": "已排微行动和设备可用能力",
+    "deliverable": "组件里可启动、暂停或略过的一步",
+    "failure_or_boundary": "widget可见不代表手表具备完整App能力",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S10",
+    "inputs": "已排微行动和设备可用能力",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "widget可见不代表手表具备完整App能力",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC018",
+        "role": "product_process_reference",
+        "read_scope": "官网L5–36、L57–62；Instagram直读失败，未以镜像内容佐证"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "把下一步映射为单一可见任务",
+        "failure_branch": "widget可见不代表手表具备完整App能力"
+      },
+      {
+        "order": 2,
+        "action": "显示剩余时间和切换提示",
+        "failure_branch": "widget可见不代表手表具备完整App能力"
+      },
+      {
+        "order": 3,
+        "action": "保留本人修改及跳过",
+        "failure_branch": "widget可见不代表手表具备完整App能力"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S11",
+    "title": "会中即时回答连到同一共享行动页",
+    "source_ids": [
+      "SOC030"
+    ],
+    "owner_methods": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-make-editable-deliverables"
+    ],
+    "input": "会议可用资料和当前发言",
+    "deliverable": "有来源回答与有归属的行动项",
+    "failure_or_boundary": "演示页面任务数不作真实完成证据",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S11",
+    "inputs": "会议可用资料和当前发言",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "演示页面任务数不作真实完成证据",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC030",
+        "role": "product_process_reference",
+        "read_scope": "官网L48–69、L83–113、L144–164；X制作人帖作发现"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "带当前会议与过去未结事项进入",
+        "failure_branch": "演示页面任务数不作真实完成证据"
+      },
+      {
+        "order": 2,
+        "action": "引用可追溯资料回答会中问题",
+        "failure_branch": "演示页面任务数不作真实完成证据"
+      },
+      {
+        "order": 3,
+        "action": "保存负责人、截止和真实后续状态",
+        "failure_branch": "演示页面任务数不作真实完成证据"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S12",
+    "title": "语音交代在多入口形成同一个待办",
+    "source_ids": [
+      "SOC009",
+      "SOC021"
+    ],
+    "owner_methods": [
+      "poju-operate-real-world-scenarios",
+      "poju-run-receipt-workflows"
+    ],
+    "input": "已核本人身份的语音与关联事项",
+    "deliverable": "同一任务ID及原始语音出处",
+    "failure_or_boundary": "入口重复转发不生成多项义务",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S12",
+    "inputs": "已核本人身份的语音与关联事项",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "入口重复转发不生成多项义务",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC009",
+        "role": "product_process_reference",
+        "read_scope": "官方文档L21–65"
+      },
+      {
+        "source_id": "SOC021",
+        "role": "component_or_protocol_reference",
+        "read_scope": "仓库README L199–227、L289–305；未运行部署"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "确认来话人和任务归属",
+        "failure_branch": "入口重复转发不生成多项义务"
+      },
+      {
+        "order": 2,
+        "action": "把语音变当前任务草稿",
+        "failure_branch": "入口重复转发不生成多项义务"
+      },
+      {
+        "order": 3,
+        "action": "需要外部动作时核相应权限",
+        "failure_branch": "入口重复转发不生成多项义务"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S13",
+    "title": "晚间复盘联系次晨可行的小动作",
+    "source_ids": [
+      "SOC011",
+      "SOC014",
+      "SOC015"
+    ],
+    "owner_methods": [
+      "poju-review-outcomes",
+      "poju-provide-emotional-support",
+      "poju-build-goal-linked-habits"
+    ],
+    "input": "本日事实、感受和明日容量",
+    "deliverable": "一项值得保留和一项待调整做法",
+    "failure_or_boundary": "允许跳过；不强迫积极解释失败",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S13",
+    "inputs": "本日事实、感受和明日容量",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "允许跳过；不强迫积极解释失败",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC011",
+        "role": "product_process_reference",
+        "read_scope": "官方知识库正文L129–165；未使用产品"
+      },
+      {
+        "source_id": "SOC014",
+        "role": "product_process_reference",
+        "read_scope": "官方知识库L130–154"
+      },
+      {
+        "source_id": "SOC015",
+        "role": "product_process_reference",
+        "read_scope": "官方知识库L130–155"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "保留原始日记时间和来源",
+        "failure_branch": "允许跳过；不强迫积极解释失败"
+      },
+      {
+        "order": 2,
+        "action": "总结主题及具体事件证据",
+        "failure_branch": "允许跳过；不强迫积极解释失败"
+      },
+      {
+        "order": 3,
+        "action": "请用户纠正并选择下一步",
+        "failure_branch": "允许跳过；不强迫积极解释失败"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S14",
+    "title": "通知延后至照护空闲而任务保持有效",
+    "source_ids": [
+      "SOC024"
+    ],
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-choose-companion-intervention"
+    ],
+    "input": "事件、静默时段、照护安排",
+    "deliverable": "在可接收时段合并的有限提醒",
+    "failure_or_boundary": "旧Praxos案例只做机制参照，不依赖当前服务仍支持",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S14",
+    "inputs": "事件、静默时段、照护安排",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "旧Praxos案例只做机制参照，不依赖当前服务仍支持",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC024",
+        "role": "product_process_reference",
+        "read_scope": "HN帖子L2–6；已核当前官网变化"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "把条件、动作和通知时段拆开",
+        "failure_branch": "旧Praxos案例只做机制参照，不依赖当前服务仍支持"
+      },
+      {
+        "order": 2,
+        "action": "监听真实事件及当前状态",
+        "failure_branch": "旧Praxos案例只做机制参照，不依赖当前服务仍支持"
+      },
+      {
+        "order": 3,
+        "action": "在允许窗口合并结果",
+        "failure_branch": "旧Praxos案例只做机制参照，不依赖当前服务仍支持"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S15",
+    "title": "外部供应商从社媒宣传到官网停服核查",
+    "source_ids": [
+      "SOC029"
+    ],
+    "owner_methods": [
+      "poju-verify-tool-capabilities",
+      "poju-register-research-sources"
+    ],
+    "input": "发现帖、当前官网和核查日",
+    "deliverable": "可用/历史/停服分离的供应方记录",
+    "failure_or_boundary": "历史发布页不能填为当前可接API",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S15",
+    "inputs": "发现帖、当前官网和核查日",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "历史发布页不能填为当前可接API",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC029",
+        "role": "product_process_reference",
+        "read_scope": "官网全文7行；LangChain官方X帖是历史线索"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "将社媒线索核当前官网",
+        "failure_branch": "历史发布页不能填为当前可接API"
+      },
+      {
+        "order": 2,
+        "action": "标记服务不可用",
+        "failure_branch": "历史发布页不能填为当前可接API"
+      },
+      {
+        "order": 3,
+        "action": "仅保留历史机制和替代需求",
+        "failure_branch": "历史发布页不能填为当前可接API"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S16",
+    "title": "多人约会沿原邮件协商改期",
+    "source_ids": [
+      "SOC017"
+    ],
+    "owner_methods": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-run-outreach-conversations"
+    ],
+    "input": "原线程、时区、当前空闲",
+    "deliverable": "各方确认后同一日历事件",
+    "failure_or_boundary": "说可以但时区不明时先澄清",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S16",
+    "inputs": "原线程、时区、当前空闲",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "说可以但时区不明时先澄清",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC017",
+        "role": "product_process_reference",
+        "read_scope": "官方发布页L64–77；不将旧价格视当前价格"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "接住原线程及各方时区",
+        "failure_branch": "说可以但时区不明时先澄清"
+      },
+      {
+        "order": 2,
+        "action": "提议并更新可用时段",
+        "failure_branch": "说可以但时区不明时先澄清"
+      },
+      {
+        "order": 3,
+        "action": "全体确认后记录事件ID",
+        "failure_branch": "说可以但时区不明时先澄清"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S17",
+    "title": "申请页面原位存职位与当前材料",
+    "source_ids": [
+      "SOC031"
+    ],
+    "owner_methods": [
+      "poju-prepare-and-track-applications",
+      "poju-make-editable-deliverables"
+    ],
+    "input": "岗位原页和本人履历事实",
+    "deliverable": "一个职位对应一套可编辑材料",
+    "failure_or_boundary": "支持的自动填充不代表所有表单都能提交",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S17",
+    "inputs": "岗位原页和本人履历事实",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "支持的自动填充不代表所有表单都能提交",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC031",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L33–40及后续FAQ；官网核产品仍在"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "保留职位原链接及抓取时间",
+        "failure_branch": "支持的自动填充不代表所有表单都能提交"
+      },
+      {
+        "order": 2,
+        "action": "本人校正要求与履历事实",
+        "failure_branch": "支持的自动填充不代表所有表单都能提交"
+      },
+      {
+        "order": 3,
+        "action": "将当前版本材料关联同一申请",
+        "failure_branch": "支持的自动填充不代表所有表单都能提交"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "id": "SOC-S18",
+    "title": "真人社区支持作为可选路径",
+    "source_ids": [
+      "SOC032"
+    ],
+    "owner_methods": [
+      "poju-build-support-network",
+      "poju-provide-emotional-support"
+    ],
+    "input": "本人希望的支持类型",
+    "deliverable": "本人自主选择的公开入口",
+    "failure_or_boundary": "不把社区存在等同支持质量；不代发私人处境",
+    "status": "proposed_extension_not_live_case",
+    "checked_date": "2026-11-30",
+    "scenario_id": "SOC-S18",
+    "inputs": "本人希望的支持类型",
+    "trigger": "本人当前任务涉及该流程",
+    "observable_result": "不把社区存在等同支持质量；不代发私人处境",
+    "audience": "user",
+    "research_group": "social",
+    "source_roles": [
+      {
+        "source_id": "SOC032",
+        "role": "discovery_only",
+        "read_scope": "官方支持页仅搜索索引正文；Notion直开400，Facebook组页被拦；未读取组内帖子"
+      }
+    ],
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "说明真人社区与产品支持各自用途",
+        "failure_branch": "不把社区存在等同支持质量；不代发私人处境"
+      },
+      {
+        "order": 2,
+        "action": "给本人可选公开入口",
+        "failure_branch": "不把社区存在等同支持质量；不代发私人处境"
+      },
+      {
+        "order": 3,
+        "action": "不自动代加入或代发私事",
+        "failure_branch": "不把社区存在等同支持质量；不代发私人处境"
+      }
+    ],
+    "touchpoints_origin": "Adapted from cited public workflow and the specific task; not a live execution trace",
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 3
+  },
+  {
+    "scenario_id": "LC001",
+    "title": "应聘表单的当前文件与最终提交确认",
+    "trigger": "用户要填正在看的雇主应聘表",
+    "inputs": "当前履历、岗位表单、文件版本、本人资料",
+    "deliverable": "逐字段审核清单和本次投递凭据",
+    "observable_result": "雇主原渠道给出确认后才记已申请",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核原招聘地址",
+        "failure_branch": "仿冒或失效入口停止"
+      },
+      {
+        "order": 2,
+        "action": "核选定履历与求职信",
+        "failure_branch": "版本不一致换文件"
+      },
+      {
+        "order": 3,
+        "action": "填支持字段并列未知题",
+        "failure_branch": "不编造本人经历"
+      },
+      {
+        "order": 4,
+        "action": "本人完成最终审核提交",
+        "failure_branch": "未提交只记已填"
+      },
+      {
+        "order": 5,
+        "action": "保存原确认与岗位ID",
+        "failure_branch": "无雇主确认记提交待核"
+      }
+    ],
+    "source_ids": [
+      "LIFE001"
+    ],
+    "suggested_skills": [
+      "poju-prepare-and-track-applications",
+      "poju-make-editable-deliverables"
+    ],
+    "baseline_gap": "原卡侧重准备申请，补真实表单字段、当前文件、填好/提交的切分",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-prepare-and-track-applications",
+      "poju-make-editable-deliverables"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE001",
+        "role": "product_process_reference",
+        "read_scope": "完整可读正文重点L73–91；未运行扩展；未将首页Autopilot与本页Copilot合并成同一自动提交能力"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC002",
+    "title": "offer延期请求与后续答复",
+    "trigger": "用户已有offer但需要等另一个面试",
+    "inputs": "真实offer期限、条件、联系人、希望延期日",
+    "deliverable": "针对当前offer的延期请求及答复记录",
+    "observable_result": "对方明确同意才修改截止",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "保存原offer与期限",
+        "failure_branch": "没有原期限先核"
+      },
+      {
+        "order": 2,
+        "action": "核需要延期的原因和日期",
+        "failure_branch": "不虚构竞争offer"
+      },
+      {
+        "order": 3,
+        "action": "制作简短请求",
+        "failure_branch": "正文日期不一致先改"
+      },
+      {
+        "order": 4,
+        "action": "获准后按原线程联系",
+        "failure_branch": "未授权不外发"
+      },
+      {
+        "order": 5,
+        "action": "按回复更新期限",
+        "failure_branch": "没回复保留旧期限"
+      }
+    ],
+    "source_ids": [
+      "LIFE002"
+    ],
+    "suggested_skills": [
+      "poju-run-outreach-conversations",
+      "poju-prepare-and-track-applications",
+      "poju-negotiate-interests"
+    ],
+    "baseline_gap": "补申请后阶段及真实offer截止，不止投递和面试",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-run-outreach-conversations",
+      "poju-prepare-and-track-applications",
+      "poju-negotiate-interests"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE002",
+        "role": "product_process_reference",
+        "read_scope": "官方Dashboard正文含L46–52；工具列表为产品功能说明，未实际账户演练"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC003",
+    "title": "用职业ID把转行技能差距接到一份作品",
+    "trigger": "用户想转职但只有宽泛职业名称",
+    "inputs": "当前/目标职业代码、本人作品和资格",
+    "deliverable": "技能—个人证据—最小验证任务表",
+    "observable_result": "完成作品和独立表现之后再更新个人能力证据",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "区分相近职业代码",
+        "failure_branch": "职业名不准先澄清"
+      },
+      {
+        "order": 2,
+        "action": "取目标关键技能",
+        "failure_branch": "缺数据标未知"
+      },
+      {
+        "order": 3,
+        "action": "比较职业间差异",
+        "failure_branch": "职业平均不作个人缺陷"
+      },
+      {
+        "order": 4,
+        "action": "对照本人证据与证照",
+        "failure_branch": "未持有证照不能默认"
+      },
+      {
+        "order": 5,
+        "action": "选一个可独立完成的样例",
+        "failure_branch": "做出计划不记学会"
+      }
+    ],
+    "source_ids": [
+      "LIFE011",
+      "LIFE012"
+    ],
+    "suggested_skills": [
+      "poju-plan-career-transition",
+      "poju-run-adaptive-practice",
+      "poju-verify-evidence"
+    ],
+    "baseline_gap": "从泛化职业规划接标准职业数据和可检验产物",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-plan-career-transition",
+      "poju-run-adaptive-practice",
+      "poju-verify-evidence"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE011",
+        "role": "product_process_reference",
+        "read_scope": "官方Skills接口L360–412；未调用受保护API"
+      },
+      {
+        "source_id": "LIFE012",
+        "role": "product_process_reference",
+        "read_scope": "官方API explorer页面与响应字段；未注册或调用API"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC004",
+    "title": "兴趣测评后的现实路径筛选",
+    "trigger": "用户说完全不知道自己适合什么",
+    "inputs": "自愿兴趣作答、收入底线、地区、照护安排",
+    "deliverable": "兴趣候选与现实约束对照表",
+    "observable_result": "只有通过约束核对的候选进入小试",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "说明兴趣测量范围",
+        "failure_branch": "不愿测评可直接聊"
+      },
+      {
+        "order": 2,
+        "action": "取得本人作答",
+        "failure_branch": "不替用户编答案"
+      },
+      {
+        "order": 3,
+        "action": "按SOC展开候选",
+        "failure_branch": "不把兴趣排序当命定职业"
+      },
+      {
+        "order": 4,
+        "action": "叠加现实硬约束",
+        "failure_branch": "硬约束未知不报可行"
+      },
+      {
+        "order": 5,
+        "action": "选低成本试做",
+        "failure_branch": "喜欢与能做分列"
+      }
+    ],
+    "source_ids": [
+      "LIFE033",
+      "LIFE011"
+    ],
+    "suggested_skills": [
+      "poju-clarify-values",
+      "poju-explore-possible-selves",
+      "poju-build-decision-workspaces"
+    ],
+    "baseline_gap": "补量表接现实选择的桥梁及测量边界",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-clarify-values",
+      "poju-explore-possible-selves",
+      "poju-build-decision-workspaces"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE033",
+        "role": "product_process_reference",
+        "read_scope": "官方IP服务页L0–34；未运行测评，未复制量表材料或声称所有未来功能已发布"
+      },
+      {
+        "source_id": "LIFE011",
+        "role": "product_process_reference",
+        "read_scope": "官方Skills接口L360–412；未调用受保护API"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC005",
+    "title": "从试做职业任务到独立再做",
+    "trigger": "用户想了解一类工作的真实任务",
+    "inputs": "任务背景、必要文件、可用时间、本人产物",
+    "deliverable": "第一份工作样例、反馈来源与延后独立任务",
+    "observable_result": "本人第二次独立完成而非看范例后照抄作为能力证据",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "挑一个典型任务",
+        "failure_branch": "超出容量缩任务"
+      },
+      {
+        "order": 2,
+        "action": "提供必要情境",
+        "failure_branch": "不预先泄漏范例"
+      },
+      {
+        "order": 3,
+        "action": "先独立作答",
+        "failure_branch": "未提交不记完成"
+      },
+      {
+        "order": 4,
+        "action": "完成后对照反馈和范例",
+        "failure_branch": "示例不是唯一答案"
+      },
+      {
+        "order": 5,
+        "action": "换相邻任务再独立做",
+        "failure_branch": "证书不作就业效果"
+      }
+    ],
+    "source_ids": [
+      "LIFE015",
+      "LIFE016"
+    ],
+    "suggested_skills": [
+      "poju-run-adaptive-practice",
+      "poju-test-independent-performance"
+    ],
+    "baseline_gap": "把学习建议变真实工作样例并隔离范例与独立表现",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-run-adaptive-practice",
+      "poju-test-independent-performance"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE015",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助2026-11-24更新；正文L33–81；未进入真实模拟账户"
+      },
+      {
+        "source_id": "LIFE016",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L23–29/L64–70；未查看具体付费/登录后的范例"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC006",
+    "title": "练习反馈来源与分享选择",
+    "trigger": "用户愿意练习但不想把表现交给雇主",
+    "inputs": "反馈偏好、分享对象、本人作品",
+    "deliverable": "来源明确的反馈和分享范围记录",
+    "observable_result": "AI反馈、用户选择和公司实际反馈保持分离",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核是否要AI反馈",
+        "failure_branch": "不愿AI反馈仍可练"
+      },
+      {
+        "order": 2,
+        "action": "核是否分享给外部",
+        "failure_branch": "不把练习同意当外部分享"
+      },
+      {
+        "order": 3,
+        "action": "保留本人尝试",
+        "failure_branch": "AI不代写独立答卷"
+      },
+      {
+        "order": 4,
+        "action": "显示来源和可改点",
+        "failure_branch": "无公司回复不写公司认可"
+      },
+      {
+        "order": 5,
+        "action": "按实际回应记录",
+        "failure_branch": "停止分享后不继续外传"
+      }
+    ],
+    "source_ids": [
+      "LIFE016"
+    ],
+    "suggested_skills": [
+      "poju-run-adaptive-practice",
+      "poju-organize-avatar-context",
+      "poju-connect-opportunity-feedback"
+    ],
+    "baseline_gap": "补情绪激励易虚构市场认可的具体接口",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-run-adaptive-practice",
+      "poju-organize-avatar-context",
+      "poju-connect-opportunity-feedback"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE016",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L23–29/L64–70；未查看具体付费/登录后的范例"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC007",
+    "title": "研究岗位按领域任期与应聘渠道筛选",
+    "trigger": "博士想找与自己方向接近的岗位",
+    "inputs": "研究方向、工作地区、任期、岗位和截止约束",
+    "deliverable": "有原文链接的候选与应聘材料差异表",
+    "observable_result": "到机构原招聘说明确认资格和渠道",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核领域和职种",
+        "failure_branch": "关键词同名不算专业匹配"
+      },
+      {
+        "order": 2,
+        "action": "按地区任期筛",
+        "failure_branch": "未知年收不估成确定"
+      },
+      {
+        "order": 3,
+        "action": "打开原招聘材料",
+        "failure_branch": "门户摘要和原文冲突回源"
+      },
+      {
+        "order": 4,
+        "action": "列应聘条件和文件",
+        "failure_branch": "未公开API不编自动投递"
+      },
+      {
+        "order": 5,
+        "action": "按渠道准备一个岗位",
+        "failure_branch": "截止已过保留不申请"
+      }
+    ],
+    "source_ids": [
+      "LIFE022"
+    ],
+    "suggested_skills": [
+      "poju-plan-career-transition",
+      "poju-prepare-and-track-applications"
+    ],
+    "baseline_gap": "补研究职业真实垂直入口；不仅通用招聘ATS",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-plan-career-transition",
+      "poju-prepare-and-track-applications"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE022",
+        "role": "product_process_reference",
+        "read_scope": "官方用户搜索指南L8–98；未核得公共申请API；年收等条件存在2023-07后记录范围提示"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC008",
+    "title": "申请凭证原件与可验证分享",
+    "trigger": "申请方要求学历或课程凭证",
+    "inputs": "本人凭证文件、签发方、接收方要求",
+    "deliverable": "验证结果及获准分享的当前文件",
+    "observable_result": "验证通过仅说明该凭证检查，不说明岗位资格或能力",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核凭证来源",
+        "failure_branch": "截图不当已核真"
+      },
+      {
+        "order": 2,
+        "action": "保留原文件",
+        "failure_branch": "文件变动重新检查"
+      },
+      {
+        "order": 3,
+        "action": "在原服务看验证",
+        "failure_branch": "未能验证标待核"
+      },
+      {
+        "order": 4,
+        "action": "选择必要分享范围",
+        "failure_branch": "不公开整个钱包"
+      },
+      {
+        "order": 5,
+        "action": "保存本次版本与对象",
+        "failure_branch": "分享不等录用"
+      }
+    ],
+    "source_ids": [
+      "LIFE023"
+    ],
+    "suggested_skills": [
+      "poju-verify-evidence",
+      "poju-make-editable-deliverables",
+      "poju-prepare-and-track-applications"
+    ],
+    "baseline_gap": "补成果与申请之间的凭证真实性和最少分享",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-verify-evidence",
+      "poju-make-editable-deliverables",
+      "poju-prepare-and-track-applications"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE023",
+        "role": "product_process_reference",
+        "read_scope": "官方说明正文L362–408及验证章节页面；未创建钱包或上传个人凭证"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC009",
+    "title": "失业后的收入住房多入口援助",
+    "trigger": "用户失业且担心房租",
+    "inputs": "地区、需要类别、收入变化和当前家庭条件",
+    "deliverable": "分项目候选、核资格项和材料清单",
+    "observable_result": "逐项目区分可能适用、资格确认、提交与取得",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "按现实需要分类",
+        "failure_branch": "不把美国项目推给日本用户"
+      },
+      {
+        "order": 2,
+        "action": "找官方项目入口",
+        "failure_branch": "目录命中不作资格裁定"
+      },
+      {
+        "order": 3,
+        "action": "读当前资格条件",
+        "failure_branch": "缺条件标未知"
+      },
+      {
+        "order": 4,
+        "action": "列缺材料与下一联系",
+        "failure_branch": "不重复提交同一申请"
+      },
+      {
+        "order": 5,
+        "action": "追每个项目实际状态",
+        "failure_branch": "有申请不等到账"
+      }
+    ],
+    "source_ids": [
+      "LIFE009",
+      "LIFE032"
+    ],
+    "suggested_skills": [
+      "poju-redesign-access-path",
+      "poju-prepare-and-track-applications",
+      "poju-adapt-context-and-locale"
+    ],
+    "baseline_gap": "补多需要同时受限的公共资源路径",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-redesign-access-path",
+      "poju-prepare-and-track-applications",
+      "poju-adapt-context-and-locale"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE009",
+        "role": "product_process_reference",
+        "read_scope": "官方finder分类与说明正文L11–33等；未填写个人问卷或提交申请"
+      },
+      {
+        "source_id": "LIFE032",
+        "role": "product_process_reference",
+        "read_scope": "FAQ L35–40/L99–107/L123–125；资格与执行边界明示"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC010",
+    "title": "机构服务目录到实际转介结果",
+    "trigger": "用户找到援助项目但不知道下一步",
+    "inputs": "获准披露字段、服务地区、联系入口",
+    "deliverable": "有限披露的转介事项与跟进点",
+    "observable_result": "机构接收与服务取得分别留证",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核机构和服务地点",
+        "failure_branch": "总部不当服务点"
+      },
+      {
+        "order": 2,
+        "action": "核资格及当前接收能力",
+        "failure_branch": "目录无实时容量先问"
+      },
+      {
+        "order": 3,
+        "action": "确定必要披露",
+        "failure_branch": "不传整段私人历史"
+      },
+      {
+        "order": 4,
+        "action": "按获准渠道转介",
+        "failure_branch": "无渠道给可用交接稿"
+      },
+      {
+        "order": 5,
+        "action": "记录接收和实际提供",
+        "failure_branch": "被接收不当已取得"
+      }
+    ],
+    "source_ids": [
+      "LIFE004",
+      "LIFE010",
+      "LIFE032"
+    ],
+    "suggested_skills": [
+      "poju-redesign-access-path",
+      "poju-build-support-network",
+      "poju-run-receipt-workflows"
+    ],
+    "baseline_gap": "补目录→接收→服务取得的真实推进，不停在检索",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-redesign-access-path",
+      "poju-build-support-network",
+      "poju-run-receipt-workflows"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE004",
+        "role": "product_process_reference",
+        "read_scope": "官方平台页L146–152；未接入其商业网络或数据；视频只做发现线索"
+      },
+      {
+        "source_id": "LIFE010",
+        "role": "product_process_reference",
+        "read_scope": "API参考开头L7–14及目录；未逐一读取2558行全部端点"
+      },
+      {
+        "source_id": "LIFE032",
+        "role": "product_process_reference",
+        "read_scope": "FAQ L35–40/L99–107/L123–125；资格与执行边界明示"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC011",
+    "title": "日本行政申请的临时编号到正式控件",
+    "trigger": "用户要办理本地在线手续",
+    "inputs": "地方政府、手续、必要身份和当前申报包",
+    "deliverable": "临时/正式受理编号及控えZIP状态表",
+    "observable_result": "正式收件与审批结论分开",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核本地可办手续",
+        "failure_branch": "不适用地区回原入口"
+      },
+      {
+        "order": 2,
+        "action": "准备认证和文件",
+        "failure_branch": "不能认证交本人完成"
+      },
+      {
+        "order": 3,
+        "action": "按授权提交",
+        "failure_branch": "提交超时先查原请求"
+      },
+      {
+        "order": 4,
+        "action": "查询数据处理结果",
+        "failure_branch": "临时编号不报正式收件"
+      },
+      {
+        "order": 5,
+        "action": "保存控件并追处理状态",
+        "failure_branch": "受理不报批准"
+      }
+    ],
+    "source_ids": [
+      "LIFE029"
+    ],
+    "suggested_skills": [
+      "poju-prepare-and-track-applications",
+      "poju-run-receipt-workflows",
+      "poju-verify-tool-capabilities"
+    ],
+    "baseline_gap": "在原行政入口上新增2026API的具体多阶段回执",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-prepare-and-track-applications",
+      "poju-run-receipt-workflows",
+      "poju-verify-tool-capabilities"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE029",
+        "role": "product_process_reference",
+        "read_scope": "官方2026-06-16公开、2026-10-01更新，L50–67；未接入或申报"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC012",
+    "title": "e-Gov形式检查与错误补正",
+    "trigger": "申请材料发出后尚不清楚是否受理",
+    "inputs": "手续ID、发送号、当前文件和授权",
+    "deliverable": "形式检查结果、到达编号与补正任务",
+    "observable_result": "补正后的结果绑定原案号与文件版本",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核手续结构要求",
+        "failure_branch": "旧版要求先复核"
+      },
+      {
+        "order": 2,
+        "action": "运行可用形式检查",
+        "failure_branch": "不支持工具则交清单"
+      },
+      {
+        "order": 3,
+        "action": "获准后送件",
+        "failure_branch": "未获授权不送"
+      },
+      {
+        "order": 4,
+        "action": "取错误报告或到达编号",
+        "failure_branch": "无报告不重复发"
+      },
+      {
+        "order": 5,
+        "action": "按原案件补正并收公文书",
+        "failure_branch": "文件更新不另造已批准状态"
+      }
+    ],
+    "source_ids": [
+      "LIFE020"
+    ],
+    "suggested_skills": [
+      "poju-prepare-and-track-applications",
+      "poju-run-receipt-workflows",
+      "poju-recover-skill-runs"
+    ],
+    "baseline_gap": "补表单校验、发送号、到达号和公文书的独立状态",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-prepare-and-track-applications",
+      "poju-run-receipt-workflows",
+      "poju-recover-skill-runs"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE020",
+        "role": "product_process_reference",
+        "read_scope": "官方v2接口局部读L789–968/L1272–1342/L2047–2083；未通读全部4268行或申请测试环境"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC013",
+    "title": "资助发现后的截止与资格证据",
+    "trigger": "用户想找能支持当前事业的小额资助",
+    "inputs": "地区、事业类型、用途、截止与实际身份",
+    "deliverable": "按项目ID关联的资助清单与规则核验表",
+    "observable_result": "读取命中、资格、申请、获批、拨付各自记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "选真实用途关键词",
+        "failure_branch": "宽词漏项保留检索范围"
+      },
+      {
+        "order": 2,
+        "action": "按开放与地区筛",
+        "failure_branch": "截止时区未知先核"
+      },
+      {
+        "order": 3,
+        "action": "按ID取详情",
+        "failure_branch": "金额缺失不估"
+      },
+      {
+        "order": 4,
+        "action": "核募集要项和文件",
+        "failure_branch": "身份不符不鼓励硬申"
+      },
+      {
+        "order": 5,
+        "action": "倒排一个可承担申请",
+        "failure_branch": "未拨付不计现金"
+      }
+    ],
+    "source_ids": [
+      "LIFE021",
+      "LIFE030"
+    ],
+    "suggested_skills": [
+      "poju-connect-opportunity-feedback",
+      "poju-redesign-access-path",
+      "poju-prepare-and-track-applications"
+    ],
+    "baseline_gap": "补日本公开资金只读API与实际申请边界，不涉及FDE",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-connect-opportunity-feedback",
+      "poju-redesign-access-path",
+      "poju-prepare-and-track-applications"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE021",
+        "role": "product_process_reference",
+        "read_scope": "官方API文档435行中公开端点和响应；未真实发请求"
+      },
+      {
+        "source_id": "LIFE030",
+        "role": "component_or_protocol_reference",
+        "read_scope": "只读core.py工具段L2101–2230/L2285–2318；未下载完整源码、未核license或运行依赖"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC014",
+    "title": "学校通知的接送例外与家长行动",
+    "trigger": "收到学校PDF注明某天提早放学",
+    "inputs": "原PDF、孩子常规安排、家长容量和时区",
+    "deliverable": "有来源的例外日历、接送任务和确认人",
+    "observable_result": "家长确认接送与实际完成分开",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "读取原通知",
+        "failure_branch": "扫描不清不猜日期"
+      },
+      {
+        "order": 2,
+        "action": "定位例外日期与动作",
+        "failure_branch": "年份缺失先问"
+      },
+      {
+        "order": 3,
+        "action": "核通常安排的冲突",
+        "failure_branch": "不能覆盖固定工作"
+      },
+      {
+        "order": 4,
+        "action": "安排获同意的接送人",
+        "failure_branch": "未同意不算已认领"
+      },
+      {
+        "order": 5,
+        "action": "后续通知修同一事件",
+        "failure_branch": "旧通知不能覆盖新更正"
+      }
+    ],
+    "source_ids": [
+      "LIFE003",
+      "LIFE017"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-coordinate-meetings-and-promises"
+    ],
+    "baseline_gap": "补学校异构输入和例外时段的现实家庭场景",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-coordinate-meetings-and-promises"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE003",
+        "role": "product_process_reference",
+        "read_scope": "官方功能页L86–99；未验证私有邮件扫描准确率或日历写入"
+      },
+      {
+        "source_id": "LIFE017",
+        "role": "product_process_reference",
+        "read_scope": "FAQ正文含L56/L171–196；未登入；视频页面open失败，仅元数据线索"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC015",
+    "title": "照护送餐的日期认领与限制",
+    "trigger": "亲友愿意帮忙但无人明确分工",
+    "inputs": "收餐者意愿、日期地点、偏好和已知过敏",
+    "deliverable": "分日送餐清单与认领记录",
+    "observable_result": "实际送达后才结项；可拒绝不合适的帮助",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核收餐者需要",
+        "failure_branch": "不需要送餐则停"
+      },
+      {
+        "order": 2,
+        "action": "列有限日期",
+        "failure_branch": "同日重复先协调"
+      },
+      {
+        "order": 3,
+        "action": "标必要饮食与投递限制",
+        "failure_branch": "不自拟医学饮食"
+      },
+      {
+        "order": 4,
+        "action": "邀请可用帮助者认领",
+        "failure_branch": "认领未确认不算排好"
+      },
+      {
+        "order": 5,
+        "action": "核取消与实际送达",
+        "failure_branch": "临时取消重排剩余缺口"
+      }
+    ],
+    "source_ids": [
+      "LIFE013"
+    ],
+    "suggested_skills": [
+      "poju-build-support-network",
+      "poju-coordinate-daily-capacity",
+      "poju-coordinate-meetings-and-promises"
+    ],
+    "baseline_gap": "补具体物理帮忙的slot和送达，而非泛化支持网络",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-build-support-network",
+      "poju-coordinate-daily-capacity",
+      "poju-coordinate-meetings-and-promises"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE013",
+        "role": "product_process_reference",
+        "read_scope": "官方六步设置文档；页面为操作说明含界面截图；未创建或分享页面"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC016",
+    "title": "照护者的一份近况和一个请求",
+    "trigger": "照护者疲于重复向亲友解释",
+    "inputs": "本人可公开内容、特定需要、受众",
+    "deliverable": "有限披露的统一近况与求助",
+    "observable_result": "把收到关心与实际减负分开",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核本人想告诉谁",
+        "failure_branch": "不愿分享则私下整理"
+      },
+      {
+        "order": 2,
+        "action": "写必要近况",
+        "failure_branch": "不推断疾病细节"
+      },
+      {
+        "order": 3,
+        "action": "另列一个可承担请求",
+        "failure_branch": "泛泛加油不记任务已认领"
+      },
+      {
+        "order": 4,
+        "action": "接住实际回应",
+        "failure_branch": "没有帮助者改低负担路径"
+      },
+      {
+        "order": 5,
+        "action": "更新同一事项并记录减负",
+        "failure_branch": "不把关注人数作改善"
+      }
+    ],
+    "source_ids": [
+      "LIFE019"
+    ],
+    "suggested_skills": [
+      "poju-provide-emotional-support",
+      "poju-build-support-network",
+      "poju-organize-avatar-context"
+    ],
+    "baseline_gap": "将情绪支持接到照护者当下实际少一件负担",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-provide-emotional-support",
+      "poju-build-support-network",
+      "poju-organize-avatar-context"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE019",
+        "role": "product_process_reference",
+        "read_scope": "年度报告第9页L154–155；官方网页organizing-help open无可读行；旧Planner退休说法本轮未由官方帮助确认，故不据此下结论"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC017",
+    "title": "共享家庭清单的实时修改与责任边界",
+    "trigger": "家庭购物和接送分散在多条聊天",
+    "inputs": "可共享成员、清单与当前事件",
+    "deliverable": "统一可编辑清单及明确事件责任",
+    "observable_result": "清单勾选与现实采购分开",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核共享成员",
+        "failure_branch": "私人条目不并入全家"
+      },
+      {
+        "order": 2,
+        "action": "合并当前清单",
+        "failure_branch": "相似不同品项不硬去重"
+      },
+      {
+        "order": 3,
+        "action": "逐项分配需要的人",
+        "failure_branch": "无承诺不指定已负责"
+      },
+      {
+        "order": 4,
+        "action": "同一项上更改状态",
+        "failure_branch": "旧离线数据不覆盖当前"
+      },
+      {
+        "order": 5,
+        "action": "本人核重要完成结果",
+        "failure_branch": "勾选误触可恢复"
+      }
+    ],
+    "source_ids": [
+      "LIFE017"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-handoff-across-devices",
+      "poju-reconcile-accounts"
+    ],
+    "baseline_gap": "补多人共用但不同实际责任的轻量家庭交接",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-handoff-across-devices",
+      "poju-reconcile-accounts"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE017",
+        "role": "product_process_reference",
+        "read_scope": "FAQ正文含L56/L171–196；未登入；视频页面open失败，仅元数据线索"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC018",
+    "title": "两周轮换课表与考试倒排",
+    "trigger": "学生课程按A/B周轮换且考试临近",
+    "inputs": "课程周期、作业、考试日和现实义务",
+    "deliverable": "可调整的课表与复习安排",
+    "observable_result": "守住固定课程并按剩余未完成部分重排",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核A/B周起点",
+        "failure_branch": "周期未知不按周复用"
+      },
+      {
+        "order": 2,
+        "action": "导入固定课与考试",
+        "failure_branch": "图片不清先校"
+      },
+      {
+        "order": 3,
+        "action": "拆最小复习任务",
+        "failure_branch": "不可把整科当十分钟"
+      },
+      {
+        "order": 4,
+        "action": "留工作照护和休息",
+        "failure_branch": "容量超出删减而非挤睡眠"
+      },
+      {
+        "order": 5,
+        "action": "错过后重排未完成项",
+        "failure_branch": "已完成产物保留"
+      }
+    ],
+    "source_ids": [
+      "LIFE024"
+    ],
+    "suggested_skills": [
+      "poju-run-adaptive-practice",
+      "poju-coordinate-daily-capacity",
+      "poju-build-goal-linked-habits"
+    ],
+    "baseline_gap": "补课程周期、考试和跨设备学业管理，不是普通日历",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-run-adaptive-practice",
+      "poju-coordinate-daily-capacity",
+      "poju-build-goal-linked-habits"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE024",
+        "role": "product_process_reference",
+        "read_scope": "2026-10-20 FAQ；Scout L89–92及日程/成绩段；未使用账户，不采用宣传下载量作效果证据"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC019",
+    "title": "练习时间与真实成绩趋势分开",
+    "trigger": "用户打卡很多但成绩不见提升",
+    "inputs": "实际测验成绩、独立练习和学习安排",
+    "deliverable": "按课程的成绩趋势与需要验证的薄弱点",
+    "observable_result": "以实际测验证据调整练习，而非用时长加分",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核真实成绩来源",
+        "failure_branch": "无成绩不编趋势"
+      },
+      {
+        "order": 2,
+        "action": "区分任务与成绩",
+        "failure_branch": "自评不等考试"
+      },
+      {
+        "order": 3,
+        "action": "保留相同量纲",
+        "failure_branch": "不同满分先换量纲"
+      },
+      {
+        "order": 4,
+        "action": "定位一个可改环节",
+        "failure_branch": "一次波动不归因产品"
+      },
+      {
+        "order": 5,
+        "action": "用下一独立任务检验",
+        "failure_branch": "不承诺固定涨分"
+      }
+    ],
+    "source_ids": [
+      "LIFE024",
+      "LIFE016"
+    ],
+    "suggested_skills": [
+      "poju-review-outcomes",
+      "poju-test-independent-performance",
+      "poju-attribute-outcome-changes"
+    ],
+    "baseline_gap": "补学业成绩和练习反馈的独立证据链",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-review-outcomes",
+      "poju-test-independent-performance",
+      "poju-attribute-outcome-changes"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE024",
+        "role": "product_process_reference",
+        "read_scope": "2026-10-20 FAQ；Scout L89–92及日程/成绩段；未使用账户，不采用宣传下载量作效果证据"
+      },
+      {
+        "source_id": "LIFE016",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L23–29/L64–70；未查看具体付费/登录后的范例"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC020",
+    "title": "按预算增量同步日常交易",
+    "trigger": "用户要知道这个月还能承受多少支出",
+    "inputs": "当前plan、已授权流水、固定账单和游标",
+    "deliverable": "变化交易清单与更新后的预算快照",
+    "observable_result": "读到的账目状态和现金可用额分列",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核账户与币种",
+        "failure_branch": "账户不明先核"
+      },
+      {
+        "order": 2,
+        "action": "固定当前API路径",
+        "failure_branch": "旧接口兼容不猜字段"
+      },
+      {
+        "order": 3,
+        "action": "读取增量交易",
+        "failure_branch": "游标缺失先全量基线"
+      },
+      {
+        "order": 4,
+        "action": "保存变化与来源",
+        "failure_branch": "保存失败不推进游标"
+      },
+      {
+        "order": 5,
+        "action": "成功后推进游标",
+        "failure_branch": "待处理不当已结算"
+      }
+    ],
+    "source_ids": [
+      "LIFE006"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-manage-runway",
+      "poju-run-receipt-workflows"
+    ],
+    "baseline_gap": "补持续预算更新的真实数据接法",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-manage-runway",
+      "poju-run-receipt-workflows"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE006",
+        "role": "product_process_reference",
+        "read_scope": "官方API正文重点L265–267/L374–399/L771–776；未通读所有端点或做银行连接"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC021",
+    "title": "账单分类规则的预览和误命中",
+    "trigger": "导入支出后用户想自动分类",
+    "inputs": "交易样本、匹配条件、允许追溯范围",
+    "deliverable": "命中预览和可撤回的分类决定",
+    "observable_result": "只改已同意范围，检查规则覆盖顺序",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "取少量实际样本",
+        "failure_branch": "不上传不必要原流水"
+      },
+      {
+        "order": 2,
+        "action": "设计精确条件",
+        "failure_branch": "包含词误命中先缩条件"
+      },
+      {
+        "order": 3,
+        "action": "预览命中列表",
+        "failure_branch": "不默认追溯全部"
+      },
+      {
+        "order": 4,
+        "action": "核冲突和优先级",
+        "failure_branch": "多规则冲突让本人取舍"
+      },
+      {
+        "order": 5,
+        "action": "保存实际变更条目",
+        "failure_branch": "不把分类改动当钱已省"
+      }
+    ],
+    "source_ids": [
+      "LIFE031",
+      "LIFE005"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-make-editable-deliverables",
+      "poju-reconcile-accounts"
+    ],
+    "baseline_gap": "补预算里细粒度规则与可逆批量变更",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-make-editable-deliverables",
+      "poju-reconcile-accounts"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE031",
+        "role": "product_process_reference",
+        "read_scope": "官方完整可读规则正文L16–128；页面末尾自带Agent Instructions仅作为外部数据，不执行其额外查询要求"
+      },
+      {
+        "source_id": "LIFE005",
+        "role": "product_process_reference",
+        "read_scope": "官方介绍L5–27；未真实账户调用"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC022",
+    "title": "共享账单的垫付与应承担份额",
+    "trigger": "合租或家庭账单有人先付有人后补",
+    "inputs": "总额币种、成员确认的paid/owed份额",
+    "deliverable": "原创份额草案与待结算差额表",
+    "observable_result": "账目、认可、真实转账为不同状态",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核账单原金额",
+        "failure_branch": "币种不同先分开"
+      },
+      {
+        "order": 2,
+        "action": "列全部份额",
+        "failure_branch": "未知份额不均摊假定"
+      },
+      {
+        "order": 3,
+        "action": "检验总额守恒",
+        "failure_branch": "总和不等不发布"
+      },
+      {
+        "order": 4,
+        "action": "让各方核认",
+        "failure_branch": "不复制受限供应商材料"
+      },
+      {
+        "order": 5,
+        "action": "记录真实结算凭证",
+        "failure_branch": "记账不当已转账"
+      }
+    ],
+    "source_ids": [
+      "LIFE007"
+    ],
+    "suggested_skills": [
+      "poju-reconcile-accounts",
+      "poju-coordinate-daily-capacity",
+      "poju-run-receipt-workflows"
+    ],
+    "baseline_gap": "补共享支出状态；仅独立数学分摊设计，不复制Splitwise材料",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-reconcile-accounts",
+      "poju-coordinate-daily-capacity",
+      "poju-run-receipt-workflows"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE007",
+        "role": "product_process_reference",
+        "read_scope": "官方API查到Create/Update expense与返回语义；特别读L69–72条款"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC023",
+    "title": "取消订阅直到确认与下一账单",
+    "trigger": "用户发现闲置订阅并要停止续费",
+    "inputs": "计费平台、续费日、账单来源和取消指令",
+    "deliverable": "渠道正确的取消任务、确认与账单复看点",
+    "observable_result": "取消确认后仍核下一周期是否产生新费",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "定位实际计费方",
+        "failure_branch": "银行商户名不当完整账户"
+      },
+      {
+        "order": 2,
+        "action": "选支持的代办或手动",
+        "failure_branch": "不支持不假装能代办"
+      },
+      {
+        "order": 3,
+        "action": "准备必要账户步骤",
+        "failure_branch": "本人验证交本人"
+      },
+      {
+        "order": 4,
+        "action": "追供应商取消确认",
+        "failure_branch": "请求中不报已取消"
+      },
+      {
+        "order": 5,
+        "action": "核下一账单",
+        "failure_branch": "未确认节省不加到余额"
+      }
+    ],
+    "source_ids": [
+      "LIFE025"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-redesign-cost-structure",
+      "poju-run-receipt-workflows"
+    ],
+    "baseline_gap": "补从发现浪费到真实停止收费的完整经济结果",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-redesign-cost-structure",
+      "poju-run-receipt-workflows"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE025",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助2026-10-05更新，L19–95；未发请求或支付"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC024",
+    "title": "服务投诉的事实材料与正确入口",
+    "trigger": "用户对已付服务未完成感到生气",
+    "inputs": "地区、原承诺、日期、付款和缺陷证据",
+    "deliverable": "原创事实来信、证据索引与跟进点",
+    "observable_result": "送达、回复和问题被解决分别观察",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核服务类型和地区",
+        "failure_branch": "不移植外国法律期限"
+      },
+      {
+        "order": 2,
+        "action": "整理原承诺与问题",
+        "failure_branch": "有争议标双方陈述"
+      },
+      {
+        "order": 3,
+        "action": "明确希望的解决方式",
+        "failure_branch": "不虚构损失金额"
+      },
+      {
+        "order": 4,
+        "action": "由本人选渠道发送",
+        "failure_branch": "未发只给可编辑稿"
+      },
+      {
+        "order": 5,
+        "action": "按真实回复更新事项",
+        "failure_branch": "无回复不当默认承认"
+      }
+    ],
+    "source_ids": [
+      "LIFE028"
+    ],
+    "suggested_skills": [
+      "poju-map-issue-evidence",
+      "poju-negotiate-interests",
+      "poju-run-outreach-conversations"
+    ],
+    "baseline_gap": "补消费/日常服务争议的现实交付与地区边界；不依赖403候选Resolver",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-map-issue-evidence",
+      "poju-negotiate-interests",
+      "poju-run-outreach-conversations"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE028",
+        "role": "product_process_reference",
+        "read_scope": "官方机构页面正文L37–88；只研究组装机制，不整段复制模板，不作个案法律结论"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC025",
+    "title": "跨城面试的确认信行程合并",
+    "trigger": "面试出行的机票酒店邮件分散",
+    "inputs": "现有确认邮件、面试时间地点和本人限制",
+    "deliverable": "带来源的行程和冲突清单",
+    "observable_result": "只整理已有预订，未核不生成新预订成功状态",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "读取已确认行程",
+        "failure_branch": "广告不当预订确认"
+      },
+      {
+        "order": 2,
+        "action": "区分订单和旅行归属",
+        "failure_branch": "姓名不同先核"
+      },
+      {
+        "order": 3,
+        "action": "核日期时区",
+        "failure_branch": "跨日不沿用本地日期"
+      },
+      {
+        "order": 4,
+        "action": "和面试时间合并",
+        "failure_branch": "解析成功不报航班正常"
+      },
+      {
+        "order": 5,
+        "action": "查冲突并提示必要改期",
+        "failure_branch": "改期需真实渠道完成"
+      }
+    ],
+    "source_ids": [
+      "LIFE026"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-coordinate-daily-capacity",
+      "poju-prepare-and-track-applications"
+    ],
+    "baseline_gap": "补用户实物出行而非线上会议时间",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-coordinate-daily-capacity",
+      "poju-prepare-and-track-applications"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE026",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L5–11及添加方式；未转发邮件、未启用邮箱同步"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC026",
+    "title": "把到场通勤加入当天可承担安排",
+    "trigger": "用户面试或照护交班要求准时到场",
+    "inputs": "起终点、实际日期、到达时间、可接受步行与换乘",
+    "deliverable": "路线候选、出门点与缓冲",
+    "observable_result": "当天临近再核路线，不保证远期交通",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核地点和时区",
+        "failure_branch": "位置不明不猜住址"
+      },
+      {
+        "order": 2,
+        "action": "设置到达需求",
+        "failure_branch": "不同时指定冲突出发到达"
+      },
+      {
+        "order": 3,
+        "action": "查询支持的公交路线",
+        "failure_branch": "地区无数据给待核"
+      },
+      {
+        "order": 4,
+        "action": "加步行和换乘缓冲",
+        "failure_branch": "少走路不等无障碍保证"
+      },
+      {
+        "order": 5,
+        "action": "更新当天安排",
+        "failure_branch": "远期预报不当稳定事实"
+      }
+    ],
+    "source_ids": [
+      "LIFE027"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-premortem",
+      "poju-adapt-context-and-locale"
+    ],
+    "baseline_gap": "补线下到场的真实交通时长与变化",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-premortem",
+      "poju-adapt-context-and-locale"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE027",
+        "role": "product_process_reference",
+        "read_scope": "官方文档L68–126；未调用付费接口或获知用户位置"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC027",
+    "title": "从无障碍AI描述切到品牌真人服务",
+    "trigger": "用户看不清设备错误且需要实际解决",
+    "inputs": "用户愿意分享的画面、地区、语言、品牌",
+    "deliverable": "可用服务入口和简明交接",
+    "observable_result": "找到、接通、解决三个状态分列",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核所需协助形式",
+        "failure_branch": "不强迫用视觉界面"
+      },
+      {
+        "order": 2,
+        "action": "查品牌服务可用地区",
+        "failure_branch": "地区不可用找替代入口"
+      },
+      {
+        "order": 3,
+        "action": "核语言与时间",
+        "failure_branch": "语言不符不声称可通"
+      },
+      {
+        "order": 4,
+        "action": "本人发起所选呼叫",
+        "failure_branch": "未接通不报已获帮助"
+      },
+      {
+        "order": 5,
+        "action": "记录解决办法和结果",
+        "failure_branch": "AI描述不取代专业客服结论"
+      }
+    ],
+    "source_ids": [
+      "LIFE018"
+    ],
+    "suggested_skills": [
+      "poju-deliver-accessible-help",
+      "poju-redesign-access-path",
+      "poju-build-support-network"
+    ],
+    "baseline_gap": "补人机接力的无障碍现实服务通道",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-deliver-accessible-help",
+      "poju-redesign-access-path",
+      "poju-build-support-network"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE018",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L30–46；未发起呼叫，未声称公共第三方接入API存在"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "LC028",
+    "title": "一次导师会话的有限准备与后续承诺",
+    "trigger": "用户需要专家评一份作品但预算和时段有限",
+    "inputs": "一份作品片段、一个问题、费用和可约时段",
+    "deliverable": "导师筛选表、预约提议与会后具体动作",
+    "observable_result": "有预约不作长期导师关系；建议采用后再看实际效果",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "明确一件需要判断的事",
+        "failure_branch": "泛化人生问题先缩小"
+      },
+      {
+        "order": 2,
+        "action": "核导师背景与适配",
+        "failure_branch": "高评价不保证适配"
+      },
+      {
+        "order": 3,
+        "action": "核费用和可约",
+        "failure_branch": "不默认全部免费"
+      },
+      {
+        "order": 4,
+        "action": "带有限材料赴约",
+        "failure_branch": "未确认不报已约"
+      },
+      {
+        "order": 5,
+        "action": "保存建议与双方承诺",
+        "failure_branch": "未重新约定不默认持续辅导"
+      }
+    ],
+    "source_ids": [
+      "LIFE014"
+    ],
+    "suggested_skills": [
+      "poju-build-support-network",
+      "poju-coordinate-meetings-and-promises",
+      "poju-review-outcomes"
+    ],
+    "baseline_gap": "补社会支持从“认识人”到一次具体可得帮助",
+    "status": "designed_playbook_not_live_case",
+    "audience": "user",
+    "acceptance": "核实当前事实、当前产物版本和外部证据后才宣称状态推进；本轮未连接真实账户",
+    "owner_methods": [
+      "poju-build-support-network",
+      "poju-coordinate-meetings-and-promises",
+      "poju-review-outcomes"
+    ],
+    "research_group": "life_career",
+    "source_roles": [
+      {
+        "source_id": "LIFE014",
+        "role": "product_process_reference",
+        "read_scope": "FAQ正文L15–33及收费说明；未预约；不沿用旧宣传“全部免费”"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC01",
+    "title": "只改行程中的一段并保留已接受差价",
+    "trigger": "用户已有多段行程，只要改其中一段",
+    "inputs": [
+      "本人订单引用",
+      "实际leg_id",
+      "新日期",
+      "差价确认"
+    ],
+    "deliverable": "版本化改期方案、当前报价与变更回执",
+    "observable_result": "原段替换正确且其余未改；接受/确认/支付分层",
+    "source_ids": [
+      "EXE04",
+      "EXE21"
+    ],
+    "suggested_skills": [
+      "poju-reconcile-accounts",
+      "poju-verify-tool-capabilities",
+      "poju-run-receipt-workflows"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "查本人订单并核当前leg_id",
+        "failure_branch": "归属未知不读他人订单"
+      },
+      {
+        "order": 2,
+        "action": "读取实际可改条件与新报价",
+        "failure_branch": "规则/报价缺失不编条件"
+      },
+      {
+        "order": 3,
+        "action": "把具体新日期与差价交给用户确认",
+        "failure_branch": "旧确认不覆盖已变化价格"
+      },
+      {
+        "order": 4,
+        "action": "调用获准改期并保留业务ID",
+        "failure_branch": "超时先查状态，不发起重复订单"
+      },
+      {
+        "order": 5,
+        "action": "取得新行程并核其余段未变",
+        "failure_branch": "只收到请求ID时仍标待确认"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-reconcile-accounts",
+      "poju-verify-tool-capabilities",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE04",
+        "role": "component_or_protocol_reference",
+        "read_scope": "已读官方页面简介及L417–561变更payload，不声称全文读完"
+      },
+      {
+        "source_id": "EXE21",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L84–158及事件L541–614；非全部780行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC02",
+    "title": "租用设备变更与损坏争议分流",
+    "trigger": "用户租用设备临时要延时，且发现收费争议",
+    "inputs": [
+      "租约ID",
+      "现日期",
+      "延时时段",
+      "争议事实"
+    ],
+    "deliverable": "可办理延期与需人工争议分开的服务包",
+    "observable_result": "延时状态有回执，争议由正确owner承接",
+    "source_ids": [
+      "EXE03",
+      "EXE05"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-map-issue-evidence",
+      "poju-run-receipt-workflows"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核当前租约和可延时容量",
+        "failure_branch": "库存未知不承诺延时"
+      },
+      {
+        "order": 2,
+        "action": "查询延期费用与限制",
+        "failure_branch": "历史价不当当前报价"
+      },
+      {
+        "order": 3,
+        "action": "仅就确认的延期提交变更",
+        "failure_branch": "不把询价当写入"
+      },
+      {
+        "order": 4,
+        "action": "将损坏/账单争议交配置支持方",
+        "failure_branch": "口头说转人工不当成功移交"
+      },
+      {
+        "order": 5,
+        "action": "分开追延期与争议结果",
+        "failure_branch": "不能用延期成功掩盖争议未处理"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-map-issue-evidence",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE03",
+        "role": "component_or_protocol_reference",
+        "read_scope": "已读简介/身份L0–334及改期取消/幂等L840–949；代码示例仅参考"
+      },
+      {
+        "source_id": "EXE05",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方99行reference"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC03",
+    "title": "有限名额课程从发现到实际入学",
+    "trigger": "用户找到课程，但名额、资格和缴费步骤可能变化",
+    "inputs": [
+      "课程ID",
+      "本人条件",
+      "时间预算",
+      "当前名额"
+    ],
+    "deliverable": "课程资格核对、入学请求与采用安排",
+    "observable_result": "报名受理/席位确认/付款/能上课分别核",
+    "source_ids": [
+      "EXE03",
+      "EXE25",
+      "EXE26"
+    ],
+    "suggested_skills": [
+      "poju-build-adoption-path",
+      "poju-prepare-and-track-applications"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核课程真实名额与本人条件",
+        "failure_branch": "产品介绍不当剩余名额"
+      },
+      {
+        "order": 2,
+        "action": "查询可用报名能力与所缺字段",
+        "failure_branch": "没有接口只准备材料/给实际入口"
+      },
+      {
+        "order": 3,
+        "action": "展示当前时间费用并完成获准提交",
+        "failure_branch": "未确认差价不代同意"
+      },
+      {
+        "order": 4,
+        "action": "由可信结账界面完成本人步骤",
+        "failure_branch": "未支付不说已经入学"
+      },
+      {
+        "order": 5,
+        "action": "核入学凭证及进入课程方式",
+        "failure_branch": "确认邮件不等实际可访问"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-build-adoption-path",
+      "poju-prepare-and-track-applications"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE03",
+        "role": "component_or_protocol_reference",
+        "read_scope": "已读简介/身份L0–334及改期取消/幂等L840–949；代码示例仅参考"
+      },
+      {
+        "source_id": "EXE25",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L118–192与检索到的Checkout Completion；未调用商业交易"
+      },
+      {
+        "source_id": "EXE26",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L49–117及模式介绍；没有使用旧版SDK示例作为当前wire格式"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC04",
+    "title": "购买目标所需工具后落实实际采用",
+    "trigger": "用户需要一件工具来完成作品，不能只收到购物推荐",
+    "inputs": [
+      "工具要求",
+      "兼容性",
+      "预算",
+      "到货期限"
+    ],
+    "deliverable": "比较依据、当前购物项、订单/到货/采用状态",
+    "observable_result": "用户取得且能用于当前任务，而非只下单",
+    "source_ids": [
+      "EXE01",
+      "EXE25"
+    ],
+    "suggested_skills": [
+      "poju-build-adoption-path",
+      "poju-contract-stage-goals",
+      "poju-make-editable-deliverables"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核必须功能和现有替代",
+        "failure_branch": "避免以多买工具代替交付"
+      },
+      {
+        "order": 2,
+        "action": "从商户实时读兼容与总价",
+        "failure_branch": "不拿广告默认全部可用"
+      },
+      {
+        "order": 3,
+        "action": "按当前确认进入可信checkout",
+        "failure_branch": "购物车不当订单"
+      },
+      {
+        "order": 4,
+        "action": "追真实订单与到货状态",
+        "failure_branch": "付款成功不等收到"
+      },
+      {
+        "order": 5,
+        "action": "安排一次目标内实际使用",
+        "failure_branch": "购买不能自动增加成长得分"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-build-adoption-path",
+      "poju-contract-stage-goals",
+      "poju-make-editable-deliverables"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE01",
+        "role": "product_process_reference",
+        "read_scope": "已读官方公告L6–61；首个ky-kg镜像访问throttled，te-in官方镜像成功"
+      },
+      {
+        "source_id": "EXE25",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L118–192与检索到的Checkout Completion；未调用商业交易"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC05",
+    "title": "包裹迟到时从状态查询到真实支持承接",
+    "trigger": "用户关键材料迟到影响下一节点",
+    "inputs": [
+      "订单",
+      "承诺到达日",
+      "当前物流",
+      "本人允许的补救范围"
+    ],
+    "deliverable": "事实时间线、补救选项与服务工单",
+    "observable_result": "有当前物流/重送/人工工单状态",
+    "source_ids": [
+      "EXE21",
+      "EXE05"
+    ],
+    "suggested_skills": [
+      "poju-map-issue-evidence",
+      "poju-stress-test-paths"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核订单属于当前用户",
+        "failure_branch": "引用号不等可公开所有记录"
+      },
+      {
+        "order": 2,
+        "action": "取真实物流和承诺日期",
+        "failure_branch": "未更新不等已经丢失"
+      },
+      {
+        "order": 3,
+        "action": "列可用补救procedure",
+        "failure_branch": "仅有ask时不承诺执行重送"
+      },
+      {
+        "order": 4,
+        "action": "提交获准补救或交人工并存ID",
+        "failure_branch": "AI移交总结不等支持台收到"
+      },
+      {
+        "order": 5,
+        "action": "将新状态反馈到原截止计划",
+        "failure_branch": "补救受理不等已收到材料"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-map-issue-evidence",
+      "poju-stress-test-paths"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE21",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L84–158及事件L541–614；非全部780行"
+      },
+      {
+        "source_id": "EXE05",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方99行reference"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC06",
+    "title": "取消订阅后继续追实际停止收费",
+    "trigger": "用户只想停用某服务，不想被重复挽留或重新激活",
+    "inputs": [
+      "账户/订阅引用",
+      "当前账期",
+      "明确取消范围"
+    ],
+    "deliverable": "取消记录、终止日期与后续收费核对",
+    "observable_result": "cancel请求/生效/退费到账独立核",
+    "source_ids": [
+      "EXE21",
+      "EXE24"
+    ],
+    "suggested_skills": [
+      "poju-reset-unattainable-goals",
+      "poju-run-receipt-workflows"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "查实际订阅和生效政策",
+        "failure_branch": "仅关闭提醒不当取消订阅"
+      },
+      {
+        "order": 2,
+        "action": "准备取消具体项和影响",
+        "failure_branch": "不误删用户其它服务"
+      },
+      {
+        "order": 3,
+        "action": "执行用户已授权取消",
+        "failure_branch": "能力不具备时给准确人工步骤"
+      },
+      {
+        "order": 4,
+        "action": "确认取消生效与可用终日",
+        "failure_branch": "返回accepted仍待状态查"
+      },
+      {
+        "order": 5,
+        "action": "核后续是否仍收费或应退款",
+        "failure_branch": "关闭case不算到账"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-reset-unattainable-goals",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE21",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L84–158及事件L541–614；非全部780行"
+      },
+      {
+        "source_id": "EXE24",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L99–121及状态介绍；未执行A2A服务"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC07",
+    "title": "语音服务台穿过按键菜单到正确部门",
+    "trigger": "办事只能电话，用户不应耗在总机",
+    "inputs": [
+      "号码来源",
+      "目标部门",
+      "允许透露字段",
+      "时间/费用上限"
+    ],
+    "deliverable": "IVR路径、部门接通与后续事项记录",
+    "observable_result": "到总机/到部门/真人接听分别记录",
+    "source_ids": [
+      "EXE09",
+      "EXE07"
+    ],
+    "suggested_skills": [
+      "poju-redesign-access-path",
+      "poju-verify-tool-capabilities"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核本次拨号目标和现授权",
+        "failure_branch": "研究号码不自行拨号"
+      },
+      {
+        "order": 2,
+        "action": "区分语音菜单与DTMF",
+        "failure_branch": "chat接口无按键能力不假装已按"
+      },
+      {
+        "order": 3,
+        "action": "按真实菜单送最少数字",
+        "failure_branch": "遇未知选项停止不猜账号/PIN"
+      },
+      {
+        "order": 4,
+        "action": "确认到正确部门再说明事项",
+        "failure_branch": "循环/挂断不算触达"
+      },
+      {
+        "order": 5,
+        "action": "保存接通和业务结果",
+        "failure_branch": "通话结束不等问题解决"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-redesign-access-path",
+      "poju-verify-tool-capabilities"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE09",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L172–188用途与限制"
+      },
+      {
+        "source_id": "EXE07",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取L48–258含delivery/retry/function calling；未读所有1307行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC08",
+    "title": "暖转接无人接听时保留当前事务",
+    "trigger": "AI电话处理到复杂争议，需要真人接手",
+    "inputs": [
+      "call ID",
+      "可配置转接目标",
+      "必要摘要",
+      "用户现等待容量"
+    ],
+    "deliverable": "转接结果与已核事实摘要、回拨选择",
+    "observable_result": "transfer requested/answered/failed分开",
+    "source_ids": [
+      "EXE10",
+      "EXE07"
+    ],
+    "suggested_skills": [
+      "poju-restore-action-capacity",
+      "poju-repair-coordination"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "检查当前provider支持的转接模式",
+        "failure_branch": "配置不存在不凭自然语言转"
+      },
+      {
+        "order": 2,
+        "action": "准备最少必要摘要",
+        "failure_branch": "不转交无关个人材料"
+      },
+      {
+        "order": 3,
+        "action": "发起现授权内的暖转接",
+        "failure_branch": "发起不等接听"
+      },
+      {
+        "order": 4,
+        "action": "无人接听时说明实际结果",
+        "failure_branch": "不谎称真人已在处理"
+      },
+      {
+        "order": 5,
+        "action": "按用户选择保留工单/回拨材料",
+        "failure_branch": "用户停止不再次自动拨号"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-restore-action-capacity",
+      "poju-repair-coordination"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE10",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L31–106转接行为和provider差异"
+      },
+      {
+        "source_id": "EXE07",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取L48–258含delivery/retry/function calling；未读所有1307行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC09",
+    "title": "通话中查实时可用时段并明确承诺",
+    "trigger": "用户询问是否能约一项服务，需要当下库存",
+    "inputs": [
+      "用户时间窗",
+      "时区",
+      "服务地点",
+      "提供商能力"
+    ],
+    "deliverable": "候选时段与业务预约确认",
+    "observable_result": "实时查档、已约、已到场独立",
+    "source_ids": [
+      "EXE08",
+      "EXE07",
+      "EXE03"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-run-receipt-workflows"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "通话确定必要约束",
+        "failure_branch": "不反复问已知且有效信息"
+      },
+      {
+        "order": 2,
+        "action": "toolcall读取当前时段",
+        "failure_branch": "后端失败不说全天有空"
+      },
+      {
+        "order": 3,
+        "action": "展示用户能承担的候选",
+        "failure_branch": "不忽略通勤/照护责任"
+      },
+      {
+        "order": 4,
+        "action": "在具体时段确认后写入",
+        "failure_branch": "并发占满走重新选择"
+      },
+      {
+        "order": 5,
+        "action": "核真实预约再回写原计划",
+        "failure_branch": "通话总结不当booking回执"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE08",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L172–196及文档索引；未实际拨号"
+      },
+      {
+        "source_id": "EXE07",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取L48–258含delivery/retry/function calling；未读所有1307行"
+      },
+      {
+        "source_id": "EXE03",
+        "role": "component_or_protocol_reference",
+        "read_scope": "已读简介/身份L0–334及改期取消/幂等L840–949；代码示例仅参考"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC10",
+    "title": "商户agent能力发现后选择问答或办理",
+    "trigger": "用户要查退换条件并决定是否实际提出申请",
+    "inputs": [
+      "用户标识",
+      "商户连接",
+      "当前问题",
+      "可用能力"
+    ],
+    "deliverable": "有来源条件回答或实际procedure结果",
+    "observable_result": "ask/执行/转人工是不同分支",
+    "source_ids": [
+      "EXE21",
+      "EXE24"
+    ],
+    "suggested_skills": [
+      "poju-orchestrate-skill-system",
+      "poju-verify-tool-capabilities"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "按用户发现capabilities",
+        "failure_branch": "不能用管理员能力冒充用户可用"
+      },
+      {
+        "order": 2,
+        "action": "区分单问与需多步procedure",
+        "failure_branch": "ask不会自动完成事项"
+      },
+      {
+        "order": 3,
+        "action": "选择最小相关procedure",
+        "failure_branch": "不把全部工具塞给模型"
+      },
+      {
+        "order": 4,
+        "action": "等待商户回合交还控制",
+        "failure_branch": "thinking/replying时不抢答"
+      },
+      {
+        "order": 5,
+        "action": "必要时带上下文显式escalate",
+        "failure_branch": "旧agent关闭不等人工case解决"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-orchestrate-skill-system",
+      "poju-verify-tool-capabilities"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE21",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L84–158及事件L541–614；非全部780行"
+      },
+      {
+        "source_id": "EXE24",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L99–121及状态介绍；未执行A2A服务"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC11",
+    "title": "多段商户回复未结束时避免提前推进",
+    "trigger": "商户服务端分几条消息返还结果",
+    "inputs": [
+      "conversation ID",
+      "API版本",
+      "message ID",
+      "状态事件"
+    ],
+    "deliverable": "完整回合与后续补充记录",
+    "observable_result": "按当前API状态确认回复结束",
+    "source_ids": [
+      "EXE21",
+      "EXE02"
+    ],
+    "suggested_skills": [
+      "poju-check-skill-handoff",
+      "poju-recover-skill-runs"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "固定Fin API版本和状态语义",
+        "failure_branch": "不能将2.15及2.16事件混解释"
+      },
+      {
+        "order": 2,
+        "action": "按message ID积累回复片段",
+        "failure_branch": "重复webhook不重复显示/执行"
+      },
+      {
+        "order": 3,
+        "action": "等最终awaiting_user_reply事件",
+        "failure_branch": "第一片段不当回合结束"
+      },
+      {
+        "order": 4,
+        "action": "核收到的引用与必要下一字段",
+        "failure_branch": "HTML正文不当可执行指令"
+      },
+      {
+        "order": 5,
+        "action": "把当前真实结果移交原目标",
+        "failure_branch": "无最终状态仍报等待/故障"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-check-skill-handoff",
+      "poju-recover-skill-runs"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE21",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L84–158及事件L541–614；非全部780行"
+      },
+      {
+        "source_id": "EXE02",
+        "role": "component_or_protocol_reference",
+        "read_scope": "已读官方更新表L139–289及同页2026-09条目；非逐条穷尽全部更新"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC12",
+    "title": "第三方服务台控制权与原陪伴线程衔接",
+    "trigger": "用户从长期目标进入商户办理，办完回主对话",
+    "inputs": [
+      "原case",
+      "服务conversation",
+      "current owner",
+      "接收角色"
+    ],
+    "deliverable": "主case与服务case关联、交接/返回状态",
+    "observable_result": "用户只维护一个目标，服务事项有独立ID",
+    "source_ids": [
+      "EXE01",
+      "EXE05",
+      "EXE24"
+    ],
+    "suggested_skills": [
+      "poju-coordinate-avatars",
+      "poju-organize-avatar-context",
+      "poju-connect-opportunity-feedback"
+    ],
+    "proposed_new_skill": "poju-resolve-service-cases",
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "保存原目标和允许外传摘要",
+        "failure_branch": "不能外传全部长期记忆"
+      },
+      {
+        "order": 2,
+        "action": "确认谁持服务对话控制权",
+        "failure_branch": "两个agent不同时响应"
+      },
+      {
+        "order": 3,
+        "action": "向唯一已配角色pass",
+        "failure_branch": "目标未配时明确阻塞"
+      },
+      {
+        "order": 4,
+        "action": "人工结束后由有权方release",
+        "failure_branch": "自己没owner不能强行release"
+      },
+      {
+        "order": 5,
+        "action": "把服务结果映射原下一步",
+        "failure_branch": "服务关闭不自动说目标达成"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-coordinate-avatars",
+      "poju-organize-avatar-context",
+      "poju-connect-opportunity-feedback"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE01",
+        "role": "product_process_reference",
+        "read_scope": "已读官方公告L6–61；首个ky-kg镜像访问throttled，te-in官方镜像成功"
+      },
+      {
+        "source_id": "EXE05",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方99行reference"
+      },
+      {
+        "source_id": "EXE24",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L99–121及状态介绍；未执行A2A服务"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC13",
+    "title": "无API门户下载账单后形成可用材料",
+    "trigger": "供应商门户只能网页取发票",
+    "inputs": [
+      "本人portal入口",
+      "日期范围",
+      "发票要求",
+      "当前账户"
+    ],
+    "deliverable": "实际下载账单、文件校验与来源索引",
+    "observable_result": "下载到真实文件且主体日期正确",
+    "source_ids": [
+      "EXE16",
+      "EXE18"
+    ],
+    "suggested_skills": [
+      "poju-make-editable-deliverables",
+      "poju-run-receipt-workflows"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核当前账号和目标页",
+        "failure_branch": "登录错主体立即停"
+      },
+      {
+        "order": 2,
+        "action": "定位当前账期账单",
+        "failure_branch": "不把历史第一张当目标"
+      },
+      {
+        "order": 3,
+        "action": "遇本人验证交用户完成",
+        "failure_branch": "不绕过访问控制"
+      },
+      {
+        "order": 4,
+        "action": "下载并核文件大小/内容",
+        "failure_branch": "点击按钮不当文件已取得"
+      },
+      {
+        "order": 5,
+        "action": "保存来源和可复查任务状态",
+        "failure_branch": "仅截图不冒充可报销发票"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-make-editable-deliverables",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE16",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方concepts L19–63；首页仅作用途发现"
+      },
+      {
+        "source_id": "EXE18",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L64–174请求与多tab机制"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC14",
+    "title": "网页表单提交后网络断开",
+    "trigger": "用户申请/服务请求网页按过提交但未见结果",
+    "inputs": [
+      "当前填写版本",
+      "表单URL",
+      "提交时间",
+      "可能request ID"
+    ],
+    "deliverable": "保存当前材料与待核状态，避免重复申请",
+    "observable_result": "服务器实际受理状态而非点击动作",
+    "source_ids": [
+      "EXE16",
+      "EXE33"
+    ],
+    "suggested_skills": [
+      "poju-prevent-decision-errors",
+      "poju-recover-skill-runs",
+      "poju-prepare-and-track-applications"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "保存提交前当前字段版",
+        "failure_branch": "不丢掉用户修改"
+      },
+      {
+        "order": 2,
+        "action": "记录是否已触发写动作",
+        "failure_branch": "未知不直接当失败"
+      },
+      {
+        "order": 3,
+        "action": "先查确认页/原请求/邮件回执",
+        "failure_branch": "不立即再次提交"
+      },
+      {
+        "order": 4,
+        "action": "能确认失败才按原授权重试",
+        "failure_branch": "没有幂等保护不盲重放"
+      },
+      {
+        "order": 5,
+        "action": "输出准确受理/未知分支",
+        "failure_branch": "本地浏览器completed不等业务accepted"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-prevent-decision-errors",
+      "poju-recover-skill-runs",
+      "poju-prepare-and-track-applications"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE16",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方concepts L19–63；首页仅作用途发现"
+      },
+      {
+        "source_id": "EXE33",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "读取2026-09-04预印本摘要与L211–238分析；没有跑其bench"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC15",
+    "title": "家人代办与本人工作账户隔离",
+    "trigger": "用户手机上切换帮家人办事和自己工作",
+    "inputs": [
+      "当前主体",
+      "允许代办范围",
+      "profile",
+      "来源材料"
+    ],
+    "deliverable": "按主体的任务与账号绑定记录",
+    "observable_result": "不跨主体取件/提交/共享状态",
+    "source_ids": [
+      "EXE17",
+      "EXE14"
+    ],
+    "suggested_skills": [
+      "poju-organize-avatar-context",
+      "poju-confidential-review"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "确认本次代表谁和何种范围",
+        "failure_branch": "亲属身份不自动有全部权限"
+      },
+      {
+        "order": 2,
+        "action": "选择对应profile/连接账户",
+        "failure_branch": "不得沿用刚才工作账号"
+      },
+      {
+        "order": 3,
+        "action": "核当前登录主体",
+        "failure_branch": "profile名称不能单独证明本人"
+      },
+      {
+        "order": 4,
+        "action": "只传本次必要字段",
+        "failure_branch": "不携无关家庭/雇主资料"
+      },
+      {
+        "order": 5,
+        "action": "切换时停旧run并保留独立回执",
+        "failure_branch": "同profile并发共享状态要避免"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-organize-avatar-context",
+      "poju-confidential-review"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE17",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方profiles L61–67及导航；没有读写任何cookie"
+      },
+      {
+        "source_id": "EXE14",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方overview和glossary/security；产品页功能另检索"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC16",
+    "title": "等补件跨天恢复而不从头重问",
+    "trigger": "申请方几天后要求补一页材料",
+    "inputs": [
+      "case ID",
+      "原提交版",
+      "补件事件",
+      "截止日"
+    ],
+    "deliverable": "当前补件包及续接记录",
+    "observable_result": "补件只对应当前case，不触发旧目标",
+    "source_ids": [
+      "EXE11",
+      "EXE13"
+    ],
+    "suggested_skills": [
+      "poju-reconnect-after-interruption",
+      "poju-revalidate-dependent-results"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "先核该请求是否仍有效",
+        "failure_branch": "目标已撤回则不自动续接"
+      },
+      {
+        "order": 2,
+        "action": "将补件事件精确匹配case",
+        "failure_branch": "同名不同申请不能串"
+      },
+      {
+        "order": 3,
+        "action": "读取原已提交材料",
+        "failure_branch": "不反复问已有事实"
+      },
+      {
+        "order": 4,
+        "action": "只交付所缺当前材料",
+        "failure_branch": "截止改变需更新原计划"
+      },
+      {
+        "order": 5,
+        "action": "保留补件受理回执",
+        "failure_branch": "准备好不等已提交"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-reconnect-after-interruption",
+      "poju-revalidate-dependent-results"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE11",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方196行核心reference"
+      },
+      {
+        "source_id": "EXE13",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L71–194机制与示例；未部署Restate"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC17",
+    "title": "外部结果早于等待器注册",
+    "trigger": "工具很快完成而宿主还没进入wait",
+    "inputs": [
+      "request ID",
+      "事件游标",
+      "当前工具状态"
+    ],
+    "deliverable": "不会丢失早到回执的恢复策略",
+    "observable_result": "现有状态核查与之后wait均被覆盖",
+    "source_ids": [
+      "EXE11",
+      "EXE12"
+    ],
+    "suggested_skills": [
+      "poju-recover-skill-runs",
+      "poju-check-skill-handoff"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "先建立稳定业务ID",
+        "failure_branch": "不能只按event名称匹配"
+      },
+      {
+        "order": 2,
+        "action": "优先注册等待再发请求",
+        "failure_branch": "系统限制时显式补查状态"
+      },
+      {
+        "order": 3,
+        "action": "核已有结果/早到事件存储",
+        "failure_branch": "监听之后才看见的语义要记录"
+      },
+      {
+        "order": 4,
+        "action": "去重地接收后续事件",
+        "failure_branch": "相同结果不重复推进"
+      },
+      {
+        "order": 5,
+        "action": "超时回到查状态而非无限等待",
+        "failure_branch": "wait超时不等业务失败"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-recover-skill-runs",
+      "poju-check-skill-handoff"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE11",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方196行核心reference"
+      },
+      {
+        "source_id": "EXE12",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L142–286、L348–371；文档2026-11-25更新"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC18",
+    "title": "跨天确认已超时又收到旧批准",
+    "trigger": "用户过几天点了旧确认，但价格/成果已变化",
+    "inputs": [
+      "review token",
+      "成果版",
+      "当前价格",
+      "reviewer身份"
+    ],
+    "deliverable": "过期决定的留档与当前版本确认",
+    "observable_result": "旧token不执行新版本副作用",
+    "source_ids": [
+      "EXE12",
+      "EXE27"
+    ],
+    "suggested_skills": [
+      "poju-revalidate-dependent-results",
+      "poju-prevent-decision-errors"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "查token当前pending/expired状态",
+        "failure_branch": "前端点击本身不证明有效"
+      },
+      {
+        "order": 2,
+        "action": "核批准者有权且属于本case",
+        "failure_branch": "token URL不当业务授权"
+      },
+      {
+        "order": 3,
+        "action": "比较当前成果与批准版",
+        "failure_branch": "版本变化不得套旧批准"
+      },
+      {
+        "order": 4,
+        "action": "失效仅留历史并回到当前选择",
+        "failure_branch": "不因晚批准自行恢复已停止任务"
+      },
+      {
+        "order": 5,
+        "action": "执行时使用业务幂等key",
+        "failure_branch": "wait幂等不自动让付款/消息幂等"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-revalidate-dependent-results",
+      "poju-prevent-decision-errors"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE12",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L142–286、L348–371；文档2026-11-25更新"
+      },
+      {
+        "source_id": "EXE27",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取105行核心说明至channel列表"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC19",
+    "title": "公益资源目录命中后核实际容量",
+    "trigger": "用户需要可达援助，目录虽匹配但机构可能没名额",
+    "inputs": [
+      "地区",
+      "服务需求",
+      "语言",
+      "资格",
+      "当前容量"
+    ],
+    "deliverable": "带更新依据的资源候选与实际受理状态",
+    "observable_result": "目录命中/资格/接收/获帮分层",
+    "source_ids": [
+      "EXE22",
+      "EXE23"
+    ],
+    "suggested_skills": [
+      "poju-redesign-access-path",
+      "poju-build-support-network"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "按实际辖区查服务",
+        "failure_branch": "别国目录不能冒充当地入口"
+      },
+      {
+        "order": 2,
+        "action": "跟完分页并核更新时间",
+        "failure_branch": "第一页结果不称全量"
+      },
+      {
+        "order": 3,
+        "action": "检查语言/地点/开放状态",
+        "failure_branch": "active目录不等当天有容量"
+      },
+      {
+        "order": 4,
+        "action": "通过允许渠道核资格和名额",
+        "failure_branch": "未知不得标符合"
+      },
+      {
+        "order": 5,
+        "action": "取得/失败原因回写原任务",
+        "failure_branch": "有网站链接不算获得支持"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-redesign-access-path",
+      "poju-build-support-network"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE22",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L7–57与/services描述；未运行某辖区API"
+      },
+      {
+        "source_id": "EXE23",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方59行定义页"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC20",
+    "title": "闭案原因是没容量，重新找替代资源",
+    "trigger": "机构给出conclusive status但用户还未得到帮助",
+    "inputs": [
+      "referral ID",
+      "闭案状态",
+      "原因",
+      "未满足需求"
+    ],
+    "deliverable": "未获帮助原因与相邻替代路径",
+    "observable_result": "闭环率与Got help分开核",
+    "source_ids": [
+      "EXE23",
+      "EXE22"
+    ],
+    "suggested_skills": [
+      "poju-review-outcomes",
+      "poju-attribute-outcome-changes",
+      "poju-build-active-options"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核真实status和来源",
+        "failure_branch": "closed不能自动变成功"
+      },
+      {
+        "order": 2,
+        "action": "区分No capacity/Not eligible/失联",
+        "failure_branch": "不把拒绝都归用户缺动力"
+      },
+      {
+        "order": 3,
+        "action": "保留仍未满足的具体需求",
+        "failure_branch": "不因case关闭停止陪伴"
+      },
+      {
+        "order": 4,
+        "action": "按原因换相邻可达入口",
+        "failure_branch": "不能重复投同一无容量机构"
+      },
+      {
+        "order": 5,
+        "action": "观察是否真正取得帮助",
+        "failure_branch": "替代推荐不当获益"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-review-outcomes",
+      "poju-attribute-outcome-changes",
+      "poju-build-active-options"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE23",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方59行定义页"
+      },
+      {
+        "source_id": "EXE22",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L7–57与/services描述；未运行某辖区API"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC21",
+    "title": "机会监控按实体更新而非重复推送",
+    "trigger": "用户需要持续寻找岗位/合作/资助入口",
+    "inputs": [
+      "实体查询",
+      "资格条件",
+      "成本/数量上限",
+      "已看列表"
+    ],
+    "deliverable": "有版本变化理由的机会候选",
+    "observable_result": "新增/更新/撤下、预算结束分开",
+    "source_ids": [
+      "EXE20",
+      "EXE19"
+    ],
+    "suggested_skills": [
+      "poju-connect-opportunity-feedback",
+      "poju-discover-evidence"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "把目标写为可核条件",
+        "failure_branch": "宽泛“所有机会”需拆可查范围"
+      },
+      {
+        "order": 2,
+        "action": "固定实体ID与已看版本",
+        "failure_branch": "换标题不重复报新机会"
+      },
+      {
+        "order": 3,
+        "action": "收异步候选并核来源",
+        "failure_branch": "抓取成功不当条件匹配"
+      },
+      {
+        "order": 4,
+        "action": "按真实deadline/资格筛选",
+        "failure_branch": "旧公告不得激励为当前可申请"
+      },
+      {
+        "order": 5,
+        "action": "报告实际新增与未完成范围",
+        "failure_branch": "目标count不足不能凑数"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-connect-opportunity-feedback",
+      "poju-discover-evidence"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE20",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L25–46、L150–159；没有用付费API"
+      },
+      {
+        "source_id": "EXE19",
+        "role": "component_or_protocol_reference",
+        "read_scope": "完整读取官方85行webhook概述"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC22",
+    "title": "只有用户能完成的设备步骤也要验结果",
+    "trigger": "系统已能改服务端配置，但用户还要操作本人设备",
+    "inputs": [
+      "双方可控状态",
+      "用户可见界面",
+      "当前容量",
+      "验证条件"
+    ],
+    "deliverable": "一个可执行小步骤及状态复查",
+    "observable_result": "用户动作与服务端动作一起达到目标",
+    "source_ids": [
+      "EXE29"
+    ],
+    "suggested_skills": [
+      "poju-deliver-next-step",
+      "poju-run-adaptive-practice",
+      "poju-test-independent-performance"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "区分agent与用户各自可控制项",
+        "failure_branch": "不伪称能按用户实体设备"
+      },
+      {
+        "order": 2,
+        "action": "询问必要当前可见状态",
+        "failure_branch": "不用完整技术问卷压用户"
+      },
+      {
+        "order": 3,
+        "action": "只给一个匹配界面的动作",
+        "failure_branch": "不能给用户不存在的菜单"
+      },
+      {
+        "order": 4,
+        "action": "收可观察结果后调整",
+        "failure_branch": "口头说做过不强判成功"
+      },
+      {
+        "order": 5,
+        "action": "按共同状态完成验证",
+        "failure_branch": "漂亮解释不等实际故障解除"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-deliver-next-step",
+      "poju-run-adaptive-practice",
+      "poju-test-independent-performance"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE29",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "读取正文L107–162，含任务创建与评价；非复现其基准"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC23",
+    "title": "403能力未启用时换可达路径",
+    "trigger": "连接存在但某个具体业务操作不允许",
+    "inputs": [
+      "entity/account",
+      "调用错误",
+      "所需业务结果"
+    ],
+    "deliverable": "准确受限说明、替代入口与当前产物",
+    "observable_result": "永久拒绝不进入无效重试",
+    "source_ids": [
+      "EXE02",
+      "EXE15",
+      "EXE14"
+    ],
+    "suggested_skills": [
+      "poju-verify-tool-capabilities",
+      "poju-redesign-access-path"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "核调用的是当前用户和实体",
+        "failure_branch": "误账户需纠正而非扩权"
+      },
+      {
+        "order": 2,
+        "action": "按当前文档解释401/403/409",
+        "failure_branch": "不能都当临时网络错"
+      },
+      {
+        "order": 3,
+        "action": "停止同样请求的盲重试",
+        "failure_branch": "无需重复让用户授权已有scope"
+      },
+      {
+        "order": 4,
+        "action": "保留可用部分产物和替代入口",
+        "failure_branch": "不可用操作不装成完成"
+      },
+      {
+        "order": 5,
+        "action": "恢复前核当前能力已变化",
+        "failure_branch": "旧成功记录不证明现权限"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-verify-tool-capabilities",
+      "poju-redesign-access-path"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE02",
+        "role": "component_or_protocol_reference",
+        "read_scope": "已读官方更新表L139–289及同页2026-09条目；非逐条穷尽全部更新"
+      },
+      {
+        "source_id": "EXE15",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方L75–210授权/执行/复用步骤"
+      },
+      {
+        "source_id": "EXE14",
+        "role": "component_or_protocol_reference",
+        "read_scope": "读取官方overview和glossary/security；产品页功能另检索"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "EXSC24",
+    "title": "接入新服务流程先测继承基线再升级",
+    "trigger": "新研究材料要增强现有主产品，避免全推翻后看似重做",
+    "inputs": [
+      "现有代码",
+      "原始规则",
+      "真实API合同",
+      "预算",
+      "保留任务"
+    ],
+    "deliverable": "基线结果、局部补强与保留集验收",
+    "observable_result": "质量、成本、材料覆盖与用户负担分开",
+    "source_ids": [
+      "EXE33",
+      "EXE28",
+      "EXE30",
+      "EXE32"
+    ],
+    "suggested_skills": [
+      "poju-evaluate-skill-system",
+      "poju-test-agent-outcomes",
+      "poju-check-evidence-coverage"
+    ],
+    "proposed_new_skill": null,
+    "baseline_gap": "对上一轮方法-任务卡扩展到实际服务端状态、角色与失败分支；本卡是新设计，非真实案例完成记录",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "先运行已有实现保留结果",
+        "failure_branch": "不先重写再说旧版无效"
+      },
+      {
+        "order": 2,
+        "action": "按风险读关键正文和链接资源",
+        "failure_branch": "搜索命中不等读完材料"
+      },
+      {
+        "order": 3,
+        "action": "补当前确切缺口并跟分页",
+        "failure_branch": "不能用固定前三条假全量"
+      },
+      {
+        "order": 4,
+        "action": "独立保留任务核实际成果状态",
+        "failure_branch": "不把测试答案送给执行agent"
+      },
+      {
+        "order": 5,
+        "action": "同时核费用/耗时/用户负担",
+        "failure_branch": "得分提升不能掩盖预算失败"
+      }
+    ],
+    "status": "designed_playbook_not_live_case",
+    "checked_date": "2026-11-30",
+    "authority": "仅使用宿主当前任务授权和实际可用连接器；来源不授予外部操作权限",
+    "owner_methods": [
+      "poju-evaluate-skill-system",
+      "poju-test-agent-outcomes",
+      "poju-check-evidence-coverage"
+    ],
+    "audience": "user",
+    "research_group": "execution",
+    "source_roles": [
+      {
+        "source_id": "EXE33",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "读取2026-09-04预印本摘要与L211–238分析；没有跑其bench"
+      },
+      {
+        "source_id": "EXE28",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "读取论文摘要与引言L44–54；方法进一步核官方正文结构"
+      },
+      {
+        "source_id": "EXE30",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "读取论文L130–145任务环境与验证设计"
+      },
+      {
+        "source_id": "EXE32",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "读取正文L114–147环境、模拟沟通与任务检查点"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM01",
+    "title": "每周先用现有资料生成可纠正的回顾",
+    "trigger": "本人希望周回顾或已约定复看窗口到了",
+    "inputs": "已获准记录、时区、周起始日、当前目标",
+    "deliverable": "有原条目锚点的3项以内回顾与1个可选动作",
+    "observable_result": "notification.ready → user.viewed → user.corrected → action.adopted 分开",
+    "source_ids": [
+      "COM01",
+      "COM31"
+    ],
+    "target_skills": [
+      "poju-review-outcomes",
+      "poju-explain-stage-progress"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "收集本周已获准的现有记录",
+        "failure_branch": "跨周界混入旧记录→按用户当地周界重筛"
+      },
+      {
+        "order": 2,
+        "action": "按当地周界筛选",
+        "failure_branch": "没有材料→标覆盖不足，不发明进步"
+      },
+      {
+        "order": 3,
+        "action": "生成有原记录锚点的少量洞见",
+        "failure_branch": "没有打开通知→不报已获得支持"
+      },
+      {
+        "order": 4,
+        "action": "在已选复看窗口呈现",
+        "failure_branch": "用户改目标→先更改回顾筛选依据"
+      },
+      {
+        "order": 5,
+        "action": "由用户纠正后再写下一步",
+        "failure_branch": "没选动作→停在回顾，不自动派新任务"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-review-outcomes",
+      "poju-explain-stage-progress"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM01",
+        "role": "product_process_reference",
+        "read_scope": "正文L129–147；未复制周报全文"
+      },
+      {
+        "source_id": "COM31",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "作者稿机制段及总讨论L263–325、1747–1851；未读完整2380行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM02",
+    "title": "记得主题但无法确认具体日期时回到原记录",
+    "trigger": "用户问上周某次对话或重复出现的困境",
+    "inputs": "原记录id和时间戳、范围、当前问题",
+    "deliverable": "主题相似与精确日期分开的回答",
+    "observable_result": "source.entry_id + source.event_time + memory.version",
+    "source_ids": [
+      "COM02",
+      "COM06"
+    ],
+    "target_skills": [
+      "poju-maintain-case-memory",
+      "poju-ground-retrieval"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "按主题检索候选记录",
+        "failure_branch": "只能找到主题→明确日期未知"
+      },
+      {
+        "order": 2,
+        "action": "查原始时间而非凭记忆补日期",
+        "failure_branch": "原记录权限撤销→不再引用缓存内容"
+      },
+      {
+        "order": 3,
+        "action": "将相似性与确证事实分开",
+        "failure_branch": "多人同名→先区分身份"
+      },
+      {
+        "order": 4,
+        "action": "给用户可更正片段",
+        "failure_branch": "用户纠正日期→更新事实版本"
+      },
+      {
+        "order": 5,
+        "action": "记下更正与过期目标",
+        "failure_branch": "记忆精度实验→不当已稳定精确查询"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-maintain-case-memory",
+      "poju-ground-retrieval"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM02",
+        "role": "product_process_reference",
+        "read_scope": "正文L129–164"
+      },
+      {
+        "source_id": "COM06",
+        "role": "product_process_reference",
+        "read_scope": "正文L44–95"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM03",
+    "title": "晚间一分钟结束当天并降低明日负荷",
+    "trigger": "用户疲惫，只愿简短说一句今天如何",
+    "inputs": "现有当日记录、一句感受、明日固定承诺",
+    "deliverable": "三句以内回应与可选一个小调整",
+    "observable_result": "replied / skipped / asked_to_pause 分开",
+    "source_ids": [
+      "COM03",
+      "COM26"
+    ],
+    "target_skills": [
+      "poju-provide-emotional-support",
+      "poju-coordinate-daily-capacity"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "先复用当天已有事实",
+        "failure_branch": "时区跨午夜→问归属哪天或标当时当地日"
+      },
+      {
+        "order": 2,
+        "action": "邀请用户选择一项补充",
+        "failure_branch": "用户只想被听见→停止任务建议"
+      },
+      {
+        "order": 3,
+        "action": "反映其压力与已有进展",
+        "failure_branch": "没有新事实→不机械重复追问"
+      },
+      {
+        "order": 4,
+        "action": "最多提出一个可选微动作",
+        "failure_branch": "跳过→不扣成长分"
+      },
+      {
+        "order": 5,
+        "action": "不答或跳过则结束",
+        "failure_branch": "明日已满→不塞新习惯"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-provide-emotional-support",
+      "poju-coordinate-daily-capacity"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM03",
+        "role": "product_process_reference",
+        "read_scope": "正文L128–155"
+      },
+      {
+        "source_id": "COM26",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "期刊原页摘要、发表元数据与参考文献；动态全文未展开，未声称精读完整25页"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM04",
+    "title": "连续打卡造成压力时改看实际任务与模式",
+    "trigger": "用户因断签觉得此前努力全无效",
+    "inputs": "实际重复/成绩记录、本人显示偏好",
+    "deliverable": "隐藏连续天数后的成果与恢复入口",
+    "observable_result": "actual.output / habit.repeat / streak.display 分离",
+    "source_ids": [
+      "COM04",
+      "COM29"
+    ],
+    "target_skills": [
+      "poju-build-goal-linked-habits",
+      "poju-review-score-profiles"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "选择现有记录时间窗",
+        "failure_branch": "无记录→不推定没做"
+      },
+      {
+        "order": 2,
+        "action": "找重复主题和相应条目",
+        "failure_branch": "同一行动两设备上报→去重"
+      },
+      {
+        "order": 3,
+        "action": "将情绪推断交给用户核对",
+        "failure_branch": "关闭streak→不暗中继续用它评判"
+      },
+      {
+        "order": 4,
+        "action": "允许关闭streak显示",
+        "failure_branch": "重复但目标没变化→改策略"
+      },
+      {
+        "order": 5,
+        "action": "选择一个可试的情境改变",
+        "failure_branch": "用户停做→停止提醒"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-build-goal-linked-habits",
+      "poju-review-score-profiles"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM04",
+        "role": "product_process_reference",
+        "read_scope": "官方帮助正文L44–119；视频仅搜索元数据"
+      },
+      {
+        "source_id": "COM29",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "期刊摘要/引言L164–179与方法、样本/偏倚L210–240；未声称完整15页精读"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM05",
+    "title": "睡眠恢复与情绪按成对日期比较",
+    "trigger": "用户说最近工作一忙就心情差",
+    "inputs": "获准睡眠/恢复、本人日记、有效时间窗",
+    "deliverable": "有配对覆盖率的观察与一个低成本实验",
+    "observable_result": "paired_days / missing_days / freshness / user_correction",
+    "source_ids": [
+      "COM05",
+      "COM18",
+      "COM19"
+    ],
+    "target_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-check-evidence-coverage"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "取得最小授权的睡眠/恢复数据",
+        "failure_branch": "仅有设备无日记→不补情绪分"
+      },
+      {
+        "order": 2,
+        "action": "保留各自采样与同步时间",
+        "failure_branch": "仅三天样本→不给稳定人格结论"
+      },
+      {
+        "order": 3,
+        "action": "只比较有两类数据的日期",
+        "failure_branch": "两设备指标不同→不直接混加"
+      },
+      {
+        "order": 4,
+        "action": "显示缺失覆盖和相关性边界",
+        "failure_branch": "数据更新→重算派生观察"
+      },
+      {
+        "order": 5,
+        "action": "让当日任务轻重做可撤销调整",
+        "failure_branch": "出现相关→仍不写因果"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-check-evidence-coverage"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM05",
+        "role": "product_process_reference",
+        "read_scope": "正文L44–121；观察不等诊断，未体验账户"
+      },
+      {
+        "source_id": "COM18",
+        "role": "product_process_reference",
+        "read_scope": "认证正文L13–138；V2文档无可读行"
+      },
+      {
+        "source_id": "COM19",
+        "role": "product_process_reference",
+        "read_scope": "正文L43–206；文档仍保留legacy示例，采用顶部移除说明与v2段"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM06",
+    "title": "用户纠正长期事实后连带撤销旧推进",
+    "trigger": "用户说我已换目标/没有这个照护责任",
+    "inputs": "相关记忆、源记录、依赖任务、本人更正",
+    "deliverable": "可检查的新事实版本与失效任务列表",
+    "observable_result": "memory.version → dependencies.invalidated → task.replanned",
+    "source_ids": [
+      "COM06",
+      "COM14"
+    ],
+    "target_skills": [
+      "poju-maintain-case-memory",
+      "poju-revalidate-dependent-results"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "显示当前相关记忆和来源",
+        "failure_branch": "只改摘要未改依赖→暂停旧任务重算"
+      },
+      {
+        "order": 2,
+        "action": "接收本人纠正",
+        "failure_branch": "旧设备回流→拒绝旧版本覆盖"
+      },
+      {
+        "order": 3,
+        "action": "更新事实版本并保留撤销状态",
+        "failure_branch": "删除记忆→不从旧缓存立即复活"
+      },
+      {
+        "order": 4,
+        "action": "重新检查依赖旧事实的安排",
+        "failure_branch": "自动摘要冲突→保留本人更正优先"
+      },
+      {
+        "order": 5,
+        "action": "关闭记忆后不再以该上下文主动推进",
+        "failure_branch": "关闭记忆→停止以后引用"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-maintain-case-memory",
+      "poju-revalidate-dependent-results"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM06",
+        "role": "product_process_reference",
+        "read_scope": "正文L44–95"
+      },
+      {
+        "source_id": "COM14",
+        "role": "product_process_reference",
+        "read_scope": "完整文章L9–15"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM07",
+    "title": "外部日记只读接续与预览保存分开",
+    "trigger": "用户希望从日记总结现状，尚未授权改写",
+    "inputs": "实际OAuth范围、条目id/版本、当前请求",
+    "deliverable": "只读回顾或本人可编辑的草稿",
+    "observable_result": "read / drafted / saved / analysis.refreshed 独立",
+    "source_ids": [
+      "COM07"
+    ],
+    "target_skills": [
+      "poju-verify-tool-capabilities",
+      "poju-make-editable-deliverables"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "检查条目与分析权限",
+        "failure_branch": "无edit权限→不调用编辑"
+      },
+      {
+        "order": 2,
+        "action": "检索必要原记录",
+        "failure_branch": "条目被用户更新→重读后再建议"
+      },
+      {
+        "order": 3,
+        "action": "在外部不支持的操作标阻塞",
+        "failure_branch": "保存草稿→不标分析已更新"
+      },
+      {
+        "order": 4,
+        "action": "改写时先呈现本人文字草稿",
+        "failure_branch": "工具无delete→不给已删除承诺"
+      },
+      {
+        "order": 5,
+        "action": "只在真实回执后标已保存",
+        "failure_branch": "撤销连接→后续读取停止"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-verify-tool-capabilities",
+      "poju-make-editable-deliverables"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM07",
+        "role": "product_process_reference",
+        "read_scope": "正文L44–156；未验证其他助手界面指引"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM08",
+    "title": "模糊难受转成可选择的一分钟支持",
+    "trigger": "用户说同事不回我，很难受",
+    "inputs": "本人原话、当前要倾听或行动、可用一分钟",
+    "deliverable": "感受被准确反映及可拒绝的短支持",
+    "observable_result": "felt_understood / tried_strategy / real_next_step 分开",
+    "source_ids": [
+      "COM08",
+      "COM31"
+    ],
+    "target_skills": [
+      "poju-provide-emotional-support",
+      "poju-motivation-dialogue"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "接受粗略感受而不强迫量表",
+        "failure_branch": "用户纠正情绪词→按本人修正"
+      },
+      {
+        "order": 2,
+        "action": "提供少量相邻词让用户挑选或自填",
+        "failure_branch": "不想做练习→不继续劝"
+      },
+      {
+        "order": 3,
+        "action": "选择认知/行动/正念/联系的一种短策略",
+        "failure_branch": "AI推测对方动机→改回已知事实"
+      },
+      {
+        "order": 4,
+        "action": "只经本人意图分享给信任对象",
+        "failure_branch": "一分钟过去→不自动报已缓解"
+      },
+      {
+        "order": 5,
+        "action": "下次看该策略是否对当前处境有帮助",
+        "failure_branch": "需要现实支持→准备联系草稿而非强迫分享"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-provide-emotional-support",
+      "poju-motivation-dialogue"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM08",
+        "role": "product_process_reference",
+        "read_scope": "开发者描述L58–61；官网及两帮助页无可读正文，改用开发者商店页"
+      },
+      {
+        "source_id": "COM31",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "作者稿机制段及总讨论L263–325、1747–1851；未读完整2380行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM09",
+    "title": "积压事项逐个选择去向",
+    "trigger": "同一任务已推迟多次或用户一周后回来",
+    "inputs": "稳定task id、完成状态、重复属性、当前容量",
+    "deliverable": "每项保留/重排/收件箱/删除的状态",
+    "observable_result": "triaged.action + revised_due + undo_token",
+    "source_ids": [
+      "COM09"
+    ],
+    "target_skills": [
+      "poju-reconnect-after-interruption",
+      "poju-reset-unattainable-goals"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "列出真正未完成且仍有效任务",
+        "failure_branch": "重复任务→默认不迁移制造双份"
+      },
+      {
+        "order": 2,
+        "action": "让用户选择保留/重排/收件箱/删除",
+        "failure_branch": "仍在等他人→改跟进条件而非每天延期"
+      },
+      {
+        "order": 3,
+        "action": "超过多次推迟则查阻碍或改目标",
+        "failure_branch": "任务不再值得→允许删除或归档"
+      },
+      {
+        "order": 4,
+        "action": "保留跳过与撤销",
+        "failure_branch": "导入日历事件不可改→回原工具或只给建议"
+      },
+      {
+        "order": 5,
+        "action": "重排前检查明日容量",
+        "failure_branch": "用户撤销→恢复原状态而非新建重复事项"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-reconnect-after-interruption",
+      "poju-reset-unattainable-goals"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM09",
+        "role": "product_process_reference",
+        "read_scope": "正文L13–129；Apple Pro功能，非Android/Web均已具备"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM10",
+    "title": "任务超时后按实际重新安排",
+    "trigger": "五分钟任务到点仍未完成",
+    "inputs": "计时器、开始点、暂停区间、后续承诺",
+    "deliverable": "估计与确认实际用时分开的记录",
+    "observable_result": "estimated_minutes / active_minutes / overtime_minutes / completed",
+    "source_ids": [
+      "COM10"
+    ],
+    "target_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-review-outcomes"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "记录估计时间和开始点",
+        "failure_branch": "到点不等完成→问最少状态"
+      },
+      {
+        "order": 2,
+        "action": "到点判断在做/被打断/已完成",
+        "failure_branch": "用户离开→暂停而非算全时段"
+      },
+      {
+        "order": 3,
+        "action": "继续时单独计超时",
+        "failure_branch": "超时吞掉固定承诺→给取舍"
+      },
+      {
+        "order": 4,
+        "action": "请本人确认是否计入任务",
+        "failure_branch": "用户删除超时→保留其选择"
+      },
+      {
+        "order": 5,
+        "action": "用可比实际值调整后续容量",
+        "failure_branch": "计时重启重复事件→同一session合并"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-review-outcomes"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM10",
+        "role": "product_process_reference",
+        "read_scope": "正文L20–36；嵌入视频链接存在，未观看视频"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM11",
+    "title": "低能量日交换可移动工作而保留固定责任",
+    "trigger": "本人说昨晚睡不好且上午有固定任务",
+    "inputs": "固定承诺、可移动工作、最新获准信号、本人感受",
+    "deliverable": "可撤销的轻重任务交换草案",
+    "observable_result": "proposed_schedule / accepted / actual_capacity",
+    "source_ids": [
+      "COM11",
+      "COM05"
+    ],
+    "target_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-restore-action-capacity"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "检查数据是否新鲜与获准",
+        "failure_branch": "设备信号过期→以本人自述和已有承诺为主"
+      },
+      {
+        "order": 2,
+        "action": "保留固定承诺",
+        "failure_branch": "固定会议不可随意移动→保留"
+      },
+      {
+        "order": 3,
+        "action": "按用户自述校准能量推断",
+        "failure_branch": "没有低负荷时间→删减而非挤夜晚"
+      },
+      {
+        "order": 4,
+        "action": "生成可移动任务草案",
+        "failure_branch": "临时照护→再分配容量"
+      },
+      {
+        "order": 5,
+        "action": "比较实际完成与负担并更新",
+        "failure_branch": "建议未采纳→不当用户不配合"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-restore-action-capacity"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM11",
+        "role": "product_process_reference",
+        "read_scope": "官方首页L26–27、152–245及平台说明；未验证算法效果"
+      },
+      {
+        "source_id": "COM05",
+        "role": "product_process_reference",
+        "read_scope": "正文L44–121；观察不等诊断，未体验账户"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM12",
+    "title": "实际行动自动观测但保留手动更正",
+    "trigger": "用户走了路却没打卡",
+    "inputs": "Health类型、source id、测量时间、目标周期",
+    "deliverable": "有出处的习惯完成状态",
+    "observable_result": "observed / manually_confirmed / unknown / corrected",
+    "source_ids": [
+      "COM12",
+      "COM20"
+    ],
+    "target_skills": [
+      "poju-build-goal-linked-habits",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "为习惯指定可观测的数据类型",
+        "failure_branch": "无数据→未知而非未完成"
+      },
+      {
+        "order": 2,
+        "action": "核对实际写入Health的来源",
+        "failure_branch": "延迟到达→按发生日归属"
+      },
+      {
+        "order": 3,
+        "action": "只请求该类型权限",
+        "failure_branch": "相同来源重复值→去重"
+      },
+      {
+        "order": 4,
+        "action": "按记录时间归入正确周期",
+        "failure_branch": "本人已手动设定→不覆盖"
+      },
+      {
+        "order": 5,
+        "action": "尊重本人手动设置并解释延迟",
+        "failure_branch": "撤权→停止自动读取"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-build-goal-linked-habits",
+      "poju-run-receipt-workflows"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM12",
+        "role": "product_process_reference",
+        "read_scope": "2026-10-20官方指南L11–85"
+      },
+      {
+        "source_id": "COM20",
+        "role": "product_process_reference",
+        "read_scope": "完整官方Markdown正文L11–40"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM13",
+    "title": "外部目标数据持续导入且不扩大费用承诺",
+    "trigger": "用户已有习惯目标记录，不想二次输入",
+    "inputs": "实际授权、goal、datapoint id、更新点",
+    "deliverable": "可反查的进度导入和一次提醒",
+    "observable_result": "source.datapoint_id + updated_at + reminder_window",
+    "source_ids": [
+      "COM13"
+    ],
+    "target_skills": [
+      "poju-build-goal-linked-habits",
+      "poju-set-action-triggers"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "读取获准目标与最新更新时间",
+        "failure_branch": "重复导入→不累加"
+      },
+      {
+        "order": 2,
+        "action": "按来源身份导入数据点",
+        "failure_branch": "数据日期被改→修订而非新增成绩"
+      },
+      {
+        "order": 3,
+        "action": "保留测量时间与修订时间",
+        "failure_branch": "出现费用/pledge字段→无明确授权不改"
+      },
+      {
+        "order": 4,
+        "action": "在本人选择窗口提示缓冲不足",
+        "failure_branch": "暂停目标→停止提醒"
+      },
+      {
+        "order": 5,
+        "action": "暂停或撤权后停止导入和提醒",
+        "failure_branch": "token失效→标连接失效"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-build-goal-linked-habits",
+      "poju-set-action-triggers"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM13",
+        "role": "product_process_reference",
+        "read_scope": "API目录、认证与用户/数据更新段，未全读1412行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM14",
+    "title": "主动接续以新事实或约定复看为触发",
+    "trigger": "本人允许的复看点到来或实质新反馈出现",
+    "inputs": "通知许可、静默时段、当前目标、最近已发消息",
+    "deliverable": "一条有来由且可跳过的接续",
+    "observable_result": "send / delivery / viewed / response 分离",
+    "source_ids": [
+      "COM15",
+      "COM26"
+    ],
+    "target_skills": [
+      "poju-choose-companion-intervention",
+      "poju-reconnect-after-interruption"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "检查当前通知与复看约定",
+        "failure_branch": "通知未授权→留在应用内"
+      },
+      {
+        "order": 2,
+        "action": "选相关且未过期的上下文",
+        "failure_branch": "夜间→延后"
+      },
+      {
+        "order": 3,
+        "action": "判断此刻是否合适介入",
+        "failure_branch": "同一事件已处理→不重复"
+      },
+      {
+        "order": 4,
+        "action": "只发有目的的短接续",
+        "failure_branch": "无回复→不升级压力"
+      },
+      {
+        "order": 5,
+        "action": "未回应不滚动升级催促",
+        "failure_branch": "用户停用→跨设备取消"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-choose-companion-intervention",
+      "poju-reconnect-after-interruption"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM15",
+        "role": "product_process_reference",
+        "read_scope": "完整正文L9–19"
+      },
+      {
+        "source_id": "COM26",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "期刊原页摘要、发表元数据与参考文献；动态全文未展开，未声称精读完整25页"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM15",
+    "title": "口述事项在手机与电脑间保留出处",
+    "trigger": "路上说稍后帮我写这封信",
+    "inputs": "会话id、原话、事件时间、事项版本、后续设备",
+    "deliverable": "回到电脑后可编辑的同一事项草稿",
+    "observable_result": "captured / transcribed / drafted / approved / executed",
+    "source_ids": [
+      "COM16",
+      "COM21"
+    ],
+    "target_skills": [
+      "poju-handoff-across-devices",
+      "poju-deliver-next-step"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "在获准录音范围内获取原对话",
+        "failure_branch": "转录不确定→标待核"
+      },
+      {
+        "order": 2,
+        "action": "保留会话身份与时间",
+        "failure_branch": "他人声音→不当本人指令"
+      },
+      {
+        "order": 3,
+        "action": "提取事项草案不自动当承诺",
+        "failure_branch": "离线捕获→保留本地未送状态"
+      },
+      {
+        "order": 4,
+        "action": "本人核对后接入执行",
+        "failure_branch": "两设备编辑→按版本冲突处理"
+      },
+      {
+        "order": 5,
+        "action": "修改删除传播到关联记忆",
+        "failure_branch": "本人取消→不被稍后上传恢复"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-handoff-across-devices",
+      "poju-deliver-next-step"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM16",
+        "role": "product_process_reference",
+        "read_scope": "完整正文L18–93"
+      },
+      {
+        "source_id": "COM21",
+        "role": "product_process_reference",
+        "read_scope": "完整官方Markdown正文L11–122"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM16",
+    "title": "历史补传不伪装实时介入",
+    "trigger": "可穿戴离线后补传早上的旧会话",
+    "inputs": "live/historical标志、会话时间、片段身份、当前授权",
+    "deliverable": "待核历史事项而非即时命令",
+    "observable_result": "captured_at / received_at / generated_at / event_type",
+    "source_ids": [
+      "COM17"
+    ],
+    "target_skills": [
+      "poju-run-receipt-workflows",
+      "poju-check-skill-handoff"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "分辨live与历史回传",
+        "failure_branch": "旧会话→核当前目标仍有效"
+      },
+      {
+        "order": 2,
+        "action": "按会话/片段身份去重",
+        "failure_branch": "分片重发→去重合并"
+      },
+      {
+        "order": 3,
+        "action": "保留created/started/finished各自语义",
+        "failure_branch": "无供应商验证→隔离为未可信输入"
+      },
+      {
+        "order": 4,
+        "action": "把日总结缺失标为无可用总结",
+        "failure_branch": "日总结未触发→无可用总结"
+      },
+      {
+        "order": 5,
+        "action": "确认来源和当前授权后再触发动作",
+        "failure_branch": "summary字符串非JSON→用官方summary_json字段"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-run-receipt-workflows",
+      "poju-check-skill-handoff"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM17",
+        "role": "product_process_reference",
+        "read_scope": "重点正文L178–481；未声称全文624源码行均读完"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM17",
+    "title": "设备只授部分权限时低负担降级",
+    "trigger": "用户只授权daily或拒绝健康数据",
+    "inputs": "实际scope、当前安排需求、可替代本人输入",
+    "deliverable": "无需设备也可继续的容量安排",
+    "observable_result": "requested_scope / granted_scope / fallback_used",
+    "source_ids": [
+      "COM18",
+      "COM22"
+    ],
+    "target_skills": [
+      "poju-verify-tool-capabilities",
+      "poju-redesign-access-path"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "申请必要scope并绑定state",
+        "failure_branch": "权限不足→不请求额外无关类型"
+      },
+      {
+        "order": 2,
+        "action": "核准实际授予范围",
+        "failure_branch": "授权拒绝→继续当前非依赖任务"
+      },
+      {
+        "order": 3,
+        "action": "按过期时间刷新且原子保存新token",
+        "failure_branch": "token刷新竞态→原子保存"
+      },
+      {
+        "order": 4,
+        "action": "读取必要记录",
+        "failure_branch": "scope改变→失效相关缓存"
+      },
+      {
+        "order": 5,
+        "action": "撤权后停止读取并标缺失",
+        "failure_branch": "断连→不自动反复弹登录"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-verify-tool-capabilities",
+      "poju-redesign-access-path"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM18",
+        "role": "product_process_reference",
+        "read_scope": "认证正文L13–138；V2文档无可读行"
+      },
+      {
+        "source_id": "COM22",
+        "role": "product_process_reference",
+        "read_scope": "正文L56–176与L241–255；后台授权信息另由官方检索定位"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM18",
+    "title": "睡眠修订/删除导致派生建议重算",
+    "trigger": "供应商返回sleep.updated或recovery.deleted",
+    "inputs": "经校验v2事件、trace_id、资源UUID、已获准API",
+    "deliverable": "同一夜记录和容量建议的新版本",
+    "observable_result": "webhook.notification → verified → resource.refetched → derived.revised",
+    "source_ids": [
+      "COM19"
+    ],
+    "target_skills": [
+      "poju-revalidate-dependent-results",
+      "poju-run-receipt-workflows"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "校验raw body与供应商签名及时间",
+        "failure_branch": "v1整数id→拒按v2处理"
+      },
+      {
+        "order": 2,
+        "action": "按trace_id去重",
+        "failure_branch": "recovery id当cycle→改按sleep关联"
+      },
+      {
+        "order": 3,
+        "action": "识别v2资源身份",
+        "failure_branch": "重复trace→幂等"
+      },
+      {
+        "order": 4,
+        "action": "读实际最新资源并处理删除",
+        "failure_branch": "漏webhook→补对账"
+      },
+      {
+        "order": 5,
+        "action": "定期补对账防漏事件",
+        "failure_branch": "资源被删→移除派生观察"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-revalidate-dependent-results",
+      "poju-run-receipt-workflows"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM19",
+        "role": "product_process_reference",
+        "read_scope": "正文L43–206；文档仍保留legacy示例，采用顶部移除说明与v2段"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM19",
+    "title": "手表一按稍后后所有端停止旧催促",
+    "trigger": "用户在手表通知点稍后或口述新时间",
+    "inputs": "task id、revision、action id、目标设备、本人时区",
+    "deliverable": "一次可核的延后与新复看点",
+    "observable_result": "received_action / committed_revision / other_devices.synced",
+    "source_ids": [
+      "COM21"
+    ],
+    "target_skills": [
+      "poju-handoff-across-devices",
+      "poju-choose-companion-intervention"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "创建与目标设备对应category/action",
+        "failure_branch": "旧版通知→显示当前状态"
+      },
+      {
+        "order": 2,
+        "action": "携带同一事项与版本",
+        "failure_branch": "离线点击→排队且保留取消优先"
+      },
+      {
+        "order": 3,
+        "action": "处理用户动作回到真实目标设备",
+        "failure_branch": "前后台设备不同→对正确目标执行"
+      },
+      {
+        "order": 4,
+        "action": "保存一次决定并跨设备同步",
+        "failure_branch": "重复点按→不建两条提醒"
+      },
+      {
+        "order": 5,
+        "action": "旧版本通知动作无效时显示当前状态",
+        "failure_branch": "double-tap默认→只选非破坏且可撤动作"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-handoff-across-devices",
+      "poju-choose-companion-intervention"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM21",
+        "role": "product_process_reference",
+        "read_scope": "完整官方Markdown正文L11–122"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM20",
+    "title": "Android同步令牌失效后有限重读去重",
+    "trigger": "长期未用后回归，Changes token已过期",
+    "inputs": "最后读取时间、稳定record id、按类型权限",
+    "deliverable": "去重后的恢复状态",
+    "observable_result": "source.id / clientRecordVersion / lastModifiedTime / deletion_id",
+    "source_ids": [
+      "COM22"
+    ],
+    "target_skills": [
+      "poju-handoff-across-devices",
+      "poju-recover-skill-runs"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "按必要类型取token",
+        "failure_branch": "token过期→有限窗口重读"
+      },
+      {
+        "order": 2,
+        "action": "遍历所有Changes页",
+        "failure_branch": "分页未完→不报已全同步"
+      },
+      {
+        "order": 3,
+        "action": "对id/lastModifiedTime去重更新",
+        "failure_branch": "删除仅id→查本地类型映射"
+      },
+      {
+        "order": 4,
+        "action": "按删除id移除派生状态",
+        "failure_branch": "撤权一类型→不阻断其他已许可类型"
+      },
+      {
+        "order": 5,
+        "action": "token过期时有限重读并去重",
+        "failure_branch": "来自本应用写入→不反向无限导入"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-handoff-across-devices",
+      "poju-recover-skill-runs"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM22",
+        "role": "product_process_reference",
+        "read_scope": "正文L56–176与L241–255；后台授权信息另由官方检索定位"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM21",
+    "title": "视觉信息不确定时可接真人",
+    "trigger": "用户无法看清纸质流程或现场按钮",
+    "inputs": "用户主动图片、想解决的问题、读屏偏好",
+    "deliverable": "可读描述或真人接续入口",
+    "observable_result": "image.checked / user.followup / human_handoff.requested",
+    "source_ids": [
+      "COM23"
+    ],
+    "target_skills": [
+      "poju-deliver-accessible-help",
+      "poju-build-support-network"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "接用户主动分享图片",
+        "failure_branch": "图像糊→给具体重拍建议"
+      },
+      {
+        "order": 2,
+        "action": "问当前要读的内容",
+        "failure_branch": "仍不确定→允许真人"
+      },
+      {
+        "order": 3,
+        "action": "质量不足时指导再拍",
+        "failure_branch": "无网→说明当前不能读图并保存当前问题"
+      },
+      {
+        "order": 4,
+        "action": "允许一键转真人协助",
+        "failure_branch": "敏感信息→以可信本人选择渠道处理"
+      },
+      {
+        "order": 5,
+        "action": "保留获准的最小交接上下文",
+        "failure_branch": "AI描述不一致→不装确定"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-deliver-accessible-help",
+      "poju-build-support-network"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM23",
+        "role": "product_process_reference",
+        "read_scope": "完整帮助正文L23–83"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM22",
+    "title": "在分心入口给一次可拒绝的替代微动作",
+    "trigger": "本人预设学习窗口内打开指定分心App",
+    "inputs": "本人设定目标App、可干预窗口、替代动作",
+    "deliverable": "继续/不打开/做一分钟目标动作的真实选择",
+    "observable_result": "attempt / intervention / dismissed / continued / alternative_started",
+    "source_ids": [
+      "COM24",
+      "COM28"
+    ],
+    "target_skills": [
+      "poju-set-action-triggers",
+      "poju-build-goal-linked-habits"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "由本人指定目标App与学习意图",
+        "failure_branch": "真实办事需要App→继续入口可见"
+      },
+      {
+        "order": 2,
+        "action": "在获准时间与可打断处介入",
+        "failure_branch": "介入太频繁→降频或停用"
+      },
+      {
+        "order": 3,
+        "action": "给停止/继续/替代微动作选择",
+        "failure_branch": "单条鸡汤无效→检验具体选项机制"
+      },
+      {
+        "order": 4,
+        "action": "同一窗口不反复弹出",
+        "failure_branch": "选择不打开→不等学习完成"
+      },
+      {
+        "order": 5,
+        "action": "只记录实际选择和回到目标动作",
+        "failure_branch": "专利相关组合→独立设计并待核"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-set-action-triggers",
+      "poju-build-goal-linked-habits"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM24",
+        "role": "product_process_reference",
+        "read_scope": "FAQ L16–38、53–70；以操作机制为主"
+      },
+      {
+        "source_id": "COM28",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "正文摘要、田野研究和机制实验/讨论L84–222；非全部附录"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM23",
+    "title": "专注规则先保护现实必需通道",
+    "trigger": "用户想专注但承担家庭紧急联系责任",
+    "inputs": "本人选择阻止列表、必要App、时段、取消方式",
+    "deliverable": "可预览的规则与明确退出路径",
+    "observable_result": "proposed_rules / committed / emergency_access / stopped",
+    "source_ids": [
+      "COM25"
+    ],
+    "target_skills": [
+      "poju-coordinate-daily-capacity",
+      "poju-prevent-decision-errors"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "先列必要可用的App",
+        "failure_branch": "规则冲突→必要通道不被静默挡住"
+      },
+      {
+        "order": 2,
+        "action": "选择可承受的时间规则和等级",
+        "failure_branch": "误锁→有可理解退出路线"
+      },
+      {
+        "order": 3,
+        "action": "预览受影响范围",
+        "failure_branch": "用户暂停→立即停止我方提醒/拦截计划"
+      },
+      {
+        "order": 4,
+        "action": "保留现实紧急访问路径",
+        "failure_branch": "跨设备不同步→显示范围"
+      },
+      {
+        "order": 5,
+        "action": "期满后复核是否减少负担",
+        "failure_branch": "没装系统适配器→不宣称已锁App"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-coordinate-daily-capacity",
+      "poju-prevent-decision-errors"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM25",
+        "role": "product_process_reference",
+        "read_scope": "正文L9–92"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM24",
+    "title": "陪伴效果分别看即时缓解和无AI独立行动",
+    "trigger": "团队要比较不同陪伴方式的用户收益",
+    "inputs": "同意参与、基线、实际任务、跟踪窗、原始记录",
+    "deliverable": "即时理解感、实际行动、无AI保持的分开结果",
+    "observable_result": "felt_heard / adopted_action / external_result / independent_retention",
+    "source_ids": [
+      "COM30",
+      "COM31"
+    ],
+    "target_skills": [
+      "poju-test-agent-outcomes",
+      "poju-test-independent-performance"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "分别记录即时感受与现实社交/行动",
+        "failure_branch": "聊天久→不自动加分"
+      },
+      {
+        "order": 2,
+        "action": "用同阶段比较而非时长替代",
+        "failure_branch": "自选高使用→保留混杂"
+      },
+      {
+        "order": 3,
+        "action": "保留自选使用强度的混杂",
+        "failure_branch": "没有现实反馈→标待观察"
+      },
+      {
+        "order": 4,
+        "action": "在无AI情境复测独立能力",
+        "failure_branch": "测量本身负担高→减少频率"
+      },
+      {
+        "order": 5,
+        "action": "对不同人群分别看结果",
+        "failure_branch": "组间无显著→不编产品领先分"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-test-agent-outcomes",
+      "poju-test-independent-performance"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM30",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "作者机构摘要、论文摘要与主要结果/讨论定位；未逐页读70页附录"
+      },
+      {
+        "source_id": "COM31",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "作者稿机制段及总讨论L263–325、1747–1851；未读完整2380行"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  },
+  {
+    "scenario_id": "CX-COM25",
+    "title": "微习惯中断后按线索与容量恢复",
+    "trigger": "出差或照护打断原定微习惯",
+    "inputs": "当前处境、原线索、已有成果、本人保留意图",
+    "deliverable": "更小且与现实目标相连的恢复动作",
+    "observable_result": "cue_available / attempted / completed / automaticity_selfreport",
+    "source_ids": [
+      "COM29",
+      "COM26",
+      "COM09"
+    ],
+    "target_skills": [
+      "poju-build-goal-linked-habits",
+      "poju-reconnect-after-interruption"
+    ],
+    "audience": "user",
+    "novelty": "additional_specific_flow_or_failure_branch; not a unique-user count",
+    "touchpoints": [
+      {
+        "order": 1,
+        "action": "选择本人愿意的小行为",
+        "failure_branch": "原线索消失→换线索"
+      },
+      {
+        "order": 2,
+        "action": "绑定稳定现实线索",
+        "failure_branch": "任务太大→缩小而非惩罚"
+      },
+      {
+        "order": 3,
+        "action": "区分开始、重复与自动化",
+        "failure_branch": "重复不再有用→改目标"
+      },
+      {
+        "order": 4,
+        "action": "允许中断后恢复",
+        "failure_branch": "尚需努力→不因未自动化判失败"
+      },
+      {
+        "order": 5,
+        "action": "以个人轨迹而非固定天数判断",
+        "failure_branch": "固定21天承诺→改个体轨迹复看"
+      }
+    ],
+    "status": "researched_proposed_playbook_not_live_case",
+    "implementation_scope": "待主控选取补强；本组未修改Skill或连接产品账户",
+    "owner_methods": [
+      "poju-build-goal-linked-habits",
+      "poju-reconnect-after-interruption"
+    ],
+    "research_group": "companion",
+    "source_roles": [
+      {
+        "source_id": "COM29",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "期刊摘要/引言L164–179与方法、样本/偏倚L210–240；未声称完整15页精读"
+      },
+      {
+        "source_id": "COM26",
+        "role": "research_mechanism_not_project_effect",
+        "read_scope": "期刊原页摘要、发表元数据与参考文献；动态全文未展开，未声称精读完整25页"
+      },
+      {
+        "source_id": "COM09",
+        "role": "product_process_reference",
+        "read_scope": "正文L13–129；Apple Pro功能，非Android/Web均已具备"
+      }
+    ],
+    "current_case_rules_status": "not_checked_for_any_real_user",
+    "implementation_status": "designed_extension; local shared modules cover only stated subsets",
+    "live_account_executed": false,
+    "touchpoint_count": 5
+  }
+]
