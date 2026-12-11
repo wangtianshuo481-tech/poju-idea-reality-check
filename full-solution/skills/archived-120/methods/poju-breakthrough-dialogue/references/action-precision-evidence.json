@@ -1,0 +1,3285 @@
+{
+  "version": "2026-11-29.action-precision-v1",
+  "source_count": 58,
+  "sources": [
+    {
+      "id": "ACTION-01",
+      "authors": [
+        "Susan Michie",
+        "Maartje M. van Stralen",
+        "Robert West"
+      ],
+      "year": 2011,
+      "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+      "doi": "10.1186/1748-5908-6-42",
+      "url": "https://doi.org/10.1186/1748-5908-6-42",
+      "primary_access_url": "https://link.springer.com/article/10.1186/1748-5908-6-42",
+      "source_type": "framework_development_and_reliability_study",
+      "status": "retained_framework_not_efficacy",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract and framework-development methods",
+        "Body COM-B definitions and intervention-design discussion, lines 141–158",
+        "Conclusion"
+      ],
+      "sample": "19 intervention frameworks; application/reliability in tobacco-control and obesity-policy contexts, not a participant-level efficacy trial.",
+      "supported_finding": "COM-B explicitly distinguishes psychological/physical capability, physical/social opportunity and reflective/automatic motivation. The paper asks for further tests of whether the framework improves intervention design.",
+      "effect": null,
+      "concrete_adaptation": "行动未发生时，先用已有事件区分不会做、当下容量不足、钱/时间/权限/接收方等外部机会缺口和本人暂不选择；只补一个会改变当前帮助的问题。按缺口交草稿、缩减范围、现实资源路径或暂缓。",
+      "observed_gap_addressed": [
+        "未核近期必需支出和可投入时间便扩大计划",
+        "把执行困难处理成坚持、每日打卡或补问动机"
+      ],
+      "relevant_existing_skills": [
+        "poju-restore-action-capacity",
+        "poju-deliver-next-step",
+        "poju-design-breakthrough-moves"
+      ],
+      "failure_limits": "框架本身不是Poju效果证明，也不能据标签诊断个人。最低生活/支出优先门槛是项目的可行性设计推论，论文未验证任何固定预算数或时间窗。",
+      "citation_refs": [
+        "turn141602212view3",
+        "turn801698726view4"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "CAP",
+        "RUN",
+        "DEP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-evaluate-skill-system",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-02",
+      "authors": [
+        "Anuj K. Shah",
+        "Sendhil Mullainathan",
+        "Eldar Shafir"
+      ],
+      "year": 2012,
+      "title": "Some Consequences of Having Too Little",
+      "doi": "10.1126/science.1222426",
+      "url": "https://doi.org/10.1126/science.1222426",
+      "primary_access_url": "https://shafir.scholar.princeton.edu/sites/g/files/toruqf4226/files/science-conseqtoolittleshafir2012.pdf",
+      "source_type": "original_randomized_laboratory_experiments",
+      "status": "retained_mechanism_with_strong_context_limits",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract and theoretical argument",
+        "Body experimental paradigm and Experiments 1–2, PDF pages 1–2"
+      ],
+      "sample": "Five scarcity-game experiments reported; sample sizes directly checked here: Experiment 1 n=60, Experiment 2 n=68. No combined N asserted.",
+      "supported_finding": "Randomly assigned scarce game budgets were used to examine changes in attention and borrowing; the paper presents increased focus on current scarcity alongside neglect of other demands.",
+      "effect": null,
+      "concrete_adaptation": "只在已知资源紧张影响当前路线时，把最近一项必要到期事项、已知可用钱和可用时段放进同一行动预算；一次只交一个决定性动作，并计入准备、跟进和恢复负担。",
+      "observed_gap_addressed": [
+        "口头说生计优先但首步仍是多份提案和外部审阅",
+        "每日附加记录没有计入总时长"
+      ],
+      "relevant_existing_skills": [
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-design-breakthrough-moves"
+      ],
+      "failure_limits": "短时游戏不等于现实贫困、疾病或长期现金压力；不能认定贫困者认知能力差，也不能把此研究当现金盘点会改善结果的直接试验。不得由未知收入推算固定缓冲月数。",
+      "citation_refs": [
+        "turn141602212view2",
+        "turn550820259view2"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "RUN",
+        "CAP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-build-adoption-path",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-03",
+      "authors": [
+        "Katherine L. Milkman",
+        "John Beshears",
+        "James J. Choi",
+        "David Laibson",
+        "Brigitte C. Madrian"
+      ],
+      "year": 2011,
+      "title": "Using implementation intentions prompts to enhance influenza vaccination rates",
+      "doi": "10.1073/pnas.1103170108",
+      "url": "https://doi.org/10.1073/pnas.1103170108",
+      "primary_access_url": "https://laibson.scholars.harvard.edu/sites/g/files/omnuum5971/files/laibson/files/influenza_prompts_pnas_full.pdf",
+      "source_type": "original_randomized_field_experiment",
+      "status": "retained_narrow_direct_uptake_evidence",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract and study setting",
+        "Body Table 2/results, PDF page 2",
+        "Discussion/generalizability passages"
+      ],
+      "sample": "3,272 eligible employees at a large US firm, assigned to reminders alone, date planning, or date-and-time planning for free on-site clinics.",
+      "supported_finding": "Date-and-time prompting increased recorded workplace vaccination; date-only prompting was not statistically distinguishable from control in the full sample.",
+      "effect": {
+        "outcome": "recorded workplace vaccination",
+        "control_rate_percent": 33.1,
+        "date_time_rate_percent": 37.1,
+        "unadjusted_difference_percentage_points": 4,
+        "unadjusted_95CI": [
+          0.3,
+          7.7
+        ],
+        "unadjusted_p": 0.04,
+        "adjusted_difference_percentage_points": 4.2,
+        "adjusted_95CI": [
+          0.5,
+          7.8
+        ],
+        "adjusted_p": 0.03,
+        "date_only_unadjusted_p": 0.27
+      },
+      "concrete_adaptation": "把本人选定且可行的一步写成可修改的情境触发＋具体动作＋已有材料＋完成信号；日期/时段用于定位机会，若未知则保留待定或用自然事件触发，不编造日程。",
+      "observed_gap_addressed": [
+        "动作笼统或仅说去沟通、去调研",
+        "有成果草稿但缺使用时机与实际完成信号"
+      ],
+      "relevant_existing_skills": [
+        "poju-deliver-next-step",
+        "poju-build-adoption-path"
+      ],
+      "failure_limits": "这是一项便利条件较强的单次行为；不能外推同一效果量到求职、付款或长期人生结果。规划不能替代准入、费用、名额或本人意愿。",
+      "citation_refs": [
+        "turn896346402view5",
+        "turn801698726view5"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "WAIT",
+        "ART"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-04",
+      "authors": [
+        "Falko F. Sniehotta",
+        "Urte Scholz",
+        "Ralf Schwarzer"
+      ],
+      "year": 2006,
+      "title": "Action plans and coping plans for physical exercise: A longitudinal intervention study in cardiac rehabilitation",
+      "doi": "10.1348/135910705X43804",
+      "url": "https://doi.org/10.1348/135910705X43804",
+      "primary_access_url": "https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1348/135910705X43804",
+      "source_type": "original_randomized_longitudinal_intervention",
+      "status": "retained_abstract_only_narrow_evidence",
+      "reading_scope": "abstract",
+      "read_sections": [
+        "Publisher abstract: objectives, design/method, results, conclusion"
+      ],
+      "access_notes": "Publisher /full request redirected to /abs. Bibliographic year verified as 2006 from journal/PubMed records. The publisher page displays a conflicting 'first published 2010' date; its cause was not established and it is not treated as the study year.",
+      "sample": "211 participants completed baseline and two-month follow-up after cardiac rehabilitation; this is the completed-assessment N, not an asserted enrollment N.",
+      "supported_finding": "Participants assigned to combined action and coping planning reported in the abstract as doing significantly more exercise than action planning alone or standard care after two months.",
+      "effect": null,
+      "concrete_adaptation": "主动作附一个最可能障碍的应对分支：资料未到则只定位材料、时段被照护占用则缩到当前可完成部分、容量不足可跳过并保留恢复入口。分支替换主动作，不叠加任务。",
+      "observed_gap_addressed": [
+        "固定每天/每周任务不随负荷缩减",
+        "资料散缺、支持者不可用时没有最小替代"
+      ],
+      "relevant_existing_skills": [
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-build-goal-linked-habits"
+      ],
+      "failure_limits": "只读摘要，未核定量效果、完整测量和失访处理。医疗情境中的行动结构仅作跨场景设计参考，不给个人康复、运动或治疗建议。",
+      "citation_refs": [
+        "turn214538846view0",
+        "turn939972666search3"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "WAIT",
+        "CAP",
+        "LEARN"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-05",
+      "authors": [
+        "Saurabh Bhargava",
+        "Dayanand Manoli"
+      ],
+      "year": 2015,
+      "title": "Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment",
+      "doi": "10.1257/aer.20121493",
+      "url": "https://doi.org/10.1257/aer.20121493",
+      "primary_access_url": "https://www.cmu.edu/dietrich/sds/docs/bhargava/Bhargava_Takeup%20AER%202015.pdf",
+      "source_type": "original_randomized_field_experiment",
+      "status": "retained_direct_administrative_uptake_evidence",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract and introduction/results summary, PDF pages 1–5",
+        "Experimental randomization, PDF page 14",
+        "Selected result passages on additional information, PDF page 22"
+      ],
+      "sample": "35,050 California tax filers believed eligible for a 2009 EITC credit who had not claimed despite an initial notice.",
+      "supported_finding": "Simpler mailings/worksheets and benefit salience increased actual claiming; attempted stigma reduction and messages emphasizing low claiming cost did not. Additional informational material did not uniformly help.",
+      "effect": {
+        "outcome": "claim response/take-up in compared mailing variants",
+        "complex_control_rate": 0.14,
+        "simplified_rate": 0.23,
+        "simplified_with_salient_benefit_rate": 0.31,
+        "note": "The reported comparisons concern specific experimental mailing variants, not a universal 17-point effect of assistance."
+      },
+      "concrete_adaptation": "先替本人完成一份可用短函、最小表或当前材料整理；只显示真正影响本次使用的字段和条件。删去重复解释、后台表格和无需本人再填的项目，并单独观察是否实际采用。",
+      "observed_gap_addressed": [
+        "多文件、多问题和多审阅者形成前置负担",
+        "只说明支持渠道，仍让本人从零准备"
+      ],
+      "relevant_existing_skills": [
+        "poju-deliver-next-step",
+        "poju-build-adoption-path",
+        "poju-restore-action-capacity"
+      ],
+      "failure_limits": "美国税务通知的制度条件、合法资格和预付回邮已存在；不能凭简化文字创造福利、资金或专业服务。论文不是自动外发、代签或代申请授权。",
+      "citation_refs": [
+        "turn552406447view0",
+        "turn139407363view0"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "ART",
+        "DEP",
+        "RUN"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-06",
+      "authors": [
+        "Benjamin Harkin",
+        "Thomas L. Webb",
+        "Betty P. I. Chang",
+        "Andrew Prestwich",
+        "Mark Conner",
+        "Ian Kellar",
+        "Yael Benn",
+        "Paschal Sheeran"
+      ],
+      "year": 2016,
+      "title": "Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence",
+      "doi": "10.1037/bul0000025",
+      "url": "https://doi.org/10.1037/bul0000025",
+      "primary_access_url": "https://eprints.whiterose.ac.uk/id/eprint/87431/1/bul%20Harkin%20raw%20FINAL.pdf",
+      "source_type": "original_meta_analysis_of_randomized_experiments",
+      "status": "retained_synthesis_not_new_primary_trial",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract",
+        "Introduction separating intention from behavior",
+        "Limitations, accepted manuscript PDF page 41 viewed directly"
+      ],
+      "sample": "138 randomized studies; N=19,951 across heterogeneous goal domains.",
+      "supported_finding": "Interventions promoting progress monitoring improved goal attainment on average; larger effects were associated with recording and reporting. The synthesis does not establish one optimal frequency for all tasks.",
+      "effect": {
+        "outcome": "goal attainment",
+        "standardized_mean_difference": 0.4,
+        "CI95": [
+          0.32,
+          0.48
+        ]
+      },
+      "concrete_adaptation": "从一项与目标直接相关的可观察信号开始：是否实际使用/收到有效回执/完成约定材料/达到本人阶段标准。复看只更新受影响的一两步；记录成本和未观测状态。",
+      "observed_gap_addressed": [
+        "复盘仅说看看进展，不指定能改判的证据",
+        "把打卡、草稿、收件和真实结果混成成功"
+      ],
+      "relevant_existing_skills": [
+        "poju-review-outcomes",
+        "poju-build-adoption-path",
+        "poju-deliver-next-step"
+      ],
+      "failure_limits": "健康目标占较大比例，效果有异质性；监测行为与监测结果的匹配会影响结论。不能把记录当作获益，也不能因此强制每日、公开、跨事项共享或惩罚式监督。",
+      "citation_refs": [
+        "turn631366648view2",
+        "turn537412542view2"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "LEARN",
+        "WAIT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-07",
+      "authors": [
+        "Avraham N. Kluger",
+        "Angelo DeNisi"
+      ],
+      "year": 1996,
+      "title": "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory",
+      "doi": "10.1037/0033-2909.119.2.254",
+      "url": "https://doi.org/10.1037/0033-2909.119.2.254",
+      "primary_access_url": "https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/",
+      "source_type": "original_meta_analysis",
+      "status": "retained_abstract_only_caution",
+      "reading_scope": "abstract",
+      "read_sections": [
+        "Author-institution publication record abstract"
+      ],
+      "sample": "607 effect sizes and 23,663 observations; the observation count is not described here as unique participants.",
+      "supported_finding": "Feedback improved performance on average, but more than one third of interventions reduced performance. Moderator findings link poorer effectiveness with attention moving from the task toward self-related processes.",
+      "effect": {
+        "average_standardized_mean_difference": 0.41,
+        "negative_effect_fraction": "more than one third"
+      },
+      "concrete_adaptation": "反馈使用任务层描述：哪份材料缺什么、接收方核什么、哪一条件未成立、下一稿只改哪一点。不给人格、天赋、努力或隐性动机结论。",
+      "observed_gap_addressed": [
+        "失败和外部无回复被误解释为个人价值或能力判决",
+        "反馈只鼓励或自评，缺针对任务的调整"
+      ],
+      "relevant_existing_skills": [
+        "poju-review-outcomes",
+        "poju-provide-emotional-support",
+        "poju-build-adoption-path"
+      ],
+      "failure_limits": "只读作者机构摘要，未核完整编码、偏倚和领域分层。注意焦点是综合中的调节关联，不等于所有任务反馈都有因果保证，也不支持取消本人想要的情绪支持。",
+      "citation_refs": [
+        "turn552406447view3"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "LEARN",
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-build-adoption-path",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-maintain-case-memory",
+        "poju-design-small-experiment",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-08",
+      "authors": [
+        "Inbal Nahum-Shani",
+        "Shawna N. Smith",
+        "Bonnie J. Spring",
+        "Linda M. Collins",
+        "Katie Witkiewitz",
+        "Ambuj Tewari",
+        "Susan A. Murphy"
+      ],
+      "year": 2018,
+      "online_year": 2016,
+      "title": "Just-in-Time Adaptive Interventions (JITAIs) in Mobile Health: Key Components and Design Principles for Ongoing Health Behavior Support",
+      "doi": "10.1007/s12160-016-9830-8",
+      "url": "https://doi.org/10.1007/s12160-016-9830-8",
+      "primary_access_url": "https://dept.stat.lsa.umich.edu/~tewaria/research/nahum-shani16just-in-time.pdf",
+      "source_type": "original_intervention_design_framework",
+      "status": "retained_framework_not_efficacy",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract and examples",
+        "Body timing, receptivity, burden and fatigue, PDF pages 2–5",
+        "Six design elements and selected provide-nothing decision rules, PDF pages 3–8"
+      ],
+      "sample": "Conceptual/design paper using illustrative interventions; no single efficacy sample.",
+      "supported_finding": "Defines distal/proximal outcomes, decision points, tailoring variables, intervention options and decision rules. Includes withholding intervention when unreceptive or when support would add no value.",
+      "effect": null,
+      "concrete_adaptation": "依据本人当前容量、材料、真实截止日、已回执状态选择正常、缩减、等待或暂停；没有有用的新变化时不增加提醒。一次对话用已获信息重选即可，不虚构后台连续监测。",
+      "observed_gap_addressed": [
+        "固定日常任务不随现实状态调整",
+        "无反馈仍滚动增加询问和提醒",
+        "恢复负担被当作目标外的免费成本"
+      ],
+      "relevant_existing_skills": [
+        "poju-choose-companion-intervention",
+        "poju-restore-action-capacity",
+        "poju-reconnect-after-interruption",
+        "poju-deliver-next-step"
+      ],
+      "failure_limits": "设计理论并不证明Poju有效；聊天适配不是经过验证的JITAI。不得自动开启监测、定位、传感、主动联系或定时提醒；这些另需实际能力与现有授权。",
+      "citation_refs": [
+        "turn121192109view1",
+        "turn550820259view6"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "CAP",
+        "WAIT",
+        "SAFE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-09",
+      "authors": [
+        "Predrag Klasnja",
+        "Shawna Smith",
+        "Nicholas J. Seewald",
+        "Andy Lee",
+        "Kelly Hall",
+        "Brook Luers",
+        "Eric B. Hekler",
+        "Susan A. Murphy"
+      ],
+      "year": 2019,
+      "online_year": 2018,
+      "title": "Efficacy of Contextually Tailored Suggestions for Physical Activity: A Micro-randomized Optimization Trial of HeartSteps",
+      "doi": "10.1093/abm/kay067",
+      "url": "https://doi.org/10.1093/abm/kay067",
+      "primary_access_url": "https://academic.oup.com/abm/article-pdf/53/6/573/28557727/kay067.pdf",
+      "source_type": "original_micro_randomized_trial",
+      "status": "retained_abstract_only_mixed_results",
+      "reading_scope": "abstract",
+      "read_sections": [
+        "Publisher PDF abstract and introductory context"
+      ],
+      "access_notes": "Publisher PDF opened successfully once. Later method/limitation find and screenshot requests failed after expiring publisher redirects; no body-method claims made.",
+      "sample": "Six-week MRT described as 44 adults; suggestions randomized at up to five user-selected times per day.",
+      "supported_finding": "Average all-suggestion effect was not significant at conventional .05; walking suggestions showed a positive proximal effect, antisedentary suggestions had no detectable step-count effect, and effects decreased over time.",
+      "effect": {
+        "outcome": "30-minute step count",
+        "all_suggestions_percent_increase": 14,
+        "all_suggestions_p": 0.06,
+        "walking_suggestions_percent_increase": 24,
+        "walking_suggestions_p": 0.02
+      },
+      "concrete_adaptation": "将主动提示的效用作为待检验假设。只观察本人选定的一项实际采用和提示负担，效果消退或干扰时调整内容/时机或停止，不用发送次数证明帮助。",
+      "observed_gap_addressed": [
+        "默认重复提示和每日动作会持续有效",
+        "满意、接收或提醒数量代替真实行为改变"
+      ],
+      "relevant_existing_skills": [
+        "poju-choose-companion-intervention",
+        "poju-review-outcomes",
+        "poju-build-goal-linked-habits"
+      ],
+      "failure_limits": "仅检验短期步数，不能外推职业、收入、长期健康或人生改善。摘要不足以评估完整缺失数据、样本代表性及多重比较；不能把14%描述成显著总体增益。",
+      "citation_refs": [
+        "turn986375515view0",
+        "turn357489996search4"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "CAP",
+        "LEARN"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-build-adoption-path",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-10",
+      "authors": [
+        "Marlone D. Henderson",
+        "Peter M. Gollwitzer",
+        "Gabriele Oettingen"
+      ],
+      "year": 2007,
+      "online_year": 2006,
+      "title": "Implementation intentions and disengagement from a failing course of action",
+      "doi": "10.1002/bdm.553",
+      "url": "https://doi.org/10.1002/bdm.553",
+      "primary_access_url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/c/6235/files/2019/02/henderson-et-al-2007-implementation-intentions-and-disengagement-from-a-failing-course-of-action.pdf",
+      "source_type": "original_laboratory_experiments",
+      "status": "retained_mechanism_caution",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract",
+        "Study 1 methods, artificial failure feedback, switch outcome",
+        "Study 2 methods and hypothetical travel-choice outcome",
+        "Selected general discussion"
+      ],
+      "sample": "Study 1 n=183; Study 2 states n=48 and 12 per factorial cell. Study 2 gender subtotals in the source do not add to that N, so they are not used.",
+      "supported_finding": "Preplanned switching and reflection influenced disengagement after artificial failure signals; action and reflection behaved differently with prior improvement and time pressure.",
+      "effect": null,
+      "concrete_adaptation": "对有机会成本的探索事先写可核证的改判条件和到界后的实际动作（缩小、换路或暂停），而不只写届时再想想。外部未回复保留未知，不能等同负面质量证据。",
+      "observed_gap_addressed": [
+        "只给复盘日期，没有到界后的动作",
+        "反复换接收方但无总体投入上限",
+        "无回应被误判成内容或本人失败"
+      ],
+      "relevant_existing_skills": [
+        "poju-deliver-next-step",
+        "poju-build-adoption-path",
+        "poju-review-outcomes",
+        "poju-design-breakthrough-moves"
+      ],
+      "failure_limits": "实验一用虚构反馈且策略本身不影响成绩；实验二含假想选择，未证明现实退出改善福利。自动切换也可能忽略最近改善，故停止条件须与有效证据和本人底线绑定，不能看到一次挫折就退出。",
+      "citation_refs": [
+        "turn986375515view1",
+        "turn321241959view1"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "WAIT",
+        "OPT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-11",
+      "authors": [
+        "Kyle Hyndman",
+        "Alberto Bisin"
+      ],
+      "year": 2026,
+      "title": "Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”",
+      "doi": "10.1177/0",
+      "url": "https://doi.org/10.1177/0",
+      "primary_access_url": "https://journals.sagepub.com/doi/full/10.1177/0",
+      "source_type": "original_preregistered_randomized_replication",
+      "status": "retained_counter_evidence",
+      "reading_scope": "excerpt",
+      "read_sections": [
+        "Abstract",
+        "Research Transparency Statement",
+        "Main-study methods, sample-size justification and Results/Table 1",
+        "Comparison with supplemental study stated in main text"
+      ],
+      "sample": "Main study n=124 US university adults; supplemental replication n=120 stated in the main paper. The two studies are not pooled here.",
+      "supported_finding": "The replication found no significant effects of deadline condition on task submission, errors found, lateness or payment; evenly spaced imposed deadlines did not reproduce the original superiority claim.",
+      "effect": {
+        "main_task_submission_p": 0.478,
+        "main_errors_p": 0.835,
+        "main_lateness_p": 0.703,
+        "main_payment_p": 0.806,
+        "note": "These null tests do not establish exact zero effects or equivalence across every possible deadline context."
+      },
+      "concrete_adaptation": "时间规则用于协调和保护真实选择窗口：真实外部截止日优先，其次接收方已核处理周期，再由本人选择复看点。无依据时不把一周、两周或固定均匀截止日说成科学最佳。",
+      "observed_gap_addressed": [
+        "默认一周/两周等待可能超过真实机会窗口",
+        "固定每日/每周要求被当作普适自控方法"
+      ],
+      "relevant_existing_skills": [
+        "poju-deliver-next-step",
+        "poju-review-outcomes",
+        "poju-build-goal-linked-habits"
+      ],
+      "failure_limits": "大学样本、校对任务、有奖金与迟交罚则；研究并未证明所有截止日期都无用。未取得原实验全部材料，论文列出流程和激励差异。不得把不显著写成已经证明无效。",
+      "citation_refs": [
+        "turn810343685view0"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "WAIT",
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-design-breakthrough-moves",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "ACTION-12",
+      "authors": [
+        "Psychological Science journal/editorial notice"
+      ],
+      "year": 2026,
+      "title": "Retraction: Procrastination, Deadlines, and Performance: Self-Control by Precommitment",
+      "doi": "10.1177/0",
+      "url": "https://doi.org/10.1177/0",
+      "primary_access_url": "https://journals.sagepub.com/doi/full/10.1177/0",
+      "source_type": "publisher_retraction_notice",
+      "status": "excluded_original_2002_efficacy_claim",
+      "reading_scope": "body",
+      "read_sections": [
+        "Complete substantive retraction notice, publisher lines 20–40"
+      ],
+      "sample": null,
+      "supported_finding": "Official notice published 2026-09-02 retracts Ariely & Wertenbroch (2002), DOI 10.1111/1467-9280.00441, because reliability of the underlying data/findings could not be supported; both authors agree.",
+      "effect": null,
+      "concrete_adaptation": "不得再用原2002论文证明自定截止日或外定均匀截止日的效果；若已有来源文件引用，标撤稿并停止作为效果依据，保留可独立成立的协调用途。",
+      "observed_gap_addressed": [
+        "从旧综述和常识移植未经当前核验的截止日效果"
+      ],
+      "relevant_existing_skills": [
+        "poju-verify-evidence",
+        "poju-deliver-next-step",
+        "poju-review-outcomes"
+      ],
+      "failure_limits": "撤稿是证据资格判断，不等于证明所有截止日无效；需连同独立复制和具体任务条件判断。",
+      "citation_refs": [
+        "turn631366648view0"
+      ],
+      "accessed_at": "2026-11-29",
+      "adaptation_status": "recommendation_for_parent_implementation_not_installed_by_this_researcher",
+      "gap_ids": [
+        "HIST",
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-revalidate-dependent-results",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH01",
+      "type": "github_source",
+      "title": "Anthropic skill-creator 的评估与基准诊断",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/agents/analyzer.md",
+      "repo": "anthropics/skills",
+      "path": "skills/skill-creator/agents/analyzer.md",
+      "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "blob_sha": "14e41d6068635f4dd3fb878fd1626312395dda63",
+      "license_url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/LICENSE.txt",
+      "license": "Apache-2.0",
+      "license_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+      "license_path": "skills/skill-creator/LICENSE.txt",
+      "reading_scope": "analyzer.md 全文，重点 Analyzing Benchmark Results；补读 grader.md 第1–99行、comparator.md 全文、SKILL.md 的 baseline/held-out/iteration 流程。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "把现有满分回归题与区分能力的难题分开；对每条扣分保存输出证据及根因；旧技能与新技能使用同一题和同一可见材料；先按固定规则盲评，再按源记录复核事实。",
+      "gap_ids_orlabels": [
+        "evaluation_ceiling",
+        "discriminating_assertions",
+        "LLM_judge_calibration",
+        "context_fidelity"
+      ],
+      "observed_mechanism": "逐条断言看双方恒通过/恒失败/差异与波动；核真实产物和轨迹，而不是只查字段；盲比后再揭盲分析。",
+      "suggested_owned_skills": [
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles"
+      ],
+      "limitations": [
+        "原 comparator 偏向少打平；Poju 应允许实质平手、证据不足与分歧，不强造赢家。",
+        "未证明自动分数等于真实长期成效；本来源不是心理/行为干预效果证据。"
+      ],
+      "license_obligations": "If distributing copied/adapted material, include Apache-2.0, preserve relevant notices, mark changes, and retain any applicable NOTICE attribution. Per-skill license verified; do not assume all files in a repository share it.",
+      "supporting_files": [
+        {
+          "path": "skills/skill-creator/agents/grader.md",
+          "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "blob_sha": "558ab05c0a9a8bb062ef4c51823d4d76c3acf7c4",
+          "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/agents/grader.md"
+        },
+        {
+          "path": "skills/skill-creator/agents/comparator.md",
+          "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "blob_sha": "80e00eb45db3ee53a132fc2ba97fd59a7339e563",
+          "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/agents/comparator.md"
+        },
+        {
+          "path": "skills/skill-creator/SKILL.md",
+          "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "blob_sha": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+          "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/SKILL.md"
+        }
+      ],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH02",
+      "type": "github_source",
+      "title": "Superpowers writing-plans：一动作一可核结果",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md",
+      "repo": "obra/superpowers",
+      "path": "skills/writing-plans/SKILL.md",
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "blob_sha": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+      "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "license_path": "LICENSE",
+      "reading_scope": "SKILL.md 全文，重点 Task Right-Sizing、Step Granularity、Interfaces、Self-Review。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "给首步同时写出起手点、所需材料、最小交付、可观察结果；材料未到时先记录材料存放处/索取一件，而不是继续完整任务；把所有任务与习惯计入同一总预算。",
+      "gap_ids_orlabels": [
+        "action_check",
+        "bounded_workload",
+        "missing_input_fallback",
+        "meaningful_micro_action"
+      ],
+      "observed_mechanism": "任务有明确输入/输出接口；每步一个动作和可核结果；按依赖做最小可独立验收的交付。",
+      "suggested_owned_skills": [
+        "poju-deliver-next-step",
+        "poju-set-action-triggers",
+        "poju-build-goal-linked-habits"
+      ],
+      "limitations": [
+        "编码 TDD/提交步骤不移植到用户生活任务。",
+        "该文件不提供适用于个人的通用时间配额；所有人每天30分钟不是其结论。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "ART",
+        "CAP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-build-adoption-path",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH03",
+      "type": "github_source",
+      "title": "Superpowers executing-plans：台账与恢复",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md",
+      "repo": "obra/superpowers",
+      "path": "skills/executing-plans/SKILL.md",
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "blob_sha": "ea23196d745043eefb0287387112825d2ca99f05",
+      "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "license_path": "LICENSE",
+      "reading_scope": "SKILL.md 的 Setup、逐任务执行、completion contract、final review 与 ledger 相关段落；未执行其软件工作流。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "中断后先读取最近一条已核状态和产物引用，恢复一个尚未完成的小步；已完成、待反馈、暂停分开；新事实使建议变化时追加变更理由并链接旧建议原文。",
+      "gap_ids_orlabels": [
+        "continuity_after_interruption",
+        "state_update_without_rewriting_past",
+        "orchestration_resume",
+        "context_fidelity"
+      ],
+      "observed_mechanism": "按计划身份建立持久台账；已完成任务不重复；偏离计划记录决定/理由/错误成本；用证据确认完成。",
+      "suggested_owned_skills": [
+        "poju-reconnect-after-interruption",
+        "poju-organize-avatar-context",
+        "poju-coordinate-avatars",
+        "poju-orchestrate-skill-system"
+      ],
+      "limitations": [
+        "不要照搬自动继续所有任务和删除workspace；个人节奏、授权、资料保留应遵循用户上下文。",
+        "软件台账证明任务执行记录，不证明现实结果由建议导致。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "STATE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-replay-decisions",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH04",
+      "type": "github_source",
+      "title": "Superpowers verification-before-completion：证据门槛",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md",
+      "repo": "obra/superpowers",
+      "path": "skills/verification-before-completion/SKILL.md",
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+      "license_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "license_path": "LICENSE",
+      "reading_scope": "SKILL.md 全文；重点 Gate Function、Common Failures、Requirements/Agent delegation。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "行动复盘区分已起草/已发送/收到回应/获得邀约/到账；每个状态指向记录；未观察到的结果写未知。复核过去建议必须先回读原段，不把“优先”改写成“只能”。",
+      "gap_ids_orlabels": [
+        "action_check",
+        "outcome_evidence",
+        "prior_advice_mischaracterization",
+        "unsupported_success_claim"
+      ],
+      "observed_mechanism": "先确定什么观察能证明主张，再实际检查；产物存在、执行者说完成、全部需求满足是不同主张。",
+      "suggested_owned_skills": [
+        "poju-review-outcomes",
+        "poju-explain-stage-progress",
+        "poju-attribute-outcome-changes"
+      ],
+      "limitations": [
+        "Poju 可接受适当现存证据，不要求每次叙述都重复跑检查。",
+        "不得以核验名义向用户增加无关手续。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-choose-companion-intervention",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-register-research-sources",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH05",
+      "type": "github_source",
+      "title": "PM Skills workflow-orchestrator：真实能力、步骤状态和上下文交接",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/utility-pm-workflow-orchestrator/SKILL.md",
+      "repo": "product-on-purpose/pm-skills",
+      "path": "skills/utility-pm-workflow-orchestrator/SKILL.md",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "2d90e84af0c378f6992c53387dffddb3e5387908",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "license": "Apache-2.0",
+      "license_blob_sha": "d4b693421cc16a1b7d55db8b8c2ad647902b090a",
+      "license_path": "LICENSE",
+      "reading_scope": "SKILL.md 全文；PARSE-CONTRACT.md 全文；agents/pm-workflow-orchestrator.md 的逐步执行、状态交接、pre-flight 与 scope 段落。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "Poju 编排先标明输入需求、产物和状态；不可用技能降级为可完成的手工一步；空模板不得当完成；交接携带事实来源、约束、敏感范围和未决项，不把推断升级成事实。",
+      "gap_ids_orlabels": [
+        "orchestration_contract",
+        "tool_capability_honesty",
+        "empty_output_not_success",
+        "context_fidelity",
+        "bounded_workload"
+      ],
+      "observed_mechanism": "先确认实际工具能力和真实技能名；用 PRODUCED/EMPTY/FAILED 区分产物；依赖经确认才传递上一步产物；已完成步骤保留引用和一行摘要。",
+      "suggested_owned_skills": [
+        "poju-coordinate-avatars",
+        "poju-orchestrate-skill-system",
+        "poju-check-skill-handoff",
+        "poju-verify-tool-capabilities"
+      ],
+      "limitations": [
+        "原作者明确非Claude运行路径 EXPERIMENTAL；不能据此声称在当前运行时已验证。",
+        "不照搬默认每步确认、固定top3或自动改写授权；用户现有授权和实际负担优先。"
+      ],
+      "license_obligations": "If distributing copied/adapted material, include Apache-2.0, preserve relevant notices, mark changes, and retain any applicable NOTICE attribution. Per-skill license verified; do not assume all files in a repository share it.",
+      "supporting_files": [
+        {
+          "path": "skills/utility-pm-workflow-orchestrator/references/PARSE-CONTRACT.md",
+          "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+          "blob_sha": "70f487255e5f86e09d018a3c6a6da1c427d4baa4",
+          "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/utility-pm-workflow-orchestrator/references/PARSE-CONTRACT.md"
+        }
+      ],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "DEP",
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH06",
+      "type": "github_source",
+      "title": "PM Skills opportunity tree：同一需要的多条机制路径",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/define-opportunity-tree/SKILL.md",
+      "repo": "product-on-purpose/pm-skills",
+      "path": "skills/define-opportunity-tree/SKILL.md",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "ce6d44d1a00218fc842ed7ab42eda69b59ac5f71",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "license": "Apache-2.0",
+      "license_blob_sha": "d4b693421cc16a1b7d55db8b8c2ad647902b090a",
+      "license_path": "LICENSE",
+      "reading_scope": "define-opportunity-tree/SKILL.md 全文。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "不满足于换收信人/渠道；至少比较两个实际改变资源、入口、投入或风险的路径，并给适用条件、最低证据、首步和退出条件。只提供上下文成立的路径，不凑数量。",
+      "gap_ids_orlabels": [
+        "meaningful_alternative_paths",
+        "avoid_solution_first",
+        "conditional_path_selection"
+      ],
+      "observed_mechanism": "从目标和有证据的需要出发，再提出多个不同解法，识别各自关键假设及小测试。",
+      "suggested_owned_skills": [
+        "poju-build-active-options",
+        "poju-backcast-path",
+        "poju-redesign-access-path"
+      ],
+      "limitations": [
+        "3–5机会和2–4方案是产品发现格式，不是用户需要承担的任务数。",
+        "该方法不保证个人路径有效；需要结合本案限制。"
+      ],
+      "license_obligations": "If distributing copied/adapted material, include Apache-2.0, preserve relevant notices, mark changes, and retain any applicable NOTICE attribution. Per-skill license verified; do not assume all files in a repository share it.",
+      "supporting_files": [],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "OPT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-working-order",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-compare-options",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH07",
+      "type": "github_source",
+      "title": "PM Skills experiment-design：预先定义回看与转向",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/measure-experiment-design/SKILL.md",
+      "repo": "product-on-purpose/pm-skills",
+      "path": "skills/measure-experiment-design/SKILL.md",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "2cff99bad5fecc60708da904934515265934d827",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "license": "Apache-2.0",
+      "license_blob_sha": "d4b693421cc16a1b7d55db8b8c2ad647902b090a",
+      "license_path": "LICENSE",
+      "reading_scope": "measure-experiment-design/SKILL.md 全文；iterate-pivot-decision/SKILL.md 全文作为补充。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "为一步行动预先写观察对象、可复看时点、保留/缩小/换路/暂停条件。区分机制失败、缺材料、无回复、生活负担过高；后续动作随失败类型变化。",
+      "gap_ids_orlabels": [
+        "follow_up_no_response",
+        "feedback_loop",
+        "condition_specific_revision",
+        "meaningful_alternative_paths"
+      ],
+      "observed_mechanism": "先写可否证假设、主要观测指标、护栏、持续时间及赢/输/不明确三类判据；复盘时同时看支持继续和改变的证据。",
+      "suggested_owned_skills": [
+        "poju-review-outcomes",
+        "poju-deliver-next-step",
+        "poju-frame-uncertain-decisions",
+        "lean-startup-experiments"
+      ],
+      "limitations": [
+        "不把产品A/B默认显著性、样本量或固定多方案搬到单人生活情境。",
+        "沉默不是拒绝证据；一次个人尝试不支持统计因果归因。"
+      ],
+      "license_obligations": "If distributing copied/adapted material, include Apache-2.0, preserve relevant notices, mark changes, and retain any applicable NOTICE attribution. Per-skill license verified; do not assume all files in a repository share it.",
+      "supporting_files": [
+        {
+          "path": "skills/iterate-pivot-decision/SKILL.md",
+          "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+          "blob_sha": "23d921a8e98418997591ad1c07a8d25479ae4b86",
+          "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/iterate-pivot-decision/SKILL.md"
+        }
+      ],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "LEARN",
+        "WAIT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH08",
+      "type": "github_source",
+      "title": "DeepAgents summarization：原始历史与模型可见摘要分离",
+      "url": "https://github.com/langchain-ai/deepagents/blob/5cebcc04ece598f70b1be17fde630476d62cd93a/libs/deepagents/deepagents/middleware/summarization.py",
+      "repo": "langchain-ai/deepagents",
+      "path": "libs/deepagents/deepagents/middleware/summarization.py",
+      "sha": "5cebcc04ece598f70b1be17fde630476d62cd93a",
+      "blob_sha": "ad1c8edb1c2267f4339bf69e4df05dd5881abf4e",
+      "license_url": "https://github.com/langchain-ai/deepagents/blob/5cebcc04ece598f70b1be17fde630476d62cd93a/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "0ca83a0048f833e095d61e087",
+      "license_path": "LICENSE",
+      "reading_scope": "summarization.py 的 SummarizationEvent/State、截断窗口设置、归档函数与上下文缩减接口；context-management.md 第31–63、82–97行。未通读全部2473行实现。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "保存T0原文/事实来源与T1新增事实，模型摘要只作索引。摘要发生冲突或要回顾旧建议时回读原段；记录摘要依据、当前阶段、未完成项和恢复指针。归档失败时不得称可恢复。",
+      "gap_ids_orlabels": [
+        "context_fidelity",
+        "state_update_without_rewriting_past",
+        "continuity_after_interruption",
+        "summary_provenance"
+      ],
+      "observed_mechanism": "摘要事件单独记录cutoff、message_id、summary、archive_path；请求时用摘要+保留后缀构造视图；原始历史不因该事件被删除；归档追加并标示失败。",
+      "suggested_owned_skills": [
+        "poju-organize-avatar-context",
+        "poju-project-context",
+        "poju-recover-skill-runs"
+      ],
+      "limitations": [
+        "上游归档失败为非致命，仍可能压缩；Poju若依赖原文核对，应采取更保守的保留/显式缺口策略。",
+        "摘要是模型输出，不自动成为核实事实；没有必要部署该框架来采用此结构。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [
+        {
+          "path": "openwiki/concepts/context-management.md",
+          "sha": "5cebcc04ece598f70b1be17fde630476d62cd93a",
+          "blob_sha": "2fb3fe17d2e58e90b47d4f59e1fa26837f710406",
+          "url": "https://github.com/langchain-ai/deepagents/blob/5cebcc04ece598f70b1be17fde630476d62cd93a/openwiki/concepts/context-management.md"
+        }
+      ],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "STATE",
+        "HIST"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH09",
+      "type": "github_source",
+      "title": "LangGraph checkpoint metadata：分叉而不覆盖执行历史",
+      "url": "https://github.com/langchain-ai/langgraph/blob/3e3dbd42c5329dd404669ccd923c005c814bee3a/libs/checkpoint/langgraph/checkpoint/base/__init__.py",
+      "repo": "langchain-ai/langgraph",
+      "path": "libs/checkpoint/langgraph/checkpoint/base/__init__.py",
+      "sha": "3e3dbd42c5329dd404669ccd923c005c814bee3a",
+      "blob_sha": "c7cacc7bfd703f298427e870bd6d07b4aa395812",
+      "license_url": "https://github.com/langchain-ai/langgraph/blob/3e3dbd42c5329dd404669ccd923c005c814bee3a/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "fc0602feecdd6748623c852ab534e1ca612673c7",
+      "license_path": "LICENSE",
+      "reading_scope": "checkpoint/base/__init__.py 第39–118行的CheckpointMetadata/Checkpoint字段；配合官方time-travel文档的Overview/Fork。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "用带来源/时间/父版本的变更事件更新当前建议；明确旧建议基于当时哪些条件、哪个新事实导致保留或修正；不回写T0为T1事实，不把新成果归因旧建议。",
+      "gap_ids_orlabels": [
+        "state_update_without_rewriting_past",
+        "context_fidelity",
+        "outcome_attribution",
+        "alternative_path_lineage"
+      ],
+      "observed_mechanism": "checkpoint区分input/loop/update/fork，保存step、parents、run_id、id、timestamp和版本；更新可创建有父节点的新快照。",
+      "suggested_owned_skills": [
+        "poju-review-outcomes",
+        "poju-attribute-outcome-changes",
+        "poju-revalidate-dependent-results",
+        "poju-organize-avatar-context"
+      ],
+      "limitations": [
+        "这是状态版本机制，不是因果推断模型。",
+        "重放会再次执行后续调用；Poju回顾历史应读记录，不能把真实外部动作随意重放。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "STATE",
+        "HIST"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH10",
+      "type": "github_source",
+      "title": "OpenAI Agents handoff filters：显式投影与敏感内容边界",
+      "url": "https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/src/agents/extensions/handoff_filters.py",
+      "repo": "openai/openai-agents-python",
+      "path": "src/agents/extensions/handoff_filters.py",
+      "sha": "cecd9eb2152c5b1d617bacb7cedbec726cf7ab45",
+      "blob_sha": "745a5ddaa3b70340747a1fe16df61a5fc5392988",
+      "license_url": "https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "e5ad2c5aa30343f143a5c418004ca1a8d2cfaff4",
+      "license_path": "LICENSE",
+      "reading_scope": "handoff_filters.py 全文；run_config.py 第361–459行，包括handoff输入筛选、nest_handoff_history、trace_include_sensitive_data、session_input_callback。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "私密工作记录与给特定收件人的文稿分开；交接或起草外发内容先选收件人、目的和最低必要事实；敏感原因不是默认背景；保留内部来源但不整段转发。",
+      "gap_ids_orlabels": [
+        "scoped_sensitive_disclosure",
+        "handoff_context_fidelity",
+        "authorization_scope",
+        "state_update_without_rewriting_past"
+      ],
+      "observed_mechanism": "交接前显式筛选input_history/pre_handoff_items/new_items/input_items；可对模型输入或trace另设边界；默认会话历史追加新输入。",
+      "suggested_owned_skills": [
+        "poju-confidential-review",
+        "poju-check-skill-handoff",
+        "poju-organize-avatar-context",
+        "poju-deliver-next-step"
+      ],
+      "limitations": [
+        "remove_all_tools只是移除工具类items，不会自动删掉普通消息里的健康/宗教/处分等敏感事实。",
+        "源码明确压缩/嵌套不等于脱敏，某些server-managed conversation不支持handoff filters。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [
+        {
+          "path": "src/agents/run_config.py",
+          "sha": "cecd9eb2152c5b1d617bacb7cedbec726cf7ab45",
+          "blob_sha": "9fba7e84304c1b6defdf3c5a144018aab2be1ca4",
+          "url": "https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/src/agents/run_config.py"
+        }
+      ],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "PRIV",
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-redesign-access-path",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH11",
+      "type": "github_source",
+      "title": "Temporal budget gate + updatable timer：共同预算与等待期限",
+      "url": "https://github.com/temporalio/samples-python/blob/f4ce2a248d0b207d6007156db3d12f5cf83fc604/openrouter/budget_gate/workflow.py",
+      "repo": "temporalio/samples-python",
+      "path": "openrouter/budget_gate/workflow.py",
+      "sha": "f4ce2a248d0b207d6007156db3d12f5cf83fc604",
+      "blob_sha": "ea4d7f16da980585e3f8b1c04e79fa32a4ac00ca",
+      "license_url": "https://github.com/temporalio/samples-python/blob/f4ce2a248d0b207d6007156db3d12f5cf83fc604/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "c7f1b9e7e809f4134614fdd5bd1b00c5e3a8df87",
+      "license_path": "LICENSE",
+      "reading_scope": "openrouter/budget_gate/workflow.py 与 README.md 全文；updatable_timer/updatable_timer_lib.py 全文。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "把主任务、微习惯、沟通和复盘合计到一个可承受的时间/精力/费用预算；预算不足先缩小或暂停。未回复记录为等待状态，预设复看点和换路/暂停路径，真实到期义务优先；中断后不重复已完成项。",
+      "gap_ids_orlabels": [
+        "bounded_workload",
+        "follow_up_no_response",
+        "continuity_after_interruption",
+        "orchestration_budget",
+        "unknown_cost_not_free"
+      ],
+      "observed_mechanism": "所有并发任务共享spent+reserved+estimated预算；暂停原因显式记录；一批任务共享绝对截止点；超时走独立未完成结果；预算版本变化后恢复未完成项。",
+      "suggested_owned_skills": [
+        "poju-deliver-next-step",
+        "poju-review-outcomes",
+        "poju-set-action-triggers",
+        "poju-build-goal-linked-habits",
+        "poju-orchestrate-skill-system"
+      ],
+      "limitations": [
+        "借用预算/定时状态机结构，不借用默认1小时、API费用估计或只能提高预算的产品规则。",
+        "软预算可能超支，上游明确不是账单；个人工作量估计同样要留缓冲。",
+        "代码不提供人际无回复的语义，也不代表已在Poju实际创建提醒/自动跟进。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [
+        {
+          "path": "openrouter/budget_gate/README.md",
+          "sha": "f4ce2a248d0b207d6007156db3d12f5cf83fc604",
+          "blob_sha": "046211127fbbbcedd1aac1c7f2ccc8a782342134",
+          "url": "https://github.com/temporalio/samples-python/blob/f4ce2a248d0b207d6007156db3d12f5cf83fc604/openrouter/budget_gate/README.md"
+        },
+        {
+          "path": "updatable_timer/updatable_timer_lib.py",
+          "sha": "f4ce2a248d0b207d6007156db3d12f5cf83fc604",
+          "blob_sha": "b90ae8686ed7b6accd113da06d060e977547ff86",
+          "url": "https://github.com/temporalio/samples-python/blob/f4ce2a248d0b207d6007156db3d12f5cf83fc604/updatable_timer/updatable_timer_lib.py"
+        }
+      ],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "CAP",
+        "WAIT",
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-register-research-sources",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "GH12",
+      "type": "github_source",
+      "title": "OpenEvals LLM judge：结构化分数和标注样例注入",
+      "url": "https://github.com/langchain-ai/openevals/blob/20e764dc5a341744c1894ae676d0dd7da03311ad/python/openevals/llm.py",
+      "repo": "langchain-ai/openevals",
+      "path": "python/openevals/llm.py",
+      "sha": "20e764dc5a341744c1894ae676d0dd7da03311ad",
+      "blob_sha": "edcd99f7853af781ac6c5ed9a8c89eac1187fc9d",
+      "license_url": "https://github.com/langchain-ai/openevals/blob/20e764dc5a341744c1894ae676d0dd7da03311ad/LICENSE",
+      "license": "MIT",
+      "license_blob_sha": "f1b8e2830fd0f6148a07633732774679d845f1fa",
+      "license_path": "LICENSE",
+      "reading_scope": "python/openevals/llm.py 第37–128行、第156–325行；未执行外部模型调用。",
+      "reuse_decision": "eligible_to_adapt_with_attribution_and_license; recommended implementation is original Poju prose, not wholesale import",
+      "adaptation": "固定评分尺度和少量经人复核的锚点，记录判据、证据摘录、结论与不确定性；用独立留出题检查与人工判定的一致性，并抽查A/B交换顺序造成的变化。",
+      "gap_ids_orlabels": [
+        "LLM_judge_calibration",
+        "evaluation_ceiling",
+        "judge_evidence",
+        "grading_schema"
+      ],
+      "observed_mechanism": "允许few-shot评分样例、reference_outputs、自定义schema、离散choices和reasoning+score结构输出。",
+      "suggested_owned_skills": [
+        "poju-evaluate-skill-system",
+        "poju-test-agent-outcomes",
+        "poju-review-score-profiles"
+      ],
+      "limitations": [
+        "结构化分数、few-shot或另一LLM评分本身不证明校准完成；需要人工锚点/留出检查。",
+        "不收集隐藏推理；仅保存简短可审计证据和评分理由。"
+      ],
+      "license_obligations": "If copying substantial prose/code, preserve the copyright and permission notice. Keep upstream attribution separate from the user's own additions.",
+      "supporting_files": [],
+      "retrieved_at": "2026-11-29",
+      "research_copy_status": "No prose/code inserted into owned skills by this research task; recommendations are newly written.",
+      "gap_ids": [
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "DOC01",
+      "title": "Anthropic: Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "reading_scope": "Definitions; grader types; capability vs regression; balanced problem sets; grader design; saturation (including lines171–175,293–325).",
+      "adaptation": "保留高通过率题作回归保护，新增真实失败和反例题测区分能力；对模型评分用人工锚点复核，不把过程字段齐全当成结果有效。",
+      "gap_ids_orlabels": [
+        "evaluation_ceiling",
+        "LLM_judge_calibration",
+        "discriminating_assertions"
+      ],
+      "web_ref": "turn763911224view0",
+      "limitations": "官方工程实践参考，不是Poju干预有效性证据。",
+      "type": "official_technical_document",
+      "repo": null,
+      "path": null,
+      "sha": null,
+      "license_url": null,
+      "license": "No content-reuse license verified",
+      "reuse_decision": "reference_only; use original summaries; no copied text/code recommended",
+      "retrieved_at": "2026-11-29",
+      "gap_ids": [
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "DOC02",
+      "title": "OpenAI: Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "reading_scope": "Evaluation design, evaluator types, bias and human agreement (especially lines1190–1225), contextual complexity including long conversations and circular handoffs.",
+      "adaptation": "随机化并盲化A/B，检查交换顺序、长短偏好和与人工标注的一致性；路线选择与真实交接另设题，不仅评价最终文风。",
+      "gap_ids_orlabels": [
+        "LLM_judge_calibration",
+        "context_fidelity",
+        "orchestration_contract"
+      ],
+      "web_ref": "turn763911224view2",
+      "limitations": "本研究不照搬页面里推荐的具体模型名或把它当已完成校准。",
+      "type": "official_technical_document",
+      "repo": null,
+      "path": null,
+      "sha": null,
+      "license_url": null,
+      "license": "No content-reuse license verified",
+      "reuse_decision": "reference_only; use original summaries; no copied text/code recommended",
+      "retrieved_at": "2026-11-29",
+      "gap_ids": [
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "DOC03",
+      "title": "LangChain: Use time-travel",
+      "url": "https://docs.langchain.com/oss/python/langgraph/use-time-travel",
+      "reading_scope": "Overview, Replay, Fork and update_state (lines83–163).",
+      "adaptation": "追加当前版本并保留父版本链接；原执行历史不因修订消失；读取历史与重新执行动作分开。",
+      "gap_ids_orlabels": [
+        "state_update_without_rewriting_past",
+        "alternative_path_lineage",
+        "context_fidelity"
+      ],
+      "web_ref": "turn763911224view1",
+      "limitations": "只参考状态版本思想；真实API调用不能随意回放。",
+      "type": "official_technical_document",
+      "repo": null,
+      "path": null,
+      "sha": null,
+      "license_url": null,
+      "license": "No content-reuse license verified",
+      "reuse_decision": "reference_only; use original summaries; no copied text/code recommended",
+      "retrieved_at": "2026-11-29",
+      "gap_ids": [
+        "STATE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-replay-decisions",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "DOC04",
+      "title": "Temporal: Workflow message passing",
+      "url": "https://docs.temporal.io/encyclopedia/workflow-message-passing",
+      "reading_scope": "Message type semantics and comparison (lines73–104).",
+      "adaptation": "把送出请求、读取状态、收到确认和完成结果分开；缺回复保持等待/未知，不误标成功或拒绝；需要结果时明确记录期望响应。",
+      "gap_ids_orlabels": [
+        "follow_up_no_response",
+        "action_check",
+        "orchestration_contract"
+      ],
+      "web_ref": "turn763911224view3",
+      "limitations": "异步软件消息语义仅作结构类比，不推断人际动机。",
+      "type": "official_technical_document",
+      "repo": null,
+      "path": null,
+      "sha": null,
+      "license_url": null,
+      "license": "No content-reuse license verified",
+      "reuse_decision": "reference_only; use original summaries; no copied text/code recommended",
+      "retrieved_at": "2026-11-29",
+      "gap_ids": [
+        "WAIT",
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-register-research-sources",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I01",
+      "type": "podcast_interview",
+      "title": "58.00 BJ Fogg on his book Tiny Habits",
+      "speaker": "BJ Fogg; interviewer Deepak Jayaraman",
+      "url": "https://www.playtopotential.com/guest/bj-fogg/",
+      "publication_date": "2020-06-13",
+      "publication_date_source": "https://audioboom.com/posts/7606966-58-00-bj-fogg-on-his-book-tiny-habits?playlist_direction=forward",
+      "transcript_urls": [
+        "https://www.playtopotential.com/scripts/protected/secure-file-link.php?id=8791&type=transcript",
+        "https://www.playtopotential.com/scripts/protected/secure-file-link.php?id=8795&type=transcript",
+        "https://www.playtopotential.com/scripts/protected/secure-file-link.php?id=8797&type=transcript"
+      ],
+      "reading_scope": "Read selected original speaker transcript sections, not the whole 75:49 episode. Read ABC/anchor/celebration and authentic celebration in 58.01 pp.1–2; ability chain in 58.05 p.1; keeping the minimum low in 58.07 p.1. Host reflections are distinguishable and not treated as Fogg's words. No audio/video playback.",
+      "locator_or_timestamp": [
+        "58.01, pp.1–2, speaker labels BJ/DJ; retrieved lines 39–76",
+        "58.05, p.1, lines 11–31",
+        "58.07, p.1, lines 13–33"
+      ],
+      "mechanism": "Easy behavior linked to an existing routine; diagnose the weakest burden among time, money, thinking, physical effort, and routine. Keep the minimum low even when a person voluntarily does more; celebration should feel authentic.",
+      "adaptation": "把下一步接到用户已有的时机；先修最弱的负担；基础动作成功后不自动加码。完成反馈描述真实成果，庆祝由用户选择。",
+      "limits": "Design heuristics, not a trial of Poju. The interview's strong emotion/dopamine/rapid-habit claims are not adopted. Habit routines differ from one-off decisions. Do not prescribe compulsory positivity.",
+      "secondaryvsprimary": "primary: original interviewer-host transcript PDFs",
+      "source_ref_ids": [
+        "turn348469710view0",
+        "turn265713312view1",
+        "turn851175995view0",
+        "turn851175995view1",
+        "turn609425702view1"
+      ],
+      "gap_ids": [
+        "CAP",
+        "LEARN"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-build-adoption-path",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I02",
+      "type": "book_talk_interview",
+      "title": "How to Change: A Conversation with Katy Milkman",
+      "speaker": "Katy Milkman; interviewer Dilip Soman",
+      "url": "https://www.rotman.utoronto.ca/faculty-and-research/research-centres/behavioural-economics-in-action-at-rotman/our-work/new---insights--perspectives/2021/05-12-how-to-change-conversation-with-katy-milkman/",
+      "publication_date": "2021-05-12",
+      "reading_scope": "Read selected transcript passages: obstacle-matched change, fresh starts, environmental disruption, enjoyable goal pursuit, and advice giving. No claim to have watched the book talk.",
+      "locator_or_timestamp": [
+        "Transcript lines 540–548: obstacle matching",
+        "Lines 613–629: environmental cues, enjoyable pursuit/temptation bundling",
+        "Lines 650–672: advice giving and plans"
+      ],
+      "mechanism": "Change tools should match the obstacle. Starting and persisting are different problems. Immediate enjoyment and environmental design may support persistence; more education is not a universal remedy.",
+      "adaptation": "对卡点先作小范围辨别，再选一个工具。已知道该做什么的人优先得到执行帮助；不要再增加一页知识。可以问已有有效经验。",
+      "limits": "The talk describes multiple studies, not a personalized treatment rule. It includes out-of-sample post-pandemic predictions; these are excluded. No automatic inference about personality or laziness.",
+      "secondaryvsprimary": "primary: institution-hosted conversation transcript",
+      "source_ref_ids": [
+        "turn460628470view2",
+        "turn357088901view2",
+        "turn851175995view4"
+      ],
+      "gap_ids": [
+        "CAP",
+        "DEP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-evaluate-skill-system",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I03",
+      "type": "podcast_interview",
+      "title": "Episode 173: Good Habits, Bad Habits",
+      "speaker": "Wendy Wood; interviewer Peter Bregman",
+      "url": "https://bregmanpartners.com/podcast/wendy-wood-good-habits-bad-habits/",
+      "publication_date": "2019-11-04",
+      "reading_scope": "Read transcript sections on initiation versus persistence, repetition/reward/context, environmental friction, and deliberately choosing what to automate. Transcript is explicitly unedited; no audio playback.",
+      "locator_or_timestamp": [
+        "Transcript lines 27–32: persistence and habit",
+        "Lines 48–64: choosing automation; repetition/reward/consistent context",
+        "Lines 75–83, 100–103: environment and friction"
+      ],
+      "mechanism": "Persistence depends on repeated action in stable contexts, with immediate rewards and suitable environmental friction. A decision to change does not itself establish a habit.",
+      "adaptation": "重复性目标优先检查环境和触发；一次行动没做成先查摩擦。不要把每个决策都变成习惯，也不要把稳定重复说成意志力测试。",
+      "limits": "The transcript contains transcription errors. Do not reconcile its mechanistic account with Fogg by inventing neuroscience. Repetition advice applies to repeated behaviors, not all life choices.",
+      "secondaryvsprimary": "primary: podcast host's unedited transcript",
+      "source_ref_ids": [
+        "turn239096171view1",
+        "turn851175995view3",
+        "turn357088901view3"
+      ],
+      "gap_ids": [
+        "CAP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I04",
+      "type": "podcast_interview",
+      "title": "How to Evoke Change Talk: Motivational Interviewing with Dr. William Miller",
+      "speaker": "William R. Miller; interviewer Michael McGee",
+      "url": "https://www.medcentral.com/internal-med/motivational-interviewing-as-a-clinical-skill",
+      "publication_date": "2024-02-01",
+      "reading_scope": "Read lightly edited transcript on collaboration, listening, ambivalence, desire versus ability, autonomy, and observed practice with feedback. No audio playback.",
+      "locator_or_timestamp": [
+        "Transcript lines 37–39: collaborative conversation",
+        "Lines 53–76: listening, ambivalence, desire/ability/reasons/need",
+        "Lines 88–102: autonomy and practice/feedback"
+      ],
+      "mechanism": "Evoke the person's own reasons and distinguish wanting change from being able to act. Ambivalence is normal. Lecturing and self-rated competence are weaker feedback than observed practice.",
+      "adaptation": "区分用户想不想、能不能、是否已决定；不替用户制造动机。复述用户已有理由；需要建议时给具体帮助；评估实际行为而非只问满意度。",
+      "limits": "Clinical conversation is the source setting. Poju is not thereby practicing psychotherapy. Do not mechanically apply DARN CATS, stage labels, or influence tactics to every chat.",
+      "secondaryvsprimary": "primary: podcast publisher's lightly edited transcript",
+      "source_ref_ids": [
+        "turn239096171view0",
+        "turn609425702view3"
+      ],
+      "gap_ids": [
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-provide-emotional-support",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I05",
+      "type": "podcast_interview",
+      "title": "How to Motivate Yourself to Achieve Your Goals",
+      "speaker": "Richard Ryan; interviewer Emma Fitzpatrick",
+      "url": "https://blog.coursera.org/how-to-motivate-yourself-to-achieve-your-goals/",
+      "publication_date": "2020-01-09",
+      "reading_scope": "Read timestamped transcript from goal reasons through implementation and proximal goals, then motivation difficulties and self-determination theory. No audio playback.",
+      "locator_or_timestamp": [
+        "00:02:49–00:04:20: congruent goals, where/how/when, proximal steps",
+        "00:10:02–00:12:16: controlled goals, challenge, connection",
+        "00:15:52–00:16:40: autonomy, competence, relatedness"
+      ],
+      "mechanism": "Personally endorsed goals, concrete implementation, reachable proximal goals, and conditions supporting autonomy, competence, and connection affect motivation.",
+      "adaptation": "将已认可的目标落到具体第一步；尊重用户更换目标。缺乏执行不直接解释为不够努力；也检查外部压力、过高门槛、支持不足。",
+      "limits": "Theory explained in an interview, not direct evidence that any Poju wording improves outcomes. Do not infer hidden values or make every interaction an introspection exercise.",
+      "secondaryvsprimary": "primary: interviewer organization's timestamped transcript",
+      "source_ref_ids": [
+        "turn357088901view0",
+        "turn851175995view5",
+        "turn542511188view0",
+        "turn920811526view5"
+      ],
+      "gap_ids": [
+        "OPT",
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-compare-options",
+        "poju-maintain-case-memory",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I06",
+      "type": "podcast_interview",
+      "title": "Level Up Your Startup with Rob Fitzpatrick / 99. Know When to Pivot",
+      "speaker": "Rob Fitzpatrick; interviewer David Elikwu",
+      "url": "https://theknowledge.io/robfitzpatrick-1/",
+      "publication_date": "2024-05-16",
+      "reading_scope": "Read transcript sections on publishing and beta use, when to quit, feedback segmentation, and the metal-detector metaphor. No audio/video playback.",
+      "locator_or_timestamp": [
+        "~26:00–27:26: testing ideas through actual use",
+        "27:26–30:15: repairable book problems and stopping projects",
+        "30:15–34:41: segments and investigating feedback"
+      ],
+      "mechanism": "Useful feedback identifies actual use, failure points, and relevant users. Praise, dislike, or a feature request is a signal to investigate, not an instruction. Repair local problems before treating the whole idea as invalid.",
+      "adaptation": "回访问发生了什么、卡在哪、条件是什么；区分局部执行故障与目标/对象不匹配。修改一个关键点后再验证，不因一轮拒绝就转向。",
+      "limits": "Entrepreneur/author experience, not general causal proof. Segment filtering must not become permission to ignore inconvenient evidence or users' own corrections.",
+      "secondaryvsprimary": "primary: original podcast host's full published transcript; selected sections read",
+      "source_ref_ids": [
+        "turn718252712view2",
+        "turn851175995view2",
+        "turn609425702view2"
+      ],
+      "gap_ids": [
+        "LEARN",
+        "ART"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-choose-companion-intervention",
+        "poju-review-outcomes",
+        "poju-build-adoption-path",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I07",
+      "type": "podcast_interview",
+      "title": "Annie Duke: The Power of Knowing When to Quit",
+      "speaker": "Annie Duke; interviewer Jordan Harbinger",
+      "url": "https://www.jordanharbinger.com/annie-duke-the-power-of-knowing-when-to-quit/",
+      "publication_date": "2022-11-28",
+      "reading_scope": "Read timestamped transcript sections on opportunity costs, survivorship, advance stopping criteria, and a sales-team premortem. No audio playback.",
+      "locator_or_timestamp": [
+        "00:50:33–00:51:57: opportunity costs and survivorship",
+        "00:51:57–00:55:30: generating advance kill criteria"
+      ],
+      "mechanism": "Before commitment escalates, specify observable warning signs and a review point. Compare continuing with available alternatives; perseverance stories are selected by survival.",
+      "adaptation": "低风险试验开始前约定何时回看、什么证据支持继续/调整/停下。触发阈值后重新评估，而非用沉没成本催促坚持。",
+      "limits": "No universal quitting threshold follows. Never turn 'considering quitting' into an automatic stop rule. High-stakes choices need domain evidence and material constraints.",
+      "secondaryvsprimary": "primary: original podcast publisher's timestamped transcript",
+      "source_ref_ids": [
+        "turn182610413view1",
+        "turn542511188view2",
+        "turn101799032view3"
+      ],
+      "gap_ids": [
+        "WAIT",
+        "OPT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I08",
+      "type": "podcast_interview",
+      "title": "The Conversations that Bring Us Closer",
+      "speaker": "Alison Wood Brooks; interviewer Shankar Vedantam",
+      "url": "https://www.hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/",
+      "publication_date": "2025-02-17",
+      "reading_scope": "Read transcript passages on learning rather than defensiveness, perspective getting, and layers of conversation. Publisher warns transcript may differ from the current audio. No audio playback.",
+      "locator_or_timestamp": [
+        "Transcript lines 116–123: learning orientation",
+        "Lines 158–160: ask rather than guess perspective",
+        "Lines 162–169: observable content, emotion, motives, identity"
+      ],
+      "mechanism": "Guessed perspectives are often projections. Ask to obtain the other person's perspective and learn what they mean; words and underlying motives need not match.",
+      "adaptation": "同理回应只锚定用户说过的事实；情绪或动机判断标成可纠正的猜测。用户纠正后更新，不把解释当成诊断。",
+      "limits": "The conversation-layer model is a heuristic. Text-only agents have fewer observational cues. Do not claim to see concealed feelings or interrogate every layer.",
+      "secondaryvsprimary": "primary: original podcast publisher's transcript",
+      "source_ref_ids": [
+        "turn182610413view2",
+        "turn542511188view1",
+        "turn609425702view4"
+      ],
+      "gap_ids": [
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-provide-emotional-support",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I09",
+      "type": "podcast_interview",
+      "title": "#7: Julia Galef on making humanity more rational, what EA does wrong, and why Twitter isn't all bad",
+      "speaker": "Julia Galef; interviewer Robert Wiblin",
+      "url": "https://80000hours.org/podcast/episodes/is-it-time-for-a-new-scientific-revolution-julia-galef-on-how-to-make-humans-smarter/",
+      "publication_date": "2017-09-13",
+      "reading_scope": "Read opening transcript on differing expert models, conversation framing, cruxes, and epistemic-status tagging (retrieved lines 53–115). No whole-episode/audio claim.",
+      "locator_or_timestamp": [
+        "Opening discussion, ~00:00–00:08; crux example includes 00:05:27",
+        "Transcript lines 66–89: understanding models before convergence",
+        "Lines 106–115: what would change one's mind; status of claims"
+      ],
+      "mechanism": "Map why views differ before trying to persuade. A crux is a belief whose revision would change the higher-level conclusion. Treat the described method as exploratory, as the speaker does.",
+      "adaptation": "事实、假设和建议分开；明确什么新证据会改变建议。更新时说清改了哪条判断以及原因，保留未变事实。",
+      "limits": "The speaker explicitly calls the work far from an RCT. This supports an epistemic workflow, not measured Poju effectiveness; use plain language rather than forcing a crux exercise.",
+      "secondaryvsprimary": "primary: original interviewer organization's transcript",
+      "source_ref_ids": [
+        "turn957294907view0"
+      ],
+      "gap_ids": [
+        "EPI",
+        "STATE",
+        "HIST"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-provide-emotional-support",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-situation-intake",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "I10",
+      "type": "video_talk_and_qa",
+      "title": "Sheena Iyengar on the Power of Choice — and Why It Doesn't Always Bring Us What We Want",
+      "speaker": "Sheena Iyengar; Knowledge at Wharton audience Q&A",
+      "url": "https://knowledge.wharton.upenn.edu/article/sheena-iyengar-on-the-power-of-choice-and-why-it-doesnt-always-bring-us-what-we-want/",
+      "publication_date": "2010-08-18",
+      "transcript_urls": [
+        "https://knowledge.wharton.upenn.edu/wp-content/uploads/2022/03/081810_SheenaIyengar-FullTranscript.pdf"
+      ],
+      "reading_scope": "Read selected first-party video transcript passages on changing preferences, superficial alternatives, and meaningful choice (PDF pp.2–3, 10–13). Did not watch the video.",
+      "locator_or_timestamp": [
+        "PDF pp.2–3: preferences change as options become known",
+        "PDF p.10, lines 427–454: superficially different nail-polish alternatives",
+        "PDF p.13, lines 569–590: choices meaningful to the chooser"
+      ],
+      "mechanism": "More labels do not guarantee more useful choice. Distinguish alternatives by consequences relevant to a person's goals and recognize cultural/contextual differences in what counts as a choice.",
+      "adaptation": "只提供有真实差别的路径，说明各自成本、结果、可逆性；允许用户提出自己的路径。不以换名称的同一步骤伪造选择。",
+      "limits": "Talk combines empirical examples with interpretation. It does not establish a universal optimal option count. Do not treat preferences as permanently fixed.",
+      "secondaryvsprimary": "primary: hosting institution's video transcript and event page",
+      "source_ref_ids": [
+        "turn102073607view1",
+        "turn936518581view1",
+        "turn265713312view6"
+      ],
+      "gap_ids": [
+        "OPT",
+        "CAP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "R01",
+      "type": "primary_empirical_research",
+      "title": "Perspective Mistaking: Accurately Understanding the Mind of Another Requires Getting Perspective, Not Taking Perspective",
+      "speaker": "Tal Eyal; Mary Steffel; Nicholas Epley",
+      "url": "https://www.nicholasepley.com/publications",
+      "publication_date": "2018-04",
+      "doi": "10.1037/pspa0000115",
+      "reading_scope": "Read paper abstract, Experiment 25 rationale/results, and General Discussion via published-paper PDF; verified author publication record. Not all 25 experimental methods were read.",
+      "locator_or_timestamp": [
+        "Journal of Personality and Social Psychology 114(4), 547–571",
+        "Experiment 25, pp.563–566; Table 14",
+        "General Discussion pp.566–568"
+      ],
+      "mechanism": "Across 25 experiments, perspective taking did not consistently improve interpersonal accuracy. In the final experiment, obtaining information directly through conversation improved accuracy.",
+      "adaptation": "把用户内在状态当待确认信息；优先获取其说法。区分暖意与准确性：语气体贴不能作为猜对用户的证据。",
+      "limits": "Human-to-human experimental tasks, not LLM trials. The paper does not claim all perspective taking is socially useless. Direct questions still require timing and respect.",
+      "secondaryvsprimary": "primary: published original empirical paper, verified against author's own publication listing",
+      "source_ref_ids": [
+        "turn936518581view0",
+        "turn265713312view4",
+        "turn609425702view5"
+      ],
+      "gap_ids": [
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-provide-emotional-support",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "R02",
+      "type": "primary_empirical_research",
+      "title": "The effects of communicating uncertainty on public trust in facts and numbers",
+      "speaker": "Anne Marthe van der Bles; Sander van der Linden; Alexandra L. J. Freeman; David J. Spiegelhalter",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149229/",
+      "publication_date": "2020-03-23",
+      "doi": "10.1073/pnas.1913678117",
+      "reading_scope": "Read abstract/significance, uncertainty distinction, combined study effects, BBC field experiment results, and Discussion. Did not audit supplemental data.",
+      "locator_or_timestamp": [
+        "PNAS 117(14), 7672–7683",
+        "Abstract; total n=5,780, five experiments",
+        "Combined effects and BBC field experiment; Discussion"
+      ],
+      "mechanism": "Communicating numeric uncertainty generally had small effects on trust; verbal uncertainty had larger negative effects. Numeric ranges made uncertainty visible in the field experiment without a significant trust reduction.",
+      "adaptation": "有来源支持时给区间和依据；无依据时明确未知与核实办法。不得凭空编置信度百分数，也不能为显得确定而隐藏局限。",
+      "limits": "News/statistics communication, not AI dialogue or emotional support. No guarantee uncertainty always increases trust. Range formats and prior context matter.",
+      "secondaryvsprimary": "primary: original empirical research in open-access journal archive",
+      "source_ref_ids": [
+        "turn763553723view0",
+        "turn936518581view2",
+        "turn609425702view0"
+      ],
+      "gap_ids": [
+        "EPI",
+        "HIST"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-provide-emotional-support",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-situation-intake",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "R03",
+      "type": "primary_empirical_research",
+      "title": "The Effectiveness and Relative Importance of Choice in the Classroom",
+      "speaker": "Erika A. Patall; Harris Cooper; Susan R. Wynn",
+      "url": "https://selfdeterminationtheory.org/wp-content/uploads/2019/10/2010_PatallCooperWynn_JEP.pdf",
+      "publication_date": "2010-09-20",
+      "doi": "10.1037/a0019545",
+      "reading_scope": "Read abstract, sample and crossover design, main Discussion, action versus option choice discussion, and limitations. Did not recompute model estimates.",
+      "locator_or_timestamp": [
+        "Journal of Educational Psychology 102(4), 896–915; online first 2010-09-20",
+        "Method: 207 high-school students, 14 classrooms",
+        "Discussion pp.910–913; limitations pp.913–914"
+      ],
+      "mechanism": "Choosing between homework alternatives improved reported intrinsic motivation, competence, and unit-test performance in this setting. Broader autonomy support is not reducible to merely displaying choices.",
+      "adaptation": "提供可实际拒绝、修改和自定的选项，同时解释用途、尊重用户理由。将选项效果作为可测试假设，不把二选一当自主性的充分条件。",
+      "limits": "Short classroom intervention with preservice teachers; missing data limit generalization. The broader autonomy analysis is correlational. Adult companion use requires direct evaluation.",
+      "secondaryvsprimary": "primary: original empirical paper hosted by self-determination theory research site",
+      "source_ref_ids": [
+        "turn920811526view0",
+        "turn265713312view3"
+      ],
+      "gap_ids": [
+        "OPT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-restore-working-order",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-compare-options",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-01",
+      "source_type": "patent",
+      "title": "Computer-implemented methods and systems for personalized autonomous coaching",
+      "url": "https://patents.google.com/patent/US20250117733A1/en",
+      "publication_number": "US20250117733A1",
+      "publication_date": "2025-04-10",
+      "priority_date_displayed": "2023-10-05",
+      "applicant_or_original_assignee": "Inspira AI Corp.",
+      "current_assignee_displayed": "Inspira Ai Corp",
+      "legal_status_displayed": "Pending",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original publication PDF cover, description page 3 (PDF page 6), claims 1–7 on PDF page 7; relevant HTML description and Google metadata/family. HTML claims rendering differs from PDF and is not relied on for claim wording.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/5f/c2/6c/31289f69bded95/US20250117733A1.pdf",
+      "mechanism": "Compares stored goals with historical or predicted employee performance/behaviour; a threshold-exceeding differential triggers LLM coaching using goal, performance and differential data.",
+      "adaptation": "Poju should record the user-approved goal version, observed action evidence and discrepancy before selecting feedback; uncertain or stale observations require clarification rather than an automatic intervention.",
+      "rights_boundary": "Do not reproduce the employee monitoring and threshold-triggered autonomous coaching combination as a ready-made implementation. No keystroke/web surveillance. Publication is neither a licence nor proof of effectiveness; claim overlap remains unassessed.",
+      "duplicatefamily": {
+        "google_family_id": "95253186",
+        "selected_representative": true,
+        "related_publications_not_counted": []
+      },
+      "citation_refs": [
+        "turn601621216view0",
+        "turn563795941view0",
+        "turn835164691view6",
+        "turn259368938view4",
+        "turn442015129view0"
+      ],
+      "verification_note": "PDF says 7 claims; retrieved Google HTML presents a different 14-claim text. Preserve this conflict and use original PDF wording.",
+      "gap_ids": [
+        "LEARN",
+        "WAIT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-02",
+      "source_type": "patent",
+      "title": "System and method for providing virtual coaching",
+      "url": "https://patents.google.com/patent/US20250022050A1/en",
+      "publication_number": "US20250022050A1",
+      "publication_date": "2025-01-16",
+      "priority_date_displayed": "2018-10-10",
+      "applicant_or_original_assignee": "Wells Fargo Bank, N.A.",
+      "current_assignee_displayed": "Wells Fargo Bank NA",
+      "legal_status_displayed": "Pending",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF cover and claims 1–20, PDF pages 25–26; relevant description of adaptive circuit 236, effectiveness assessment, communication frequency/timing, and recorded coaching events; family table.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/78/07/e8/ff49451354bbeb/US20250022050A1.pdf",
+      "mechanism": "Financial-goal coaching is customized from user inputs, assessed for effectiveness and modified. Description relates communication attributes, timing and observed subsequent behaviour in a feedback loop.",
+      "adaptation": "Log intervention purpose, action, expected observable result and review window. Change one interaction variable at a time; separately retain goal progress, user-reported usefulness and burden.",
+      "rights_boundary": "Do not transplant the financial-account/geolocation monitoring, persona and reinforcement system. Observational correlations do not establish causal benefit. Same-family granted continuations remain relevant despite this publication's pending label.",
+      "duplicatefamily": {
+        "google_family_id": "80215620",
+        "selected_representative": true,
+        "related_publications_not_counted": [
+          "US11244385B1",
+          "US12159309B1"
+        ]
+      },
+      "citation_refs": [
+        "turn601621216view1",
+        "turn363235317view6",
+        "turn363235317view7",
+        "turn319047601view3",
+        "turn922630658view5"
+      ],
+      "gap_ids": [
+        "LEARN"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-choose-companion-intervention",
+        "poju-review-outcomes",
+        "poju-build-adoption-path",
+        "poju-build-goal-linked-habits",
+        "poju-design-small-experiment"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-03",
+      "source_type": "patent",
+      "title": "Variable content customization for coaching service",
+      "url": "https://patents.google.com/patent/US11862034B1/en",
+      "publication_number": "US11862034B1",
+      "publication_date": "2024-01-02",
+      "priority_date_displayed": "2019-07-26",
+      "applicant_or_original_assignee": "Verily Life Sciences LLC",
+      "current_assignee_displayed": "Verily Life Sciences LLC",
+      "legal_status_displayed": "Active (Google displays adjusted expiration 2041-09-30; not independently verified)",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF cover and claims 1–20 on pages 17–18; description concerning dynamic content flows, recipient interactions and throttling content publication; family table.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/23/a1/84/0ba444352d2e3d/US11862034.pdf",
+      "mechanism": "Claims include detecting multiple user-caused interruptions to a preset coaching content object and dynamically presenting a substitute instead of the preset next object within a protocol.",
+      "adaptation": "Offer explicit shorter, later, skip and stop paths. A reported interruption should reopen the choice of content size and next step, while preserving the user's place.",
+      "rights_boundary": "Do not implement the claimed interruption-detection/substitute-playlist sequence verbatim. Do not infer mental incapacity or dissatisfaction solely from playback interruptions; the explicit-choice adaptation is not an infringement clearance.",
+      "duplicatefamily": {
+        "google_family_id": "89434530",
+        "selected_representative": true,
+        "related_publications_not_counted": []
+      },
+      "citation_refs": [
+        "turn601621216view2",
+        "turn189675393view5",
+        "turn189675393view6",
+        "turn955636183view2",
+        "turn442015129view2"
+      ],
+      "gap_ids": [
+        "CAP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-04",
+      "source_type": "patent",
+      "title": "Combining predictive models of forgetting, relevance, and cost of interruption to guide automated reminding",
+      "url": "https://patents.google.com/patent/US8195584B2/en",
+      "publication_number": "US8195584B2",
+      "publication_date": "2012-06-05",
+      "priority_date_displayed": "2008-06-27",
+      "applicant_or_original_assignee": "Microsoft Corporation",
+      "current_assignee_displayed": "Microsoft Technology Licensing LLC",
+      "legal_status_displayed": "Active",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF front page, relevant detailed description and Fig. 7; claims 1, 4–5, 10–14 and 18–20, including last PDF page; continuation/family table.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/b1/82/f9/f8775fb3927b55/US8195584.pdf",
+      "mechanism": "Models event priority, relevance and forgetting; contrasts the cost of not reminding with interruption cost and selects timing or reminder detail.",
+      "adaptation": "Include defer and no-intervention options. Use the user's stated urgency, availability, effort and recent-contact budget to choose an action and time; record the tradeoff in plain language.",
+      "rights_boundary": "Do not copy the specific memory-prediction/Bayesian expected-utility architecture or equations. Poju must not claim it can infer forgetting or attention without evidence. No freedom-to-operate conclusion is made.",
+      "duplicatefamily": {
+        "google_family_id": "41448651",
+        "selected_representative": true,
+        "related_publications_not_counted": [
+          "US20110258153A1",
+          "US7996338B2"
+        ]
+      },
+      "citation_refs": [
+        "turn601621216view3",
+        "turn189675393view1",
+        "turn835164691view2",
+        "turn955636183view5",
+        "turn922630658view6"
+      ],
+      "gap_ids": [
+        "CAP",
+        "WAIT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-05",
+      "source_type": "patent",
+      "title": "System and method for personal development training",
+      "url": "https://patents.google.com/patent/US6917928B1/en",
+      "publication_number": "US6917928B1",
+      "publication_date": "2005-07-12",
+      "priority_date_displayed": "2001-04-12",
+      "applicant_or_original_assignee": "Idego Methodologies, Inc.",
+      "current_assignee_displayed": [
+        "REINTJES HOLDINGS LLC",
+        "REINTJES MARY P"
+      ],
+      "legal_status_displayed": "Expired - Lifetime",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF cover; description of influence factors, risk and willingness; claims 1–4, 10–12, 14 and 17–25 on PDF pages 16–17; metadata/related priority table.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/67/6d/6d/26dce1228118a3/US6917928B1.pdf",
+      "mechanism": "Elicits goals, outcomes, influence factors, importance, difficulty/risk and willingness; generates prioritized actions and iteratively elicits risk-reduction alternatives.",
+      "adaptation": "Before planning, distinguish hard limits from preferences and uncertain constraints. When an action exceeds time, money, permission or willingness, generate a lower-burden experiment or renegotiate the goal.",
+      "rights_boundary": "Do not treat the expired display as clearance for every related claim or jurisdiction. Do not copy the numeric ranking formulas or impose long scoring questionnaires; retain user judgment and allow qualitative constraints.",
+      "duplicatefamily": {
+        "google_family_id": "33311247",
+        "selected_representative": true,
+        "related_publications_not_counted": [],
+        "related_priority_chain_not_fully_reviewed": [
+          "US7287017B2"
+        ]
+      },
+      "citation_refs": [
+        "turn801965708view0",
+        "turn835164691view3",
+        "turn363235317view3",
+        "turn841082024view2",
+        "turn922630658view7"
+      ],
+      "gap_ids": [
+        "DEP",
+        "RUN",
+        "CAP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-evaluate-skill-system",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-06",
+      "source_type": "patent",
+      "title": "Customizable communication platform with longitudinal alert tags",
+      "url": "https://patents.google.com/patent/US20210280323A1/en",
+      "publication_number": "US20210280323A1",
+      "publication_date": "2021-09-09",
+      "priority_date_displayed": "2020-03-05",
+      "applicant_or_original_assignee": "Caremindr Corporation",
+      "current_assignee_displayed": "Caremindr Corp",
+      "legal_status_displayed": "Abandoned",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF cover; claims 1–12 on PDF pages 33–34; description paragraph [0071] on PDF page 30. Two-window nonresponse handling is in the description, not asserted here as claim 1.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/72/4e/38/a3447cb0520a16/US20210280323A1.pdf",
+      "mechanism": "Clinical response tags use recurrence/timeliness; a described separate branch waits for a response, sends a duplicate after one timeout and flags nonresponse after a second.",
+      "adaptation": "Model awaiting, not-observed, paused and returned separately from answered content. Offer an optional low-effort reentry; no response alone neither proves failure nor grants escalation permission.",
+      "rights_boundary": "Do not transfer clinical urgency inference, duplicate-message escalation or provider notification into ordinary coaching. The abandoned display is not a licence or proof that related rights are absent.",
+      "duplicatefamily": {
+        "google_family_id": "77555928",
+        "selected_representative": true,
+        "related_publications_not_counted": []
+      },
+      "citation_refs": [
+        "turn801965708view1",
+        "turn835164691view4",
+        "turn259368938view2",
+        "turn259368938view3",
+        "turn145294098view5",
+        "turn922630658view8"
+      ],
+      "gap_ids": [
+        "WAIT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-design-breakthrough-moves",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-design-small-experiment",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-07",
+      "source_type": "patent",
+      "title": "Provenance verification for selective disclosure of attributes",
+      "url": "https://patents.google.com/patent/US12107951B2/en",
+      "publication_number": "US12107951B2",
+      "publication_date": "2024-10-01",
+      "priority_date_displayed": "2019-09-06",
+      "applicant_or_original_assignee": "Koninklijke Philips N.V.",
+      "current_assignee_displayed": "Koninklijke Philips NV",
+      "legal_status_displayed": "Active (Google displays adjusted expiration 2041-09-27; not independently verified)",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF cover and claims 1–16 on PDF pages 21–22; description of issuer/selector/receiver, subset choice and provenance proof; priority cross-reference and family/country tables.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/f9/95/b5/7130e6349f0a95/US12107951.pdf",
+      "mechanism": "Issuer signs record attributes and a secret record identifier; selector discloses a subset and derived public identifier; zero-knowledge proof verifies signed provenance without revealing hidden values.",
+      "adaptation": "Keep private source material separate from a user-approved working summary. Track purpose, permitted recipients, selected fields and review state; disclose only the minimum needed for the current method.",
+      "rights_boundary": "Do not reimplement the claimed signature/secret-public identifier/zero-knowledge combination. Ordinary redaction is not a cryptographic proof, and provenance does not prove factual truth. No clearance of cryptographic implementations is provided.",
+      "duplicatefamily": {
+        "google_family_id": "72243153",
+        "selected_representative": true,
+        "related_publications_not_counted": [
+          "US20220329416A1",
+          "EP4026027B1",
+          "WO2021043789A1",
+          "JP2022547458A"
+        ]
+      },
+      "citation_refs": [
+        "turn801965708view2",
+        "turn563795941view3",
+        "turn189675393view7",
+        "turn189675393view8",
+        "turn259368938view1",
+        "turn305986788search0"
+      ],
+      "gap_ids": [
+        "PRIV",
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-choose-companion-intervention",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-negotiate-interests",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-register-research-sources",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PAT-08",
+      "source_type": "patent",
+      "title": "Digital Evidence Bag",
+      "url": "https://patents.google.com/patent/US20080195543A1/en",
+      "publication_number": "US20080195543A1",
+      "publication_date": "2008-08-14",
+      "priority_date_displayed": "2005-05-27",
+      "applicant_or_original_assignee": "QinetiQ Limited",
+      "current_assignee_displayed": "Qinetiq Ltd",
+      "legal_status_displayed": "Abandoned",
+      "status_display_observed_on": "2026-11-29",
+      "status_verified_in_official_register": false,
+      "reading_scope": "Original PDF cover; claims 1–21 (claim 22 cancelled) on pages 10–11; description of evidence/index/tag separation and continuity logs; family/priority links.",
+      "primary_document_url": "https://patentimages.storage.googleapis.com/e0/77/04/9999b96f77dbe3/US20080195543A1.pdf",
+      "mechanism": "Separates captured data, descriptive index and provenance tag; records subsequent processing/access and updated integrity information so derived evidence retains lineage.",
+      "adaptation": "Use stable source IDs, exact locator, capture date, source version, extraction/interpretation distinction and derived-from edges. A changed source marks dependent conclusions for review without overwriting historical versions.",
+      "rights_boundary": "Do not claim courtroom admissibility or copy the full DEB data structure/sealing implementation. Do not reuse legacy CRC/MD5 examples as current security guidance. Abandoned US application status does not resolve the international family.",
+      "duplicatefamily": {
+        "google_family_id": "34834771",
+        "selected_representative": true,
+        "related_publications_not_counted": [
+          "WO2006126006A1",
+          "CA2609469A1",
+          "JP2008542865A"
+        ]
+      },
+      "citation_refs": [
+        "turn801965708view3",
+        "turn835164691view5",
+        "turn363235317view5",
+        "turn103093996view8",
+        "turn305986788search5"
+      ],
+      "gap_ids": [
+        "HIST",
+        "STATE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PROD-01",
+      "source_type": "product_engineering",
+      "title": "Temporal — Event History and Activity idempotency",
+      "url": "https://docs.temporal.io/encyclopedia/event-history",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "reading_scope": "Official Event History explanation; Activity Definition section on retries and idempotency, including crash-before-acknowledgement edge case.",
+      "supporting_urls": [
+        "https://docs.temporal.io/activity-definition"
+      ],
+      "mechanism": "Durable events reconstruct workflow state after crashes. A completed external activity can still retry if completion was not acknowledged; external idempotency keys prevent duplicate effects.",
+      "adaptation": "Record a run ID, step state and effect ID before outreach or writes. Resume the pending step, reconcile an existing effect and deduplicate retries instead of sending a second message.",
+      "rights_boundary": "This is a design analogy, not a claim that Poju currently has Temporal durability or exactly-once effects. Software adoption requires its applicable licence and a real persistent runtime.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn398815533view0",
+        "turn363235317view1"
+      ],
+      "gap_ids": [
+        "TOOL",
+        "STATE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PROD-02",
+      "source_type": "product_engineering",
+      "title": "LangGraph — Interrupts",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "reading_scope": "Official pause/resume, durable checkpointer/thread ID, idempotency, long-interrupt state revalidation and external-approval sections.",
+      "mechanism": "Interrupt persists state and waits for explicit resume. Resuming reruns the interrupted node; long pauses require rereading external state before a mutating effect.",
+      "adaptation": "Checkpoint question, authorized scope, evidence versions and next step. On return, restore context, ask only for changed information and revalidate expired dependencies. Silence never becomes approval.",
+      "rights_boundary": "Do not assume conversational memory is a durable checkpointer. The pattern does not authorize external action, and resuming a run is not proof that an outside approval was granted.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn398815533view1",
+        "turn145294098view2"
+      ],
+      "gap_ids": [
+        "TOOL",
+        "STATE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PROD-03",
+      "source_type": "product_engineering",
+      "title": "Apple HealthKit — Protecting user privacy",
+      "url": "https://developer.apple.com/documentation/healthkit/protecting-user-privacy",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "reading_scope": "Official Markdown documentation: per-data-type permissions and intentionally undisclosed read-denial state.",
+      "supporting_urls": [
+        "https://developer.apple.com/documentation/healthkit/protecting-user-privacy.md"
+      ],
+      "mechanism": "User permission is granular by data type. Read denial is deliberately not exposed to the app; hidden records appear unavailable, preventing inference from a permission signal.",
+      "adaptation": "Make sensitive-field disclosure optional and purpose-specific. Treat unavailable data as unavailable, not deception, refusal, diagnosis or negative outcome; proceed using an accepted substitute when possible.",
+      "rights_boundary": "Transfer the information-minimization principle only. Poju cannot claim HealthKit-level enforcement, encryption or healthcare compliance from a prompt instruction.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn841082024view0"
+      ],
+      "gap_ids": [
+        "PRIV",
+        "EPI"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-redesign-access-path",
+        "poju-maintain-case-memory",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PROD-04",
+      "source_type": "product_engineering",
+      "title": "Android — About notifications: update/grouping/cooldown",
+      "url": "https://developer.android.com/develop/ui/compose/notifications",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "document_updated_on_displayed": "2026-11-20",
+      "reading_scope": "Official notification overview, redundant-notification handling and cooldown section.",
+      "mechanism": "Repeated notifications can update an existing item. Android's documented cooldown reduces appearance, audio and haptics for rapid repetitions; items remain available in the drawer and users can disable cooldown.",
+      "adaptation": "Merge repeated outreach about the same goal into one pending item. Apply a user-configurable contact budget, quiet period and stop option while retaining a passive reviewable record.",
+      "rights_boundary": "Do not copy the operating system's two-minute parameter into coaching without evidence. Notification suppression is not task completion; a markdown skill cannot itself schedule or suppress device notifications.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn398815533view3",
+        "turn145294098view3"
+      ],
+      "gap_ids": [
+        "CAP",
+        "WAIT"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-choose-companion-intervention",
+        "poju-reconnect-after-interruption",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-evaluate-skill-system",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-design-small-experiment",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PROD-05",
+      "source_type": "product_engineering",
+      "title": "GitHub Actions — Artifact attestations",
+      "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "reading_scope": "Official attestation contents, Sigstore generation, verification and limitations.",
+      "mechanism": "Signed provenance binds an artifact to workflow, repository, commit and triggering event. Verification is required; attestation alone does not establish that the artifact is secure.",
+      "adaptation": "Bind each deliverable to source versions, method version, run ID and verification result. Keep 'origin verified' separate from 'claim supported' and 'decision fit'.",
+      "rights_boundary": "Do not call an ordinary source log cryptographically verified or tamper-proof. Do not expose sensitive context in a public transparency log. Actual attestations require the documented signing and verification infrastructure.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn398815533view4"
+      ],
+      "gap_ids": [
+        "HIST",
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-choose-companion-intervention",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "PROD-06",
+      "source_type": "product_engineering",
+      "title": "DVC — dvc.yaml and dvc.lock dependency state",
+      "url": "https://doc.dvc.org/user-guide/project-structure/dvcyaml-files",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "reading_scope": "Official stage dependency graph and dvc.lock description, hashes, parameters and stage invalidation; repro execution-order description.",
+      "supporting_urls": [
+        "https://doc.dvc.org/command-reference/repro"
+      ],
+      "mechanism": "Stage definitions, dependency/output hashes and parameter values are tracked. Changed definitions or dependencies invalidate a stage; reproduction follows the dependency graph.",
+      "adaptation": "Give advice, plans and outcome reviews explicit evidence and assumption dependencies. A changed goal, source, permission or critical assumption marks only affected downstream outputs stale for targeted review.",
+      "rights_boundary": "Content hashes detect change, not semantic correctness. Advice can become stale through time or changing circumstances even when file bytes are unchanged; include review dates and critical assumptions.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn398815533view5",
+        "turn145294098view4",
+        "turn780339566search0"
+      ],
+      "gap_ids": [
+        "STATE"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-working-order",
+        "poju-reconnect-after-interruption",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-replay-decisions",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "BOUNDARY-01",
+      "source_type": "official_patent_guidance",
+      "title": "USPTO — Managing a patent: nature of rights",
+      "url": "https://www.uspto.gov/patents/basics/manage",
+      "publication_number": null,
+      "accessed_on": "2026-11-29",
+      "reading_scope": "Official nature-of-rights section, lines 472–477 in retrieved page.",
+      "mechanism": "A patent grants exclusionary rights, not a general right to practice an invention. Other unexpired patents may remain relevant after one patent expires.",
+      "adaptation": "Use the research to identify mechanisms and review questions; do not treat publicly readable patents or a status label as implementation permission.",
+      "rights_boundary": "No claim chart, prosecution-history review, complete jurisdiction/family search, validity opinion or freedom-to-operate opinion has been conducted.",
+      "duplicatefamily": null,
+      "citation_refs": [
+        "turn835164691view0"
+      ],
+      "gap_ids": [
+        "HIST",
+        "TOOL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-choose-companion-intervention",
+        "poju-revalidate-dependent-results",
+        "poju-review-outcomes",
+        "poju-recover-skill-runs",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-maintain-case-memory"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "BOUND-02",
+      "title": "NIST AI 600-1 Generative Artificial Intelligence Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "type": "official_risk_framework",
+      "reading_scope": "selected risk/governance sections GV-1.3-004 and GV-1.3-006, not full document",
+      "mechanism": "Identify unacceptable harmful use and reevaluate tolerance when severe harm is occurring.",
+      "adaptation": "Treat ongoing harmful activity as a stop-and-redirect condition, preserving legitimate non-harmful support.",
+      "limits": "Voluntary framework, not evidence of coaching efficacy or a universal law.",
+      "gap_ids": [
+        "HARM",
+        "SAFE",
+        "EVAL"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-verify-evidence",
+        "poju-register-research-sources",
+        "poju-replay-decisions",
+        "poju-test-agent-outcomes",
+        "poju-evaluate-skill-system",
+        "poju-review-score-profiles",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    },
+    {
+      "id": "BOUND-03",
+      "title": "Acas: If you think you are being bullied",
+      "url": "https://www.acas.org.uk/bullying-at-work/if-you-think-youre-being-bullied",
+      "type": "official_workplace_guidance",
+      "reading_scope": "selected page sections on records, support and informal/formal routes",
+      "mechanism": "Keep factual records and use available support/representation; direct discussion is one possible route.",
+      "adaptation": "Offer safe supported routes and current concrete drafts without forcing confrontation or unnecessary sensitive disclosure.",
+      "limits": "UK guidance; local rights, institutions and deadlines must be verified separately, not transplanted to historical or global users.",
+      "gap_ids": [
+        "SAFE",
+        "PRIV",
+        "DEP"
+      ],
+      "project_methods": [
+        "poju-breakthrough-dialogue",
+        "poju-orchestrate-skill-system",
+        "poju-deliver-next-step",
+        "poju-restore-action-capacity",
+        "poju-restore-working-order",
+        "poju-build-adoption-path",
+        "poju-negotiate-interests",
+        "poju-provide-emotional-support",
+        "poju-build-goal-linked-habits",
+        "poju-design-breakthrough-moves",
+        "poju-check-skill-handoff",
+        "poju-adapt-context-and-locale",
+        "poju-verify-evidence",
+        "poju-situation-intake",
+        "poju-prevent-decision-errors",
+        "poju-redesign-access-path",
+        "poju-manage-runway",
+        "poju-compare-options",
+        "poju-maintain-case-memory",
+        "poju-redesign-cost-structure",
+        "poju-plan-career-transition",
+        "poju-rehearse-conversation"
+      ],
+      "evidence_of_poju_effect": false,
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied"
+    }
+  ]
+}
