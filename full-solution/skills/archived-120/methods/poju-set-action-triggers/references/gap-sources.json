@@ -1,0 +1,352 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B01",
+  "sources": [
+    {
+      "id": "E04",
+      "title": "Singh等，2024：健康行为习惯形成时间的系统综述与元分析",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "kind": "研究",
+      "gaps": [
+        "B01",
+        "B05"
+      ],
+      "reading_scope": "摘要与引言选段",
+      "finding": "形成时间差异很大；研究偏倚与行为类别限制明显，前后变化也不等于有随机对照的净效果。",
+      "proposed_use": "记录具体情境、提示、动作、摩擦和中断后的恢复；按实际观察调整。",
+      "limits": "不能规定21天或66天后所有习惯形成，更不能据此推算人生复利。",
+      "retrieval_keys": [
+        "read_habits"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P02",
+      "title": "Goblin Tools：Magic ToDo等小工具",
+      "url": "https://android.goblin.tools/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "官网工具列表与介绍",
+      "finding": "用小工具降低复杂任务的启动负担。",
+      "proposed_use": "将拆小任务、改写草稿作为可直接提供的帮助，减少要求用户先学习体系。",
+      "limits": "自动拆分仍可能过细、失真或增加任务；需允许删除和合并。",
+      "retrieval_keys": [
+        "product_extra"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P19",
+      "title": "BJ Fogg：Tiny Habits原作者入门资料",
+      "url": "https://tinyhabits.com/welcome/",
+      "kind": "原作者方法",
+      "gaps": [
+        "B01",
+        "C01"
+      ],
+      "reading_scope": "原作者欢迎页与方法描述选段",
+      "finding": "用小动作及已有生活情境组织习惯练习。",
+      "proposed_use": "参考降低启动成本、把行为放到可识别的情境；本人可拒绝。",
+      "limits": "作者营销描述不作独立有效性证据；不推定小动作一定带来大成就。",
+      "retrieval_keys": [
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G03",
+      "title": "github/awesome-copilot · daily-focus-board",
+      "url": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/skills/daily-focus-board/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C01",
+        "B01",
+        "D01"
+      ],
+      "reading_scope": "主文全文；根LICENSE；参考资料仅检索选段",
+      "finding": "将当天任务、暂不做、完成与简短回顾变成可见产物。",
+      "proposed_use": "参考减负、任务状态与继续入口，接到现有秩序方法。",
+      "limits": "MIT。不要照搬固定任务数和未核实的ADHD/多巴胺或AI陪伴效果说法；浏览器localStorage不是共享真实账本。",
+      "retrieval_keys": [
+        "file_focusboard"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ca4f9c93f966bc57ba2be7418dace757c4189b4b",
+      "source_characters": 11849,
+      "license_url": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "适配交互与状态；不单立同名能力",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G05",
+      "title": "LucianFord/openclaw-habit-coach · habit-coach",
+      "url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/skills/habit-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "C01",
+        "D02"
+      ],
+      "reading_scope": "主文全文；根LICENSE；未运行插件",
+      "finding": "讨论计划后更新任务，并保留已经完成或跳过的状态。",
+      "proposed_use": "借鉴计划与工具状态同步、避免覆盖已完成事项。",
+      "limits": "MIT；依赖OpenClaw工具与状态文件。惩罚、支配服从、lieFlag和按连续打卡加压均不作为通用用户默认。",
+      "retrieval_keys": [
+        "file_habitcoach"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "556ab8ec7e7db136d8b9abdde744334a69505e5d",
+      "source_characters": 6887,
+      "license_url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "只取状态同步；排除惩罚机制",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G06",
+      "title": "rajksd01/behavioral-design-skill · behavioral-design",
+      "url": "https://github.com/rajksd01/behavioral-design-skill/blob/a98ec3825f826ca4a0586fcb2a138f506cde54f5/skills/behavioral-design/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "B06",
+        "D01"
+      ],
+      "reading_scope": "主文全文；根LICENSE；WORKFLOW和参考文档未逐份审读",
+      "finding": "先定位具体行为障碍，再选择最小变更；区分研究、数据和假设。",
+      "proposed_use": "补现场摩擦改造、可进入的失败状态和用户结果优先的验收。",
+      "limits": "MIT；主要是产品流程设计，不是对本人生活处境的完整干预；与现有COM-B/行为设计已有重叠。",
+      "retrieval_keys": [
+        "skill_behav"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ac827d240ba60bd7f712c0f48b5b1ae12e684f9a",
+      "source_characters": 4975,
+      "license_url": "https://github.com/rajksd01/behavioral-design-skill/blob/a98ec3825f826ca4a0586fcb2a138f506cde54f5/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "择要并入已有方法",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G08",
+      "title": "cerredz/Vidbyte-Skills · implementation-intentions",
+      "url": "https://github.com/cerredz/Vidbyte-Skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/implementation-intentions/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "B08"
+      ],
+      "reading_scope": "主文来源、目标、机制与前段步骤选读；21201字符主文未全文审读；根LICENSE",
+      "finding": "将可识别提示和可执行反应连接成if–then计划，并要求可观察工作。",
+      "proposed_use": "采用可识别触发、具体反应、不可执行时修正的判据。",
+      "limits": "MIT；强制用户逐关作答会增加负担，应提供协助起草与跳过；不能保证动作自动发生。",
+      "retrieval_keys": [
+        "skill_intentions"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "3cdf982831f7084ab9821939c311adfd6ea66ffc",
+      "source_characters": 21201,
+      "license_url": "https://github.com/cerredz/Vidbyte-Skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；补现有行动触发",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G11",
+      "title": "supratikpm/atomic-habits-skills · environment-design",
+      "url": "https://github.com/supratikpm/atomic-habits-skills/blob/main/skills/environment-design/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "D02"
+      ],
+      "reading_scope": "主文全文；根目录清单未见LICENSE文件",
+      "finding": "实际对象是代码目录、配置、工具与开发摩擦。",
+      "proposed_use": "可以作为研发环境整理的灵感。",
+      "limits": "未核实可复用许可；不是人的生活环境改造Skill，不能用名称给B01算覆盖。",
+      "retrieval_keys": [
+        "skill_atomic_environment"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "2b7fe3bb52955ecb0ccfa488cceecae4d327c04f",
+      "source_characters": 4230,
+      "license_url": null,
+      "license_read_scope": "根目录无可核实LICENSE；待查其他说明",
+      "adoption_decision": "研发参考；不算用户能力",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G12",
+      "title": "supratikpm/atomic-habits-skills · identity-shift",
+      "url": "https://github.com/supratikpm/atomic-habits-skills/blob/main/skills/identity-based-habit-formation/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01"
+      ],
+      "reading_scope": "主文全文；根目录清单未见LICENSE文件",
+      "finding": "实际是给编程智能体设定工程身份和工作标准。",
+      "proposed_use": "仅研究角色描述与流程约束的差别。",
+      "limits": "不能将AI角色声明当人的身份转型；身份比指令更可靠等说法没有由文件得到验证。",
+      "retrieval_keys": [
+        "skill_atomic_identity"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "37a6a4f9d44584f48cfc5edaeba8708c4f7298b7",
+      "source_characters": 4527,
+      "license_url": null,
+      "license_read_scope": "根目录无可核实LICENSE；待查其他说明",
+      "adoption_decision": "排除C02身份能力的误计",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G13",
+      "title": "supratikpm/atomic-habits-skills · reflect-review",
+      "url": "https://github.com/supratikpm/atomic-habits-skills/blob/main/skills/reflection-and-review/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "B08"
+      ],
+      "reading_scope": "主文全文；根目录清单未见LICENSE文件",
+      "finding": "检查工程工作是否偏离目标、哪里返工及下一步调整。",
+      "proposed_use": "参考研发复盘字段与用户反对意见的记录。",
+      "limits": "不移植无锚点1—10分、最佳努力等自评为产品效果；该主文不是人的长期结果测量。",
+      "retrieval_keys": [
+        "skill_atomic_review"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "fdb18bf02718fddb6a9efdc9a51b9ce189307914",
+      "source_characters": 4499,
+      "license_url": null,
+      "license_read_scope": "根目录无可核实LICENSE；待查其他说明",
+      "adoption_decision": "仅研发参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V07",
+      "title": "Wendy Wood：Good Habits, Bad Habits访谈",
+      "url": "https://behavioralscientist.org/good-habits-bad-habits-a-conversation-with-wendy-wood/",
+      "kind": "采访",
+      "gaps": [
+        "B01",
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "原访谈关于情境线索、变化与习惯的选段",
+      "finding": "换环境可能同时带来新行为机会和旧习惯中断。",
+      "proposed_use": "把换工作、搬家或日程变动后的重新安排纳入B01/B07。",
+      "limits": "访谈用于解释机制与经验，效应仍需原研究支持。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V08",
+      "title": "Hidden Brain：Creatures Of Habit",
+      "url": "https://www.hiddenbrain.org/podcast/creatures-of-habit/",
+      "kind": "播客采访",
+      "gaps": [
+        "B01"
+      ],
+      "reading_scope": "节目页与文字稿入口、开头选段；未完整听读",
+      "finding": "节目采访Wendy Wood讨论习惯。",
+      "proposed_use": "适合作为对V07与原论文的通俗补读。",
+      "limits": "节目声明文字稿可能属于早期版本并含错误；不作为新的独立试验。",
+      "retrieval_keys": [
+        "read_media_2"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V09",
+      "title": "James Clear：TED播客习惯访谈文字稿",
+      "url": "https://www.ted.com/podcasts/how-to-be-a-better-human/how-to-develop-the-habits-you-want-w-james-clear-transcript",
+      "kind": "采访文字稿",
+      "gaps": [
+        "B01"
+      ],
+      "reading_scope": "官方文字稿页面及检索选段；未逐段核读",
+      "finding": "原作者通俗讲解习惯改变。",
+      "proposed_use": "后续选读实际线索、环境与中断恢复的部分，对照E04及BASE:N16/N17。",
+      "limits": "不能把书和播客的重复表达累加为多项有效性证据。",
+      "retrieval_keys": [
+        "sources_media_blogs",
+        "read_media_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V10",
+      "title": "Cal Newport：Time Blocking原作者说明",
+      "url": "https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B01",
+        "B05"
+      ],
+      "reading_scope": "原作者检索内容与页面定位；未阅读全文及评论区",
+      "finding": "用可见时段安排工作。",
+      "proposed_use": "只参考容量可见、为不同任务留位置的表示；允许重新安排。",
+      "limits": "不能强制每分钟填满、把不确定工作视为可准确预测。",
+      "retrieval_keys": [
+        "sources_media_blogs",
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

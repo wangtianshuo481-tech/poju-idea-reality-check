@@ -1,0 +1,309 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "C02",
+  "sources": [
+    {
+      "id": "E03",
+      "title": "Li等，2024：职业建构理论的工具、干预与未来方向",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1381233/full",
+      "kind": "研究",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "原文摘要及职业建构、访谈、行动等选段",
+      "finding": "职业人格、适应过程与个人意义不同；访谈和叙事应连接本人实际活动。",
+      "proposed_use": "把个人故事、当前处境、可能身份和实际尝试分别保存，并允许新的经历否定原方向。",
+      "limits": "这是小型综述；不能把叙事解释当成确定人格或保证转型成功。",
+      "retrieval_keys": [
+        "read_career_full",
+        "read_results_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E21",
+      "title": "Oprea等，2019：工作重塑干预元分析与效用分析",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/1359432X.2019.1646728",
+      "kind": "研究候选",
+      "gaps": [
+        "C02",
+        "B01"
+      ],
+      "reading_scope": "仅原刊检索摘要；正文403",
+      "finding": "主题直接涉及工作重塑干预与工作投入、表现。",
+      "proposed_use": "列为补充阅读，重点核查是否改变实际任务、关系或工作条件。",
+      "limits": "尚不足以移植效果量或具体步骤，不作为已核读的有效性证据。",
+      "retrieval_keys": [
+        "papers_capacity",
+        "papers_verify_extra",
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "status": "待取得正文并核查",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P03",
+      "title": "Stanford Life Design Lab：Designing Your Life",
+      "url": "https://lifedesignlab.stanford.edu/dyl",
+      "kind": "课程实践",
+      "gaps": [
+        "C02",
+        "B03"
+      ],
+      "reading_scope": "官方课程页面主体",
+      "finding": "通过设计、同伴和探索活动处理生活与职业方向。",
+      "proposed_use": "参考多个可能方向、体验和反馈组合。",
+      "limits": "课程描述和见证不是本产品效果试验，页面课程安排不能默认仍开放。",
+      "retrieval_keys": [
+        "open_frameworks"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P04",
+      "title": "Designing Your Life作者工作表目录",
+      "url": "https://designingyour.life/worksheets-and-discussion-questions/",
+      "kind": "原作者工具",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "原作者目录与讨论问题；未逐份读取PDF",
+      "finding": "提供活动日志、多个生活方案和失败反思等工作表入口。",
+      "proposed_use": "先读原理论，再自行设计适合对话及现实体验的记录格式。",
+      "limits": "不打包原书或未经许可复制整份模板；目录存在不等于模板已全部核读。",
+      "retrieval_keys": [
+        "open_frameworks"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P05",
+      "title": "Forage：职业任务模拟",
+      "url": "https://www.theforage.com/",
+      "kind": "产品",
+      "gaps": [
+        "C02",
+        "B06",
+        "B08"
+      ],
+      "reading_scope": "官方介绍与自定进度、任务说明选段",
+      "finding": "提供由雇主设计的职业任务模拟。",
+      "proposed_use": "作为尝试某种工作内容的一种低成本选项，收集实际产物与本人体验。",
+      "limits": "模拟不等于真实岗位、被雇用或独立达标；案例见证不作成功率。",
+      "retrieval_keys": [
+        "sources_products_goals",
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P06",
+      "title": "法国Immersion Facilitée：真实工作情境试行",
+      "url": "https://immersion-facile.beta.gouv.fr/accueil-entreprises",
+      "kind": "公共服务",
+      "gaps": [
+        "C02",
+        "B02"
+      ],
+      "reading_scope": "官方页面与协定、陪同机构说明检索选段",
+      "finding": "真实场所体验依赖企业、本人和规定的陪同或转介安排。",
+      "proposed_use": "参考体验前条件核查、实际参与、反馈与后续决定。",
+      "limits": "法国特定制度；不能向其他地区用户承诺资格、保险或岗位。",
+      "retrieval_keys": [
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "baseline_overlap": "BASE:N44；本轮扩到具体服务环节",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P17",
+      "title": "日本厚生劳动省：マイジョブ・カード",
+      "url": "https://www.job-card.mhlw.go.jp/guidance/jobseeker",
+      "kind": "公共服务",
+      "gaps": [
+        "C02",
+        "B02",
+        "B08"
+      ],
+      "reading_scope": "官方求职者页面与职业计划辅助表的检索选段",
+      "finding": "把职业经历、学习经历和证明资料连接到职业计划及咨询。",
+      "proposed_use": "参考可带去咨询或申请的可用材料，允许已填信息转用。",
+      "limits": "表单完成不等于获得工作；不照搬所有问题或强迫用户披露经历。",
+      "retrieval_keys": [
+        "practice_sources",
+        "read_referral_research"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P18",
+      "title": "日本厚生劳动省：job tag职业信息",
+      "url": "https://shigoto.mhlw.go.jp/User/Home",
+      "kind": "公共数据产品",
+      "gaps": [
+        "C02",
+        "B06"
+      ],
+      "reading_scope": "官方首页和主管部门描述的检索选段",
+      "finding": "从实际工作、任务、知识技能和进入方式提供职业信息。",
+      "proposed_use": "为身份试行和机会搜索补具体任务与进入条件，再与近期岗位核对。",
+      "limits": "职业概况不等于实时招聘或本人能力评定；数据使用条款须逐项核实。",
+      "retrieval_keys": [
+        "practice_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G01",
+      "title": "ClarvAI/job-search-hq · explore",
+      "url": "https://github.com/ClarvAI/job-search-hq/blob/1244091aa8bc65a3648131c46884f1b8c6acbb3d/.claude/skills/explore/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "主文全文；另核Codex适配入口及LICENSE非商业段",
+      "finding": "先处理现实约束，再记录多个生活方向、真实尝试、反馈与改判。",
+      "proposed_use": "补C02的方向试行、日期、完成/放弃状态与本人反思。",
+      "limits": "PolyForm Noncommercial 1.0.0；不直接纳入商业产品。可回到公开原研究独立设计；学校课程不为该仓库背书。",
+      "retrieval_keys": [
+        "file_explore_canonical"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "e18dd78cd60368a26a5726d17244a3c787a08d9f",
+      "source_characters": 9219,
+      "license_url": "https://github.com/ClarvAI/job-search-hq/blob/1244091aa8bc65a3648131c46884f1b8c6acbb3d/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "择要研究；商业复用受限",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G09",
+      "title": "davekilleen/Dex · career-coach",
+      "url": "https://github.com/davekilleen/Dex/blob/d1c50636df146488282c27d7fed710b45e1c0345/.agents/skills/_available/capabilities/career/skills/career-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B08",
+        "C02",
+        "D01"
+      ],
+      "reading_scope": "职责、工具、来源、证据账本与主文前段选读；35912字符未全文审读；根LICENSE",
+      "finding": "把职业经历证据、日期、覆盖范围、未知与推断分开。",
+      "proposed_use": "补成果与能力报告的来源台账；缺记录不等于缺能力。",
+      "limits": "MIT；依赖Career/Work MCP与固定目录，不能把映射结果当成HR决定，也不能直接当通用人生画像。",
+      "retrieval_keys": [
+        "skill_dex"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "59e0ace7e46dee8165d9fd210ed22fb67529521d",
+      "source_characters": 35909,
+      "license_url": "https://github.com/davekilleen/Dex/blob/d1c50636df146488282c27d7fed710b45e1c0345/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；适配证据与回顾",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V01",
+      "title": "Bill Burnett：5 steps to designing the life you want",
+      "url": "https://www.ted.com/talks/bill_burnett_5_steps_to_designing_the_life_you_want",
+      "kind": "视频",
+      "gaps": [
+        "C02"
+      ],
+      "reading_scope": "TED官方节目页；未取得完整字幕、未完整观看",
+      "finding": "演讲以生活设计为主题。",
+      "proposed_use": "供研究团队理解原作者表达；操作依据另看P03/P04和原研究。",
+      "limits": "这是视频阅读候选，不计为本轮看完一部视频。",
+      "retrieval_keys": [
+        "videos_primary",
+        "read_media_1"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V06",
+      "title": "Herminia Ibarra：原作者播客与访谈目录",
+      "url": "https://herminiaibarra.com/audio/",
+      "kind": "采访目录",
+      "gaps": [
+        "C02",
+        "B03",
+        "B07"
+      ],
+      "reading_scope": "原作者目录和各节目简介；未逐集听读",
+      "finding": "汇集职业身份转变、外部体验和领导者发展的访谈。",
+      "proposed_use": "从目录选择与真实尝试、过渡关系相关的节目，原理论见BASE:N04—N06。",
+      "limits": "目录不算已读几十场采访，也不将重复讲同一研究算多项证据。",
+      "retrieval_keys": [
+        "read_media_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q02",
+      "title": "US20230230011A1：Skill-gap analysis and recommender system",
+      "url": "https://patents.google.com/patent/US20230230011A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B06"
+      ],
+      "reading_scope": "权利要求1—4及出版物关联选段",
+      "finding": "将学生目标、技能差距、学校及招聘资料与时效性建议连接。",
+      "proposed_use": "把当前能力、目标要求、缺口依据和补足动作分别记录。",
+      "limits": "不可只靠履历相似度决定人生方向；相同申请的US12106250B2另列为同族出版物，不算第二项发明。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20230230011A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

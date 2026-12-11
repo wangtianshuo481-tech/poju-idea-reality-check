@@ -1,0 +1,324 @@
+[
+  {
+    "id": "K06",
+    "product": "community gws workflow",
+    "title": "邮件到任务Skill",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-email-to-task/SKILL.md",
+    "kind": "open-source SKILL",
+    "citation_ref": "turn902208688view4",
+    "read_scope": "完整1264字节、版本0.22.5已取并验blob",
+    "claims": [
+      "以邮件ID为输入，把邮件主题作任务标题、片段作备注，向指定Tasks清单创建任务。"
+    ],
+    "license_or_unknown": "Apache-2.0，git blob bf9456d77622ecf3cae0d7544602b95ba3faeb13",
+    "trigger": "邮件中有本人认可且需要追踪的真实承诺",
+    "call_pattern": "gws workflow +email-to-task --message-id <ID> --tasklist <ID>，这是写操作，未执行",
+    "inputs": [
+      "邮件ID",
+      "本人认可任务",
+      "任务清单",
+      "时长与原承诺版本"
+    ],
+    "outputs": [
+      "新Tasks任务与来源关联"
+    ],
+    "account_conditions": [
+      "邮件读取与Tasks写权限",
+      "适用授权"
+    ],
+    "limits": [
+      "标题片段不是完整语义抽取",
+      "拒绝/休假邮件不可自动转本人任务",
+      "重复执行可能重复建任务，需要本项目去重"
+    ],
+    "adoption_for_poju": "先判断责任、动作、期限与总负担，沿源消息ID去重，再写任务；拒绝和自动回信不会自动加任务。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "L01",
+    "title": "Habit Agent overview",
+    "url": "https://help.reclaim.ai/en/articles/17124978-habit-agent-overview-automate-recurring-routines",
+    "ref_id": "turn115901067view1",
+    "kind": "official_help",
+    "product": "Reclaim 2.0",
+    "claims": [
+      "可设置可移动时间窗、理想与最短时长，并先预览日历变化。",
+      "超载时可移动、缩短、移除或显式冲突；删除某次会重排，取消该次应Skip；手动移动会锁定。"
+    ],
+    "read_scope": "2026-10-08 的2.0正文，含创建、规则、冲突、跳过与锁定",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L02",
+    "title": "Tasks and MCP scheduling operations",
+    "url": "https://help.reclaim.ai/en/articles/16558552-tasks-overview-decide-what-to-work-on-when",
+    "ref_id": "turn115901067view2",
+    "kind": "official_help",
+    "product": "Reclaim 2.0",
+    "claims": [
+      "2.0默认在已保护工作块中推荐Relevant Now/At Risk任务，不再每条任务自动建独立事件。",
+      "官方MCP为https://mcp.reclaim.ai，变更进入Preview Mode；缓冲与会议负荷保护另有规则。"
+    ],
+    "read_scope": "Tasks正文及MCP、Buffer、Overload 2.0正文",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [
+      {
+        "url": "https://help.reclaim.ai/en/articles/17507556-mcp-overview-use-reclaim-in-your-ai-tools",
+        "ref_id": "turn165536921view0"
+      },
+      {
+        "url": "https://help.reclaim.ai/en/articles/17125050-buffer-agent-overview-auto-schedule-travel-time-meeting-prep-and-breaks",
+        "ref_id": "turn165536921view2"
+      },
+      {
+        "url": "https://help.reclaim.ai/en/articles/17124996-defend-meeting-overload-agent-overview-limit-time-spent-in-meetings",
+        "ref_id": "turn165536921view1"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L03",
+    "title": "Auto-scheduling and Rescheduling",
+    "url": "https://help.sunsama.com/docs/usage-guides/timeboxing/timeboxing-auto-scheduling/",
+    "ref_id": "turn242386284view2",
+    "kind": "official_help",
+    "product": "Sunsama",
+    "claims": [
+      "按工作时间与阻塞事件找可用时段，使用任务剩余计划时长。",
+      "支持拆分、间隔和重排；当前日不排已过去时间。"
+    ],
+    "read_scope": "官方操作文档正文；非内部求解算法",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L04",
+    "title": "Use Sunsama from Other AI Apps (MCP)",
+    "url": "https://help.sunsama.com/docs/ai/mcp/",
+    "ref_id": "turn242386284view1",
+    "kind": "official_integration",
+    "product": "Sunsama",
+    "claims": [
+      "官方公开HTTP MCP地址https://api.sunsama.com/mcp。",
+      "连接后可自然语言查看计划、添加任务和查看日历，需账户登录授权。"
+    ],
+    "read_scope": "官方连接与配置说明；未调用服务",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L05",
+    "title": "Todoist API v1",
+    "url": "https://developer.todoist.com/api/v1/",
+    "ref_id": "turn696488769view2",
+    "kind": "official_api",
+    "product": "Todoist",
+    "claims": [
+      "任务接口包含项目/父任务、due、duration、deadline等字段。",
+      "tmp- ID尚未同步不能作为真实服务器ID；忽略X-Request-Id，Sync命令使用UUID防重复。"
+    ],
+    "read_scope": "官方API介绍、临时ID/Request IDs及任务创建更新字段；未通读全部20,564行",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L06",
+    "title": "Visual AI planner",
+    "url": "https://www.tiimoapp.com/",
+    "ref_id": "turn696488769view3",
+    "kind": "official_product",
+    "product": "Tiimo",
+    "claims": [
+      "公开体验含可视时间线、任务倒计时、桌面组件和文字/语音AI拆解估时。",
+      "平台列有iOS、iPadOS、watchOS、Android与Web。"
+    ],
+    "read_scope": "官网公开产品说明；未见内部算法、SDK或已核公开许可",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L10",
+    "title": "How it works",
+    "url": "https://www.focusmate.com/how-it-works/",
+    "ref_id": "turn510251424view2",
+    "kind": "official_help",
+    "product": "Focusmate",
+    "claims": [
+      "预约时段、真人搭档开场说明任务、安静各自工作、结尾互报完成。",
+      "官方要求摄像头可见，提供25/50/75分钟场次。"
+    ],
+    "read_scope": "官方操作及FAQ正文；页面当时含第三方故障提示，不据此永久判不可用",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L11",
+    "title": "Magic ToDo",
+    "url": "https://goblin.tools/ToDo",
+    "ref_id": "turn510251424view3",
+    "kind": "official_product_help",
+    "product": "Goblin Tools",
+    "claims": [
+      "可将任务拆成子步骤，按用户觉得困难程度调拆分密度。",
+      "支持估时、编辑、重排、导出及跨设备同步等操作入口。"
+    ],
+    "read_scope": "公开页面帮助文字；未读取模型代码或实际提交任务",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L12",
+    "title": "Taskmaster",
+    "url": "https://goblin.tools/TaskMaster",
+    "ref_id": "turn950020594view5",
+    "kind": "official_product_help",
+    "product": "Goblin Tools",
+    "claims": [
+      "逐个呈现任务，计时器基于估时；可完成、再拆分或获取下一任务建议。",
+      "建议可结合截止、类别和一天中的时点。"
+    ],
+    "read_scope": "公开页面帮助全文；未调用在线AI",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L13",
+    "title": "Creating and Completing Goals",
+    "url": "https://help.finchcare.com/hc/en-us/articles/37779940291213-Creating-and-Completing-Goals",
+    "ref_id": "turn950020594view6",
+    "kind": "official_help",
+    "product": "Finch",
+    "claims": [
+      "用户设目标、频率与通知，完成后得到虚拟奖励。",
+      "任何目标可暂停、推迟或编辑，历史补录不等于客观验证。"
+    ],
+    "read_scope": "官方创建/完成/暂停说明全文",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L16",
+    "title": "Care calendar and support coordination",
+    "url": "https://lotsahelpinghands.com/",
+    "ref_id": "turn790175960view2",
+    "kind": "official_product",
+    "product": "Lotsa Helping Hands",
+    "claims": [
+      "共享照护日历让人认领送餐、接送等具体任务，并配公告和支持消息。",
+      "面向照护者、亲友、志愿者和新父母。"
+    ],
+    "read_scope": "官网功能与角色说明；未见公开API或开源实现",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "S02",
+    "title": "Actual Budget API",
+    "url": "https://actualbudget.org/docs/api/",
+    "product": "Actual Budget",
+    "kind": "official_api",
+    "citation_ref": "turn626678328view2",
+    "claims": [
+      "正式Node客户端以本地预算副本工作，不是任意HTTP预算API；可导入/导出并核预算版本。"
+    ],
+    "read_scope": "API定位、连接、预算授权和稳定错误码；未连接用户预算",
+    "license_or_unknown": "MIT核心；账户/数据另核",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S12",
+    "title": "Google Calendar Freebusy query",
+    "url": "https://developers.google.com/workspace/calendar/api/v3/reference/freebusy/query",
+    "product": "Google Calendar",
+    "kind": "official_api",
+    "citation_ref": "turn109074132view1",
+    "claims": [
+      "可返回各日历busy区间与局部错误；某个日历查询失败不能当成空闲。"
+    ],
+    "read_scope": "请求、scope、RFC3339时间、响应和错误；未连接日历",
+    "license_or_unknown": "官方API文档；未移植实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S15",
+    "title": "Actual Budget API entry source snapshot",
+    "url": "https://github.com/actualbudget/actual/blob/master/packages/api/index.ts",
+    "product": "Actual Budget",
+    "kind": "licensed_source_file",
+    "claims": [
+      "保存API入口与MIT许可，核初始化和关闭时同步/退出逻辑；其依赖完整Actual核心，不能把单文件当已接预算服务。"
+    ],
+    "read_scope": "取得并读完整入口文件与LICENSE；未运行完整项目",
+    "license_or_unknown": "MIT",
+    "verification_status": "file_downloaded_and_reviewed",
+    "git_blob_sha": "b7124bc5b21580a58a5924856934ed25f92cb6d2",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]

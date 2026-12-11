@@ -1,0 +1,64 @@
+import {receiptCrypto} from '../batch1/recovery-receipt-fixture.mjs';
+import * as opsContracts from '../../lib/unified/operations.ts';
+// Actual release components and mutation hook in a synthetic hook/storage/transport harness. Not a browser.
+import '../b34/ts-hooks.mjs';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import ts from 'typescript';
+const logic=await import('../../lib/unified/skill-release.ts');
+let checks=0;const plain=v=>JSON.parse(JSON.stringify(v)),eq=(a,b,m)=>{assert.deepEqual(plain(a),plain(b),m);checks++;},ok=(v,m)=>{assert.ok(v,m);checks++;};
+const flush=()=>new Promise(resolve=>setImmediate(resolve));
+const text=n=>n==null?'':typeof n!=='object'?String(n):Array.isArray(n)?n.map(text).join(''):text(n.props?.children);
+const nodes=(n,p)=>!n||typeof n!=='object'?[]:Array.isArray(n)?n.flatMap(x=>nodes(x,p)):[...(p(n)?[n]:[]),...nodes(n.props?.children,p)];
+function harness({storage=new Map(),scope='teacher-a:real',caller=async()=>({teacherReview:{field:null,comment:'Returned',returnedAt:'2026-11-18T00:00:00Z'}}),dataFor=()=>null,errorFor=()=>null}={}){
+ const values=[],refs=[],slots=[],effects=[],cache=new Map(),calls=[],receiptCalls=[],paths=[];let si=0,ri=0,ei=0,tree,id=0;
+ const jsx=(type,props)=>({type,props:props??{}}),Stub=function Stub(){};
+ const react={useState(initial){const i=si++;if(!(i in values))values[i]=typeof initial==='function'?initial():initial;return[values[i],v=>values[i]=typeof v==='function'?v(values[i]):v];},useRef(initial){return refs[ri++]??=({current:initial});},useId:()=>String(++id),useEffect(fn,deps){const i=ei++,old=slots[i];if(!old||deps.some((v,j)=>!Object.is(v,old.deps[j])))effects.push({i,fn,deps});}};
+ const context=vm.createContext({crypto:receiptCrypto,Map,Set,Date,JSON,Promise,TextEncoder,URLSearchParams,window:{addEventListener(){},removeEventListener(){}},localStorage:{getItem:key=>storage.get(key)??null,setItem:(key,value)=>storage.set(key,value),removeItem:key=>storage.delete(key)}});
+ const load=file=>{if(cache.has(file))return cache.get(file);const module={exports:{}};cache.set(file,module.exports);
+  const source=readFileSync(new URL('../../components/unified/'+file,import.meta.url),'utf8');const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true}}).outputText;
+  const require=name=>{if(name==='react')return react;if(name==='react/jsx-runtime')return{jsx,jsxs:jsx};if(name.endsWith('poju-i18n'))return{t:(key,vars={})=>key.replace(/\{(\w+)\}/g,(_,n)=>String(vars[n]??'{'+n+'}')),tx:s=>s};
+   if(name.endsWith('u-api'))return{localDraftScope:(kind,key)=>scope+':'+kind+':'+key,newKey:()=>crypto.randomUUID(),async u(method,path,body,opts){const call={method,path,body:structuredClone(body),opts};if(method==='GET'&&path.startsWith('/operations/receipt?')){receiptCalls.push(call);return{state:'recorded',status:200};}calls.push(call);return caller(call);},useU(path){paths.push(path);return{data:path===null?null:dataFor(path),error:errorFor(path),loading:false,reload:async()=>{}};}};
+   if(name.endsWith('skill-release'))return logic;if(name.endsWith('u-operation-journal'))return load('u-operation-journal.ts');if(name.endsWith('unified/operations'))return opsContracts;if(name.endsWith('u-shelf-write'))return load('u-shelf-write.ts');if(name.endsWith('u-studio-guide'))return{TeacherHandInList:Stub};if(name.endsWith('u-kit'))return{DemoBanner:Stub,ErrorBox:Stub,Empty:Stub,Loading:Stub,When:Stub};if(name.endsWith('.css'))return{};throw Error('Unexpected import '+name);};
+  vm.runInContext('(function(require,module,exports){'+compiled+'\n})',context)(require,module,module.exports);cache.set(file,module.exports);return module.exports;};
+ const api=load('u-skill-release.tsx'),find=p=>{const n=nodes(tree,p)[0];assert.ok(n,'Expected control');return n;};
+ return{storage,calls,receiptCalls,paths,render(name,props){si=ri=ei=0;effects.length=0;tree=api[name](props);for(const {i,fn,deps}of effects){slots[i]?.cleanup?.();slots[i]={deps,cleanup:fn()};}return tree;},find,all:p=>nodes(tree,p),button:label=>find(n=>n.type==='button'&&text(n)===label),get text(){return text(tree);}};
+}
+const request={version:'1.1.0',changelog:'My own change note',visibility:'private',group:[],acknowledgeRisks:false};
+const compare={skill:{id:'skill-one',title:'My teaching method',version:4,draftHash:'b'.repeat(64)},stateHash:'state-one',baseline:{id:'v-old',label:'1.0.0'},target:{id:'draft',label:'draft'},summary:{total:1,added:0,removed:0,changed:1},changes:[{part:'steps',key:'step-one',field:'instruction',state:'changed',before:'Old authored action',after:'Revised authored action'}],flags:{rulesChanged:false},stripped:[],versions:[],defaults:request};
+const report={...compare,target:{id:'preview',label:'1.1.0'},request,reviewHash:'a'.repeat(64),gate:{ok:true,checks:[{id:'ready',ok:true,message:'Synthetic gate passed'}]},review:null};
+const review={id:'review-one',hash:report.reviewHash,statement:'I checked the exact teaching changes.',at:'2026-11-18T00:00:00Z'};
+{
+ const calls=[];const h=harness({caller:async call=>{calls.push(call);return report;}});const props={id:'skill-one',compare,reload:async()=>{}};h.render('ReleaseFlow',props);eq(calls.length,0,'opening a release flow performs no mutation');h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();h.render('ReleaseFlow',props);eq(calls[0].path,'/skills/skill-one/release-preview','first submit only previews');ok(!calls[0].opts,'read-only preview does not allocate a write operation');ok(h.button('保存这次变更核对').props.disabled,'review needs an explicit check and note');ok(h.button('发布已核对的版本').props.disabled,'preview alone cannot publish');
+ h.find(n=>n.type==='textarea'&&n.props.maxLength===600).props.onChange({target:{value:'I checked these exact authored changes.'}});h.render('ReleaseFlow',props);h.all(n=>n.type==='input'&&n.props.type==='checkbox').at(-1).props.onChange({target:{checked:true}});h.render('ReleaseFlow',props);ok(!h.button('保存这次变更核对').props.disabled,'check and own statement permit explicit review');eq(calls.length,1,'typing and checking do not send approval');
+}
+{
+ const h=harness({caller:async()=>report}),props={id:'skill-one',compare,reload:async()=>{}};h.render('ReleaseFlow',props);h.find(n=>n.type==='select').props.onChange({target:{value:'group'}});h.render('ReleaseFlow',props);h.find(n=>n.type==='textarea'&&n.props.maxLength===4000).props.onChange({target:{value:'learner-a\n'}});h.render('ReleaseFlow',props);eq(h.find(n=>n.type==='textarea'&&n.props.maxLength===4000).props.value,'learner-a\n','recipient editing preserves an unfinished newline');h.find(n=>n.type==='textarea'&&n.props.maxLength===4000).props.onChange({target:{value:'learner-a\nlearner-b'}});h.render('ReleaseFlow',props);h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();eq(h.calls[0].body.group,['learner-a','learner-b'],'recipient lines become explicit account choices');
+}
+{
+ const storage=new Map(),calls=[];let drop=true,current=compare,reloads=0;
+ const caller=async call=>{calls.push(call);if(call.path.endsWith('/release-preview'))return report;if(drop){drop=false;throw Object.assign(Error('ack lost'),{code:'NETWORK'});}return{review};};
+ let h=harness({storage,caller});const render=()=>h.render('ReleaseFlow',{id:'skill-one',compare:current,reload:async()=>{reloads++;}});render();h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();render();h.find(n=>n.type==='textarea'&&n.props.maxLength===600).props.onChange({target:{value:'I checked the exact teaching changes.'}});render();h.all(n=>n.type==='input'&&n.props.type==='checkbox').at(-1).props.onChange({target:{checked:true}});render();h.button('保存这次变更核对').props.onClick();h.button('保存这次变更核对').props.onClick();await flush();render();eq(calls.length,2,'rapid review clicks send one write after one preview');
+ const original=calls[1];current={...compare,stateHash:'state-changed',skill:{...compare.skill,version:5}};h=harness({storage,caller});render();eq(calls.length,2,'refresh never automatically resends review');eq(h.find(n=>n.type==='input'&&n.props.maxLength===20).props.value,'1.1.0','pending review keeps original version choice');ok(h.text.includes('I checked the exact teaching changes.'),'original author statement stays visible during recovery');h.button('确认上次变更核对结果').props.onClick();await flush();eq(h.receiptCalls.length,1,'recovery checks the original committed receipt before cached confirmation');eq(calls[2].opts.idem,original.opts.idem,'review recovery uses original operation key');eq(calls[2].body,original.body,'changed current draft cannot replace pending review hash or request');eq(reloads,1,'recovered review refreshes once without publishing');ok(!calls.some(c=>c.path.endsWith('/publish')),'review recovery never publishes implicitly');
+ const other=harness({storage,scope:'other-author:real'});other.render('ReleaseFlow',{id:'skill-one',compare,reload:async()=>{}});eq(other.all(n=>n.type==='button'&&text(n)==='确认上次变更核对结果').length,0,'another account does not inherit pending review');
+}
+{
+ const storage=new Map(),calls=[];let drop=true,reloads=0,current=compare;
+ const caller=async call=>{calls.push(call);if(call.path.endsWith('/release-preview'))return{...report,review};if(drop){drop=false;throw Object.assign(Error('publish acknowledgement lost'),{code:'NETWORK'});}return{versionId:'new-version',version:'1.1.0',contentHash:'c'.repeat(64)};};
+ let h=harness({storage,caller});const render=()=>h.render('ReleaseFlow',{id:'skill-one',compare:current,reload:async()=>{reloads++;}});render();h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();render();ok(!h.button('发布已核对的版本').props.disabled,'current server review enables the explicit publish button');h.button('发布已核对的版本').props.onClick();h.button('发布已核对的版本').props.onClick();await flush();render();eq(calls.length,2,'rapid publish clicks make one publication operation');const original=calls[1];eq(original.body,{...request,hash:compare.skill.draftHash,reviewId:review.id},'publication binds exact reviewed options, draft hash and review identity');
+ current=null;h=harness({storage,caller});render();ok(h.button('确认上次发布结果'),'unknown publish remains confirmable when current draft cannot be opened');eq(calls.length,2,'unavailable draft never causes automatic retry');h.button('确认上次发布结果').props.onClick();await flush();eq(h.receiptCalls.length,1,'recovery checks the original committed receipt before cached confirmation');eq(calls[2].opts.idem,original.opts.idem,'publication recovery retains original key');eq(calls[2].body,original.body,'publication recovery retains original version and review');eq(reloads,1,'confirmed publication refreshes once');
+ const demo=harness({storage,scope:'author-a:demo'});eq(demo.render('ReleaseFlow',{id:'skill-one',compare:null,reload:async()=>{}}),null,'example space cannot replay a real publication');
+}
+{
+ const h=harness({caller:async()=>({...report,review})});let current=compare;const render=()=>h.render('ReleaseFlow',{id:'skill-one',compare:current,reload:async()=>{}});render();h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();render();h.find(n=>n.type==='input'&&n.props.maxLength===20).props.onChange({target:{value:'2.0.0'}});render();eq(h.all(n=>n.type==='button'&&text(n)==='发布已核对的版本').length,0,'editing publication options discards the old preview and review');
+ h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();render();current={...compare,stateHash:'independent-source-change'};render();render();eq(h.all(n=>n.type==='button'&&text(n)==='发布已核对的版本').length,0,'source-state refresh invalidates displayed approval');
+}
+{
+ const storage=new Map(),h=harness({storage});h.render('ReleaseFlow',{id:'skill-one',compare:null,reload:async()=>{}});eq(storage.size,0,'loading a draft does not persist empty defaults');
+ const f=harness();f.render('ReleaseDiff',{report:compare});f.find(n=>n.type==='input').props.onChange({target:{value:'no-such-text'}});f.render('ReleaseDiff',{report:compare});ok(f.text.includes('当前筛选下没有变化。'),'change search is applied to actual comparison entries');
+}
+{
+ const h=harness({caller:async()=>({...report,review,gate:{ok:false,checks:[{id:'tests',ok:false,message:'Synthetic missing checks'}]}})}),props={id:'skill-one',compare,reload:async()=>{}};h.render('ReleaseFlow',props);h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});await flush();h.render('ReleaseFlow',props);ok(h.button('发布已核对的版本').props.disabled,'a saved author change review cannot bypass failed publication checks');
+}
+console.log(JSON.stringify({passed:true,checks,browserAutomation:false,realProviderCalls:0,networkRequests:0,productionWrites:0}));

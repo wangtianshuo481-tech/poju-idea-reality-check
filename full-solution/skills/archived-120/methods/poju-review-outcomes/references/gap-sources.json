@@ -1,0 +1,335 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B08",
+  "sources": [
+    {
+      "id": "E01",
+      "title": "Klimczak等，2023：自助在线ACT系统综述与元分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36847182/",
+      "kind": "研究",
+      "gaps": [
+        "C01",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "原摘要；期刊页面检索选段；未逐篇评审纳入试验",
+      "finding": "对照组不同会改变结论；对等待名单的优势不能替代对其他有效支持的比较。",
+      "proposed_use": "支持方式可以短小、可选择；同时记录本人负担、是否恢复活动，设置有效比较条件。",
+      "limits": "这些研究评估结构化在线干预；不能移植成任意AI对话的治疗效果。",
+      "retrieval_keys": [
+        "papers_states",
+        "read_act"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E10",
+      "title": "Proctor等，2011：实施结果与服务、最终结果的区分",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/",
+      "kind": "研究框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "摘要及正文开头关于结果层级的选段",
+      "finding": "可接受、采用、适切、可行、忠实度、实施成本、渗透与维持是不同概念。",
+      "proposed_use": "将愿意试、实际开始、持续使用、交付达标和用户生活结果分栏；不相互代替。",
+      "limits": "原框架来自服务实施研究；破局系统的指标定义仍须按任务具体化。",
+      "retrieval_keys": [
+        "read_proctor"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E12",
+      "title": "Soderstrom与Bjork，2015：学习与表现的综合综述",
+      "url": "https://www.psychologicalscience.org/journals/perspectives/0/",
+      "kind": "研究",
+      "gaps": [
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "原刊与PubMed检索摘要；实验室PDF获取失败",
+      "finding": "训练中的当场表现与较持久的学习需要区分。",
+      "proposed_use": "区分AI协助下交付物、本人独立表现和较后时间的保持或迁移。",
+      "limits": "不要求所有任务都做教学测试；用户只要材料时应直接帮助交付。",
+      "retrieval_keys": [
+        "papers_verify_extra",
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E15",
+      "title": "Klasnja等，2019：HeartSteps情境化建议的微随机试验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6401341/",
+      "kind": "研究",
+      "gaps": [
+        "D04",
+        "B05",
+        "B08"
+      ],
+      "reading_scope": "摘要、主要结果、干预负担与样本选段",
+      "finding": "不同建议、时间与使用阶段的效果不同；初期有效并不保证持续有效。",
+      "proposed_use": "给是否提供支持保留真实的对照机会，测短期行为与时间变化，并记录打扰。",
+      "limits": "样本和步行场景有限；这些数值不是破局系统的效果或样本量依据。",
+      "retrieval_keys": [
+        "read_designs",
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E18",
+      "title": "Olson等，2025：用户从闭环转介中寻找和获得社会支持的体验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052525/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "B08"
+      ],
+      "reading_scope": "混合方法研究摘要、样本与主要发现选段",
+      "finding": "用户与工作人员对是否得到有用帮助的评价可能不同；需要用户自己的结果报告。",
+      "proposed_use": "外部处理状态、服务方记录和本人是否真正受益分别收集，并保留不一致。",
+      "limits": "调查回应样本有限；不能当成转介平台整体的因果效果。",
+      "retrieval_keys": [
+        "read_referral_results",
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E20",
+      "title": "METR，2025：有经验开源开发者AI生产率研究与匿名数据",
+      "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+      "kind": "研究数据",
+      "gaps": [
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "研究仓库README与变量说明；未运行回归、未阅读全文",
+      "finding": "公开区分随机分配前的时间预期、AI使用条件及实际完成时间。",
+      "proposed_use": "借鉴事前预期与事后实测分离、任务级分配、匿名数据和可复现分析。",
+      "limits": "特定工具、时段和开发任务，不能外推今天所有AI或人生长期结果。",
+      "retrieval_keys": [
+        "readme_metr"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E22",
+      "title": "Kluger与DeNisi，1998：反馈干预的双刃剑",
+      "url": "https://itgs.ict.usc.edu/papers/Kluger%26DeNisiFeedbackCDPS98.pdf",
+      "kind": "研究候选",
+      "gaps": [
+        "B03",
+        "B08"
+      ],
+      "reading_scope": "原作者论文的检索选段；1996元分析需另核原文",
+      "finding": "反馈影响可能有方向差异；不能把更多反馈视为必然更好。",
+      "proposed_use": "把反馈对象指向可改的任务与步骤，观察收到后是否更能行动或负担更重。",
+      "limits": "本轮未评审原始效应表；不移植总体比例到破局用户。",
+      "retrieval_keys": [
+        "papers_actions"
+      ],
+      "checked_date": "2026-11-28",
+      "status": "补充阅读候选",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P10",
+      "title": "findhelp：转介分析与终结状态的官方定义",
+      "url": "https://go.findhelp.com/findhelp/analytic-definitions",
+      "kind": "产品文档",
+      "gaps": [
+        "B02",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方定义表；闭环说明页",
+      "finding": "闭环包含得到帮助，也包含无容量、不合资格、联系不上等结局。",
+      "proposed_use": "将流程结束、得到帮助、需要已解决三个字段分开；保留转介出处和状态来源。",
+      "limits": "点击联系方式只是连接活动；不能计作本人已经获取资源。",
+      "retrieval_keys": [
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P20",
+      "title": "RE-AIM：实施、覆盖、结果与维持",
+      "url": "https://re-aim.org/learn/what-is-re-aim/",
+      "kind": "评价框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方框架说明主体",
+      "finding": "覆盖人群、效果、采用、实施和维持需要分别看。",
+      "proposed_use": "统计谁能进入、谁流失、实际使用和长期结果；查看未受益者。",
+      "limits": "实施采用率与用户的人生结果是不同层级，不能相乘成破局分数。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G09",
+      "title": "davekilleen/Dex · career-coach",
+      "url": "https://github.com/davekilleen/Dex/blob/d1c50636df146488282c27d7fed710b45e1c0345/.agents/skills/_available/capabilities/career/skills/career-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B08",
+        "C02",
+        "D01"
+      ],
+      "reading_scope": "职责、工具、来源、证据账本与主文前段选读；35912字符未全文审读；根LICENSE",
+      "finding": "把职业经历证据、日期、覆盖范围、未知与推断分开。",
+      "proposed_use": "补成果与能力报告的来源台账；缺记录不等于缺能力。",
+      "limits": "MIT；依赖Career/Work MCP与固定目录，不能把映射结果当成HR决定，也不能直接当通用人生画像。",
+      "retrieval_keys": [
+        "skill_dex"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "59e0ace7e46dee8165d9fd210ed22fb67529521d",
+      "source_characters": 35909,
+      "license_url": "https://github.com/davekilleen/Dex/blob/d1c50636df146488282c27d7fed710b45e1c0345/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；适配证据与回顾",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T02",
+      "title": "Langfuse：提示版本与运行轨迹关联",
+      "url": "https://langfuse.com/docs/prompt-management/features/link-to-traces",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "B08"
+      ],
+      "reading_scope": "官方说明及关联字段示例选段",
+      "finding": "可将生成记录对应到具体提示版本及运行指标。",
+      "proposed_use": "把方法正文哈希、路由版本、工具请求和实际交付物关联到同一运行记录。",
+      "limits": "版本记录是追溯基础，不是破局效果证明；不要无差别保存用户隐私。",
+      "retrieval_keys": [
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T03",
+      "title": "Langfuse：数据集与评价",
+      "url": "https://langfuse.com/docs/evaluation/overview",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方评价概述；数据集检索说明",
+      "finding": "支持人工标注、自定测量、模型辅助评估和实验对照。",
+      "proposed_use": "先登记具体失败例与判断条件，再比较变化；保留人工与模型分歧。",
+      "limits": "模型打分须校准；文本好坏不能代替用户真实结果。",
+      "retrieval_keys": [
+        "read_docs_b",
+        "products_operations"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K09",
+      "title": "iSoron/uhabits",
+      "url": "https://github.com/iSoron/uhabits",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B01",
+        "B08"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "习惯记录与状态呈现的应用实现",
+      "proposed_use": "研究提醒、缺席、恢复、导出与本人控制",
+      "limits": "元数据GPL-3.0；未审代码，源码复用需再核许可；打卡记录不是破局效果。",
+      "retrieval_keys": [
+        "repo_iSoron/uhabits"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "iSoron/uhabits",
+        "default_branch": "dev",
+        "archived": false,
+        "pushed_at": "2026-10-22T03:29:33Z"
+      },
+      "metadata_license": "GPL-3.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K10",
+      "title": "ankitects/anki",
+      "url": "https://github.com/ankitects/anki",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B08"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "间隔复习产品与记录实现",
+      "proposed_use": "仅在学习目标中研究保持、复习与支持撤除后的表现",
+      "limits": "已核根LICENSE以AGPL3为主且有多项例外；本轮未审算法；记忆测量不替代人生变化。",
+      "retrieval_keys": [
+        "repo_ankitects/anki"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "ankitects/anki",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-27T19:17:27Z"
+      },
+      "metadata_license": "NOASSERTION",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

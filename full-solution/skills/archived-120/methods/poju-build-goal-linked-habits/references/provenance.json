@@ -1,0 +1,258 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-build-goal-linked-habits",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:H01",
+      "id": "H01",
+      "title": "How are habits formed: Modelling habit formation in the real world",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.674",
+      "reading_scope": "出版方摘要及模型样本说明；全文未取得",
+      "limitation": "96人招募、82人可分析；18—254天为到个体自动性上限95%的模型估计，不是统一期限。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H02",
+      "id": "H02",
+      "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "reading_scope": "全文方法、结果、形成时间和局限相关段落",
+      "limitation": "11项高偏倚，约三分之一无对照；前后习惯评分变化不等于致富或普遍突破效果。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H03",
+      "id": "H03",
+      "title": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10463283.2024.2334563",
+      "reading_scope": "出版方被检索到的完整摘要与书目信息；abs/full两次打开403，OSF未访问成功",
+      "limitation": "本轮未读正文；不将执行意图等同习惯自动性，也不引用未核子组细节。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H04",
+      "id": "H04",
+      "title": "Psychology of Habit",
+      "url": "https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/wood.runger.2016.pdf",
+      "reading_scope": "作者大学公开稿；自动性、情境、干预与复发章节",
+      "limitation": "综述含当时有限或未发表研究；不把单项提醒发现泛化为所有提醒有害。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H05",
+      "id": "H05",
+      "title": "Creating Exercise Habits Using Incentives: The Trade-off Between Flexibility and Routinization",
+      "url": "https://www.robmislavsky.com/publications/21526-creating-exercise-habits-using-incentives-the-tradeoff-between-flexibility-and-routinization",
+      "reading_scope": "真实论文PDF方法、结果、讨论与局限；另核作者书目页",
+      "limitation": "单一公司、付费激励与工作场所健身房；不能推导所有稳定线索都无用。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H06",
+      "id": "H06",
+      "title": "Megastudies improve the impact of applied behavioural science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822539/",
+      "reading_scope": "全文摘要、方案比较、干预后效果和方法相关段落",
+      "limitation": "健身链自愿参与者；方案有多组件和比较偏差，签到不等于自动性或人生突破。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H07",
+      "id": "H07",
+      "title": "Teaching temptation bundling to boost exercise: A field experiment",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2017/07/TemptationBundling.pdf",
+      "reading_scope": "大学公开论文PDF摘要、设计及结果相关段落",
+      "limitation": "单一活动与具体奖励，不能把喜欢的内容绑定任何工作都视为有效。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H08",
+      "id": "H08",
+      "title": "Fogg Behavior Model",
+      "url": "https://behaviordesign.stanford.edu/resources/fogg-behavior-model",
+      "reading_scope": "斯坦福实验室完整模型说明；未将其视为本产品试验",
+      "limitation": "模型说明不是每个应用都有效的因果试验。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H09",
+      "id": "H09",
+      "title": "Tiny Habits 官方方法入门",
+      "url": "https://tinyhabits.com/welcome/",
+      "reading_scope": "官方入门全文；配方、锚点与低负担定义",
+      "limitation": "入门页面含推广主张，不能把其用户数或成功叙事当独立因果证据。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H10",
+      "id": "H10",
+      "title": "How to Build a New Habit: This is Your Strategy Guide",
+      "url": "https://jamesclear.com/habit-guide",
+      "reading_scope": "作者指南全文，未声称整本Atomic Habits已读完",
+      "limitation": "1%复利是说明性比喻；旧文意志力肌肉论不作为本项目已证实机制。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H11",
+      "id": "H11",
+      "title": "The 7 Habits of Highly Effective People 官方课程与AI Coach",
+      "url": "https://www.franklincovey.com/courses/the-7-habits/",
+      "reading_scope": "七项原则、课程应用及AI Coach功能说明；未读整书",
+      "limitation": "不等于富人的七个自动小动作；厂商宣称不能证明用户因而致富。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H12",
+      "id": "H12",
+      "title": "BJ Fogg 在TED官方的Tiny Habits书籍节选：庆祝与新习惯",
+      "url": "https://www.ted.com/ideas/how-you-can-use-the-power-of-celebration-to-make-new-habits-stick/",
+      "reading_scope": "TED官方授权书摘全文；不是完整TEDx视频观看记录",
+      "limitation": "不能把作者关于情绪与大脑的概括当作普适神经机制或独立RCT结论。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H13",
+      "id": "H13",
+      "title": "The Diary of a CEO × James Clear（官方视频，rtufWBLOXgw）",
+      "url": "https://www.youtube.com/watch?v=rtufWBLOXgw",
+      "reading_scope": "官方频道检索返回的简介与章节；打开页仅元数据，未取得完整转录",
+      "limitation": "标题有版本变化；不声称逐分钟听完，不将节目宣传当效果证据。",
+      "transformation_status": "metadata_topic_reference_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H14",
+      "id": "H14",
+      "title": "Choiceology：Creatures of Habit（Wendy Wood、Angela Duckworth等）",
+      "url": "https://www.schwab.com/learn/story/creatures-habit-with-guests-wendy-wood-angela-duckworth-stephan-kesting",
+      "reading_scope": "官方节目页与介绍；Read Transcript正文未被提取",
+      "limitation": "仅核原页主题，不能代替采访完整转录或对应原实验。",
+      "transformation_status": "metadata_topic_reference_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:H15",
+      "id": "H15",
+      "title": "Behavior Change",
+      "url": "https://katherinemilkman.squarespace.com/s/behavior-change-annurev-psych-031626-111545.pdf",
+      "reading_scope": "作者公开28页稿的阶段、跟进、习惯与限制章节；PubMed核在线先行书目",
+      "limitation": "综合框架非破局AI实测；作者指出效应异质、发表偏倚及跨阶段综合干预证据不足。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-P04",
+      "id": "T-P04",
+      "title": "Comprehensive system of optimizing habit engagement",
+      "url": "https://patents.google.com/patent/WO2022197360A1/en",
+      "reading_scope": "题录、优先权、摘要、事件/状态/干预窗口说明、独立权利要求1（行790起）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-S02",
+      "id": "T-S02",
+      "title": "habit-builder — JayRHa/agent-skills",
+      "url": "https://github.com/JayRHa/agent-skills/blob/main/habit-builder/SKILL.md",
+      "reading_scope": "59行SKILL.md全文、README、根目录LICENSE；链接tracking.md未成功读取。",
+      "limitation": "正文含never miss twice、连续两次中断代表坏模式等绝对化经验规则；不是普适定律，配套参考文件未核。",
+      "transformation_status": "licensed_skill_adaptation"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R06",
+      "id": "T-R06",
+      "title": "Habitica — HabitRPG/habitica",
+      "url": "https://github.com/HabitRPG/habitica",
+      "reading_scope": "README、LICENSE完整混合许可、服务端任务计分路径和共享scoreTask实现主要逻辑。",
+      "limitation": "游戏奖励与真实目标成果不同；HP惩罚/连带压力未必适合受挫用户；未核全部依赖、资源来源和生产安全。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R07",
+      "id": "T-R07",
+      "title": "Loop Habit Tracker — iSoron/uhabits",
+      "url": "https://github.com/iSoron/uhabits",
+      "reading_scope": "README、LICENSE.txt、Score.kt全文、维护者官方FAQ讨论#689。",
+      "limitation": "软件算法分数不是经过验证的自动化程度或习惯强度心理测量；未运行APP。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-S10",
+      "id": "T-S10",
+      "title": "habit-builder — SkillMedev/skills（旧来源G09复核）",
+      "url": "https://github.com/SkillMedev/skills/blob/main/skills/habit-builder/SKILL.md",
+      "reading_scope": "真实SKILL.md全文，经GitHub文件接口读取；根LICENSE；与旧来源矩阵G09对应。",
+      "limitation": "正文含连续两次中断、每周5/7、4—8周自动化和10%加量等硬阈值，不足以作为普适科学结论。",
+      "transformation_status": "licensed_skill_adaptation"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-S11",
+      "id": "T-S11",
+      "title": "life-coach — SkillMedev/skills（旧来源G08复核）",
+      "url": "https://github.com/SkillMedev/skills/blob/main/skills/life-coach/SKILL.md",
+      "reading_scope": "真实SKILL.md全文，经GitHub文件接口读取；根LICENSE；与旧来源矩阵G08对应。",
+      "limitation": "每次对话强制一个动作和期限、置信度必须≥7、默认90天/每周、先问永不建议等规则不能无条件迁移。",
+      "transformation_status": "licensed_skill_adaptation"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R05",
+      "id": "R05",
+      "title": "Finch自我照顾宠物产品介绍",
+      "url": "https://finchcare.com/about-finch",
+      "reading_scope": "官方产品介绍",
+      "limitation": "产品说明不是独立试验；本轮未实际使用、比较留存或核完付费差异。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R06",
+      "id": "R06",
+      "title": "Finch创建与完成目标",
+      "url": "https://help.finchcare.com/hc/en-us/articles/37779940291213-Creating-and-Completing-Goals",
+      "reading_scope": "官方帮助步骤与目标设置",
+      "limitation": "界面设置不证明实际行为改变。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R07",
+      "id": "R07",
+      "title": "Finch Goal Buddies",
+      "url": "https://help.finchcare.com/hc/en-us/articles/37936388919693-Goal-Buddies",
+      "reading_scope": "官方日常共同目标、邀请与限制全文",
+      "limitation": "页面2倍坚持说法未给本轮可核研究；不当因果效应或强制公开承诺。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R08",
+      "id": "R08",
+      "title": "Finch Self-Care Areas",
+      "url": "https://help.finchcare.com/hc/en-us/articles/37780731973133-Self-Care-Areas",
+      "reading_scope": "官方分类、里程碑与奖励全文",
+      "limitation": "星星、奖励与成长不等价；不复制过量任务与用户负担。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R12",
+      "id": "R12",
+      "title": "Rosebud AI journaling官方产品页",
+      "url": "https://www.rosebud.app/",
+      "reading_scope": "情绪处理、记忆、周报告、习惯与目标功能相关段落",
+      "limitation": "营销的改善速度与自选见证不视为独立效果证据。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R13",
+      "id": "R13",
+      "title": "Fabulous如何工作",
+      "url": "https://help.thefabulous.co/en/articles/101000427430",
+      "reading_scope": "帮助正文的routines、journeys、coaching相关内容",
+      "limitation": "不证明统一晨间routine适合所有人；未实际体验。",
+      "transformation_status": "vendor_design_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [
+    "T-S02",
+    "T-S10",
+    "T-S11"
+  ],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

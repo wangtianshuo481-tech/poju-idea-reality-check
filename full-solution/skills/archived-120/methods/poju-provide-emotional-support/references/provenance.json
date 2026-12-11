@@ -1,0 +1,229 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-provide-emotional-support",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO01",
+      "id": "EMO01",
+      "title": "AI can help people feel heard, but an AI label diminishes this impact",
+      "url": "https://pdfs.semanticscholar.org/32be/fd3b5faf6c31c981f39dd05f71000962b27a.pdf",
+      "reading_scope": "原始PNAS论文PDF的2×2设计、参与者筛选、主要结果与讨论；未逐项核补充材料。",
+      "limitation": "美国英语、单次文字回应；人类对照为普通参与者，不是专业治疗；未验证长期成长，标签效果不构成隐瞒AI身份的理由。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO02",
+      "id": "EMO02",
+      "title": "AI Companions Reduce Loneliness",
+      "url": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "reading_scope": "作者稿五项研究概览，研究3方法、失访与一周结果，研究4机制及总讨论。",
+      "limitation": "急性缓解不等于持久改善；纵向样本有付费激励及差异失访。中介不单凭相关分析确证因果。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO04",
+      "id": "EMO04",
+      "title": "Establishing and Maintaining Long-Term Human-Computer Relationships",
+      "url": "https://dam-prod.media.mit.edu/x/files/pdfs/04.bickmore-picard-tochi.pdf",
+      "reading_scope": "46页作者稿的随机分组、关系行为、30天实验结果与随访相关段落。",
+      "limitation": "旧式动画/规则界面、小样本；不能把关系评价改善直接等同运动量或人生目标改善；不与相关工作联盟论文重复算独立样本。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO08",
+      "id": "EMO08",
+      "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41886588/",
+      "reading_scope": "2026期刊原始摘要；另读2025作者预印本，明确分开版本，未冒充期刊全文。",
+      "limitation": "主要是意愿与判断，不等于长期真实关系结果；2025 arXiv v1仅2实验1604人，不能混数。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO09",
+      "id": "EMO09",
+      "title": "How emotional response styles of generative AI companions shape adaptive emotion regulation and short-term AI reliance",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1950163/full",
+      "reading_scope": "原文方法、样本排除、操纵与结果、近迁移、预先计划和局限。",
+      "limitation": "内部预先计划非公开预注册；无长期依赖证据；真实再请求行为差异未显著；中介未随机。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO12",
+      "id": "EMO12",
+      "title": "Sycophantic AI makes human interaction feel more effortful and less satisfying over time",
+      "url": "https://arxiv.org/html/2605.07912v3",
+      "reading_scope": "作者预印本的操纵、5研究、三周试验、缺失处理与局限。",
+      "limitation": "预印本、自报为主、三周、特定英语文化与模型；统计中介不等于因果机制。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-P01",
+      "id": "T-P01",
+      "title": "Empathetic personal virtual digital assistant",
+      "url": "https://patents.google.com/patent/US10522143B2/en",
+      "reading_scope": "题录、优先权、摘要、说明书相关段落、独立权利要求1（Google Patents行817—833）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-S01",
+      "id": "T-S01",
+      "title": "empathy — danielroe/empathy",
+      "url": "https://github.com/danielroe/empathy",
+      "reading_scope": "README、55行SKILL.md全文、LICENCE。",
+      "limitation": "主要面向开源维护/人机沟通，不是心理治疗或长期陪伴效果验证。",
+      "transformation_status": "licensed_skill_adaptation"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R04",
+      "id": "T-R04",
+      "title": "ESConv — thu-coai/Emotional-Support-Conversation",
+      "url": "https://github.com/thu-coai/Emotional-Support-Conversation",
+      "reading_scope": "README、LICENSE、strategy.json八类策略全文、失败对话集的目录说明；未逐条全文读全部数据。",
+      "limitation": "有限数据情境和人工标注不等于真实用户长期收益；自我披露类别不能让AI编造本人经历。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R05",
+      "id": "T-R05",
+      "title": "EmpatheticDialogues — facebookresearch/EmpatheticDialogues",
+      "url": "https://github.com/facebookresearch/EmpatheticDialogues",
+      "reading_scope": "README、LICENSE、retrieval_train.py中损失、训练、验证与模型建立相关段落；仓库已归档。",
+      "limitation": "检索P@k、语言相似度和共情评分不是生活破局、心理改善或习惯养成证据。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R01",
+      "id": "R01",
+      "title": "사주아이 / 复냥이（官方产品）",
+      "url": "https://saju-kid.com/",
+      "reading_scope": "首页菜单、用户评论展示、FAQ及运营者信息",
+      "limitation": "未实际购买或进入登录服务；评论经厂商选择，不能分离情绪、价格、文化和传播的因果贡献。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R02",
+      "id": "R02",
+      "title": "정현아前公务员创办사주아이：原始采访公开部分",
+      "url": "https://www.joongang.co.kr/article/25472520",
+      "reading_scope": "公开采访正文；另开付费长文25465635，仅可读开头",
+      "limitation": "完整策略段付费受限；营收/用户数为报道口径，未独立审计，不作为情绪价值致增长的证据。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R03",
+      "id": "R03",
+      "title": "Dot / New Computer官方结束运营公告",
+      "url": "https://new.computer/",
+      "reading_scope": "官方短页全文",
+      "limitation": "不能当仍在营可选产品；不从关闭反推情绪支持无效，也不称它原本没有情绪价值。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R04",
+      "id": "R04",
+      "title": "豆包记忆功能FAQ",
+      "url": "https://www.doubao.com/legal/memory_faq",
+      "reading_scope": "官方FAQ正文",
+      "limitation": "不能据此推断豆包全部内部情绪识别架构或用户留存原因；未体验账户功能。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R09",
+      "id": "R09",
+      "title": "Pi情感智能与日常帮助官方介绍",
+      "url": "https://hey.pi.ai/",
+      "reading_scope": "倾诉、决策、待办、语音等官方产品页",
+      "limitation": "页面示例和可下载入口不等于本轮账户实测或效果对照。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R10",
+      "id": "R10",
+      "title": "Replika官方产品页",
+      "url": "https://replika.com/",
+      "reading_scope": "定位和功能展示相关段落",
+      "limitation": "厂商用户数与见证未独立审计；不将亲密关系设计直接迁移。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R11",
+      "id": "R11",
+      "title": "Wysa官方日常支持与照护整合",
+      "url": "https://www.wysa.com/",
+      "reading_scope": "支持场景、转介及临床证据入口相关段落",
+      "limitation": "不把产品宣传当本项目治疗效果；未实际使用或复核网站列出的全部试验。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:R14",
+      "id": "R14",
+      "title": "Yale：How We Feel app",
+      "url": "https://medicine.yale.edu/news-article/the-how-we-feel-app-helping-emotions-work-for-us-not-against-us/",
+      "reading_scope": "正文511—539相关段落；官网JS正文另未取到",
+      "limitation": "大学和用户评分不是该app本身的效果试验。",
+      "transformation_status": "vendor_design_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:I01",
+      "id": "I01",
+      "title": "Guy Winch：Why we all need to practice emotional first aid",
+      "url": "https://www.ted.com/talks/guy_winch_why_we_all_need_to_practice_emotional_first_aid?view=transcript",
+      "reading_scope": "官方节目摘要和讲者信息；转录视图未提供全文",
+      "limitation": "未完整观看或逐句核转录；本轮不引用其中健康风险百分比。",
+      "transformation_status": "metadata_topic_reference_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:I02",
+      "id": "I02",
+      "title": "DOAC：Moment 131 / Dr Julie Smith",
+      "url": "https://podcasts.apple.com/gb/podcast/moment-131-why-you-need-to-start-embracing-all-your/id1291423644?i=1000631171047",
+      "reading_scope": "发布者FlightStory节目页、简介与日期",
+      "limitation": "只核9分钟节目页，未取得完整转录；不能作效果试验。",
+      "transformation_status": "metadata_topic_reference_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:I03",
+      "id": "I03",
+      "title": "DOAC：Lisa Feldman Barrett访谈（rCtvAvZtJyE）",
+      "url": "https://www.youtube.com/watch?v=rCtvAvZtJyE",
+      "reading_scope": "官方频道检索章节和说明；打开页未取完整转录",
+      "limitation": "未完整观看；标题曾变化，不采用30天改变保证或把焦虑等同简单预测错误。",
+      "transformation_status": "metadata_topic_reference_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:I04",
+      "id": "I04",
+      "title": "TED Fixable：How to handle big feelings at work with Ethan Kross",
+      "url": "https://www.ted.com/podcasts/how-to-handle-big-feelings-at-work-with-ethan-kross-transcript",
+      "reading_scope": "官方转录的时距视角、暂离再返回、工作情绪相关段落",
+      "limitation": "转录可能与音频有小差异；访谈讲解不是独立实验。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:I05",
+      "id": "I05",
+      "title": "Huberman Lab × Marc Brackett：How to Better Regulate Your Emotions",
+      "url": "https://www.hubermanlab.com/episode/how-to-better-regulate-your-emotions-marc-brackett",
+      "reading_scope": "官方节目章节与Meta-Moment、情绪命名、共同调节转录相关段落",
+      "limitation": "站点注明转录仍在人工复核；不把所有受访说法当已验证普适机制。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:E01R",
+      "id": "E01R",
+      "title": "A New Look at Social Support: A Theoretical Perspective on Thriving Through Relationships",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480897/",
+      "reading_scope": "摘要及响应性、自主、过度介入和支持网络相关段落",
+      "limitation": "不是AI陪伴实验；不能把人类关系发现直接换成AI效果。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [
+    "T-S01"
+  ],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}
