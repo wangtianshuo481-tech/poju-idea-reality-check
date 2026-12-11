@@ -1,0 +1,1226 @@
+[
+  {
+    "profileId": "811",
+    "name": "坪井　望",
+    "kana": "ツボイ　ノゾム",
+    "title": "教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "自然科学研究科 材料生産システム専攻",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/811_ja.html",
+    "profileUpdatedOn": "2026-11-17",
+    "verifiedOn": "2026-11-17",
+    "cluster": "optical-energy",
+    "labName": "坪井・村上研究室",
+    "labUrl": "https://www.eng.niigata-u.ac.jp/~tsuboi/",
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~tsuboi/",
+    "field": "光电子材料",
+    "clue": "校方研究室关注化合物半导体的结晶或薄膜，并用光学测量评估材料特性。",
+    "steps": [
+      "用你自己做过的一次制膜或光学测量说明材料、控制变量和测量结果。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "该导师是否承担所选项目与阶段的研究指导，以及是否接收学生，均待核。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Optoelectronic materials",
+        "clue": "The university lab makes compound-semiconductor crystals or films and uses optical measurements to characterize them.",
+        "steps": [
+          "Describe one film-preparation or optical-measurement task you did, naming the material, control variable and result.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "Supervision in the chosen program and degree stage, and whether the faculty member can take students, remain to be verified.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "光電子材料",
+        "clue": "研究室では化合物半導体の結晶・薄膜を作製し、光学測定で材料の性質を評価しています。",
+        "steps": [
+          "自分が行った成膜か光学測定を一つ選び、材料、制御変数、得られた結果をまとめる。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "希望するプログラム・課程での研究指導の担当と、受け入れの可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "TSUBOI Nozomu",
+    "catalogLabId": "jp-lab-niigata-optical-properties",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/811_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "光物性研究室",
+        "url": "https://www.eng.niigata-u.ac.jp/~tsuboi/",
+        "role": "research"
+      },
+      {
+        "title": "KAKEN 研究者をさがす",
+        "url": "https://nrid.nii.ac.jp/ja/nrid/1000070217371/",
+        "role": "kaken"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      }
+    ],
+    "kakenId": "70217371"
+  },
+  {
+    "profileId": "100000511",
+    "name": "村上　貴洋",
+    "kana": "ムラカミ　タカヒロ",
+    "title": "助教",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/100000511_ja.html",
+    "profileUpdatedOn": "2026-04-23",
+    "verifiedOn": "2026-11-17",
+    "cluster": "optical-energy",
+    "labName": "坪井・村上研究室",
+    "labUrl": "https://www.eng.niigata-u.ac.jp/~tsuboi/",
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "氢能源材料",
+    "clue": "材料科学项目名录在同一研究室下，把氢能源材料列为村上负责的研究线索。",
+    "steps": [
+      "选一项你实际测过的材料性质，说明它如何帮助评价氢能源材料。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "该导师是否承担所选项目与阶段的研究指导，以及是否接收学生，均待核。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Hydrogen-energy materials",
+        "clue": "The Materials Science roster attributes hydrogen-energy materials to Murakami within the joint lab.",
+        "steps": [
+          "Pick one material property you measured and explain how it could inform an assessment of a hydrogen-energy material.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "Supervision in the chosen program and degree stage, and whether the faculty member can take students, remain to be verified.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "水素エネルギー材料",
+        "clue": "材料科学プログラムの一覧では、同研究室の村上氏のテーマに水素エネルギー材料が挙げられています。",
+        "steps": [
+          "実際に測定した物性を一つ選び、水素関連材料の評価にどう結び付くかを書く。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "希望するプログラム・課程での研究指導の担当と、受け入れの可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "MURAKAMI Takahiro",
+    "catalogLabId": "jp-lab-niigata-optical-properties",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/100000511_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      }
+    ]
+  },
+  {
+    "profileId": "200000921",
+    "name": "瀧本　哲也",
+    "kana": "タキモト　テツヤ",
+    "title": "教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/200000921_ja.html",
+    "profileUpdatedOn": "2026-10-13",
+    "verifiedOn": "2026-11-17",
+    "cluster": "condensed-matter",
+    "labName": "瀧本・石塚研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "强关联电子体系理论",
+    "clue": "名录把强关联电子中的超导机制与拓扑态探索归在瀧本的研究方向下。",
+    "steps": [
+      "用一张图说明你从文献或练习中理解的一个模型、改动的参数和关注的结果。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Theory of correlated electrons",
+        "clue": "The roster associates Takimoto with mechanisms of superconductivity in correlated-electron systems and the search for topological states.",
+        "steps": [
+          "Use one figure to explain a model from your reading or coursework, one varied parameter and the result you inspected.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "強相関電子系の理論",
+        "clue": "一覧では瀧本氏のテーマとして、強相関電子系の超伝導機構とトポロジカル状態の探索が挙げられています。",
+        "steps": [
+          "文献や演習で扱った模型を一つ選び、変えた変数と確認した結果を1枚の図で整理する。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "TAKIMOTO Tetsuya",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/200000921_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/index_kana/kana_t/",
+        "role": "admissions"
+      }
+    ],
+    "masterGuidance": [
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_t/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "200002761",
+    "name": "石塚　淳",
+    "kana": "イシヅカ　ジユン",
+    "title": "助教",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "工学部",
+      "自然科学研究科 材料生産システム専攻"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/200002761_ja.html",
+    "profileUpdatedOn": "2026-10-29",
+    "verifiedOn": "2026-11-17",
+    "cluster": "condensed-matter",
+    "labName": "瀧本・石塚研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "磁性、多极子和非常规超导",
+    "clue": "材料科学名录把磁性、多极子及非常规超导列为石塚在共同研究室中的方向。",
+    "steps": [
+      "从自己的计算或阅读记录中选一个对称性如何约束物理量的例子。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "该导师是否承担所选项目与阶段的研究指导，以及是否接收学生，均待核。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Magnetism, multipoles and unconventional superconductivity",
+        "clue": "The Materials Science listing assigns magnetism, multipoles and unconventional superconductivity to Ishizuka within the joint lab.",
+        "steps": [
+          "Choose one example from a calculation or reading note in which symmetry constrains an observable.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "Supervision in the chosen program and degree stage, and whether the faculty member can take students, remain to be verified.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "磁性・多極子・非従来型超伝導",
+        "clue": "材料科学の一覧で、同研究室の石塚氏のテーマに磁性、多極子、非従来型超伝導が挙げられています。",
+        "steps": [
+          "計算や読んだ論文から、対称性が物理量を制約する例を一つまとめる。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "希望するプログラム・課程での研究指導の担当と、受け入れの可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/200002761_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_advanced_materials/",
+        "role": "admissions"
+      }
+    ],
+    "romaji": "ISHIZUKA Jun",
+    "masterProgrammeEvidence": [
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": null,
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_advanced_materials/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "967",
+    "name": "武田　直也",
+    "kana": "タケダ　ナオヤ",
+    "title": "教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "自然科学研究科 材料生産システム専攻",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/967_ja.html",
+    "profileUpdatedOn": "2026-10-18",
+    "verifiedOn": "2026-11-17",
+    "cluster": "condensed-matter",
+    "labName": "武田研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "超导、磁性和低温物性",
+    "clue": "工学部名录列出超导和磁性材料开发，以及在低温下考察材料性质。",
+    "steps": [
+      "列出你做过的材料制备或温变测量，说明如何区分测得的转变与仪器噪声。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "该导师是否承担所选项目与阶段的研究指导，以及是否接收学生，均待核。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Superconductivity, magnetism and low-temperature properties",
+        "clue": "The engineering roster lists developing superconducting or magnetic materials and studying their properties at low temperature.",
+        "steps": [
+          "Describe a preparation or temperature-dependent measurement you have done and how you distinguished a transition from noise.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "Supervision in the chosen program and degree stage, and whether the faculty member can take students, remain to be verified.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "超伝導・磁性・低温物性",
+        "clue": "工学部の一覧では、超伝導体や磁性体を開発し、低温で物性を調べるテーマが掲載されています。",
+        "steps": [
+          "材料作製か温度依存測定の経験を挙げ、転移とノイズを区別した方法を整理する。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "希望するプログラム・課程での研究指導の担当と、受け入れの可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "TAKEDA Naoya",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/967_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      }
+    ]
+  },
+  {
+    "profileId": "100000281",
+    "name": "中野　智仁",
+    "kana": "ナカノ　トモヒト",
+    "title": "准教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "工学部",
+      "自然科学研究科 材料生産システム専攻 機能材料科学"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/100000281_ja.html",
+    "profileUpdatedOn": "2026-08-09",
+    "verifiedOn": "2026-11-17",
+    "cluster": "condensed-matter",
+    "labName": "中野研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "极端条件下的电子物性",
+    "clue": "校方名录把超导、磁性和热电材料在多重极端条件下的电子性质列为研究方向。",
+    "steps": [
+      "做一张条件与测量量对照表，并注明自己真正操作过的条件。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Electronic properties under extreme conditions",
+        "clue": "The university roster says the group studies superconducting, magnetic and thermoelectric materials under combined extreme conditions.",
+        "steps": [
+          "Make a small conditions-versus-observables table and mark the conditions you have personally worked with.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "複合極限環境下の電子物性",
+        "clue": "工学部の一覧では、超伝導体や磁性体、熱電材料の電子物性を複数の極限条件で調べる研究が紹介されています。",
+        "steps": [
+          "条件と測定量を対応させ、自分が実際に扱った条件が分かる表を作る。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "NAKANO Tomohito",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/100000281_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_advanced_materials/page/3/",
+        "role": "admissions"
+      }
+    ],
+    "masterGuidance": [
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_advanced_materials/page/3/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "936",
+    "name": "八木　政行",
+    "kana": "ヤギ　マサユキ",
+    "title": "教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "工学部",
+      "自然科学研究科 材料生産システム専攻"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/936_ja.html",
+    "profileUpdatedOn": "2026-10-22",
+    "verifiedOn": "2026-11-17",
+    "cluster": "optical-energy",
+    "labName": "八木研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "人工光合作用与催化",
+    "clue": "官方名录把可见光下的水分解和二氧化碳还原列为人工光合作用课题。",
+    "steps": [
+      "选择你能讲清的一种光驱动反应，写出对照、产物确认方法和可比较的效率指标。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Artificial photosynthesis and catalysis",
+        "clue": "The official roster lists visible-light water splitting and carbon dioxide reduction as artificial-photosynthesis topics.",
+        "steps": [
+          "Choose a light-driven reaction you understand and specify a control, a product-identification method and a comparable efficiency metric.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "人工光合成と触媒",
+        "clue": "工学部の一覧では、可視光による水分解や二酸化炭素還元を人工光合成の課題として紹介しています。",
+        "steps": [
+          "説明できる光反応を一つ選び、対照、生成物の確認方法、比較する効率の指標をまとめる。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "YAGI Masayuki",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/936_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "KAKEN 研究者をさがす",
+        "url": "https://nrid.nii.ac.jp/ja/nrid/1000000282971/",
+        "role": "kaken"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/index_kana/kana_y/",
+        "role": "admissions"
+      }
+    ],
+    "kakenId": "00282971",
+    "masterGuidance": [
+      {
+        "program": "カーボンニュートラル融合科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_y/",
+        "observedOn": "2026-11-17"
+      },
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_y/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "100000638",
+    "name": "由井　樹人",
+    "kana": "ユイ　タツト",
+    "title": "准教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "自然科学研究科 材料生産システム専攻",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/100000638_ja.html",
+    "profileUpdatedOn": "2026-10-26",
+    "verifiedOn": "2026-11-17",
+    "cluster": "optical-energy",
+    "labName": "由井研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "半导体光催化与杂化材料",
+    "clue": "工学部名录列出半导体光催化和无机—有机杂化材料，与人工光合作用相关。",
+    "steps": [
+      "写出你了解的一类杂化材料，指出一种可测量的性质和连接研究方向的一处依据。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Semiconductor photocatalysis and hybrid materials",
+        "clue": "The engineering roster connects semiconductor photocatalysis and inorganic–organic hybrids with artificial photosynthesis.",
+        "steps": [
+          "Describe one hybrid material you know, one measurable property and a source connecting it to the research direction.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "半導体光触媒とハイブリッド材料",
+        "clue": "工学部の一覧では、半導体光触媒や無機・有機ハイブリッド材料が人工光合成に関連するテーマとして挙げられています。",
+        "steps": [
+          "知っているハイブリッド材料を一つ選び、測れる物性と研究テーマとの接点の根拠を書く。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/100000638_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/index_kana/kana_y/",
+        "role": "admissions"
+      },
+      {
+        "title": "新潟大学 日本酒学センター メンバー",
+        "url": "https://sake.niigata-u.ac.jp/member/",
+        "role": "profile"
+      }
+    ],
+    "masterGuidance": [
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_y/",
+        "observedOn": "2026-11-17"
+      }
+    ],
+    "romaji": "YUI Tatsuto"
+  },
+  {
+    "profileId": "100000664",
+    "name": "齊藤　健二",
+    "kana": "サイトウ　ケンジ",
+    "title": "准教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "自然科学研究科 材料生産システム専攻",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/100000664_ja.html",
+    "profileUpdatedOn": "2026-09-02",
+    "verifiedOn": "2026-11-17",
+    "cluster": "optical-energy",
+    "labName": "齊藤研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "纳米半导体与光能转换",
+    "clue": "校方名录把纳米尺度半导体的设计与光能转换效率联系起来。",
+    "steps": [
+      "从你读过的研究中列出材料尺寸或结构、对照组和光能转换的评价指标。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Nanoscale semiconductors and light-energy conversion",
+        "clue": "The university roster relates nanoscale semiconductor design to light-energy conversion efficiency.",
+        "steps": [
+          "From one study you have read, list the material size or structure, its control, and the light-energy conversion metric.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "ナノ半導体と光エネルギー変換",
+        "clue": "工学部の一覧では、ナノスケールの半導体設計を光エネルギー変換の効率向上につなげています。",
+        "steps": [
+          "読んだ研究を一つ選び、材料の寸法か構造、比較対照、光エネルギー変換の評価指標を整理する。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "SAITO Kenji",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/100000664_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_advanced_materials/page/2/",
+        "role": "admissions"
+      }
+    ],
+    "masterGuidance": [
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_advanced_materials/page/2/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "200001357",
+    "name": "坪ノ内　優太",
+    "kana": "ツボノウチ　ユウタ",
+    "title": "准教授",
+    "affiliations": [
+      "教育研究院 自然科学系 生産デザイン工学系列",
+      "工学部 工学科",
+      "自然科学研究科 材料生産システム専攻"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/200001357_ja.html",
+    "profileUpdatedOn": "2026-10-24",
+    "verifiedOn": "2026-11-17",
+    "cluster": "optical-energy",
+    "labName": "坪ノ内研究室",
+    "labUrl": null,
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+    "field": "分子材料与光物质转换",
+    "clue": "材料科学名录将以分子材料构建光驱动物质转换体系列为其方向。",
+    "steps": [
+      "选择你能解释的一种分子体系，说明输入光、目标物质与区分光驱动的对照。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Molecular materials and light-to-matter conversion",
+        "clue": "The Materials Science roster identifies molecular-material systems for light-driven chemical conversion as a research direction.",
+        "steps": [
+          "Choose one molecular system you can explain, identifying the light input, target product and a control for the role of light.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "分子材料と光を利用した物質変換",
+        "clue": "材料科学の一覧では、分子材料を利用して光駆動の物質変換系を作る研究が紹介されています。",
+        "steps": [
+          "説明できる分子系を一つ選び、照射条件、目的生成物、光の寄与を切り分ける対照を書く。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "TSUBONOCHI Yuta",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/200001357_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "材料科学プログラム 研究室（教員）リスト",
+        "url": "https://www.eng.niigata-u.ac.jp/~materials/research/index.html",
+        "role": "lab"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/index_kana/kana_t/page/3/",
+        "role": "admissions"
+      }
+    ],
+    "masterGuidance": [
+      {
+        "program": "カーボンニュートラル融合科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_t/page/3/",
+        "observedOn": "2026-11-17"
+      },
+      {
+        "program": "物質創成・基礎科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_t/page/3/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "920",
+    "name": "馬場　暁",
+    "kana": "ババ　アキラ",
+    "title": "教授",
+    "affiliations": [
+      "教育研究院 自然科学系 情報電子工学系列",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/920_ja.html",
+    "profileUpdatedOn": "2026-11-14",
+    "verifiedOn": "2026-11-17",
+    "cluster": "electrical-energy",
+    "labName": "エレクトロニクス・ナノテクノロジー研究室",
+    "labUrl": "https://nano-ed.eng.niigata-u.ac.jp/people/",
+    "labEvidenceUrl": "https://nano-ed.eng.niigata-u.ac.jp/people/",
+    "clueSourceUrl": "https://nano-ed.eng.niigata-u.ac.jp/ababa/",
+    "field": "表面等离激元与光电化学传感",
+    "clue": "校方研究介绍把金属纳米结构上的局域光增强联系到有机光电转换和光电化学传感。",
+    "steps": [
+      "从自己的实验中选一项薄膜、生长或光电测量任务，写清基线、信号以及可能的干扰。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Surface plasmons and photoelectrochemical sensing",
+        "clue": "The university research page connects light enhancement near metal nanostructures with organic photovoltaics and photoelectrochemical sensing.",
+        "steps": [
+          "Pick a film, growth, or optoelectronic measurement you have done and explain its baseline, signal and potential interference.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "表面プラズモンと光電気化学センシング",
+        "clue": "大学の研究紹介では、金属ナノ構造近傍の光増強を有機光電変換と光電気化学センシングに応用しています。",
+        "steps": [
+          "薄膜作製や光電測定の経験から一つ選び、基準、信号、干渉の可能性をまとめる。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "BABA Akira",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/920_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "エレクトロニクス・ナノテクノロジー研究室 スタッフ",
+        "url": "https://nano-ed.eng.niigata-u.ac.jp/people/",
+        "role": "lab"
+      },
+      {
+        "title": "馬場 暁 研究紹介",
+        "url": "https://nano-ed.eng.niigata-u.ac.jp/ababa/",
+        "role": "research"
+      },
+      {
+        "title": "KAKEN 研究者をさがす",
+        "url": "https://nrid.nii.ac.jp/ja/nrid/1000080452077/",
+        "role": "kaken"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/index_kana/kana_h/",
+        "role": "admissions"
+      }
+    ],
+    "kakenId": "80452077",
+    "masterGuidance": [
+      {
+        "program": "カーボンニュートラル融合科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_h/",
+        "observedOn": "2026-11-17"
+      },
+      {
+        "program": "システム創成科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_h/",
+        "observedOn": "2026-11-17"
+      }
+    ],
+    "masterProgrammeEvidence": [
+      {
+        "program": "アニメ・映像資源科学プログラム",
+        "roleLabel": null,
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/index_kana/kana_h/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "profileId": "583",
+    "name": "菅原　晃",
+    "kana": "スガワラ　アキラ",
+    "title": "准教授",
+    "affiliations": [
+      "教育研究院 自然科学系 情報電子工学系列",
+      "自然科学研究科 電気情報工学専攻",
+      "工学部 工学科"
+    ],
+    "profileUrl": "https://researchers.adm.niigata-u.ac.jp/html/583_ja.html",
+    "profileUpdatedOn": "2026-11-17",
+    "verifiedOn": "2026-11-17",
+    "cluster": "electrical-energy",
+    "labName": "再生可能エネルギー研究室",
+    "labUrl": "https://www.eng.niigata-u.ac.jp/connected_research/file/6948/027.pdf",
+    "labEvidenceUrl": "https://www.eng.niigata-u.ac.jp/connected_research/file/6948/027.pdf",
+    "clueSourceUrl": "https://www.eng.niigata-u.ac.jp/connected_research/page/6948.html",
+    "field": "风电、抽水蓄能与电力稳定",
+    "clue": "工学部介绍了用数值模拟检验抽水蓄能平缓风电出力波动的研究。",
+    "steps": [
+      "带一份你实际处理过的风速或功率时序，说明波动指标和检验模型的方法。",
+      "写下目标入学年月、学位和选拔类别，打开该年度校方募集要项核对现行项目及是否需要事前联系。",
+      "把研究关联、你的实际经历和一个待核问题整理进可自行修改的日文联系草稿。"
+    ],
+    "unknowns": [
+      "校方名录已列出所示修士项目的研究指导身份。该导师是否接收你的入学批次与选拔类别，仍需核对。",
+      "出愿资格、日期、所需材料和事前联系要求，以目标年度与选拔类别的募集要项为准。"
+    ],
+    "translations": {
+      "en": {
+        "field": "Wind power, pumped storage and power stability",
+        "clue": "The engineering research page describes numerical tests of pumped storage to smooth wind-power fluctuations.",
+        "steps": [
+          "Use a wind-speed or power time series you actually worked with, naming a variability metric and a model-checking method.",
+          "Record your intended entry date, degree and admissions category. Check the university guidelines for that year for the current program and any prior-contact rule.",
+          "Write an editable Japanese draft with the research connection, your actual experience and one question to verify."
+        ],
+        "unknowns": [
+          "The university lists this person as research guidance faculty for the programs shown. Whether they can take you in your intake and admissions category still needs checking.",
+          "Verify eligibility, dates, materials and prior-contact rules in the guidelines for your intended year and admissions category."
+        ]
+      },
+      "ja": {
+        "field": "風力発電・揚水発電・電力安定化",
+        "clue": "工学部の研究紹介では、風力出力の変動を揚水発電で抑える方法を数値計算で検討しています。",
+        "steps": [
+          "扱った風速または電力の時系列を一つ選び、変動指標とモデルの検証方法を説明する。",
+          "入学希望時期、課程、選抜区分を決め、その年度の募集要項で現行のプログラム名と事前連絡の要否を確認する。",
+          "研究との接点、自分の経験、確認したい事項を一つ、修正できる日本語の連絡文案にまとめる。"
+        ],
+        "unknowns": [
+          "大学の一覧に表示した修士プログラムの研究指導教員として掲載されています。希望時期・選抜区分での受け入れ可否は確認が必要です。",
+          "出願資格・日程・書類・事前連絡の要否は、対象年度と選抜区分の募集要項で確認してください。"
+        ]
+      }
+    },
+    "romaji": "SUGAWARA Akira",
+    "relatedSources": [
+      {
+        "title": "新潟大学 研究者総覧",
+        "url": "https://researchers.adm.niigata-u.ac.jp/html/583_ja.html",
+        "role": "profile"
+      },
+      {
+        "title": "工学部つながる研究・研究紹介シート",
+        "url": "https://www.eng.niigata-u.ac.jp/connected_research/file/6948/027.pdf",
+        "role": "lab"
+      },
+      {
+        "title": "工学部つながる研究・風力発電と揚水発電",
+        "url": "https://www.eng.niigata-u.ac.jp/connected_research/page/6948.html",
+        "role": "research"
+      },
+      {
+        "title": "KAKEN 研究者をさがす",
+        "url": "https://nrid.nii.ac.jp/ja/nrid/1000000270934/",
+        "role": "kaken"
+      },
+      {
+        "title": "総合学術研究科 修士課程 募集要項・所定様式",
+        "url": "https://www.ias.niigata-u.ac.jp/admissions/guidelines/",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 博士後期課程 入試日程",
+        "url": "https://www.gs.niigata-u.ac.jp/~gsweb/admission/schedule.html",
+        "role": "admissions"
+      },
+      {
+        "title": "自然科学研究科 課程・学生募集の範囲",
+        "url": "https://www.niigata-u.ac.jp/academics/graduate/science/",
+        "role": "admissions"
+      },
+      {
+        "title": "総合学術研究科 教員・研究情報",
+        "url": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_system_creation/",
+        "role": "admissions"
+      }
+    ],
+    "kakenId": "00270934",
+    "masterGuidance": [
+      {
+        "program": "カーボンニュートラル融合科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_system_creation/",
+        "observedOn": "2026-11-17"
+      },
+      {
+        "program": "システム創成科学プログラム",
+        "roleLabel": "研究指導教員",
+        "sourceUrl": "https://www.ias.niigata-u.ac.jp/rs_pgs/rs_system_creation/",
+        "observedOn": "2026-11-17"
+      }
+    ]
+  }
+]
