@@ -1,0 +1,13 @@
+interface:
+  display_name: 破局AI研究证据分析
+  short_description: 分析论文、专利、方法和产品对照，把研究证据转为有边界的产品与技术判断
+  default_prompt: 使用 $poju-evidence-analysis 分析破局AI的相关研究，列出来源、适用条件、产品启示和待验证项。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

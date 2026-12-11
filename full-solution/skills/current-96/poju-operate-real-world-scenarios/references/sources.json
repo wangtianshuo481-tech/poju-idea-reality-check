@@ -1,0 +1,3347 @@
+[
+  {
+    "id": "A01",
+    "product": "GOV.UK Forms",
+    "title": "Using routes; minimal relevant questions and review",
+    "url": "https://www.forms.service.gov.uk/about/using-routes",
+    "ref_id": "turn579576495view5",
+    "kind": "official_service_design",
+    "claims": [
+      "可按答案跳过不相关问题、进入分支或说明不能继续的退出页；路由只能向前。",
+      "现有Features列有One Login保存再继续、提交前复核；Webhook仍在2026-11-23路线图。"
+    ],
+    "read_scope": "路由全文、Features的保存/复核/提交处理、Get started及路线图",
+    "license_or_unknown": "指导页面标OGLv3；本轮未取得产品源码许可，不复制其政府身份",
+    "existing_skills": [
+      "poju-question-next",
+      "poju-neutral-interview",
+      "poju-redesign-access-path",
+      "poju-deliver-next-step"
+    ],
+    "operation_chain": [
+      "先定每条正式材料所需字段与规则版本",
+      "复用本人已确认字段，只问会改变路径的缺口",
+      "只展示当前相关分支，无法使用给具体替代入口",
+      "生成完整待核材料并让本人复核",
+      "把草稿、确认、提交、接收分别记录"
+    ],
+    "limitations": [
+      "创建者须符合政府团队与管理员条件，非通用私人账户可用平台",
+      "不能声称Webhook已上线或替人声明事实"
+    ],
+    "related_sources": [
+      {
+        "url": "https://www.forms.service.gov.uk/about/features",
+        "ref_id": "turn433874169view3"
+      },
+      {
+        "url": "https://www.forms.service.gov.uk/get-started",
+        "ref_id": "turn534986175view1"
+      },
+      {
+        "url": "https://www.forms.service.gov.uk/about/forthcoming-features",
+        "ref_id": "turn968154818view1"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A02",
+    "product": "Paperless-ngx",
+    "title": "Document archive, versions, permissions and workflow usage",
+    "url": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/usage.md",
+    "ref_id": "turn749375109view0",
+    "kind": "open_source_documentation",
+    "claims": [
+      "文档支持全文/元数据检索、文件版本和处理触发器，版本与根文档元数据分开。",
+      "权限分全局与对象层；标签权限不自动改变带该标签文档权限。"
+    ],
+    "read_scope": "官方仓库dev文档中版本、检索、工作流、权限段落；非逐行全项目审计",
+    "license_or_unknown": "GPLv3（已读LICENSE）；采用时固定提交并核部署版本",
+    "existing_skills": [
+      "poju-ingest-decision-materials",
+      "poju-maintain-case-memory",
+      "poju-organize-avatar-context",
+      "poju-ground-retrieval"
+    ],
+    "operation_chain": [
+      "导入原件并保留来源与所有者",
+      "解析OCR/文本并核提取状态",
+      "按类型/发件方/日期/字段归档",
+      "按当前任务找回精确原件和版本",
+      "由本人决定共享必要对象而非整类标签"
+    ],
+    "limitations": [
+      "文档读取为dev分支，未认证所有字段已经包含于某稳定部署",
+      "家庭共享需逐文档权限，不以标签名当隔离"
+    ],
+    "related_sources": [
+      {
+        "url": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/LICENSE",
+        "ref_id": "turn968154818view8"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A03",
+    "product": "Paperless-ngx",
+    "title": "REST API: queued consumption, search and version-specific retrieval",
+    "url": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/api.md",
+    "ref_id": "turn749375109view1",
+    "kind": "official_api_source",
+    "claims": [
+      "post_document返回消费任务UUID，任务开始不等于文档处理成功。",
+      "可查任务状态、文档全文检索与具体文件版本；搜索排名不代表证据可信度。"
+    ],
+    "read_scope": "官方dev API文档的认证、查询、上传任务、版本与异步批量段落",
+    "license_or_unknown": "GPLv3项目；API使用另需实际实例与合法账户权限",
+    "existing_skills": [
+      "poju-ingest-decision-materials",
+      "poju-recover-skill-runs",
+      "poju-ground-retrieval",
+      "poju-verify-tool-capabilities"
+    ],
+    "operation_chain": [
+      "上传最少必要原件并保存同一操作号",
+      "保存返回消费UUID",
+      "查任务直至成功/失败/未知",
+      "成功后绑定真实document_id及version_id",
+      "检索时按权限与版本读原文锚点"
+    ],
+    "limitations": [
+      "HTTP200仅表任务开始，不能标OCR完成",
+      "异步批处理可能只排下一级处理，不直接等于最终可检索",
+      "无账户权限不调用或猜他人文档ID"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A04",
+    "product": "マイナ自治体申請",
+    "title": "Digital Agency: current municipal application service migration",
+    "url": "https://www.digital.go.jp/policies/administrative_procedures_online",
+    "ref_id": "turn968154818view4",
+    "kind": "government_primary",
+    "claims": [
+      "数字厅于2026-10-27启用新自治体手续申请服务，旧ぴったり手续逐步迁移，未迁移仍旧入口。",
+      "新服务所有手续要求Mynaportal/MyNumber本人核验；可见审查、修正请求、完成和发文状态。"
+    ],
+    "read_scope": "2026-10-27更新正文、功能与迁移段落",
+    "license_or_unknown": "政府公开资料仅作流程/入口依据；本轮不主张可复制内部系统或取得代理申报权",
+    "existing_skills": [
+      "poju-redesign-access-path",
+      "poju-adapt-context-and-locale",
+      "poju-explain-stage-progress",
+      "poju-recover-skill-runs"
+    ],
+    "operation_chain": [
+      "以本人明确自治体和手续用途定位当前入口",
+      "核该手续当前是否迁入新服务",
+      "整理最少材料与未知字段",
+      "由本人在正式入口完成身份与必要确认",
+      "按正式状态和补件/发文继续处理"
+    ],
+    "limitations": [
+      "各自治体/手续适用范围逐项核，不从全国启用推全部已在线",
+      "本人登录和电子身份不由AI方法代替",
+      "完成手续状态不等于现金/服务已经到账"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A05",
+    "product": "ぴったりサービス",
+    "title": "Region-specific procedure discovery and application preparation",
+    "url": "https://app.oss.myna.go.jp/Application/resources/about/index.html",
+    "ref_id": "turn749375109view4",
+    "kind": "government_service_help",
+    "claims": [
+      "可按地域和关键词/分类找手续与必要附件；部分支持在线填表、保存、打印或电子申请。",
+      "提交后仍可能要求补充本人核验资料。"
+    ],
+    "read_scope": "官方About利用流程全文；与A04迁移通知一起采用",
+    "license_or_unknown": "公开服务帮助；不推定开放API、源码或第三方代办权",
+    "existing_skills": [
+      "poju-discover-evidence",
+      "poju-redesign-access-path",
+      "poju-deliver-next-step",
+      "poju-question-next"
+    ],
+    "operation_chain": [
+      "选择明确地域与事项",
+      "打开具体手续详情",
+      "逐项整理所需附件与当前缺口",
+      "给可复制核询或填表材料",
+      "接正式入口并保留下一状态"
+    ],
+    "limitations": [
+      "该介绍不可覆盖2026年10月后的迁移差异",
+      "找到手续不等于本人具备资格或名额"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A06",
+    "product": "ハローワーク",
+    "title": "Official job search and registration-specific visibility",
+    "url": "https://www.hellowork.mhlw.go.jp/member/job_offer_search01.html",
+    "ref_id": "turn433874169view0",
+    "kind": "government_service_help",
+    "claims": [
+      "未登记者也可按条件检索公开岗位，部分雇主名称只向求职登记者公开。",
+      "可按岗位种类、地点、职业和关键词等筛选；全职/兼职工资口径不同。"
+    ],
+    "read_scope": "官方检索操作、用户类别与条件说明正文；未实际检索个人岗位",
+    "license_or_unknown": "公开门户操作指导；无本轮已核可用公开批量API或代理申请权",
+    "existing_skills": [
+      "poju-plan-career-transition",
+      "poju-connect-opportunity-feedback",
+      "poju-discover-evidence",
+      "poju-redesign-access-path"
+    ],
+    "operation_chain": [
+      "取本人明确地点/职业/最低条件",
+      "先宽后窄查公开岗位",
+      "保留求人番号与实际条件",
+      "核资格、成本与申请渠道",
+      "准备必要材料并由真实入口获取回执"
+    ],
+    "limitations": [
+      "未公开雇主信息不可猜补",
+      "目录匹配不等于雇主认可或正式录用",
+      "登录功能与申请另需真实账户和授权"
+    ],
+    "related_sources": [
+      {
+        "url": "https://www.hellowork.mhlw.go.jp/",
+        "ref_id": "turn968154818view9"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A07",
+    "product": "GOV.UK benefits calculators",
+    "title": "Estimate benefit possibilities and check applicability",
+    "url": "https://www.gov.uk/benefits-calculators",
+    "ref_id": "turn968154818view3",
+    "kind": "government_guidance",
+    "claims": [
+      "政府链接独立、免费、匿名的计算器，用财务与家庭信息估计可能福利。",
+      "官方列出不适用/结果可能不准确人群，包括学生、非英国或爱尔兰公民、境外居住等。"
+    ],
+    "read_scope": "官方用途、所需资料与Who cannot use them完整段落；未输入个人资料或采用具体金额",
+    "license_or_unknown": "政府公开指导；所链第三方计算器条款与接口本轮未审",
+    "existing_skills": [
+      "poju-redesign-access-path",
+      "poju-manage-runway",
+      "poju-adapt-context-and-locale",
+      "poju-check-evidence-coverage"
+    ],
+    "operation_chain": [
+      "先核辖区与适用对象",
+      "确认本人愿用于估算的最少信息",
+      "按正式计算器需要整理材料",
+      "把估计和正式资格/申请分开",
+      "交给当地正式申请/咨询入口继续"
+    ],
+    "limitations": [
+      "不能给日本用户套英国规则",
+      "不把计算器估算作批准、应收或到账",
+      "不据本页断定某个人符合某项补助"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A08",
+    "product": "GOV.UK Find a job",
+    "title": "Jurisdiction-correct official job entry",
+    "url": "https://www.gov.uk/find-a-job",
+    "ref_id": "turn579576495view1",
+    "kind": "government_service_entry",
+    "claims": [
+      "官方入口针对England、Scotland和Wales的全职/兼职岗位；Northern Ireland指向另一服务。"
+    ],
+    "read_scope": "官方入口全文；跳转实时岗位页本轮超时，未读岗位库存",
+    "license_or_unknown": "政府公开入口；未取得职位API或代投递权限",
+    "existing_skills": [
+      "poju-plan-career-transition",
+      "poju-redesign-access-path",
+      "poju-adapt-context-and-locale"
+    ],
+    "operation_chain": [
+      "核所在辖区与想找的工作",
+      "选择正确官方入口",
+      "在真实岗位页核当前条款",
+      "准备所需材料而非泛化求职建议",
+      "分别记录申请与实际回应"
+    ],
+    "limitations": [
+      "不可说已搜索或匹配当前具体岗位",
+      "不能将英国入口统一套北爱尔兰或其他国家"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A09",
+    "product": "Tally",
+    "title": "Conditional form logic",
+    "url": "https://tally.so/help/conditional-form-logic",
+    "ref_id": "turn433874169view2",
+    "kind": "official_help",
+    "claims": [
+      "按回答显示/隐藏问题、跳页和结束；all/any与嵌套条件可表达相关分支。",
+      "可用规则显示不同确认内容，但规则不是个体政策资格判决。"
+    ],
+    "read_scope": "官方条件、分组与操作说明正文",
+    "license_or_unknown": "闭源SaaS操作与接口参照；未取得内部实现许可",
+    "existing_skills": [
+      "poju-question-next",
+      "poju-situation-intake",
+      "poju-design-small-experiment",
+      "poju-build-adoption-path"
+    ],
+    "operation_chain": [
+      "定义当前任务所需最少字段",
+      "复用已有答案并配置有关分支",
+      "用测试回答走完可达路径",
+      "提交前显示本人要确认的内容",
+      "记录真实提交和下一步"
+    ],
+    "limitations": [
+      "隐藏字段不能当宿主身份或有效授权",
+      "逻辑改动后重核路径，避免旧答仍被误采用"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A10",
+    "product": "Tally",
+    "title": "API for forms and submissions",
+    "url": "https://tally.so/help/api",
+    "ref_id": "turn749375109view7",
+    "kind": "official_api",
+    "claims": [
+      "API有表单/提交管理，需Bearer token，按日期固定版本并处理分页。",
+      "PATCH blocks为完整数组更新，漏掉的块会删除；应先GET当前结构。"
+    ],
+    "read_scope": "官方API基础和动态更新示例；未执行请求",
+    "license_or_unknown": "闭源SaaS API使用条款；文档可参考，不含内部代码许可",
+    "existing_skills": [
+      "poju-deliver-next-step",
+      "poju-design-small-experiment",
+      "poju-prevent-decision-errors",
+      "poju-recover-skill-runs"
+    ],
+    "operation_chain": [
+      "核账户范围和目标form_id",
+      "GET现有完整结构与版本",
+      "只变需要字段但提交完整blocks",
+      "保留前后结构与回执",
+      "分页查实际提交并防重复处理"
+    ],
+    "limitations": [
+      "不能用不完整PATCH误删用户问题",
+      "有公开API不等于本轮有账户权限",
+      "本轮不填或输出任何真实token"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A11",
+    "product": "Tally",
+    "title": "Webhooks: signature, delivery log and retries",
+    "url": "https://tally.so/help/webhooks",
+    "ref_id": "turn165333740view10",
+    "kind": "official_integration",
+    "claims": [
+      "提交后POST JSON事件；可配置签名验证，并有eventId、submissionId等标识。",
+      "10秒内需2xx应答，失败会分次重试，界面可查投递记录和暂停Webhook。"
+    ],
+    "read_scope": "官方签名、超时/重试、事件示例、投递日志与暂停操作",
+    "license_or_unknown": "闭源SaaS接口；依实际账户和接收端授权",
+    "existing_skills": [
+      "poju-build-adoption-path",
+      "poju-attribute-outcome-changes",
+      "poju-recover-skill-runs",
+      "poju-review-outcomes"
+    ],
+    "operation_chain": [
+      "验签并核绑定的表单范围",
+      "以稳定事件/提交号持久去重",
+      "短应答后由内部工作处理",
+      "将原回复与解释分开存",
+      "核失败/重试日志后决定人工介入"
+    ],
+    "limitations": [
+      "Webhook收下只说明系统收到，不等于用户采用或外部目标成功",
+      "回复字段不扩大权限，不能自动触发未授权外发"
+    ],
+    "related_sources": [
+      {
+        "url": "https://tally.so/help/webhooks",
+        "ref_id": "turn433874169view6"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A12",
+    "product": "Formbricks",
+    "title": "Surveys, stable REST API and observable Workflows",
+    "url": "https://formbricks.com/docs/workflows/overview",
+    "ref_id": "turn433874169view1",
+    "kind": "official_product_engineering",
+    "claims": [
+      "当前Workflows为Enterprise Beta，支持问卷完成触发、ending card筛选与Send email，并有运行/步骤日志。",
+      "目前无用户自定义分支、Webhook、排程、延迟或循环节点；社区核心与企业代码许可不同。"
+    ],
+    "read_scope": "Workflows全文、REST API总览、Surveys概览及官方仓库license说明",
+    "license_or_unknown": "社区核心AGPLv3；Enterprise模块单独商业许可，不能整库视作同一许可",
+    "existing_skills": [
+      "poju-design-small-experiment",
+      "poju-build-adoption-path",
+      "poju-review-outcomes",
+      "poju-evaluate-skill-system"
+    ],
+    "operation_chain": [
+      "围绕一项实际交付建短问卷",
+      "记录实际展示、回答与完成状态",
+      "用正式API在授权范围读取反馈",
+      "按完成结果给具体后续处理",
+      "查真实运行日志并保留失败分支"
+    ],
+    "limitations": [
+      "有满意回答不等于真实采用",
+      "不把Enterprise Beta当社区免费通用自动化引擎",
+      "Management API密钥仅有选定范围，前端Client API也不代表管理权限"
+    ],
+    "related_sources": [
+      {
+        "url": "https://formbricks.com/docs/api-reference/rest-api",
+        "ref_id": "turn534986175view2"
+      },
+      {
+        "url": "https://github.com/formbricks/formbricks/blob/main/docs/self-hosting/advanced/license.mdx",
+        "ref_id": "turn534986175view0"
+      },
+      {
+        "url": "https://formbricks.com/docs/surveys/overview",
+        "ref_id": "turn968154818view6"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "D01",
+    "product": "SilverDecisions",
+    "title": "决策树、双准则与可保存敏感性参数",
+    "url": "https://github.com/SilverDecisions/SilverDecisions",
+    "kind": "official_open_source_and_paper",
+    "claims": [
+      "官方开发指南给出决策/机会/终点树、双准则模式、权重上下界和保存事件的 JSON 数据。",
+      "配套开放论文讨论概率变化下策略的稳定性；本轮只读摘要与引言。"
+    ],
+    "public_operations": [
+      "画出先决策、再出现结果的分支；给输入变量保留原始表达式。",
+      "配置两个准则、默认权重与上下界，并保存敏感性分析参数。",
+      "监听 SilverDecisionsSaveEvent，取回包含版本、树、全局参数、权重信息的 JSON。"
+    ],
+    "applicable_touchpoints": [
+      "在跳槽/留职/试行副业之间把先后承诺分开，显示每个分支的条件。",
+      "把用户可调整偏好与已经核实的事实分栏；缺概率时停用期望值排名。",
+      "修改权重后记录偏好何时翻转，并将用户最后选择与输入快照存档。"
+    ],
+    "mapped_skills": [
+      "poju-compare-options",
+      "poju-clarify-values",
+      "poju-frame-uncertain-decisions",
+      "poju-stage-commitments",
+      "poju-value-information",
+      "poju-replay-decisions"
+    ],
+    "license_or_unknown": {
+      "status": "LGPL-3.0",
+      "evidence": "已打开官方仓库 LICENSE.txt 的 LGPL Version 3 文字。",
+      "adoption_route": "先独立实现项目所需表单/快照接口；若采用库代码，固定版本并按实际分发、修改和链接方式处理许可要求。"
+    },
+    "limitations": [
+      "默认目标函数包括期望值最大化，不能在缺少依据时编造人生结果概率。",
+      "网页可导出图像不等于私有数据传输路径已审计；接入前需核导出实现。",
+      "双准则和敏感性计算不决定用户的价值取舍。"
+    ],
+    "read_scope": "README 的项目用途和论文入口；开发指南：配置、双准则权重、事件、保存 JSON 结构；未读全部关联 wiki；许可头及 LGPL-3.0 标识；配套论文摘要与引言；未阅读全文或复核数学证明",
+    "evidence_pages": [
+      {
+        "url": "https://github.com/SilverDecisions/SilverDecisions",
+        "tool_refs": [
+          "turn249453290view1"
+        ],
+        "read_scope": "README 的项目用途和论文入口"
+      },
+      {
+        "url": "https://github.com/SilverDecisions/SilverDecisions/wiki/Developer%27s-guide",
+        "tool_refs": [
+          "turn253107733view2",
+          "turn541734950view0",
+          "turn663648852view0"
+        ],
+        "read_scope": "开发指南：配置、双准则权重、事件、保存 JSON 结构；未读全部关联 wiki"
+      },
+      {
+        "url": "https://github.com/SilverDecisions/SilverDecisions/blob/master/LICENSE.txt",
+        "tool_refs": [
+          "turn253107733view0",
+          "turn437740535view1",
+          "turn579270007view5"
+        ],
+        "read_scope": "许可头及 LGPL-3.0 标识"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s10100-017-0479-6",
+        "tool_refs": [
+          "turn253107733view1",
+          "turn437740535view8",
+          "turn663648852view4"
+        ],
+        "read_scope": "配套论文摘要与引言；未阅读全文或复核数学证明"
+      }
+    ],
+    "tool_refs": [
+      "turn249453290view1",
+      "turn253107733view2",
+      "turn541734950view0",
+      "turn663648852view0",
+      "turn253107733view0",
+      "turn437740535view1",
+      "turn579270007view5",
+      "turn253107733view1",
+      "turn437740535view8",
+      "turn663648852view4"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "形成 option_tree.json 与 decision_snapshot.json；保留每个输入的事实/估计/偏好类型。",
+      "先做确定性约束筛选，再计算偏好排名；概率为空时只展示条件情景。"
+    ],
+    "proposed_acceptance": [
+      "无依据概率不能通过输入校验；同一快照可复算；修改权重只生成新版本，原选择可追溯。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D02",
+    "product": "Analytica",
+    "title": "输入范围、龙卷风图与选择切换点",
+    "url": "https://docs.analytica.com/index.php/Choosing_a_method_for_sensitivity_analysis",
+    "kind": "official_product_documentation",
+    "claims": [
+      "官方教程演示参数列表、范围敏感性、重要性分析、决策切换与双输入图表。"
+    ],
+    "public_operations": [
+      "把一个输入从单值改为数值列表，比较输出表或图。",
+      "用范围/龙卷风分析逐个改变输入，或以两项输入作图。",
+      "为离散选项和共同目标画出随参数变化的曲线，观察偏好切换点。"
+    ],
+    "applicable_touchpoints": [
+      "比较职位时查到手收入、通勤与可用时间改变到何处会换选项。",
+      "创业方案比较显示最低收入或最高等待时间边界，再决定值得查哪项信息。"
+    ],
+    "mapped_skills": [
+      "poju-compare-options",
+      "poju-value-information",
+      "poju-stress-test-paths",
+      "poju-manage-runway",
+      "poju-review-score-profiles"
+    ],
+    "license_or_unknown": {
+      "status": "未取得软件实现源码的可复用许可",
+      "adoption_route": "仅以公开教程作为交互和计算验收参照；本项目独立实现基础敏感性计算，或另行采用合法授权产品。"
+    },
+    "limitations": [
+      "重要性分析的输入/输出秩相关不等于因果效应。",
+      "输入分布和区间必须由数据或明确假设支持；漂亮图表不能补足未知。"
+    ],
+    "read_scope": "参数列表、范围、importance、switchover 和双输入 heatmap 的公开操作说明",
+    "evidence_pages": [
+      {
+        "url": "https://docs.analytica.com/index.php/Choosing_a_method_for_sensitivity_analysis",
+        "tool_refs": [
+          "turn361799589view1",
+          "turn541734950view1",
+          "turn579270007view8"
+        ],
+        "read_scope": "参数列表、范围、importance、switchover 和双输入 heatmap 的公开操作说明"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view1",
+      "turn541734950view1",
+      "turn579270007view8"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "在 option_comparison 中增设参数下界/基准/上界、切换阈值与尚待核实项。",
+      "把可行性硬边界和软偏好分开，输出随假设变化的结果而非一个不透明总分。"
+    ],
+    "proposed_acceptance": [
+      "单位不一致阻止计算；权重/输入变化能重现排名翻转；没有分布时不显示概率区间。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D03",
+    "product": "1000minds / PAPRIKA",
+    "title": "用少量成对取舍帮助说清偏好",
+    "url": "https://www.1000minds.com/paprika",
+    "kind": "official_product_method_documentation",
+    "claims": [
+      "官方页面示范只在两项准则上不同的假设选项比较，允许表示相等，并据回答形成偏好权重。"
+    ],
+    "public_operations": [
+      "固定其他条件，用两项存在取舍的选项提问。",
+      "记录 A、B 或相等的回答，再继续不同准则组合。",
+      "把回答形成的权重用于备选项比较。"
+    ],
+    "applicable_touchpoints": [
+      "用户无法说出自己更看重收入还是家庭时间时，先给具体的小范围取舍。",
+      "家庭/团队成员分别回答，暴露偏好差异，避免把平均分写成已经一致。"
+    ],
+    "mapped_skills": [
+      "poju-clarify-values",
+      "poju-question-next",
+      "poju-compare-options",
+      "poju-map-stakeholders",
+      "poju-design-shared-rules"
+    ],
+    "license_or_unknown": {
+      "status": "未确认 PAPRIKA 算法、软件或专利的可移植权利",
+      "adoption_route": "只借鉴公开的低负担成对提问交互；本项目独立实现一般偏好记录，或使用经授权服务。本轮未作专利库检索或权利要求分析。"
+    },
+    "limitations": [
+      "不得把用户此刻的取舍当客观最优、稳定人格或普适成功准则。",
+      "没有执行真实问卷或复刻其专有权重求解实现。"
+    ],
+    "read_scope": "公开方法说明、成对问题与权重用途；未分析实现代码或专利权利要求；产品首页用途概览",
+    "evidence_pages": [
+      {
+        "url": "https://www.1000minds.com/paprika",
+        "tool_refs": [
+          "turn253107733view3",
+          "turn437740535view2",
+          "turn437740535view3"
+        ],
+        "read_scope": "公开方法说明、成对问题与权重用途；未分析实现代码或专利权利要求"
+      },
+      {
+        "url": "https://www.1000minds.com/",
+        "tool_refs": [
+          "turn249453290view2"
+        ],
+        "read_scope": "产品首页用途概览"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view3",
+      "turn437740535view2",
+      "turn437740535view3",
+      "turn249453290view2"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "生成 preference_elicitation.json：原始选项、用户选择、相等/跳过、理由、时间及改答版本。",
+      "发现冲突时回到具体事实追问，不强行拟合成精确权重。"
+    ],
+    "proposed_acceptance": [
+      "相等、拒答、改变主意均可保存；任何推荐能追溯到哪次取舍；冲突不被静默覆盖。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D04",
+    "product": "Elicit",
+    "title": "先定纳入标准，再做可逐格核验的证据抽取",
+    "url": "https://support.elicit.com/en/articles/14759154-systematic-reviews-in-elicit",
+    "kind": "official_product_help",
+    "claims": [
+      "官方工作流包括问题/纳入条件、摘要与全文筛选、抽取列试跑、原文依据和分步骤导出。"
+    ],
+    "public_operations": [
+      "定义具体研究问题和纳入/排除条件，搜索并逐步筛选。",
+      "人工覆盖筛选决定并保留原因；先用少量材料试抽取列再扩批。",
+      "点开抽取单元格核验支持文字；按步骤导出 CSV。"
+    ],
+    "applicable_touchpoints": [
+      "核验某条破局假设时先说清对象、场景、对照、结果与时限。",
+      "对同一结论并排呈现支持、反对、适用条件与未知，而不是只收集正向论文。",
+      "把具体抽取结果与来源段落连起来，决定哪项证据足以改变下一步。"
+    ],
+    "mapped_skills": [
+      "poju-audit-assumptions",
+      "poju-hypothesis-discrimination",
+      "poju-discover-evidence",
+      "poju-check-evidence-coverage",
+      "poju-verify-evidence",
+      "poju-register-research-sources",
+      "poju-evidence-analysis"
+    ],
+    "license_or_unknown": {
+      "status": "产品工作流公开；未取得其内部实现的复用许可",
+      "adoption_route": "独立实现本项目的筛选/抽取/引用界面，或另行核实并授权接入服务。API 文档入口发现但打开超时，未计为已读或已接入。"
+    },
+    "limitations": [
+      "全文权限与产品计划会影响处理；未取得全文不能声称读完整篇。",
+      "报告可能只覆盖筛选后的一部分材料，不能等同全部检索结果。",
+      "不把厂商宣传的节省时间比例移写成本项目成效。"
+    ],
+    "read_scope": "系统综述设置、摘要/全文筛选、人工覆盖、抽取列试跑、依据文字与导出；未实际运行账户",
+    "evidence_pages": [
+      {
+        "url": "https://support.elicit.com/en/articles/14759154-systematic-reviews-in-elicit",
+        "tool_refs": [
+          "turn361799589view3",
+          "turn541734950view5",
+          "turn663648852view5"
+        ],
+        "read_scope": "系统综述设置、摘要/全文筛选、人工覆盖、抽取列试跑、依据文字与导出；未实际运行账户"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view3",
+      "turn541734950view5",
+      "turn663648852view5"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "增设 evidence_protocol.json 和 evidence_matrix.csv，每格有 source_id、定位、抽取值、适用边界及人工修改。",
+      "每轮先小批检查列定义，修正后再扩展；合成报告列出实际读取范围。"
+    ],
+    "proposed_acceptance": [
+      "未取得全文的项保持受限；引文与单元格可互相定位；修改纳入标准会使受影响结论待复核。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D05",
+    "product": "ASReview LAB",
+    "title": "主动学习排序与可修改的人审标签",
+    "url": "https://github.com/asreview/asreview",
+    "kind": "official_open_source_and_documentation",
+    "claims": [
+      "公开项目将导入材料、相关/不相关人工标签、异步重排、自动保存和标签修改接成筛选流程。"
+    ],
+    "public_operations": [
+      "导入 CSV/RIS/XLSX，按明确条件建立 review。",
+      "阅读题名/摘要，标记相关或不相关、添加备注/标签；模型据此调整未读顺序。",
+      "在 Collection 修改先前标签；导出标签/项目并记录停止筛选决定。"
+    ],
+    "applicable_touchpoints": [
+      "从大量人物案例候选中优先阅读可能相关材料，保留每次排除理由。",
+      "当研究口径变化时重标样本，而不是把旧排除静默继承。",
+      "用预先约定的验证/停止检查管理未读池，保留仍未覆盖的部分。"
+    ],
+    "mapped_skills": [
+      "poju-audit-case-selection",
+      "poju-build-stage-corpus",
+      "poju-research-history-ladder",
+      "poju-discover-evidence",
+      "poju-check-evidence-coverage",
+      "poju-register-research-sources"
+    ],
+    "license_or_unknown": {
+      "status": "Apache-2.0",
+      "evidence": "官方仓库 README 明示 Apache 2.0。",
+      "adoption_route": "可按许可采用；接入时锁定版本、保留归属和通知，单独检查数据/模型依赖。"
+    },
+    "limitations": [
+      "高排序不证明材料可信，低排序不证明不相关。",
+      "停止筛选由研究者选择；未给出可证明穷尽检索的结果。",
+      "切换模型后界面可能暂时仍显示旧模型排序，应保存模型与标签版本。"
+    ],
+    "read_scope": "README 的导入、人工筛选、导出与 Apache-2.0 标识；完整筛选页：异步重排、自动保存、Collection 改标签、模型切换显示限制；验证 reviews 页面入口与用途；未执行验证实验",
+    "evidence_pages": [
+      {
+        "url": "https://github.com/asreview/asreview",
+        "tool_refs": [
+          "turn361799589view4",
+          "turn253107733view7"
+        ],
+        "read_scope": "README 的导入、人工筛选、导出与 Apache-2.0 标识"
+      },
+      {
+        "url": "https://asreview.readthedocs.io/en/stable/lab/screening.html",
+        "tool_refs": [
+          "turn579270007view1",
+          "turn964907993view2"
+        ],
+        "read_scope": "完整筛选页：异步重排、自动保存、Collection 改标签、模型切换显示限制"
+      },
+      {
+        "url": "https://asreview.readthedocs.io/en/stable/lab/validation.html",
+        "tool_refs": [
+          "turn579270007view2",
+          "turn222074009view1"
+        ],
+        "read_scope": "验证 reviews 页面入口与用途；未执行验证实验"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view4",
+      "turn253107733view7",
+      "turn579270007view1",
+      "turn964907993view2",
+      "turn579270007view2",
+      "turn222074009view1"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "采用人工相关性队列作为研究人员工具，不让筛选排序直接改用户路线。",
+      "输出 screening_labels.csv、scope_version、停止理由、未读数量与验证状态。"
+    ],
+    "proposed_acceptance": [
+      "改标签后旧结论标待复核；导出仍保留排除项；记录版本可还原当时已读池。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D06",
+    "product": "Dovetail",
+    "title": "从原始访谈片段到可批准、可反查的结论",
+    "url": "https://docs.dovetail.com/help/projects/highlights",
+    "kind": "official_product_documentation",
+    "claims": [
+      "公开文档展示人工/AI 高亮、建议批准或拒绝、标签，以及回答的引用和来源预览。"
+    ],
+    "public_operations": [
+      "选择原文生成高亮，把片段连接标签；人工批准或拒绝 AI 建议。",
+      "从高亮回到原始记录，组合片段成分析输出。",
+      "展开回答引用及源材料预览检查依据。"
+    ],
+    "applicable_touchpoints": [
+      "把用户说过的话与系统推断分开，结论附上原话位置。",
+      "复核争议陈述时同时保留不同说法和时间，不由模型强行统一。",
+      "用户纠正某条片段解释后，使相关建议进入复核队列。"
+    ],
+    "mapped_skills": [
+      "poju-neutral-interview",
+      "poju-reconcile-accounts",
+      "poju-map-issue-evidence",
+      "poju-maintain-case-memory",
+      "poju-verify-evidence",
+      "poju-review-outcomes"
+    ],
+    "license_or_unknown": {
+      "status": "公开操作说明；未取得内部代码复用许可",
+      "adoption_route": "独立实现本项目的可回查证据片段、人工接受/拒绝和更正链。"
+    },
+    "limitations": [
+      "当前 AI highlights 针对文本/转录，不能据此声称 Word/PDF 全部同等支持。",
+      "某些文档高亮不能直接调整范围，需要删除重建；项目角色限制访问。",
+      "引用可追溯不等于解释真实，进度面板也不是正确性证明。"
+    ],
+    "read_scope": "高亮创建、AI 建议批准/拒绝、标签、分享和文档限制；展开引用、源预览和工作进度展示；未操作真实账户",
+    "evidence_pages": [
+      {
+        "url": "https://docs.dovetail.com/help/projects/highlights",
+        "tool_refs": [
+          "turn249453290view7",
+          "turn253107733view8"
+        ],
+        "read_scope": "高亮创建、AI 建议批准/拒绝、标签、分享和文档限制"
+      },
+      {
+        "url": "https://docs.dovetail.com/help/chat/verify-answers",
+        "tool_refs": [
+          "turn249453290view8",
+          "turn253107733view9"
+        ],
+        "read_scope": "展开引用、源预览和工作进度展示；未操作真实账户"
+      }
+    ],
+    "tool_refs": [
+      "turn249453290view7",
+      "turn253107733view8",
+      "turn249453290view8",
+      "turn253107733view9"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "建立 claim→excerpt→source 的引用链以及反对片段；用户更正写为新版本。",
+      "按原材料访问权限控制派生片段；删除来源后派生建议标待处理。"
+    ],
+    "proposed_acceptance": [
+      "每条推断能点回原文；拒绝某高亮后不再被当作已确认事实；原文删除/权限撤销有可观察失效状态。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D07",
+    "product": "Insight Maker / simulation",
+    "title": "存量流量、循环查找与情景试跑",
+    "url": "https://insightmaker.com/help",
+    "kind": "official_product_docs_and_open_source_engine",
+    "claims": [
+      "官方教程给出存量/流量、自动列出反馈循环及多次敏感性试跑；官方链接的 simulation 库提供模型和模拟接口。"
+    ],
+    "public_operations": [
+      "给存量设初始值、流量设速率并指定时间单位。",
+      "用 Identify Loops 列出模型中的循环及组件。",
+      "改变初始值或参数重复模拟并导出结果；随机抽样需区分每步重抽与每次试跑固定。"
+    ],
+    "applicable_touchpoints": [
+      "把待联系名单、等待回复、预约和已完成跟进分开，观察拥堵出现在哪一段。",
+      "把可用时间、待办增加速度与完成速度画成明确单位的模型。",
+      "比较几种收款等待/工作量情景，输出触发减量或延期的观察信号。"
+    ],
+    "mapped_skills": [
+      "poju-map-causal-loops",
+      "poju-scenario-planning",
+      "poju-stress-test-paths",
+      "poju-manage-runway",
+      "poju-redesign-cost-structure",
+      "poju-restore-working-order",
+      "poju-backcast-path"
+    ],
+    "license_or_unknown": {
+      "status": "simulation 引擎 AGPL-3.0-or-later；未对全部 Insight Maker 资产作同许可推定",
+      "evidence": "已读 scottfr/simulation 的 LICENSE 明示 AGPL 3 或以后版本。",
+      "adoption_route": "本项目可先独立实现最小存量/流量模型；采用引擎代码前决定与项目部署/分发方式匹配的许可方案。"
+    },
+    "limitations": [
+      "循环图和模拟只表达输入假设，不识别真实因果。",
+      "未经校准的模拟区间不能标真实世界置信区间。",
+      "官方 Simulation Modeling Skill ZIP 入口已找到，内容类型不被读取工具支持；未读 ZIP、未安装、未复用。"
+    ],
+    "read_scope": "帮助页与官方教程/Skill/代码入口；存量、初始值与转运存量公开说明；Identify Loops 操作；多次试跑、随机参数与固定取值、结果导出；公开源码入口；未将所有组件许可混为一谈；README 模型对象、Stock/Flow、simulate、时间单位及 JSON 导入说明；AGPL-3.0-or-later 许可头",
+    "evidence_pages": [
+      {
+        "url": "https://insightmaker.com/help",
+        "tool_refs": [
+          "turn253107733view4",
+          "turn541734950view2"
+        ],
+        "read_scope": "帮助页与官方教程/Skill/代码入口"
+      },
+      {
+        "url": "https://insightmaker.com/docs/stocks",
+        "tool_refs": [
+          "turn276531698view0"
+        ],
+        "read_scope": "存量、初始值与转运存量公开说明"
+      },
+      {
+        "url": "https://insightmaker.com/docs/identifyloops",
+        "tool_refs": [
+          "turn276531698view1"
+        ],
+        "read_scope": "Identify Loops 操作"
+      },
+      {
+        "url": "https://insightmaker.com/docs/sensitivitytesting",
+        "tool_refs": [
+          "turn276531698view2"
+        ],
+        "read_scope": "多次试跑、随机参数与固定取值、结果导出"
+      },
+      {
+        "url": "https://insightmaker.com/docs/open",
+        "tool_refs": [
+          "turn253107733view5",
+          "turn541734950view3"
+        ],
+        "read_scope": "公开源码入口；未将所有组件许可混为一谈"
+      },
+      {
+        "url": "https://github.com/scottfr/simulation",
+        "tool_refs": [
+          "turn276531698view4"
+        ],
+        "read_scope": "README 模型对象、Stock/Flow、simulate、时间单位及 JSON 导入说明"
+      },
+      {
+        "url": "https://github.com/scottfr/simulation/blob/main/LICENSE",
+        "tool_refs": [
+          "turn663648852view7",
+          "turn579270007view3"
+        ],
+        "read_scope": "AGPL-3.0-or-later 许可头"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view4",
+      "turn541734950view2",
+      "turn276531698view0",
+      "turn276531698view1",
+      "turn276531698view2",
+      "turn253107733view5",
+      "turn541734950view3",
+      "turn276531698view4",
+      "turn663648852view7",
+      "turn579270007view3"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "生成 dynamics_model.json：每项变量的单位、来源、初值、延迟、方程、假设和可观测指标。",
+      "输出多个情景和参数变化结果，再设计实际的小验证；不直接用模型取代生活决策。"
+    ],
+    "proposed_acceptance": [
+      "单位不一致、流出为负及缺时间尺度时阻止运行；模型结果明确标模拟；真实数据与模拟曲线分开。"
+    ],
+    "candidate_skill_entry": {
+      "url": "https://insightmaker.com/downloads/simulation-modeling-skill.zip",
+      "tool_ref": "turn276531698view3",
+      "status": "discovered_not_read",
+      "reason": "工具返回 application/zip 不支持；未解压、未核内容/许可。"
+    },
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D08",
+    "product": "Vensim",
+    "title": "显式建模等待时间与批量敏感性试跑",
+    "url": "https://www.vensim.com/documentation/sensitivity.html",
+    "kind": "official_product_documentation",
+    "claims": [
+      "官方文档给出敏感性向导、参数清单、试跑与结果图；信息时滞函数明确需要时间单位并有版本限制。"
+    ],
+    "public_operations": [
+      "在敏感性向导选择变化参数，保存配置后批量试跑、查看结果。",
+      "用显式的初始值和延迟时间建模输入到可见结果的等待。",
+      "对延迟变化的行为检查何时保留或丢弃输入。"
+    ],
+    "applicable_touchpoints": [
+      "团队交接完成并不等于外部已经采纳；用等待阶段解释反馈迟到。",
+      "比较催促频率、处理能力与工作积压，防止只增加提醒造成新拥堵。"
+    ],
+    "mapped_skills": [
+      "poju-map-causal-loops",
+      "poju-scenario-planning",
+      "poju-stress-test-paths",
+      "poju-repair-coordination",
+      "poju-manage-runway"
+    ],
+    "license_or_unknown": {
+      "status": "未取得实现源码复用许可",
+      "adoption_route": "以公开函数语义和向导流程为操作参照，独立实现所需模型或使用授权产品。"
+    },
+    "limitations": [
+      "Information Delay 在 PLE/PLE Plus 不可用，不能把免费版本当全部能力可用。",
+      "参数及时间尺度未经实际数据校正时，只能作假设比较。"
+    ],
+    "read_scope": "敏感性向导、配置、结果及导出说明；Information Delay 参数、单位、行为与 PLE/PLE Plus 限制",
+    "evidence_pages": [
+      {
+        "url": "https://www.vensim.com/documentation/sensitivity.html",
+        "tool_refs": [
+          "turn361799589view7"
+        ],
+        "read_scope": "敏感性向导、配置、结果及导出说明"
+      },
+      {
+        "url": "https://vensim.com/documentation/fn_delay_information.html",
+        "tool_refs": [
+          "turn663648852view6"
+        ],
+        "read_scope": "Information Delay 参数、单位、行为与 PLE/PLE Plus 限制"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view7",
+      "turn663648852view6"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "在行动计划里加入 started_at、expected_lag、earliest_observable、timeout_signal，区分未发生和尚不可观察。",
+      "将外部等待阶段交给状态跟踪，不因短期没反馈自动判用户失败。"
+    ],
+    "proposed_acceptance": [
+      "未到最早可观察日期不会判失败；延迟改变触发情景复算；重试不会把同一结果算两次。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D09",
+    "product": "Metaculus",
+    "title": "预先写清事件、修订预测与结算规则",
+    "url": "https://www.metaculus.com/faq/",
+    "kind": "official_product_rules_and_help",
+    "claims": [
+      "官方 FAQ 将问题的关闭与结算时间、预测修订、事件判定和含糊/取消状态分开说明。"
+    ],
+    "public_operations": [
+      "定义可判定事件、截止时间、结果来源和结算规则。",
+      "在关闭前提交/更新预测，保留不同时间的判断。",
+      "出现结果后按规则结算；含糊或取消与真实命中/未命中分开。"
+    ],
+    "applicable_touchpoints": [
+      "把“我能否进步”拆成可观测事件，如某期限前是否得到面试/是否完成试行。",
+      "记下当时知道什么、选择什么、新证据何时改变判断，再比较实际结果。",
+      "积累多次同类可结算事件检查过度自信，而非为单个人生做一个命运分。"
+    ],
+    "mapped_skills": [
+      "poju-calibrate-forecasts",
+      "poju-replay-decisions",
+      "poju-review-outcomes",
+      "poju-attribute-outcome-changes",
+      "poju-use-reference-classes",
+      "poju-value-information",
+      "poju-review-score-profiles"
+    ],
+    "license_or_unknown": {
+      "status": "公开平台规则；未确认代码、数据或预测聚合器的复用权利",
+      "adoption_route": "独立实现私有的预测/决策记录和透明计分，不复刻未公开聚合算法；API 文档仍有状态限制，未声称已接入。"
+    },
+    "limitations": [
+      "预测事件结果不等于估计采取行动的因果效果。",
+      "一次命中不代表稳定预测能力；当前规则不能用旧积分机制代替。",
+      "模型不能单方面把无法确认事件结算成成功。"
+    ],
+    "read_scope": "问题类型、预测修订、关闭/结算、含糊与取消、当前评分与 API 状态；未拉取用户数据",
+    "evidence_pages": [
+      {
+        "url": "https://www.metaculus.com/faq/",
+        "tool_refs": [
+          "turn361799589view8",
+          "turn541734950view6",
+          "turn437740535view7",
+          "turn579270007view7",
+          "turn253107733view10"
+        ],
+        "read_scope": "问题类型、预测修订、关闭/结算、含糊与取消、当前评分与 API 状态；未拉取用户数据"
+      }
+    ],
+    "tool_refs": [
+      "turn361799589view8",
+      "turn541734950view6",
+      "turn437740535view7",
+      "turn579270007view7",
+      "turn253107733view10"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "增加 forecast_ledger.json：事件定义、判定来源、原始概率或范围、修订时间、信息快照、关闭与结算状态。",
+      "结果层与决策质量层分开：好运不会把无依据决策追认为正确。"
+    ],
+    "proposed_acceptance": [
+      "关闭后不能倒填为当时预测；判定冲突进入 ambiguous；取消样本不计命中；每次修订保留原记录。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "D10",
+    "product": "Loomio",
+    "title": "把建议、异议与最终决定留在同一记录",
+    "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals",
+    "kind": "official_product_docs_and_open_source",
+    "claims": [
+      "官方提案流程按询问目的区分征求建议、试探方向、同意试行和共识；回答可修改，结束后发布决定/下一步。"
+    ],
+    "public_operations": [
+      "先选择与当前决策权相符的提案类型，定义问题及响应选项。",
+      "参与者选择立场并说明理由，在开放期间可更改回答。",
+      "处理具体异议和修订方案，关闭后记录 outcome。"
+    ],
+    "applicable_touchpoints": [
+      "用户与同事明确谁负责决定、谁提供建议、谁有受影响的约束。",
+      "试行前收集有理由的风险/伤害异议，决定减小范围、加护栏或停止。",
+      "将商定责任、下一步与复查点接到执行记录，保留未解决分歧。"
+    ],
+    "mapped_skills": [
+      "poju-map-stakeholders",
+      "poju-design-shared-rules",
+      "poju-negotiate-interests",
+      "poju-repair-coordination",
+      "poju-stage-commitments",
+      "poju-roles-council",
+      "poju-clarify-values"
+    ],
+    "license_or_unknown": {
+      "status": "AGPL-3.0",
+      "evidence": "官方仓库标 AGPL-3.0；已打开 LICENSE.txt。",
+      "adoption_route": "先独立实现本项目的建议/异议/决策记录；若直接采用服务端代码，再按部署方式满足许可。"
+    },
+    "limitations": [
+      "投票结果不自动给予外部操作授权。",
+      "同意试行不等于每个人最偏好此方案；AI 角色讨论不能冒充真实当事人同意。",
+      "本轮未创建群组、邀请、提案或发送通知。"
+    ],
+    "read_scope": "讨论、提案与决定记录的总体流程；提案类型、回答修改与 outcome；同意试行、具体异议与修订方式；README、搜索记录用途与 AGPL-3.0 标识；官方 LICENSE.txt 的许可文件入口；未做逐条法律解释",
+    "evidence_pages": [
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/overview",
+        "tool_refs": [
+          "turn253107733view6",
+          "turn541734950view4"
+        ],
+        "read_scope": "讨论、提案与决定记录的总体流程"
+      },
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals",
+        "tool_refs": [
+          "turn276531698view5",
+          "turn663648852view1",
+          "turn222074009view3"
+        ],
+        "read_scope": "提案类型、回答修改与 outcome"
+      },
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals/consent",
+        "tool_refs": [
+          "turn276531698view6",
+          "turn663648852view2"
+        ],
+        "read_scope": "同意试行、具体异议与修订方式"
+      },
+      {
+        "url": "https://github.com/loomio/loomio",
+        "tool_refs": [
+          "turn579270007view0",
+          "turn964907993view0"
+        ],
+        "read_scope": "README、搜索记录用途与 AGPL-3.0 标识"
+      },
+      {
+        "url": "https://github.com/loomio/loomio/blob/master/LICENSE.txt",
+        "tool_refs": [
+          "turn222074009view0"
+        ],
+        "read_scope": "官方 LICENSE.txt 的许可文件入口；未做逐条法律解释"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view6",
+      "turn541734950view4",
+      "turn276531698view5",
+      "turn663648852view1",
+      "turn222074009view3",
+      "turn276531698view6",
+      "turn663648852view2",
+      "turn579270007view0",
+      "turn964907993view0",
+      "turn222074009view0"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "建立 shared_decision_record：决策权人、被咨询人、议题、选项、理由、异议、修订、决定与下一步。",
+      "外部执行仍需具体操作范围的真实授权，不能拿内部投票当发信/提交许可。"
+    ],
+    "proposed_acceptance": [
+      "建议与正式决定状态不同；未解决异议不会消失；授权人和决定人可追溯；复查点能生成后续任务。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "E01",
+    "product": "Docling",
+    "title": "Docling README / structured document conversion",
+    "url": "https://github.com/docling-project/docling",
+    "kind": "official_repository",
+    "tool_refs": [
+      "turn692830769view0",
+      "turn622578861view4"
+    ],
+    "read_scope": "README formats/layout/export and license; no code or benchmark executed",
+    "license_or_unknown": "MIT code; individual model licenses separate",
+    "claims": [
+      "解析PDF/Office/图像等为统一文档模型，保留阅读顺序、表结构并导出JSON/Markdown。",
+      "适合先结构化，再为每段保留原页码及版本；解析成功不等于逐段核读。"
+    ],
+    "mapped_skills": [
+      "poju-ingest-decision-materials",
+      "poju-ground-retrieval",
+      "poju-register-research-sources"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E02",
+    "product": "Docling",
+    "title": "Docling Technical Report v5",
+    "url": "https://arxiv.org/html/2408.09869v5",
+    "kind": "primary_paper",
+    "tool_refs": [
+      "turn372767253view5",
+      "turn544044839view2",
+      "turn544044839view6"
+    ],
+    "read_scope": "abstract and sections 2–3 pipeline/backend/layout/table/OCR/assembly; not a current-version benchmark replication",
+    "license_or_unknown": "CC BY 4.0 paper; library/models licensed separately",
+    "claims": [
+      "按页提取文本与位置、渲染图像，再做布局/表结构和统一组装。",
+      "把模型后处理与原文证据分开保存，不能由论文中的旧API推断当前库API。"
+    ],
+    "mapped_skills": [
+      "poju-ingest-decision-materials",
+      "poju-evidence-analysis"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E03",
+    "product": "LlamaIndex",
+    "title": "CitationQueryEngine example",
+    "url": "https://developers.llamaindex.ai/python/examples/query_engine/citation_query_engine/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn708945358view1",
+      "turn692830769view1",
+      "turn622578861view5"
+    ],
+    "read_scope": "notebook setup/chunk granularity/source_nodes inspection and core license",
+    "license_or_unknown": "MIT core; model/API services separate",
+    "claims": [
+      "可控制引用片段粒度，回答返回source_nodes以检查实际来源。",
+      "引用编号与片段存在不认证主张正确，仍需语义与版本核验。"
+    ],
+    "mapped_skills": [
+      "poju-ground-retrieval",
+      "poju-check-evidence-coverage",
+      "poju-verify-evidence"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E04",
+    "product": "Crossref",
+    "title": "Retraction Watch data documentation",
+    "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn708945358view3",
+      "turn692830769view4",
+      "turn622578861view12"
+    ],
+    "read_scope": "daily-updated CSV, fields and correction/retraction scope",
+    "license_or_unknown": "Dataset use terms not verified in this pass",
+    "claims": [
+      "撤稿数据库以CSV提供并按工作日更新；更正和关注声明覆盖不如撤稿完整。",
+      "用DOI与标题核对当前撤稿/更正事件并保留查阅时点；没有匹配不等于证明无问题。"
+    ],
+    "mapped_skills": [
+      "poju-verify-evidence",
+      "poju-register-research-sources",
+      "poju-revalidate-dependent-results"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E05",
+    "product": "Temporal",
+    "title": "Activity definition / idempotency",
+    "url": "https://docs.temporal.io/activity-definition",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn708945358view4",
+      "turn858843881view3"
+    ],
+    "read_scope": "activity boundary and idempotency section; SDK/server code not copied",
+    "license_or_unknown": "Documentation reference; implementation license not checked",
+    "claims": [
+      "外部效果的幂等由被调用服务执行，持久工作流本身不让所有副作用恰好一次。",
+      "给同一逻辑动作稳定键；执行超时先核原操作再决定重试。"
+    ],
+    "mapped_skills": [
+      "poju-recover-skill-runs",
+      "poju-orchestrate-skill-system",
+      "poju-verify-tool-capabilities"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E06",
+    "product": "LangGraph",
+    "title": "Persistence and fault tolerance",
+    "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn708945358view5",
+      "turn544044839view0",
+      "turn356361117search1",
+      "turn622578861view6"
+    ],
+    "read_scope": "checkpointer/store distinction, retry boundaries, durable resume and MIT license",
+    "license_or_unknown": "MIT core; deployed services separate",
+    "claims": [
+      "checkpointer保留线程执行状态，store保存跨线程资料；两者用途不同。",
+      "节点重试会从头运行；外部副作用仍需幂等，持久后端与内存示例必须分开。"
+    ],
+    "mapped_skills": [
+      "poju-orchestrate-skill-system",
+      "poju-maintain-case-memory",
+      "poju-recover-skill-runs"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E07",
+    "product": "Nango",
+    "title": "Current Tools and custom tool versioning",
+    "url": "https://nango.dev/docs/guides/tools/customize-tools",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view8",
+      "turn692830769view2",
+      "turn708945358view6",
+      "turn544044839view1"
+    ],
+    "read_scope": "custom Tools createTool/Zod, catalog pull/deployed copy, deprecated Actions, ELv2 license",
+    "license_or_unknown": "Elastic License 2.0 source available; not unrestricted OSS",
+    "claims": [
+      "旧Actions已废弃，新开发用Tools；catalog可能自动更新，可拉取并部署受控副本。",
+      "工具声明输入/输出/scope；连接、token和真正服务回执仍需接入。"
+    ],
+    "mapped_skills": [
+      "poju-provision-avatar-skills",
+      "poju-verify-tool-capabilities",
+      "poju-core-skill-architecture"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E08",
+    "product": "Composio",
+    "title": "Sessions / restrict tool access",
+    "url": "https://docs.composio.dev/docs/sessions/tool-access",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn622578861view13",
+      "turn708945358view7",
+      "turn692830769view9"
+    ],
+    "read_scope": "session allowlist, empty-list semantics, resume input requests, legacy direct-execution note, SDK README license",
+    "license_or_unknown": "MIT SDK monorepo; hosted API/vendor terms separate",
+    "claims": [
+      "新集成优先session；工具集默认可发现，需显式限制。",
+      "空enable列表与省略配置不同；指定SDK版本并验证授权/拒绝/取消的接续。"
+    ],
+    "mapped_skills": [
+      "poju-provision-avatar-skills",
+      "poju-verify-tool-capabilities",
+      "poju-check-skill-handoff"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E09",
+    "product": "Playwright",
+    "title": "Locators / assertion-based browser automation",
+    "url": "https://playwright.dev/docs/locators",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view2",
+      "turn858843881view4",
+      "turn372767253view2"
+    ],
+    "read_scope": "role/text locators, strict uniqueness, auto-wait/retry, repository license",
+    "license_or_unknown": "Apache-2.0 core; browsers/sites separate",
+    "claims": [
+      "按角色和可见文本定位元素，组合范围并断言唯一；自动等待不等于业务提交成功。",
+      "用于无API的获准网页步骤；提交前后检查对象、页面与外部编号。"
+    ],
+    "mapped_skills": [
+      "poju-verify-tool-capabilities",
+      "poju-ui-review",
+      "poju-recover-skill-runs"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E10",
+    "product": "Stagehand",
+    "title": "v3 quickstart and current repository",
+    "url": "https://docs.stagehand.dev/v3/first-steps/quickstart",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn692830769view3",
+      "turn622578861view10"
+    ],
+    "read_scope": "act/extract/observe setup and repository license; not browser live execution",
+    "license_or_unknown": "MIT SDK; Browserbase/model accounts separate",
+    "claims": [
+      "提供自然语言act/extract/observe，可与确定性代码组合。",
+      "把探索步骤变成可重复操作并保留输出，变更后重新观察，不能盲点旧坐标。"
+    ],
+    "mapped_skills": [
+      "poju-verify-tool-capabilities",
+      "poju-deliver-next-step",
+      "poju-recover-skill-runs"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E11",
+    "product": "Graphiti",
+    "title": "Temporal context graph / provenance",
+    "url": "https://github.com/getzep/graphiti",
+    "kind": "official_repository",
+    "tool_refs": [
+      "turn858843881view1",
+      "turn858843881view2"
+    ],
+    "read_scope": "README temporal facts/episodes/provenance/hosting boundary and Apache label",
+    "license_or_unknown": "Apache-2.0 core; graph database/model licenses separate",
+    "claims": [
+      "事实含有效时间窗；变化时保留历史并失效旧事实，派生关联回溯episode。",
+      "框架须自行提供租户、访问控制、数据库和运维；图谱不自动认证事实。"
+    ],
+    "mapped_skills": [
+      "poju-maintain-case-memory",
+      "poju-revalidate-dependent-results",
+      "poju-map-life-timeline"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E12",
+    "product": "Mem0",
+    "title": "Open source overview",
+    "url": "https://docs.mem0.ai/open-source/overview",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view1",
+      "turn622578861view9"
+    ],
+    "read_scope": "library/server setup, configurable components, SQLite history, README license; v3 migration path inaccessible",
+    "license_or_unknown": "Apache-2.0 core; backend/model services separate",
+    "claims": [
+      "可作为库或自托管server运行，配置模型、embedder、vector store和history。",
+      "检索记忆仍须由应用核出处/作用域/纠正；本轮未核当前迁移算法，不沿用旧ADD/UPDATE/DELETE描述。"
+    ],
+    "mapped_skills": [
+      "poju-maintain-case-memory",
+      "poju-organize-avatar-context",
+      "poju-conversation-workspace"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E13",
+    "product": "LiveKit Agents",
+    "title": "Turns and interruption handling",
+    "url": "https://docs.livekit.io/agents/logic/turns/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn858843881view7",
+      "turn372767253view1"
+    ],
+    "read_scope": "turn detection, adaptive/false interruptions and repository Apache label",
+    "license_or_unknown": "Apache-2.0 framework; voice/model/provider services separate",
+    "claims": [
+      "能区分打断与附和，并配置误打断后的接续。",
+      "语音接续需明确截断文本、纠正主语否定和同一事项身份；不中断就重复整段。"
+    ],
+    "mapped_skills": [
+      "poju-handoff-across-devices",
+      "poju-reconnect-after-interruption",
+      "poju-conversation-workspace"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E14",
+    "product": "Promptfoo",
+    "title": "Assertions and metrics",
+    "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view4",
+      "turn858843881view5",
+      "turn622578861view11"
+    ],
+    "read_scope": "deterministic/model-graded assertions, named metrics, repository MIT label",
+    "license_or_unknown": "MIT core; selected model providers separate",
+    "claims": [
+      "将JSON结构、内容约束和模型判断分开；支持自定义Python/JavaScript检查及命名指标。",
+      "用场景输入和真实返回比较方法改动；代码检查不能认证人生效果。"
+    ],
+    "mapped_skills": [
+      "poju-evaluate-skill-system",
+      "poju-test-agent-outcomes",
+      "poju-review-score-profiles"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E15",
+    "product": "Langfuse",
+    "title": "Online/offline eval and trace-to-dataset loop",
+    "url": "https://langfuse.com/docs/evaluation/overview",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view5",
+      "turn544044839view3"
+    ],
+    "read_scope": "evaluation overview and license exception from repository",
+    "license_or_unknown": "MIT except ee folders; hosted offering terms separate",
+    "claims": [
+      "线上轨迹、人工标注与自定义评分可转为离线数据集和版本实验。",
+      "每条得分绑定具体输入/产物/工具轨迹，满意度和真实采用另列。"
+    ],
+    "mapped_skills": [
+      "poju-evaluate-skill-system",
+      "poju-test-agent-outcomes",
+      "poju-review-outcomes"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E16",
+    "product": "Supabase Realtime",
+    "title": "Postgres Changes with row-level authorization",
+    "url": "https://supabase.com/docs/guides/realtime/postgres-changes",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn912293379view6",
+      "turn858843881view6"
+    ],
+    "read_scope": "RLS-enabled table/subscription and service_role warning; no license review",
+    "license_or_unknown": "Hosted API terms / component license not checked",
+    "claims": [
+      "可订阅数据库变更；RLS与身份配置必须在服务端正确实施。",
+      "实时通知用于更新界面，不替代事实版本、事件回放和断线后重查。"
+    ],
+    "mapped_skills": [
+      "poju-handoff-across-devices",
+      "poju-conversation-workspace",
+      "poju-orchestrate-skill-system"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E17",
+    "product": "Docxtemplater",
+    "title": "Generate editable Office files from templates",
+    "url": "https://docxtemplater.com/docs/get-started-node/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn692830769view5",
+      "turn372767253view3"
+    ],
+    "read_scope": "Node installation/template loading/generation; exact edition/module license not verified",
+    "license_or_unknown": "Core/paid-module licenses require separate verification",
+    "claims": [
+      "用模板与结构化数据生成可编辑Office文件，模板加载与填充单独处理。",
+      "成果需检查未填占位符、必需字段、语言、链接和用户修改；渲染/复核后交付。"
+    ],
+    "mapped_skills": [
+      "poju-deliver-next-step",
+      "poju-compose-personal-methods",
+      "poju-check-skill-handoff"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "E18",
+    "product": "PptxGenJS",
+    "title": "Editable slide and chart generation",
+    "url": "https://gitbrent.github.io/PptxGenJS/",
+    "kind": "official_documentation",
+    "tool_refs": [
+      "turn692830769view6",
+      "turn544044839view5"
+    ],
+    "read_scope": "feature/export docs and repository MIT label",
+    "license_or_unknown": "MIT core; fonts/images/templates licensed separately",
+    "claims": [
+      "可生成文本、表、图和图表等OOXML演示对象，导出pptx或buffer。",
+      "用数据生成可编辑页并做逐页排版/数值核验，不把一张截图当可编辑成果。"
+    ],
+    "mapped_skills": [
+      "poju-deliver-next-step",
+      "poju-explain-stage-progress",
+      "poju-ui-review"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "research_reference_only; not integrated or externally executed",
+    "revision_scope": "current page/branch read; no pinned source commit unless separately recorded",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_execution.json"
+  },
+  {
+    "id": "K01",
+    "product": "Google Workspace official gwscli",
+    "title": "官方CLI与嵌入Agent Skills",
+    "url": "https://developers.google.com/workspace/guides/workspace-cli?hl=en",
+    "kind": "official product/CLI guide",
+    "citation_ref": "turn902208688view0",
+    "read_scope": "官方指南的定位、账号前提、动态发现、skills安装、命令表、人审与headless限制段",
+    "claims": [
+      "Google支持的CLI是gwscli；提供动态命令发现、JSON输出、嵌入skills和敏感动作人审。"
+    ],
+    "license_or_unknown": "官方文档与商业服务；未取得二进制及其打包Skill正文，不能借用社区Apache许可",
+    "trigger": "获准账户内需要邮件、日历、资料或任务操作",
+    "call_pattern": "先按gwscli --help及具体动作--help/--schema发现当前参数；skills list/skills install仅为文档记录，未执行",
+    "inputs": [
+      "当前目标",
+      "Google Cloud项目及适用API/MCP服务",
+      "已完成的OAuth与最小服务范围",
+      "具体资源ID"
+    ],
+    "outputs": [
+      "动作当前schema",
+      "结构化结果",
+      "草稿/消息/日历等资源标识"
+    ],
+    "account_conditions": [
+      "实际Google账户与Cloud项目",
+      "用户/管理员访问政策",
+      "相应OAuth范围",
+      "敏感操作遵循宿主人审"
+    ],
+    "limits": [
+      "gwscli与社区gws不同",
+      "动态命令签名可变，不能硬编码旧参数",
+      "headless不能擅自开交互登录",
+      "未获取官方打包skills正文"
+    ],
+    "adoption_for_poju": "把命令发现、能力核验、输入版本和真实回执接到执行适配器。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K02",
+    "product": "community gws (googleworkspace/cli)",
+    "title": "社区仓库与Apache-2.0许可",
+    "url": "https://github.com/googleworkspace/cli/blob/main/README.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/LICENSE",
+      "https://github.com/googleworkspace/cli/blob/main/skills/gws-shared/SKILL.md"
+    ],
+    "kind": "repository and license",
+    "citation_ref": "turn259964264view0",
+    "read_scope": "README定位/skills章节；通过GitHub读取完整LICENSE和gws-shared，blob与SHA256核验留快照",
+    "claims": [
+      "仓库明确自称社区项目，不是Google官方支持产品。",
+      "本次所读仓库LICENSE为Apache-2.0；明确取得4份业务Skill、1份共同前提和许可原文。"
+    ],
+    "license_or_unknown": "Apache-2.0，保留许可、署名及改动说明；不自动涵盖Google服务和gwscli",
+    "trigger": "研究、改编已公开的具体操作方法",
+    "call_pattern": "读取只读快照；实际调用前核当前gws帮助与权限；本轮没有安装或执行",
+    "inputs": [
+      "固定源码文件",
+      "版本与哈希",
+      "项目需要的操作"
+    ],
+    "outputs": [
+      "可归因的上游操作参考",
+      "明确改编差异"
+    ],
+    "account_conditions": [
+      "运行另需gws二进制和适用账户",
+      "本次只读资料不接账号"
+    ],
+    "limits": [
+      "Skills声明依赖真实gws，不自带执行能力",
+      "上游推广star/issue等无关指令不采用",
+      "不得称Google官方支持"
+    ],
+    "adoption_for_poju": "只改编实际命令组织和输入输出，保留业务授权与本项目统一状态。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K03",
+    "product": "community gws Gmail",
+    "title": "线程回复与草稿步骤",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail-reply/SKILL.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail-send/SKILL.md"
+    ],
+    "kind": "open-source SKILL",
+    "citation_ref": "turn130093849view0",
+    "read_scope": "回复Skill完整2666 UTF-8字节已取；send正文已读但未列入4份主快照",
+    "claims": [
+      "回复帮助器以原消息ID和正文处理线程，可选择draft或dry-run；附加收件人和附件须显式处理。"
+    ],
+    "license_or_unknown": "Apache-2.0，回复文件git blob e3538827ecd0d81b9d717651bec130176e048ebf",
+    "trigger": "用户要求对某封真实邮件起草或获准回复",
+    "call_pattern": "gws gmail +reply --message-id <ID> --body <TEXT> --draft；dry-run只预览；移除draft会执行发送，未运行",
+    "inputs": [
+      "原消息ID",
+      "回复正文",
+      "明确的附加收件人/附件",
+      "已核账户和授权"
+    ],
+    "outputs": [
+      "同线程草稿或发送请求/回执"
+    ],
+    "account_conditions": [
+      "gws和Gmail授权",
+      "读取原线程权限",
+      "写草稿或发送对应范围"
+    ],
+    "limits": [
+      "draft仍会写远程草稿",
+      "dry-run不证明真实投递",
+      "默认引用原邮件，须核被引用敏感内容",
+      "此命令是gws而非gwscli"
+    ],
+    "adoption_for_poju": "用原线程、稿件版本和附件指纹接当前事项；回复前重查新消息，避免重复回应。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K04",
+    "product": "community gws Calendar",
+    "title": "空闲查询与创建日历事件",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar-insert/SKILL.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/skills/recipe-find-free-time/SKILL.md"
+    ],
+    "kind": "open-source SKILL and recipe",
+    "citation_ref": "turn130093849view2",
+    "read_scope": "insert完整1793字节已取；free-time recipe正文步骤已读",
+    "claims": [
+      "公开recipe先查询多日历free/busy再挑交集；insert使用起止时间、事件标题和可选参会者/Meet。"
+    ],
+    "license_or_unknown": "Apache-2.0，insert git blob dd2989d8cd738e3c8fe5335f49e4dc55d3a50f38",
+    "trigger": "需要安排真实会议或个人时段",
+    "call_pattern": "先gws calendar freebusy query；再按当前help构造gws calendar +insert，时间用带时区RFC3339；未执行",
+    "inputs": [
+      "已授权日历ID",
+      "时间窗口",
+      "开始/结束",
+      "参与者与会议目的"
+    ],
+    "outputs": [
+      "可见忙闲",
+      "新事件或明确失败"
+    ],
+    "account_conditions": [
+      "真实Calendar读权限",
+      "创建需写权限",
+      "对方忙闲数据仅在可访问范围"
+    ],
+    "limits": [
+      "无权读取不能声称对方空闲",
+      "日历创建不等对方接受或实际到会",
+      "recipe旧示例时间不能用于当前",
+      "本次没有实际日历查询"
+    ],
+    "adoption_for_poju": "纳入双方时区与共同容量，创建/接受/改期/取消/到会分层保存。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K05",
+    "product": "community gws workflow",
+    "title": "只读会前准备Skill",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-meeting-prep/SKILL.md",
+    "kind": "open-source SKILL",
+    "citation_ref": "turn259964264view5",
+    "read_scope": "完整1212字节、版本0.22.5已取并验blob",
+    "claims": [
+      "会前帮助器只读地提供下一场事件的参与者和描述，可指定日历及输出格式。"
+    ],
+    "license_or_unknown": "Apache-2.0，git blob f0edea82e4c23d7074668fa941f1256e477580df",
+    "trigger": "临近会议需要找回上下文和相关材料",
+    "call_pattern": "gws workflow +meeting-prep --calendar <ID>，未执行",
+    "inputs": [
+      "可读取日历",
+      "当前下场事件"
+    ],
+    "outputs": [
+      "下一事件、参与者、描述等会前资料"
+    ],
+    "account_conditions": [
+      "真实gws与授权Calendar读取"
+    ],
+    "limits": [
+      "不会代替获准读取所有链接文档",
+      "得到事件描述不代表已核每条承诺",
+      "本次只有源码读取"
+    ],
+    "adoption_for_poju": "把会前资料和原事项连接，交一个决策目标、必要问题及已有成果，避免重新访谈。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K06",
+    "product": "community gws workflow",
+    "title": "邮件到任务Skill",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-email-to-task/SKILL.md",
+    "kind": "open-source SKILL",
+    "citation_ref": "turn902208688view4",
+    "read_scope": "完整1264字节、版本0.22.5已取并验blob",
+    "claims": [
+      "以邮件ID为输入，把邮件主题作任务标题、片段作备注，向指定Tasks清单创建任务。"
+    ],
+    "license_or_unknown": "Apache-2.0，git blob bf9456d77622ecf3cae0d7544602b95ba3faeb13",
+    "trigger": "邮件中有本人认可且需要追踪的真实承诺",
+    "call_pattern": "gws workflow +email-to-task --message-id <ID> --tasklist <ID>，这是写操作，未执行",
+    "inputs": [
+      "邮件ID",
+      "本人认可任务",
+      "任务清单",
+      "时长与原承诺版本"
+    ],
+    "outputs": [
+      "新Tasks任务与来源关联"
+    ],
+    "account_conditions": [
+      "邮件读取与Tasks写权限",
+      "适用授权"
+    ],
+    "limits": [
+      "标题片段不是完整语义抽取",
+      "拒绝/休假邮件不可自动转本人任务",
+      "重复执行可能重复建任务，需要本项目去重"
+    ],
+    "adoption_for_poju": "先判断责任、动作、期限与总负担，沿源消息ID去重，再写任务；拒绝和自动回信不会自动加任务。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K07",
+    "product": "Smartlead",
+    "title": "AI Reply Agent具体审核流程",
+    "url": "https://helpcenter.smartlead.ai/en/articles/431-what-is-the-ai-reply-agent-and-how-does-it-work",
+    "kind": "official product operation guide",
+    "citation_ref": "turn902208688view5",
+    "read_scope": "完整97行操作文字；未观看视频",
+    "claims": [
+      "按目标、账户/客户/活动范围及类别配置；回复进入原线程草稿，可编辑、拒绝或接受发送。",
+      "手动预览与自动发送分开；本人已回复时不再出草稿；关闭期间的回复不补生成。"
+    ],
+    "license_or_unknown": "商业产品公开文档；未取得实现代码许可",
+    "trigger": "接收到活动中的真实新回复",
+    "call_pattern": "AI Team→AI Agents→My Agents→Reply Agents→Create；配置目标与范围；Master Inbox→Drafts by Agent审核",
+    "inputs": [
+      "线程上下文",
+      "目标",
+      "业务资料",
+      "类别范围",
+      "可选预约链接"
+    ],
+    "outputs": [
+      "原线程回复草稿",
+      "编辑/拒绝/接受发送状态"
+    ],
+    "account_conditions": [
+      "Smartlead账户与已连接邮箱",
+      "适用功能计划和活动权限"
+    ],
+    "limits": [
+      "自动模式不符合所有用户授权",
+      "上下文跨账户范围需隔离",
+      "发送倒计时撤销只在真正发出前有效"
+    ],
+    "adoption_for_poju": "把一轮草稿、当前线程与人工接管绑定，提供可编辑/拒绝控制，不沿用竞品默认自动权限。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K08",
+    "product": "Smartlead",
+    "title": "Master Inbox查找回复与跟进前复核",
+    "url": "https://helpcenter.smartlead.ai/en/articles/168-how-to-find-and-filter-replies-in-master-inbox",
+    "kind": "official operation/troubleshooting guide",
+    "citation_ref": "turn130093849view5",
+    "read_scope": "完整87行教程文字",
+    "claims": [
+      "按类别、邮箱、活动、客户、日期等过滤并读完整线程；归档/稍后处理另有入口。",
+      "不同套餐同步延迟不同，系统在发后续前再次检查邮箱回复。"
+    ],
+    "license_or_unknown": "商业产品公开文档；未取得实现代码",
+    "trigger": "回复没显示、要决定是否继续跟进",
+    "call_pattern": "Master Inbox→Inbox→筛选/清除筛选→Archived/Snoozed→完整线程；发送前重新检查",
+    "inputs": [
+      "邮箱",
+      "活动/客户",
+      "接收者",
+      "时间范围"
+    ],
+    "outputs": [
+      "找到的原线程或明确待核状态"
+    ],
+    "account_conditions": [
+      "连接邮箱仍有效",
+      "适用套餐可能存在轮询延迟"
+    ],
+    "limits": [
+      "界面未见不等未回复",
+      "供应商描述不证明本项目已有同样保护",
+      "不得因同步延迟自动连发"
+    ],
+    "adoption_for_poju": "沿消息事件核真实状态；跟进发出前检查新回复、拒绝、退订和当前授权。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K09",
+    "product": "Instantly",
+    "title": "AI Reply Agent设置与控制",
+    "url": "https://help.instantly.ai/en/articles/11774076-ai-reply-agent",
+    "kind": "official product operation guide",
+    "citation_ref": "turn902208688view6",
+    "read_scope": "已读设置、HITL/Autopilot、活动范围、预算、附件和Activity Feed等段",
+    "claims": [
+      "HITL模式审核草稿，自动模式按套餐可用；可限定活动、标签、功能和月度积分预算。",
+      "附件失败会保留待审草稿；已发附件避免无请求重复发送；人工接管和需要复核在事件流可见。"
+    ],
+    "license_or_unknown": "商业产品公开文档；无闭源实现许可",
+    "trigger": "收到真实回复或已明确授权的跟进事件",
+    "call_pattern": "Agents→Create→AI Reply Agent→HITL→限定活动与邮箱→提供已核背景→检查Activity Feed",
+    "inputs": [
+      "原线程",
+      "业务资料",
+      "允许范围",
+      "预算",
+      "附件规则",
+      "可选日历"
+    ],
+    "outputs": [
+      "草稿/需复核/已发送状态",
+      "活动日志与消耗"
+    ],
+    "account_conditions": [
+      "Instantly账户和相应计划",
+      "邮箱与日历分别连接",
+      "有效积分"
+    ],
+    "limits": [
+      "生成草稿也消耗积分，不以发送才算成本",
+      "供应商示例业绩不能复制成我方承诺",
+      "本项目不自动照搬对负面回复继续追发或固定缺席追催"
+    ],
+    "adoption_for_poju": "后台按事项限范围和预算；敏感附件、信息不足、版本变化转复核，保留用户接管。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K10",
+    "product": "Instantly",
+    "title": "Unibox人审、线程归属与停止跟进",
+    "url": "https://help.instantly.ai/en/articles/6576561-how-to-manage-unibox-best-practices-for-replying-to-leads",
+    "kind": "official product operation guide",
+    "citation_ref": "turn130093849view6",
+    "read_scope": "完整线程、计划限制、Attach Lead、阻止名单与同步限制段",
+    "claims": [
+      "可检索过滤、读线程、编辑回复、备注、提醒、转序列与阻止联系。",
+      "其他地址回信可Attach Lead到原联系人来停止跟进；删除会话不等停止活动，部分UI状态不回写原邮箱。"
+    ],
+    "license_or_unknown": "商业产品公开文档；无实现许可",
+    "trigger": "回复从其他地址到达、被误归活动、需要停止联系",
+    "call_pattern": "Others→原回复→Attach Lead→原联系人；需要停止联系用Blocklist/移除活动而非仅删会话",
+    "inputs": [
+      "原联系人",
+      "真实回信",
+      "活动和邮箱身份",
+      "停止/跟进选择"
+    ],
+    "outputs": [
+      "正确归属的会话",
+      "明确联系人状态",
+      "抑制联系记录"
+    ],
+    "account_conditions": [
+      "已连接邮箱",
+      "部分套餐仅预览需回原邮箱回复"
+    ],
+    "limits": [
+      "低置信归属可能按最近联系活动回退，需要复核",
+      "Unibox删除与读状态不等原邮箱同步",
+      "不应自动扩大相关对象名单"
+    ],
+    "adoption_for_poju": "跨地址回复必须先确认归属；对方拒绝/退订时停止相关序列，保留原始回执而非只隐藏界面。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K11",
+    "product": "Instantly / Newlead case",
+    "title": "Newlead第一方客户案例文字",
+    "url": "https://instantly.ai/case-studies/newlead",
+    "kind": "vendor-published customer/founder account",
+    "citation_ref": "turn902208688view7",
+    "read_scope": "网页操作叙述与Max Erikstedt署名文字；未独立审财务，未观看视频",
+    "claims": [
+      "案例叙述将独立客户工作区、文案A/B、快速处理感兴趣回复、休假子序列和机会追踪连接起来。"
+    ],
+    "license_or_unknown": "客户案例受版权保护；只留短改写与链接，不复制整篇",
+    "trigger": "学习成熟团队怎样把发送接到回复和机会运营",
+    "call_pattern": "按客户隔离工作区→定义受众与文案试验→集中处理意向回复→OOO分支→追机会阶段",
+    "inputs": [
+      "有边界的客户需求",
+      "活动与回复记录",
+      "运营处理容量"
+    ],
+    "outputs": [
+      "团队采用的完整操作链案例"
+    ],
+    "account_conditions": [
+      "供应商和客户使用情境，不是本项目账户"
+    ],
+    "limits": [
+      "数字为供应商/客户自述，非独立因果验证",
+      "页面标题与About有客户/代理主体混用；收益不可归给所有使用者",
+      "不能据此预测本项目回复率或收入"
+    ],
+    "adoption_for_poju": "借鉴工作区隔离、分支与机会追踪；不采用发送量和收入作为个人成长通用指标。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K12",
+    "product": "Google Workspace official MCP",
+    "title": "官方远程MCP服务配置",
+    "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "kind": "official integration guide",
+    "citation_ref": "turn863336993view0",
+    "read_scope": "官方定位、前提、个人与多用户配置、API/MCP服务区分段",
+    "claims": [
+      "各Workspace产品有各自远程MCP服务；请求继承账户权限和组织治理。",
+      "个人模式与多用户配置不同；Classroom及Universal Search有开发预览边界。"
+    ],
+    "license_or_unknown": "官方服务文档；服务接入不等获得其内部源码许可",
+    "trigger": "项目需要正式连接用户自己的邮件、日历和文档",
+    "call_pattern": "按官方指南配置Cloud项目、AI-agent OAuth客户端和所需服务，再由支持MCP的宿主发现工具；本轮未配置",
+    "inputs": [
+      "实际Cloud项目",
+      "适用OAuth客户端",
+      "用户同意范围",
+      "选定产品服务"
+    ],
+    "outputs": [
+      "经授权可发现的真实工具与结构化结果"
+    ],
+    "account_conditions": [
+      "真实账户与管理员政策",
+      "相应服务启用",
+      "宿主支持适用OAuth"
+    ],
+    "limits": [
+      "个人一次授权不能覆盖未来所有用户",
+      "产品源码与远程API接入分别管理",
+      "预览功能不能一概称普遍可用"
+    ],
+    "adoption_for_poju": "对每个执行步骤记录能力、范围和回执；可复用正式服务，避免把全部底层集成都自建。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "L01",
+    "title": "Habit Agent overview",
+    "url": "https://help.reclaim.ai/en/articles/17124978-habit-agent-overview-automate-recurring-routines",
+    "ref_id": "turn115901067view1",
+    "kind": "official_help",
+    "product": "Reclaim 2.0",
+    "claims": [
+      "可设置可移动时间窗、理想与最短时长，并先预览日历变化。",
+      "超载时可移动、缩短、移除或显式冲突；删除某次会重排，取消该次应Skip；手动移动会锁定。"
+    ],
+    "read_scope": "2026-10-08 的2.0正文，含创建、规则、冲突、跳过与锁定",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L02",
+    "title": "Tasks and MCP scheduling operations",
+    "url": "https://help.reclaim.ai/en/articles/16558552-tasks-overview-decide-what-to-work-on-when",
+    "ref_id": "turn115901067view2",
+    "kind": "official_help",
+    "product": "Reclaim 2.0",
+    "claims": [
+      "2.0默认在已保护工作块中推荐Relevant Now/At Risk任务，不再每条任务自动建独立事件。",
+      "官方MCP为https://mcp.reclaim.ai，变更进入Preview Mode；缓冲与会议负荷保护另有规则。"
+    ],
+    "read_scope": "Tasks正文及MCP、Buffer、Overload 2.0正文",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [
+      {
+        "url": "https://help.reclaim.ai/en/articles/17507556-mcp-overview-use-reclaim-in-your-ai-tools",
+        "ref_id": "turn165536921view0"
+      },
+      {
+        "url": "https://help.reclaim.ai/en/articles/17125050-buffer-agent-overview-auto-schedule-travel-time-meeting-prep-and-breaks",
+        "ref_id": "turn165536921view2"
+      },
+      {
+        "url": "https://help.reclaim.ai/en/articles/17124996-defend-meeting-overload-agent-overview-limit-time-spent-in-meetings",
+        "ref_id": "turn165536921view1"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L03",
+    "title": "Auto-scheduling and Rescheduling",
+    "url": "https://help.sunsama.com/docs/usage-guides/timeboxing/timeboxing-auto-scheduling/",
+    "ref_id": "turn242386284view2",
+    "kind": "official_help",
+    "product": "Sunsama",
+    "claims": [
+      "按工作时间与阻塞事件找可用时段，使用任务剩余计划时长。",
+      "支持拆分、间隔和重排；当前日不排已过去时间。"
+    ],
+    "read_scope": "官方操作文档正文；非内部求解算法",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L04",
+    "title": "Use Sunsama from Other AI Apps (MCP)",
+    "url": "https://help.sunsama.com/docs/ai/mcp/",
+    "ref_id": "turn242386284view1",
+    "kind": "official_integration",
+    "product": "Sunsama",
+    "claims": [
+      "官方公开HTTP MCP地址https://api.sunsama.com/mcp。",
+      "连接后可自然语言查看计划、添加任务和查看日历，需账户登录授权。"
+    ],
+    "read_scope": "官方连接与配置说明；未调用服务",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L05",
+    "title": "Todoist API v1",
+    "url": "https://developer.todoist.com/api/v1/",
+    "ref_id": "turn696488769view2",
+    "kind": "official_api",
+    "product": "Todoist",
+    "claims": [
+      "任务接口包含项目/父任务、due、duration、deadline等字段。",
+      "tmp- ID尚未同步不能作为真实服务器ID；忽略X-Request-Id，Sync命令使用UUID防重复。"
+    ],
+    "read_scope": "官方API介绍、临时ID/Request IDs及任务创建更新字段；未通读全部20,564行",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L06",
+    "title": "Visual AI planner",
+    "url": "https://www.tiimoapp.com/",
+    "ref_id": "turn696488769view3",
+    "kind": "official_product",
+    "product": "Tiimo",
+    "claims": [
+      "公开体验含可视时间线、任务倒计时、桌面组件和文字/语音AI拆解估时。",
+      "平台列有iOS、iPadOS、watchOS、Android与Web。"
+    ],
+    "read_scope": "官网公开产品说明；未见内部算法、SDK或已核公开许可",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L07",
+    "title": "fsrs-rs optimizer and scheduler",
+    "url": "https://github.com/open-spaced-repetition/fsrs-rs",
+    "ref_id": "turn242386284view4",
+    "kind": "open_source",
+    "product": "FSRS",
+    "claims": [
+      "Rust实现可由已有MemoryState、间隔天数和目标保持率给下一复习状态。",
+      "可从真实复习日志优化参数；不等于本人已掌握或迁移到现实任务。"
+    ],
+    "read_scope": "README、调度与日志优化示例；未编译复现",
+    "license_or_unknown": "BSD-3-Clause（仓库当前标示；采用时固定提交并保留许可）",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L08",
+    "title": "Deck options: FSRS and workload",
+    "url": "https://docs.ankiweb.net/manual/deck-options",
+    "ref_id": "turn510251424view9",
+    "kind": "official_manual",
+    "product": "Anki",
+    "claims": [
+      "FSRS目标保持率与复习负担有取舍，提供工作量模拟。",
+      "遗忘应按Again记录，不应当Hard；更改参数是否立即重排可选。"
+    ],
+    "read_scope": "FSRS、Desired Retention、参数/重排与Simulator正文；非整个Anki手册",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L09",
+    "title": "A Trainable Spaced Repetition Model for Language Learning",
+    "url": "https://research.duolingo.com/papers/settles.acl16.pdf",
+    "ref_id": "turn950020594view3",
+    "kind": "primary_paper",
+    "product": "Duolingo HLR",
+    "claims": [
+      "2016年论文提出半衰期回归，用学习历史估计词/概念记忆并安排复习。",
+      "它的语言回忆预测与学习活动结果不能转换成本产品人生改善率。"
+    ],
+    "read_scope": "已打开11页论文；主要读取摘要、系统与模型结构，未独立复现",
+    "license_or_unknown": "论文著作权ACL；此处仅机制转述，未复制原文或确认代码许可",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L10",
+    "title": "How it works",
+    "url": "https://www.focusmate.com/how-it-works/",
+    "ref_id": "turn510251424view2",
+    "kind": "official_help",
+    "product": "Focusmate",
+    "claims": [
+      "预约时段、真人搭档开场说明任务、安静各自工作、结尾互报完成。",
+      "官方要求摄像头可见，提供25/50/75分钟场次。"
+    ],
+    "read_scope": "官方操作及FAQ正文；页面当时含第三方故障提示，不据此永久判不可用",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L11",
+    "title": "Magic ToDo",
+    "url": "https://goblin.tools/ToDo",
+    "ref_id": "turn510251424view3",
+    "kind": "official_product_help",
+    "product": "Goblin Tools",
+    "claims": [
+      "可将任务拆成子步骤，按用户觉得困难程度调拆分密度。",
+      "支持估时、编辑、重排、导出及跨设备同步等操作入口。"
+    ],
+    "read_scope": "公开页面帮助文字；未读取模型代码或实际提交任务",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L12",
+    "title": "Taskmaster",
+    "url": "https://goblin.tools/TaskMaster",
+    "ref_id": "turn950020594view5",
+    "kind": "official_product_help",
+    "product": "Goblin Tools",
+    "claims": [
+      "逐个呈现任务，计时器基于估时；可完成、再拆分或获取下一任务建议。",
+      "建议可结合截止、类别和一天中的时点。"
+    ],
+    "read_scope": "公开页面帮助全文；未调用在线AI",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L13",
+    "title": "Creating and Completing Goals",
+    "url": "https://help.finchcare.com/hc/en-us/articles/37779940291213-Creating-and-Completing-Goals",
+    "ref_id": "turn950020594view6",
+    "kind": "official_help",
+    "product": "Finch",
+    "claims": [
+      "用户设目标、频率与通知，完成后得到虚拟奖励。",
+      "任何目标可暂停、推迟或编辑，历史补录不等于客观验证。"
+    ],
+    "read_scope": "官方创建/完成/暂停说明全文",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L14",
+    "title": "Practice and chat-based roleplays",
+    "url": "https://support.yoodli.ai/en/articles/9550465-practice-with-yoodli",
+    "ref_id": "turn242386284view5",
+    "kind": "official_help",
+    "product": "Yoodli",
+    "claims": [
+      "情境/角色/面试问题驱动模拟，停止后保存记录并获得反馈；支持屏幕示范及本人复做。",
+      "另有文字实时对话模式，保留转录和反馈；官方注明并非长篇邮件回复练习。"
+    ],
+    "read_scope": "2026-08-27 Practice及2026-07-07 Chat正文；未实机测评",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [
+      {
+        "url": "https://support.yoodli.ai/en/articles/15862405-create-chat-based-roleplays",
+        "ref_id": "turn242386284view6"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L15",
+    "title": "Everyday mental health support",
+    "url": "https://www.wysa.com/",
+    "ref_id": "turn115901067view0",
+    "kind": "official_product",
+    "product": "Wysa",
+    "claims": [
+      "公开定位包含自助、转介、持续跟进和人类监督。",
+      "公开说明其不处理医疗急症、不提供医疗或临床建议；我们只参考支持与转介分工。"
+    ],
+    "read_scope": "官网公开服务定位与边界；未读本轮全部临床论文，不采用官网数字证明效果",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L16",
+    "title": "Care calendar and support coordination",
+    "url": "https://lotsahelpinghands.com/",
+    "ref_id": "turn790175960view2",
+    "kind": "official_product",
+    "product": "Lotsa Helping Hands",
+    "claims": [
+      "共享照护日历让人认领送餐、接送等具体任务，并配公告和支持消息。",
+      "面向照护者、亲友、志愿者和新父母。"
+    ],
+    "read_scope": "官网功能与角色说明；未见公开API或开源实现",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L17",
+    "title": "Habitica source and license",
+    "url": "https://github.com/HabitRPG/habitica",
+    "ref_id": "turn790175960view5",
+    "kind": "open_source",
+    "product": "Habitica",
+    "claims": [
+      "将习惯/任务与角色扮演奖励连接；可以研究状态与任务操作实现。",
+      "代码GPLv3；HabitRPG素材CC-BY-NC-SA3.0、BrowserQuest素材CC-BY-SA3.0，不能视为同一商业复用许可。"
+    ],
+    "read_scope": "README与LICENSE正文；未运行项目",
+    "license_or_unknown": "代码GPLv3；两类素材许可分别适用",
+    "related_sources": [
+      {
+        "url": "https://github.com/HabitRPG/habitica/blob/develop/LICENSE",
+        "ref_id": "turn242386284view3"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L18",
+    "title": "Khan Academy tutor and teaching assistant",
+    "url": "https://www.khanmigo.ai/",
+    "ref_id": "turn950020594view4",
+    "kind": "official_product",
+    "product": "Khanmigo",
+    "claims": [
+      "对学习者采用引导求解，教师侧可准备目标、题目与量规等。",
+      "公开列出地区、账户与未成年人接入条件，不能默认全球用户可直接接入。"
+    ],
+    "read_scope": "官网功能与FAQ；未查内部提示词或SDK，不采用营销比较断言",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "O01",
+    "title": "Apollo People API Search",
+    "url": "https://docs.apollo.io/reference/people-api-search",
+    "kind": "API documentation",
+    "product": "Apollo",
+    "citation_ref": "turn976604246view1",
+    "claims": [
+      "职位/资历等筛选可找人；搜索结果不含邮箱或电话，需另调用enrichment。"
+    ],
+    "read_scope": "打开官方接口文档，重点L19–40",
+    "license_or_unknown": "商业API；未取得服务代码许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O02",
+    "title": "Clay Waterfalls",
+    "url": "https://university.clay.com/docs/building-a-data-waterfall",
+    "kind": "product workflow documentation",
+    "product": "Clay",
+    "citation_ref": "turn976604246view2",
+    "claims": [
+      "按预定次序调用信息提供商，可调顺序和运行条件，保留成功提供商；可避免重复补全。"
+    ],
+    "read_scope": "官方操作步骤L97–123",
+    "license_or_unknown": "商业产品文档；不得把网页可读误作代码可复制",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O03",
+    "title": "Smartlead sample webhook payloads",
+    "url": "https://helpcenter.smartlead.ai/en/articles/403-how-to-test-a-smartlead-webhook-with-sample-payloads",
+    "kind": "API/event documentation",
+    "product": "Smartlead",
+    "citation_ref": "turn976604246view3",
+    "claims": [
+      "区分发送、回复、退订、退信等事件；样例载荷标is_test，测试成功只证明端点接受样例。"
+    ],
+    "read_scope": "全文91行；重点事件与is_test",
+    "license_or_unknown": "商业API文档；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O04",
+    "title": "Google Email sender guidelines",
+    "url": "https://support.google.com/mail/answer/81126?hl=en",
+    "kind": "provider requirements",
+    "product": "Gmail",
+    "citation_ref": "turn976604246view4",
+    "claims": [
+      "Gmail明确认证、DNS/TLS、投诉等要求。认证并不保证进入收件箱或获得回复。"
+    ],
+    "read_scope": "官方指南的全发送者与批量发送者要求段",
+    "license_or_unknown": "公开操作标准；未复用实现代码",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O05",
+    "title": "Gmail API Create and send email messages",
+    "url": "https://developers.google.com/workspace/gmail/api/guides/sending",
+    "kind": "API guide",
+    "product": "Gmail API",
+    "citation_ref": "turn420499242view0",
+    "claims": [
+      "支持由草稿发送或直接发送；MIME消息需base64url编码。可把可审阅草稿与发送回执分层。"
+    ],
+    "read_scope": "发送步骤L93–105与官方方法入口",
+    "license_or_unknown": "官方API文档；示例许可需采代码前核对",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O06",
+    "title": "Nylas notification reference",
+    "url": "https://developer.nylas.com/docs/reference/notifications/",
+    "kind": "API/event reference",
+    "product": "Nylas",
+    "citation_ref": "turn420499242view1",
+    "claims": [
+      "可区分授权过期、发送成功/失败、退信、回复与日历事件；具体可用事件依账户和服务类型。"
+    ],
+    "read_scope": "通知目录L15–87",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O07",
+    "title": "Cal.com Create a booking API v2",
+    "url": "https://cal.com/docs/api-reference/v2/bookings/create-a-booking",
+    "kind": "API documentation",
+    "product": "Cal.com",
+    "citation_ref": "turn420499242view2",
+    "claims": [
+      "创建需UTC开始时间、参会者时区及当前API版本；取消、改期、缺席有独立字段/接口。"
+    ],
+    "read_scope": "创建、响应与头字段；另用turn797095823view2定位",
+    "license_or_unknown": "商业服务API；与cal.diy源代码许可分别核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O08",
+    "title": "Cal.com Webhooks",
+    "url": "https://cal.com/features/webhooks",
+    "kind": "product/event documentation",
+    "product": "Cal.com",
+    "citation_ref": "turn579565061view6",
+    "claims": [
+      "预约创建、改期、取消、未到会等事件可回传；签名使用HMAC-SHA256；测试与真实回传分开。"
+    ],
+    "read_scope": "全文88行",
+    "license_or_unknown": "公开机制；未复制闭源服务实现",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O09",
+    "title": "cal.diy LICENSE",
+    "url": "https://raw.githubusercontent.com/calcom/cal.diy/main/LICENSE",
+    "kind": "source license",
+    "product": "cal.diy",
+    "citation_ref": "turn104364887view0",
+    "claims": [
+      "本次calcom/cal.com的许可证链接跳至cal.diy；该特定文件显示MIT，保留版权和许可。"
+    ],
+    "read_scope": "完整19行许可证",
+    "license_or_unknown": "MIT，仅对所读cal.diy路径，不泛化成所有Cal.com组件",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O10",
+    "title": "HubSpot CRM Meetings guide",
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/crm/activities/meetings/guide",
+    "kind": "API documentation",
+    "product": "HubSpot",
+    "citation_ref": "turn420499242view4",
+    "claims": [
+      "会议记录可关联联系人/公司/交易；结果区分计划、完成、改期、缺席、取消。写入completed本身不证明到会。"
+    ],
+    "read_scope": "创建、属性及turn797095823view3结果字段",
+    "license_or_unknown": "商业API文档；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O11",
+    "title": "Greenhouse Job Board API",
+    "url": "https://docs.greenhouse.io/job-board.html",
+    "kind": "API documentation",
+    "product": "Greenhouse",
+    "citation_ref": "turn420499242view5",
+    "claims": [
+      "公开职位可JSON读取；申请提交POST需该雇主Job Board API key，不是任意求职者的通用投递权。"
+    ],
+    "read_scope": "读取职位、验证与提交段",
+    "license_or_unknown": "商业招聘API；未复用实现",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O12",
+    "title": "Ashby Job Postings API",
+    "url": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "kind": "API documentation",
+    "product": "Ashby",
+    "citation_ref": "turn420499242view6",
+    "claims": [
+      "可读取已发布职位、地区、工作方式、申请URL，薪酬字段可选。搜索命中不等于候选人符合资格。"
+    ],
+    "read_scope": "全文194行；请求与响应字段",
+    "license_or_unknown": "商业招聘API；未复用实现",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O13",
+    "title": "Attio REST API overview",
+    "url": "https://docs.attio.com/rest-api/overview",
+    "kind": "API documentation",
+    "product": "Attio",
+    "citation_ref": "turn579565061view0",
+    "claims": [
+      "公开JSON/HTTPS API提供记录、属性、引用、任务与事件接口导航，适合关系—事项关联。"
+    ],
+    "read_scope": "全文121行",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O14",
+    "title": "Attio Configuring webhooks",
+    "url": "https://docs.attio.com/rest-api/guides/webhooks",
+    "kind": "API/event documentation",
+    "product": "Attio",
+    "citation_ref": "turn104364887view5",
+    "claims": [
+      "可订阅记录等变化，API或设置页创建；按目标变化推送适合做状态更新，仍需鉴权去重。"
+    ],
+    "read_scope": "创建、过滤与接收指导",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O15",
+    "title": "Fireflies API introduction",
+    "url": "https://docs.fireflies.ai/getting-started/introduction",
+    "kind": "API documentation",
+    "product": "Fireflies",
+    "citation_ref": "turn579565061view1",
+    "claims": [
+      "GraphQL可取所需会议信息，也支持上传会议音频；仅能在已获授权的数据范围使用。"
+    ],
+    "read_scope": "全文149行，重点GraphQL介绍",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O16",
+    "title": "Fireflies Webhooks V2",
+    "url": "https://docs.fireflies.ai/graphql-api/webhooks-v2",
+    "kind": "API/event documentation",
+    "product": "Fireflies",
+    "citation_ref": "turn104364887view4",
+    "claims": [
+      "转写就绪与总结就绪独立；更新重发用reprocessed_at排序，签名校验并避免重试覆盖新版本。"
+    ],
+    "read_scope": "全文456行；生命周期、变更重发和认证段",
+    "license_or_unknown": "商业API文档；未核示例代码许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O17",
+    "title": "Docusign request a signature by email",
+    "url": "https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-email-remote/",
+    "kind": "API guide",
+    "product": "Docusign",
+    "citation_ref": "turn579565061view2",
+    "claims": [
+      "以收件人、文件、签署位置和OAuth创建签署请求；请求发出不等于完成签署或实际履约。"
+    ],
+    "read_scope": "所需输入、OAuth、信封创建与回执段",
+    "license_or_unknown": "商业API；示例代码许可未单独核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O18",
+    "title": "Open LeadFlow README",
+    "url": "https://github.com/RobertIonutF/open-leadflow",
+    "kind": "repository README",
+    "product": "Open LeadFlow",
+    "citation_ref": "turn579565061view3",
+    "claims": [
+      "入站捕获→资格评估→CRM/日历适配器；默认mock，v1没有自动发送，不能当已成熟冷邮件工具。"
+    ],
+    "read_scope": "README功能、结构、运行和生产说明；未审实现正文",
+    "license_or_unknown": "README标MIT，LICENSE原文获取失败；采代码前再核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O19",
+    "title": "Teal Leveraging Job Tracker Tools",
+    "url": "https://help.tealhq.com/en/articles/9525013-leveraging-your-job-tracker-tools",
+    "kind": "product workflow documentation",
+    "product": "Teal",
+    "citation_ref": "turn579565061view5",
+    "claims": [
+      "职位绑定笔记、联系人、所用简历和随阶段变化的邮件模板/清单，减少脱离阶段的重复求职建议。"
+    ],
+    "read_scope": "全文98行",
+    "license_or_unknown": "产品文档；页面Intercom脚本许可不等于Teal产品许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O20",
+    "title": "Teal Contacts Tracker",
+    "url": "https://help.tealhq.com/en/articles/9509581-getting-started-contacts-tracker",
+    "kind": "product workflow documentation",
+    "product": "Teal",
+    "citation_ref": "turn104364887view3",
+    "claims": [
+      "联系人保留联系目标、状态、跟进日期，并关联正在申请职位；通讯录条数不等于已得到支持。"
+    ],
+    "read_scope": "全文70行",
+    "license_or_unknown": "产品文档；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O21",
+    "title": "LeadFlow cold email candidate",
+    "url": "https://tryleadflow.ai/",
+    "kind": "candidate product page",
+    "product": "LeadFlow (tryleadflow.ai)",
+    "citation_ref": "turn891437186search0",
+    "claims": [
+      "与描述匹配的候选声称个性化、回复分类、统一收件箱、CRM交接；尚不能确认就是用户所指同名产品。"
+    ],
+    "read_scope": "父上下文检索摘要；本代理正文打开502",
+    "license_or_unknown": "闭源/许可未知；候选信息，不作内部技术证据",
+    "checked_date": "2026-11-30",
+    "verification_status": "candidate_search_only",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "S01",
+    "title": "USAJOBS Search jobs API",
+    "url": "https://developer.usajobs.gov/api-reference/get-api-search",
+    "product": "USAJOBS",
+    "kind": "official_api",
+    "citation_ref": "turn626678328view1",
+    "claims": [
+      "API key读取当前岗位并按地点、职位和条件过滤；搜索不是投递，也不确认本人资格。"
+    ],
+    "read_scope": "认证、查询参数和返回说明；未申请API key或运行账户",
+    "license_or_unknown": "公开服务API条款；未拷贝实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S02",
+    "title": "Actual Budget API",
+    "url": "https://actualbudget.org/docs/api/",
+    "product": "Actual Budget",
+    "kind": "official_api",
+    "citation_ref": "turn626678328view2",
+    "claims": [
+      "正式Node客户端以本地预算副本工作，不是任意HTTP预算API；可导入/导出并核预算版本。"
+    ],
+    "read_scope": "API定位、连接、预算授权和稳定错误码；未连接用户预算",
+    "license_or_unknown": "MIT核心；账户/数据另核",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S03",
+    "title": "OpenAlex query filters",
+    "url": "https://help.openalex.org/api/filtering/",
+    "product": "OpenAlex",
+    "kind": "official_api",
+    "citation_ref": "turn626678328view3",
+    "claims": [
+      "可按作品字段与来源过滤，需保留查询、实体ID、时间和检索范围；元数据命中不算全文核读。"
+    ],
+    "read_scope": "过滤语法、示例和字段目录",
+    "license_or_unknown": "OpenAlex数据CC0；论文正文许可另核",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S04",
+    "title": "OpenAlex data pipeline and license",
+    "url": "https://help.openalex.org/data/how-its-built/",
+    "product": "OpenAlex",
+    "kind": "official_data_documentation",
+    "citation_ref": "turn485672961view3",
+    "claims": [
+      "按DOI等合并作品并消歧作者，资料每日变化；数据CC0不等于所链接全文也可自由复制。"
+    ],
+    "read_scope": "完整How it is built页面；未复现数据库",
+    "license_or_unknown": "CC0 metadata",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S05",
+    "title": "Docassemble guided interviews and document assembly",
+    "url": "https://docassemble.org/",
+    "product": "Docassemble",
+    "kind": "official_product",
+    "citation_ref": "turn476655019view1",
+    "claims": [
+      "Python/YAML依赖驱动追问可生成可编辑文档，并通过API接入；只问取得当前成果必要的变量。"
+    ],
+    "read_scope": "功能、条件依赖访谈、API与许可；未部署服务",
+    "license_or_unknown": "MIT code; CC BY 3.0 docs",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S06",
+    "title": "DoWhy causal inference workflow",
+    "url": "https://github.com/py-why/dowhy",
+    "product": "DoWhy",
+    "kind": "official_repository",
+    "citation_ref": "turn476655019view2",
+    "claims": [
+      "明确模型、识别、估计与反驳的不同步骤；没有满足假设的数据不能由因果图自动确认个人效果。"
+    ],
+    "read_scope": "README方法和许可说明；未运行估计",
+    "license_or_unknown": "MIT",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S07",
+    "title": "Simpler.Grants.gov developers",
+    "url": "https://simpler.grants.gov/developers",
+    "product": "Simpler.Grants.gov",
+    "kind": "official_api",
+    "citation_ref": "turn485672961view1",
+    "claims": [
+      "当前可查询机会和详情，不能通过API申请或写入机会；需API key并服从现行限流。"
+    ],
+    "read_scope": "全文当前能力、限制和开发入口；旧Grants Search2页面两次超时未作全文核读",
+    "license_or_unknown": "官方API使用条款；未复制实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S08",
+    "title": "Loomio proposals and recorded outcomes",
+    "url": "https://www.loomio.com/docs/en/user_manual/polls/intro_to_decisions",
+    "product": "Loomio",
+    "kind": "official_product_help",
+    "citation_ref": "turn485627585view3",
+    "claims": [
+      "把讨论、提案、理由和结果分开保存，投票结束后需要明确结果及下一步；不能把多数同意等同客观正确。"
+    ],
+    "read_scope": "由旧Outcome链接跳转的现行提案帮助及检索到的Outcome说明；未操作团队",
+    "license_or_unknown": "流程参照；代码许可本轮未核",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S09",
+    "title": "US20260065233A1 Automated scheduling of meetings",
+    "url": "https://patents.google.com/patent/US20260065233A1/en",
+    "product": "meeting scheduling patent disclosure",
+    "kind": "patent_publication",
+    "citation_ref": "turn259233597view1",
+    "claims": [
+      "公开文本说明将邮件意图、参与者可用性、时段偏好与日期代价联动；提醒设计者把冲突和重排独立处理。"
+    ],
+    "read_scope": "书目信息、摘要、调度描述与主权利要求1；不是全部专利族或自由实施分析",
+    "license_or_unknown": "专利公开文本不是实施许可；本轮程序未采用其具体评分/重排实现",
+    "verification_status": "primary_publication_sections_read",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S10",
+    "title": "US20120322043A1 Adaptively-spaced repetition learning",
+    "url": "https://patents.google.com/patent/US20120322043A1/en",
+    "product": "adaptive learning patent disclosure",
+    "kind": "patent_publication",
+    "citation_ref": "turn485627585view0",
+    "claims": [
+      "公开方案将实际回答、复习间隔与可用学习片段相连；本项目只作为技术背景，不移用其效果承诺。"
+    ],
+    "read_scope": "书目信息、Definitions/Description中可变时段和回答反馈机制；未逐项审完全部权利要求",
+    "license_or_unknown": "公开披露不是实施许可；实际算法另取已核许可FSRS或正式接口",
+    "verification_status": "primary_publication_sections_read",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S11",
+    "title": "Gmail push notifications",
+    "url": "https://developers.google.com/workspace/gmail/api/guides/push",
+    "product": "Gmail API",
+    "kind": "official_api",
+    "citation_ref": "turn109074132view0",
+    "claims": [
+      "Pub/Sub事件携带邮箱historyId，需查历史取变化；watch会过期需续订，通知不是邮件正文或人类回复。"
+    ],
+    "read_scope": "watch、续订、Pub/Sub载荷和history.list衔接；未部署订阅",
+    "license_or_unknown": "官方API文档；代码示例未移植",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S12",
+    "title": "Google Calendar Freebusy query",
+    "url": "https://developers.google.com/workspace/calendar/api/v3/reference/freebusy/query",
+    "product": "Google Calendar",
+    "kind": "official_api",
+    "citation_ref": "turn109074132view1",
+    "claims": [
+      "可返回各日历busy区间与局部错误；某个日历查询失败不能当成空闲。"
+    ],
+    "read_scope": "请求、scope、RFC3339时间、响应和错误；未连接日历",
+    "license_or_unknown": "官方API文档；未移植实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S13",
+    "title": "WCAG 2.2",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "product": "W3C WCAG",
+    "kind": "official_standard",
+    "citation_ref": "turn109074132view2",
+    "claims": [
+      "可访问验收应回到可操作界面、焦点、文本与输入帮助，而不只是宣称支持多语言或语音。"
+    ],
+    "read_scope": "摘要与相关输入/操作原则定位；未做完整产品符合性审计",
+    "license_or_unknown": "W3C文档许可；本轮仅转述验收原则",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S14",
+    "title": "FSRS Rust inference source snapshot",
+    "url": "https://github.com/open-spaced-repetition/fsrs-rs/blob/e5d5a43b76df4fcc550247203ac53627d0720599/src/inference.rs",
+    "product": "FSRS",
+    "kind": "licensed_source_file",
+    "claims": [
+      "本轮保存明确提交的完整推断文件及BSD许可；该文件引用同仓库模型、数据与训练模块，不是独立可运行crate。"
+    ],
+    "read_scope": "完整文件取得；复核MemoryState、推断和依赖边界，未逐个测试或编译全部函数",
+    "license_or_unknown": "BSD-3-Clause",
+    "verification_status": "file_downloaded_and_selected_code_reviewed",
+    "git_blob_sha": "ae38a683ca180fcd3b0f6689f41442094daf636c",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S15",
+    "title": "Actual Budget API entry source snapshot",
+    "url": "https://github.com/actualbudget/actual/blob/master/packages/api/index.ts",
+    "product": "Actual Budget",
+    "kind": "licensed_source_file",
+    "claims": [
+      "保存API入口与MIT许可，核初始化和关闭时同步/退出逻辑；其依赖完整Actual核心，不能把单文件当已接预算服务。"
+    ],
+    "read_scope": "取得并读完整入口文件与LICENSE；未运行完整项目",
+    "license_or_unknown": "MIT",
+    "verification_status": "file_downloaded_and_reviewed",
+    "git_blob_sha": "b7124bc5b21580a58a5924856934ed25f92cb6d2",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S16",
+    "title": "Sensitive Data Protection de-identification API",
+    "url": "https://docs.cloud.google.com/sensitive-data-protection/docs/deidentify-sensitive-data?hl=en",
+    "product": "Google Cloud Sensitive Data Protection",
+    "kind": "official_api",
+    "citation_ref": "turn260573361view3",
+    "claims": [
+      "content.deidentify以明确检测范围和变换规则处理字符串/表格；可用作对外稿隐私字段的复核参照，调用服务本身仍是资料外发。"
+    ],
+    "read_scope": "API概览、检查配置、遮蔽/替换/加密变换；未上传数据或运行服务",
+    "license_or_unknown": "官方API；独立采用所需授权和服务条件",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S17",
+    "title": "LLM Prompt Injection Prevention",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "product": "OWASP",
+    "kind": "primary_security_guidance",
+    "citation_ref": "turn260573361view2",
+    "claims": [
+      "将不可信资料解析与有权执行分开，在真实工具边界校验参数和原意；提示词和过滤不能代替权限控制。"
+    ],
+    "read_scope": "代理专门防护、最小权限与隔离解析段；不是本产品完整安全认证",
+    "license_or_unknown": "文档参照，未复制其代码",
+    "verification_status": "primary_page_sections_read",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]
