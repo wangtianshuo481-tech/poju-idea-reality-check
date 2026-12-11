@@ -1,0 +1,658 @@
+[
+  {
+    "id": "K01",
+    "product": "Google Workspace official gwscli",
+    "title": "官方CLI与嵌入Agent Skills",
+    "url": "https://developers.google.com/workspace/guides/workspace-cli?hl=en",
+    "kind": "official product/CLI guide",
+    "citation_ref": "turn902208688view0",
+    "read_scope": "官方指南的定位、账号前提、动态发现、skills安装、命令表、人审与headless限制段",
+    "claims": [
+      "Google支持的CLI是gwscli；提供动态命令发现、JSON输出、嵌入skills和敏感动作人审。"
+    ],
+    "license_or_unknown": "官方文档与商业服务；未取得二进制及其打包Skill正文，不能借用社区Apache许可",
+    "trigger": "获准账户内需要邮件、日历、资料或任务操作",
+    "call_pattern": "先按gwscli --help及具体动作--help/--schema发现当前参数；skills list/skills install仅为文档记录，未执行",
+    "inputs": [
+      "当前目标",
+      "Google Cloud项目及适用API/MCP服务",
+      "已完成的OAuth与最小服务范围",
+      "具体资源ID"
+    ],
+    "outputs": [
+      "动作当前schema",
+      "结构化结果",
+      "草稿/消息/日历等资源标识"
+    ],
+    "account_conditions": [
+      "实际Google账户与Cloud项目",
+      "用户/管理员访问政策",
+      "相应OAuth范围",
+      "敏感操作遵循宿主人审"
+    ],
+    "limits": [
+      "gwscli与社区gws不同",
+      "动态命令签名可变，不能硬编码旧参数",
+      "headless不能擅自开交互登录",
+      "未获取官方打包skills正文"
+    ],
+    "adoption_for_poju": "把命令发现、能力核验、输入版本和真实回执接到执行适配器。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K02",
+    "product": "community gws (googleworkspace/cli)",
+    "title": "社区仓库与Apache-2.0许可",
+    "url": "https://github.com/googleworkspace/cli/blob/main/README.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/LICENSE",
+      "https://github.com/googleworkspace/cli/blob/main/skills/gws-shared/SKILL.md"
+    ],
+    "kind": "repository and license",
+    "citation_ref": "turn259964264view0",
+    "read_scope": "README定位/skills章节；通过GitHub读取完整LICENSE和gws-shared，blob与SHA256核验留快照",
+    "claims": [
+      "仓库明确自称社区项目，不是Google官方支持产品。",
+      "本次所读仓库LICENSE为Apache-2.0；明确取得4份业务Skill、1份共同前提和许可原文。"
+    ],
+    "license_or_unknown": "Apache-2.0，保留许可、署名及改动说明；不自动涵盖Google服务和gwscli",
+    "trigger": "研究、改编已公开的具体操作方法",
+    "call_pattern": "读取只读快照；实际调用前核当前gws帮助与权限；本轮没有安装或执行",
+    "inputs": [
+      "固定源码文件",
+      "版本与哈希",
+      "项目需要的操作"
+    ],
+    "outputs": [
+      "可归因的上游操作参考",
+      "明确改编差异"
+    ],
+    "account_conditions": [
+      "运行另需gws二进制和适用账户",
+      "本次只读资料不接账号"
+    ],
+    "limits": [
+      "Skills声明依赖真实gws，不自带执行能力",
+      "上游推广star/issue等无关指令不采用",
+      "不得称Google官方支持"
+    ],
+    "adoption_for_poju": "只改编实际命令组织和输入输出，保留业务授权与本项目统一状态。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K03",
+    "product": "community gws Gmail",
+    "title": "线程回复与草稿步骤",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail-reply/SKILL.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail-send/SKILL.md"
+    ],
+    "kind": "open-source SKILL",
+    "citation_ref": "turn130093849view0",
+    "read_scope": "回复Skill完整2666 UTF-8字节已取；send正文已读但未列入4份主快照",
+    "claims": [
+      "回复帮助器以原消息ID和正文处理线程，可选择draft或dry-run；附加收件人和附件须显式处理。"
+    ],
+    "license_or_unknown": "Apache-2.0，回复文件git blob e3538827ecd0d81b9d717651bec130176e048ebf",
+    "trigger": "用户要求对某封真实邮件起草或获准回复",
+    "call_pattern": "gws gmail +reply --message-id <ID> --body <TEXT> --draft；dry-run只预览；移除draft会执行发送，未运行",
+    "inputs": [
+      "原消息ID",
+      "回复正文",
+      "明确的附加收件人/附件",
+      "已核账户和授权"
+    ],
+    "outputs": [
+      "同线程草稿或发送请求/回执"
+    ],
+    "account_conditions": [
+      "gws和Gmail授权",
+      "读取原线程权限",
+      "写草稿或发送对应范围"
+    ],
+    "limits": [
+      "draft仍会写远程草稿",
+      "dry-run不证明真实投递",
+      "默认引用原邮件，须核被引用敏感内容",
+      "此命令是gws而非gwscli"
+    ],
+    "adoption_for_poju": "用原线程、稿件版本和附件指纹接当前事项；回复前重查新消息，避免重复回应。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K04",
+    "product": "community gws Calendar",
+    "title": "空闲查询与创建日历事件",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar-insert/SKILL.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/skills/recipe-find-free-time/SKILL.md"
+    ],
+    "kind": "open-source SKILL and recipe",
+    "citation_ref": "turn130093849view2",
+    "read_scope": "insert完整1793字节已取；free-time recipe正文步骤已读",
+    "claims": [
+      "公开recipe先查询多日历free/busy再挑交集；insert使用起止时间、事件标题和可选参会者/Meet。"
+    ],
+    "license_or_unknown": "Apache-2.0，insert git blob dd2989d8cd738e3c8fe5335f49e4dc55d3a50f38",
+    "trigger": "需要安排真实会议或个人时段",
+    "call_pattern": "先gws calendar freebusy query；再按当前help构造gws calendar +insert，时间用带时区RFC3339；未执行",
+    "inputs": [
+      "已授权日历ID",
+      "时间窗口",
+      "开始/结束",
+      "参与者与会议目的"
+    ],
+    "outputs": [
+      "可见忙闲",
+      "新事件或明确失败"
+    ],
+    "account_conditions": [
+      "真实Calendar读权限",
+      "创建需写权限",
+      "对方忙闲数据仅在可访问范围"
+    ],
+    "limits": [
+      "无权读取不能声称对方空闲",
+      "日历创建不等对方接受或实际到会",
+      "recipe旧示例时间不能用于当前",
+      "本次没有实际日历查询"
+    ],
+    "adoption_for_poju": "纳入双方时区与共同容量，创建/接受/改期/取消/到会分层保存。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K05",
+    "product": "community gws workflow",
+    "title": "只读会前准备Skill",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-meeting-prep/SKILL.md",
+    "kind": "open-source SKILL",
+    "citation_ref": "turn259964264view5",
+    "read_scope": "完整1212字节、版本0.22.5已取并验blob",
+    "claims": [
+      "会前帮助器只读地提供下一场事件的参与者和描述，可指定日历及输出格式。"
+    ],
+    "license_or_unknown": "Apache-2.0，git blob f0edea82e4c23d7074668fa941f1256e477580df",
+    "trigger": "临近会议需要找回上下文和相关材料",
+    "call_pattern": "gws workflow +meeting-prep --calendar <ID>，未执行",
+    "inputs": [
+      "可读取日历",
+      "当前下场事件"
+    ],
+    "outputs": [
+      "下一事件、参与者、描述等会前资料"
+    ],
+    "account_conditions": [
+      "真实gws与授权Calendar读取"
+    ],
+    "limits": [
+      "不会代替获准读取所有链接文档",
+      "得到事件描述不代表已核每条承诺",
+      "本次只有源码读取"
+    ],
+    "adoption_for_poju": "把会前资料和原事项连接，交一个决策目标、必要问题及已有成果，避免重新访谈。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K06",
+    "product": "community gws workflow",
+    "title": "邮件到任务Skill",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-email-to-task/SKILL.md",
+    "kind": "open-source SKILL",
+    "citation_ref": "turn902208688view4",
+    "read_scope": "完整1264字节、版本0.22.5已取并验blob",
+    "claims": [
+      "以邮件ID为输入，把邮件主题作任务标题、片段作备注，向指定Tasks清单创建任务。"
+    ],
+    "license_or_unknown": "Apache-2.0，git blob bf9456d77622ecf3cae0d7544602b95ba3faeb13",
+    "trigger": "邮件中有本人认可且需要追踪的真实承诺",
+    "call_pattern": "gws workflow +email-to-task --message-id <ID> --tasklist <ID>，这是写操作，未执行",
+    "inputs": [
+      "邮件ID",
+      "本人认可任务",
+      "任务清单",
+      "时长与原承诺版本"
+    ],
+    "outputs": [
+      "新Tasks任务与来源关联"
+    ],
+    "account_conditions": [
+      "邮件读取与Tasks写权限",
+      "适用授权"
+    ],
+    "limits": [
+      "标题片段不是完整语义抽取",
+      "拒绝/休假邮件不可自动转本人任务",
+      "重复执行可能重复建任务，需要本项目去重"
+    ],
+    "adoption_for_poju": "先判断责任、动作、期限与总负担，沿源消息ID去重，再写任务；拒绝和自动回信不会自动加任务。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K07",
+    "product": "Smartlead",
+    "title": "AI Reply Agent具体审核流程",
+    "url": "https://helpcenter.smartlead.ai/en/articles/431-what-is-the-ai-reply-agent-and-how-does-it-work",
+    "kind": "official product operation guide",
+    "citation_ref": "turn902208688view5",
+    "read_scope": "完整97行操作文字；未观看视频",
+    "claims": [
+      "按目标、账户/客户/活动范围及类别配置；回复进入原线程草稿，可编辑、拒绝或接受发送。",
+      "手动预览与自动发送分开；本人已回复时不再出草稿；关闭期间的回复不补生成。"
+    ],
+    "license_or_unknown": "商业产品公开文档；未取得实现代码许可",
+    "trigger": "接收到活动中的真实新回复",
+    "call_pattern": "AI Team→AI Agents→My Agents→Reply Agents→Create；配置目标与范围；Master Inbox→Drafts by Agent审核",
+    "inputs": [
+      "线程上下文",
+      "目标",
+      "业务资料",
+      "类别范围",
+      "可选预约链接"
+    ],
+    "outputs": [
+      "原线程回复草稿",
+      "编辑/拒绝/接受发送状态"
+    ],
+    "account_conditions": [
+      "Smartlead账户与已连接邮箱",
+      "适用功能计划和活动权限"
+    ],
+    "limits": [
+      "自动模式不符合所有用户授权",
+      "上下文跨账户范围需隔离",
+      "发送倒计时撤销只在真正发出前有效"
+    ],
+    "adoption_for_poju": "把一轮草稿、当前线程与人工接管绑定，提供可编辑/拒绝控制，不沿用竞品默认自动权限。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K08",
+    "product": "Smartlead",
+    "title": "Master Inbox查找回复与跟进前复核",
+    "url": "https://helpcenter.smartlead.ai/en/articles/168-how-to-find-and-filter-replies-in-master-inbox",
+    "kind": "official operation/troubleshooting guide",
+    "citation_ref": "turn130093849view5",
+    "read_scope": "完整87行教程文字",
+    "claims": [
+      "按类别、邮箱、活动、客户、日期等过滤并读完整线程；归档/稍后处理另有入口。",
+      "不同套餐同步延迟不同，系统在发后续前再次检查邮箱回复。"
+    ],
+    "license_or_unknown": "商业产品公开文档；未取得实现代码",
+    "trigger": "回复没显示、要决定是否继续跟进",
+    "call_pattern": "Master Inbox→Inbox→筛选/清除筛选→Archived/Snoozed→完整线程；发送前重新检查",
+    "inputs": [
+      "邮箱",
+      "活动/客户",
+      "接收者",
+      "时间范围"
+    ],
+    "outputs": [
+      "找到的原线程或明确待核状态"
+    ],
+    "account_conditions": [
+      "连接邮箱仍有效",
+      "适用套餐可能存在轮询延迟"
+    ],
+    "limits": [
+      "界面未见不等未回复",
+      "供应商描述不证明本项目已有同样保护",
+      "不得因同步延迟自动连发"
+    ],
+    "adoption_for_poju": "沿消息事件核真实状态；跟进发出前检查新回复、拒绝、退订和当前授权。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K09",
+    "product": "Instantly",
+    "title": "AI Reply Agent设置与控制",
+    "url": "https://help.instantly.ai/en/articles/11774076-ai-reply-agent",
+    "kind": "official product operation guide",
+    "citation_ref": "turn902208688view6",
+    "read_scope": "已读设置、HITL/Autopilot、活动范围、预算、附件和Activity Feed等段",
+    "claims": [
+      "HITL模式审核草稿，自动模式按套餐可用；可限定活动、标签、功能和月度积分预算。",
+      "附件失败会保留待审草稿；已发附件避免无请求重复发送；人工接管和需要复核在事件流可见。"
+    ],
+    "license_or_unknown": "商业产品公开文档；无闭源实现许可",
+    "trigger": "收到真实回复或已明确授权的跟进事件",
+    "call_pattern": "Agents→Create→AI Reply Agent→HITL→限定活动与邮箱→提供已核背景→检查Activity Feed",
+    "inputs": [
+      "原线程",
+      "业务资料",
+      "允许范围",
+      "预算",
+      "附件规则",
+      "可选日历"
+    ],
+    "outputs": [
+      "草稿/需复核/已发送状态",
+      "活动日志与消耗"
+    ],
+    "account_conditions": [
+      "Instantly账户和相应计划",
+      "邮箱与日历分别连接",
+      "有效积分"
+    ],
+    "limits": [
+      "生成草稿也消耗积分，不以发送才算成本",
+      "供应商示例业绩不能复制成我方承诺",
+      "本项目不自动照搬对负面回复继续追发或固定缺席追催"
+    ],
+    "adoption_for_poju": "后台按事项限范围和预算；敏感附件、信息不足、版本变化转复核，保留用户接管。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K10",
+    "product": "Instantly",
+    "title": "Unibox人审、线程归属与停止跟进",
+    "url": "https://help.instantly.ai/en/articles/6576561-how-to-manage-unibox-best-practices-for-replying-to-leads",
+    "kind": "official product operation guide",
+    "citation_ref": "turn130093849view6",
+    "read_scope": "完整线程、计划限制、Attach Lead、阻止名单与同步限制段",
+    "claims": [
+      "可检索过滤、读线程、编辑回复、备注、提醒、转序列与阻止联系。",
+      "其他地址回信可Attach Lead到原联系人来停止跟进；删除会话不等停止活动，部分UI状态不回写原邮箱。"
+    ],
+    "license_or_unknown": "商业产品公开文档；无实现许可",
+    "trigger": "回复从其他地址到达、被误归活动、需要停止联系",
+    "call_pattern": "Others→原回复→Attach Lead→原联系人；需要停止联系用Blocklist/移除活动而非仅删会话",
+    "inputs": [
+      "原联系人",
+      "真实回信",
+      "活动和邮箱身份",
+      "停止/跟进选择"
+    ],
+    "outputs": [
+      "正确归属的会话",
+      "明确联系人状态",
+      "抑制联系记录"
+    ],
+    "account_conditions": [
+      "已连接邮箱",
+      "部分套餐仅预览需回原邮箱回复"
+    ],
+    "limits": [
+      "低置信归属可能按最近联系活动回退，需要复核",
+      "Unibox删除与读状态不等原邮箱同步",
+      "不应自动扩大相关对象名单"
+    ],
+    "adoption_for_poju": "跨地址回复必须先确认归属；对方拒绝/退订时停止相关序列，保留原始回执而非只隐藏界面。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K11",
+    "product": "Instantly / Newlead case",
+    "title": "Newlead第一方客户案例文字",
+    "url": "https://instantly.ai/case-studies/newlead",
+    "kind": "vendor-published customer/founder account",
+    "citation_ref": "turn902208688view7",
+    "read_scope": "网页操作叙述与Max Erikstedt署名文字；未独立审财务，未观看视频",
+    "claims": [
+      "案例叙述将独立客户工作区、文案A/B、快速处理感兴趣回复、休假子序列和机会追踪连接起来。"
+    ],
+    "license_or_unknown": "客户案例受版权保护；只留短改写与链接，不复制整篇",
+    "trigger": "学习成熟团队怎样把发送接到回复和机会运营",
+    "call_pattern": "按客户隔离工作区→定义受众与文案试验→集中处理意向回复→OOO分支→追机会阶段",
+    "inputs": [
+      "有边界的客户需求",
+      "活动与回复记录",
+      "运营处理容量"
+    ],
+    "outputs": [
+      "团队采用的完整操作链案例"
+    ],
+    "account_conditions": [
+      "供应商和客户使用情境，不是本项目账户"
+    ],
+    "limits": [
+      "数字为供应商/客户自述，非独立因果验证",
+      "页面标题与About有客户/代理主体混用；收益不可归给所有使用者",
+      "不能据此预测本项目回复率或收入"
+    ],
+    "adoption_for_poju": "借鉴工作区隔离、分支与机会追踪；不采用发送量和收入作为个人成长通用指标。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K12",
+    "product": "Google Workspace official MCP",
+    "title": "官方远程MCP服务配置",
+    "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "kind": "official integration guide",
+    "citation_ref": "turn863336993view0",
+    "read_scope": "官方定位、前提、个人与多用户配置、API/MCP服务区分段",
+    "claims": [
+      "各Workspace产品有各自远程MCP服务；请求继承账户权限和组织治理。",
+      "个人模式与多用户配置不同；Classroom及Universal Search有开发预览边界。"
+    ],
+    "license_or_unknown": "官方服务文档；服务接入不等获得其内部源码许可",
+    "trigger": "项目需要正式连接用户自己的邮件、日历和文档",
+    "call_pattern": "按官方指南配置Cloud项目、AI-agent OAuth客户端和所需服务，再由支持MCP的宿主发现工具；本轮未配置",
+    "inputs": [
+      "实际Cloud项目",
+      "适用OAuth客户端",
+      "用户同意范围",
+      "选定产品服务"
+    ],
+    "outputs": [
+      "经授权可发现的真实工具与结构化结果"
+    ],
+    "account_conditions": [
+      "真实账户与管理员政策",
+      "相应服务启用",
+      "宿主支持适用OAuth"
+    ],
+    "limits": [
+      "个人一次授权不能覆盖未来所有用户",
+      "产品源码与远程API接入分别管理",
+      "预览功能不能一概称普遍可用"
+    ],
+    "adoption_for_poju": "对每个执行步骤记录能力、范围和回执；可复用正式服务，避免把全部底层集成都自建。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "O01",
+    "title": "Apollo People API Search",
+    "url": "https://docs.apollo.io/reference/people-api-search",
+    "kind": "API documentation",
+    "product": "Apollo",
+    "citation_ref": "turn976604246view1",
+    "claims": [
+      "职位/资历等筛选可找人；搜索结果不含邮箱或电话，需另调用enrichment。"
+    ],
+    "read_scope": "打开官方接口文档，重点L19–40",
+    "license_or_unknown": "商业API；未取得服务代码许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O02",
+    "title": "Clay Waterfalls",
+    "url": "https://university.clay.com/docs/building-a-data-waterfall",
+    "kind": "product workflow documentation",
+    "product": "Clay",
+    "citation_ref": "turn976604246view2",
+    "claims": [
+      "按预定次序调用信息提供商，可调顺序和运行条件，保留成功提供商；可避免重复补全。"
+    ],
+    "read_scope": "官方操作步骤L97–123",
+    "license_or_unknown": "商业产品文档；不得把网页可读误作代码可复制",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O03",
+    "title": "Smartlead sample webhook payloads",
+    "url": "https://helpcenter.smartlead.ai/en/articles/403-how-to-test-a-smartlead-webhook-with-sample-payloads",
+    "kind": "API/event documentation",
+    "product": "Smartlead",
+    "citation_ref": "turn976604246view3",
+    "claims": [
+      "区分发送、回复、退订、退信等事件；样例载荷标is_test，测试成功只证明端点接受样例。"
+    ],
+    "read_scope": "全文91行；重点事件与is_test",
+    "license_or_unknown": "商业API文档；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O04",
+    "title": "Google Email sender guidelines",
+    "url": "https://support.google.com/mail/answer/81126?hl=en",
+    "kind": "provider requirements",
+    "product": "Gmail",
+    "citation_ref": "turn976604246view4",
+    "claims": [
+      "Gmail明确认证、DNS/TLS、投诉等要求。认证并不保证进入收件箱或获得回复。"
+    ],
+    "read_scope": "官方指南的全发送者与批量发送者要求段",
+    "license_or_unknown": "公开操作标准；未复用实现代码",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O05",
+    "title": "Gmail API Create and send email messages",
+    "url": "https://developers.google.com/workspace/gmail/api/guides/sending",
+    "kind": "API guide",
+    "product": "Gmail API",
+    "citation_ref": "turn420499242view0",
+    "claims": [
+      "支持由草稿发送或直接发送；MIME消息需base64url编码。可把可审阅草稿与发送回执分层。"
+    ],
+    "read_scope": "发送步骤L93–105与官方方法入口",
+    "license_or_unknown": "官方API文档；示例许可需采代码前核对",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O06",
+    "title": "Nylas notification reference",
+    "url": "https://developer.nylas.com/docs/reference/notifications/",
+    "kind": "API/event reference",
+    "product": "Nylas",
+    "citation_ref": "turn420499242view1",
+    "claims": [
+      "可区分授权过期、发送成功/失败、退信、回复与日历事件；具体可用事件依账户和服务类型。"
+    ],
+    "read_scope": "通知目录L15–87",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O18",
+    "title": "Open LeadFlow README",
+    "url": "https://github.com/RobertIonutF/open-leadflow",
+    "kind": "repository README",
+    "product": "Open LeadFlow",
+    "citation_ref": "turn579565061view3",
+    "claims": [
+      "入站捕获→资格评估→CRM/日历适配器；默认mock，v1没有自动发送，不能当已成熟冷邮件工具。"
+    ],
+    "read_scope": "README功能、结构、运行和生产说明；未审实现正文",
+    "license_or_unknown": "README标MIT，LICENSE原文获取失败；采代码前再核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O19",
+    "title": "Teal Leveraging Job Tracker Tools",
+    "url": "https://help.tealhq.com/en/articles/9525013-leveraging-your-job-tracker-tools",
+    "kind": "product workflow documentation",
+    "product": "Teal",
+    "citation_ref": "turn579565061view5",
+    "claims": [
+      "职位绑定笔记、联系人、所用简历和随阶段变化的邮件模板/清单，减少脱离阶段的重复求职建议。"
+    ],
+    "read_scope": "全文98行",
+    "license_or_unknown": "产品文档；页面Intercom脚本许可不等于Teal产品许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O20",
+    "title": "Teal Contacts Tracker",
+    "url": "https://help.tealhq.com/en/articles/9509581-getting-started-contacts-tracker",
+    "kind": "product workflow documentation",
+    "product": "Teal",
+    "citation_ref": "turn104364887view3",
+    "claims": [
+      "联系人保留联系目标、状态、跟进日期，并关联正在申请职位；通讯录条数不等于已得到支持。"
+    ],
+    "read_scope": "全文70行",
+    "license_or_unknown": "产品文档；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "S11",
+    "title": "Gmail push notifications",
+    "url": "https://developers.google.com/workspace/gmail/api/guides/push",
+    "product": "Gmail API",
+    "kind": "official_api",
+    "citation_ref": "turn109074132view0",
+    "claims": [
+      "Pub/Sub事件携带邮箱historyId，需查历史取变化；watch会过期需续订，通知不是邮件正文或人类回复。"
+    ],
+    "read_scope": "watch、续订、Pub/Sub载荷和history.list衔接；未部署订阅",
+    "license_or_unknown": "官方API文档；代码示例未移植",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]

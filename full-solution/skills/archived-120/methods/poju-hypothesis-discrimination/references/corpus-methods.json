@@ -1,0 +1,593 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-hypothesis-discrimination",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F03",
+      "title": "把异常变成区分模型的探针",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "预测与观测反复不符",
+      "inputs": [
+        "原预测",
+        "测量条件",
+        "原始观察"
+      ],
+      "preconditions": [
+        {
+          "condition": "存在可区分的解释",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "定位偏差属于哪个环节和时点",
+        "提出至少两个能解释差异的假说",
+        "改变一个有辨别力且可承受的观测/动作，再更新解释"
+      ],
+      "artifact": "假说对照与下一探针",
+      "observations": [
+        "一项竞争解释被削弱或重要未知减少"
+      ],
+      "branches": {
+        "supportive": "沿保留解释继续",
+        "adverse": "承认原解释失败，换路",
+        "unknown": "检查观测充分性，不硬判成功"
+      },
+      "stop_conditions": [
+        "所有失败都解释为用户执行不够"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F03",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture.pdf",
+          "kind": "self_report",
+          "read_scope": "已读团队组成、场效应失败、表面态假说、测量探针改变、相反信号与原型成功；未读全部半导体理论推导。",
+          "source_limits": "事后当事人叙事，有当年研究引用；未调原始实验笔记"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN12",
+          "original_bottleneck": "Bardeen讲演记载，早期场效应实验阴性；部分预测效应远高于检测限，值得分解失败而非仅归咎噪声。",
+          "original_action": [
+            "分解理论预期与阴性结果，提出表面态屏蔽等解释。",
+            "由不同专业测表面性质，改变观察与控制方式。",
+            "遇到与原预期方向相反的信号后，转向载流子注入解释。",
+            "根据新机制重新设计接触与电路，得到点接触放大原型。"
+          ],
+          "intermediate_change": [
+            "从预测落空转成可测的表面约束；从一个异常方向信号转为新工作原理。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "讲演记录从低频控制实验推进到点接触原型及功率放大成功。"
+            ],
+            "attribution_limits": "本轮主要依据事后技术讲演，未核原始实验簿、制造良率、商业扩散与净社会效果。"
+          },
+          "transfer_limits": [
+            "预测和检测限可量化、能更换诊断方法、材料/仪器条件可改善，并能容纳反常结果。"
+          ],
+          "counterexample": "若把初期阴性实验理解为原理永久失败，会错弃后续可行路线；若只坚持同一试法，也不会自动得到新机制。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "假说对照与下一探针",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "沿保留解释继续",
+          "adverse": "承认原解释失败，换路",
+          "unknown": "检查观测充分性，不硬判成功"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-hypothesis-discrimination"
+    },
+    {
+      "id": "F27",
+      "title": "把历史线索转为可证伪的现代假说",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "已有知识库却反复沿旧法失败",
+      "inputs": [
+        "原线索",
+        "当前异常",
+        "验证标准",
+        "团队能力"
+      ],
+      "preconditions": [
+        {
+          "condition": "合法且适当的验证渠道存在",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "读线索原意并定位被忽略的条件",
+        "提出它为何可能改变当前结果的假说",
+        "由合适人员做受控核验，保留未复现和后续转化门槛"
+      ],
+      "artifact": "线索—假说—核验任务书",
+      "observations": [
+        "特定结果有可重复改善或假说被排除"
+      ],
+      "branches": {
+        "supportive": "推进下一检验",
+        "adverse": "舍弃/改假说",
+        "unknown": "不把启发本身算证实"
+      },
+      "stop_conditions": [
+        "古籍或名人原话直接当现代疗效"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F27",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture.pdf",
+          "kind": "self_report",
+          "read_scope": "已读检索器所示这些正文段落和图注；未系统读全部参考文献；古籍启发属于本人回忆。",
+          "source_limits": "过程一手自述，不是独立效果评估"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16125588/",
+          "kind": "empirical_study",
+          "read_scope": "检索结果完整摘要；打开PubMed只返回空正文。未读全文。",
+          "source_limits": "不同于发现者团队的下游临床研究；检验青蒿琥酯而非1971粗提物"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN01",
+          "original_bottleneck": "本人讲演记载：既有药物耐药、广泛筛选尚未找到合适新药；多次青蒿实验也不稳定。",
+          "original_action": [
+            "收集约2000条经验资料，整理成640方并向其他项目组共享。",
+            "初筛后回看古籍用法，把加热可能破坏活性变成待测假设；改变处理而非直接相信古方。",
+            "获得较稳定的模型活性，报告并让协作网络接续早期临床、有效物质纯化与结构工作。",
+            "后续团队继续衍生物、药学、注册和临床验证。"
+          ],
+          "intermediate_change": [
+            "从不稳定粗筛转为可追踪活性材料；从潜在线索转为可交换、可分析的研究对象。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "2015讲演提供1971活动记录、早期临床文件以及1986注册证影像。",
+              "2005年1461人随机试验中，青蒿琥酯组死亡107/730，奎宁组164/731。"
+            ],
+            "attribution_limits": "后者支持特定衍生物在该试验人群的效益，不能把全部差额当作屠个人或1971粗提物的效果。"
+          },
+          "transfer_limits": [
+            "有异质历史材料、可控比较及可靠测定时，才迁移‘重读→变量化’；需要失败记录和接续团队。"
+          ],
+          "counterexample": "同一讲演列出严重副作用候选、无效材料及其他提取物；被传统使用过不构成有效性证据。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "线索—假说—核验任务书",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "推进下一检验",
+          "adverse": "舍弃/改假说",
+          "unknown": "不把启发本身算证实"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-hypothesis-discrimination"
+    },
+    {
+      "id": "F31",
+      "title": "先扩展可观测范围再改结论",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "原模型只在狭窄观察内成立",
+      "inputs": [
+        "观测边界",
+        "仪器",
+        "预测",
+        "样本",
+        "误差"
+      ],
+      "preconditions": [
+        {
+          "condition": "能合法可靠地拓展观察或重分析",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "定位当前结论未覆盖的区域和样本",
+        "找有辨别力的新观测并核测量误差",
+        "比较竞争模型，仅按实际证据更新"
+      ],
+      "artifact": "观测扩展与模型比较",
+      "observations": [
+        "新证据能区分原来混淆的解释"
+      ],
+      "branches": {
+        "supportive": "保留受支持部分",
+        "adverse": "改模型或测量",
+        "unknown": "未排除替代解释保持未知"
+      },
+      "stop_conditions": [
+        "异常一出现就宣布终极原因"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F31",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://adsabs.harvard.edu/pdf/1978apj...225l.107r",
+          "kind": "empirical_study",
+          "read_scope": "已读摘要、选样、仪器、误差和旋转曲线结果起段；未全部复算图表与质量估计。",
+          "source_limits": "研究团队原始观测"
+        },
+        {
+          "url": "https://www.aip.org/sites/default/files/history/teaching-guides/oral-histories-women-astronomers/Oral%20Histories%20of%20Women%20Astronomers_Vera%20Rubin.pdf",
+          "kind": "self_report",
+          "read_scope": "已读选题、仪器、合作分工和初始错误直觉段；未读完整原始访谈。",
+          "source_limits": "本人回忆，时间表述概括，依论文限定年代"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN10",
+          "original_bottleneck": "1978论文指出，以往光学观测常只覆盖内部区域，限制主要是仪器能力。",
+          "original_action": [
+            "Rubin按兴趣及Ford新光谱仪能力选择M31外部运动问题。",
+            "共同观测，利用既有星区图与更敏感仪器累积可靠谱线。",
+            "从M31扩展为多星系、不同类型的系统观测。",
+            "公布选样与误差，检查平坦曲线是否跨对象重复。"
+          ],
+          "intermediate_change": [
+            "把外盘运动从少数推断转为多对象可比较数据，缩小模型空间。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "1978原论文报告10个高光度旋涡星系的旋转曲线大致平坦，延伸至很大半径。"
+            ],
+            "attribution_limits": "样本特意选取，不能当所有星系随机样本；曲线证据不等于直接识别暗物质粒子或由一人首创全部概念。"
+          },
+          "transfer_limits": [
+            "新能力确实解除测量瓶颈、对象可重复、误差可公开；要区分数据与解释。"
+          ],
+          "counterexample": "有好仪器但问题不匹配或样本选择未受控不会自动发现；观测异常也不保证最先想到的解释正确。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "观测扩展与模型比较",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "保留受支持部分",
+          "adverse": "改模型或测量",
+          "unknown": "未排除替代解释保持未知"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-hypothesis-discrimination"
+    },
+    {
+      "id": "U12",
+      "title": "科学异常与最强反例",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "事实不符合原诊断",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "记录异常与竞争解释，挑能区分的证据；承认无法判断，保留旧结论有效部分"
+      ],
+      "artifact": "记录异常与竞争解释，挑能区分的证据；承认无法判断，保留旧结论有效部分",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不把每次失败都洗成测法问题，也不凭一次失败否定整个方向"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U12",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "hypothesis-discrimination、find-exceptions",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "EU01",
+      "title": "Charles Darwin（查尔斯·达尔文）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "让同一解释同时经受不同来源事实与最强反例；把迟迟未发表的完整体系转成有边界的阶段成果",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "输出解释—跨来源事实—最强反例—可区分的下一证据四列表；允许阶段发布，记录合作者贡献"
+      ],
+      "artifact": "输出解释—跨来源事实—最强反例—可区分的下一证据四列表；允许阶段发布，记录合作者贡献",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "生物进化理论不可直接变成社会竞争处方；本书含后来被修正的遗传/变化解释；1858书信编辑注释还纠正了原信回忆日期"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU01",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html",
+          "kind": "原始理论著作+当时书信/机构编辑注",
+          "read_scope": "原书导言、目录、第VI章困难与第XIV章结论关键段；非全书逐页读完"
+        }
+      ],
+      "mechanism": "让同一解释同时经受不同来源事实与最强反例；把迟迟未发表的完整体系转成有边界的阶段成果",
+      "limits": "生物进化理论不可直接变成社会竞争处方；本书含后来被修正的遗传/变化解释；1858书信编辑注释还纠正了原信回忆日期",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "EU02",
+      "title": "Marie Skłodowska Curie（玛丽·居里）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "不是增加信息数量，而是建立会暴露异常的测量；异常→排除已知解释的对照→新成分假说→每阶段再测量",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "把用户口中的普遍失败拆到阶段/渠道/条件，寻找违背预期的成功例外，做有判别力的比较；记录观测误差及替代解释"
+      ],
+      "artifact": "把用户口中的普遍失败拆到阶段/渠道/条件，寻找违背预期的成功例外，做有判别力的比较；记录观测误差及替代解释",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "演讲是回顾性自述；物理测量的可重复性不能假定在人生/市场中同样成立；不以本案例证明破局AI有效"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU02",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://openbooks.library.umass.edu/giftsofspeech/chapter/marie-curie-radium-and-the-new-concepts-in-chemistry-december-11-1911/",
+          "kind": "本人原演讲的大学公开转载；官方诺奖讲稿页本次403未取到",
+          "read_scope": "演讲关键段：测量、天然/合成样品差异、假说、逐步分离与验证、资源规模变化；非所有论文和实验笔记"
+        }
+      ],
+      "mechanism": "不是增加信息数量，而是建立会暴露异常的测量；异常→排除已知解释的对照→新成分假说→每阶段再测量",
+      "limits": "演讲是回顾性自述；物理测量的可重复性不能假定在人生/市场中同样成立；不以本案例证明破局AI有效",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "EU08",
+      "title": "Michael Faraday（迈克尔·法拉第）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "把看似没有效应的问题分解为持续状态与变化瞬间；保留失败/弱信号，变化条件后验证方向与持续时间",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "用户说没效果时检查何时/何处/对谁观测，分辨真正无效、检测不足及延迟；设计能暴露差异的反馈窗口"
+      ],
+      "artifact": "用户说没效果时检查何时/何处/对谁观测，分辨真正无效、检测不足及延迟；设计能暴露差异的反馈窗口",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "论文明确不是严格按发现顺序叙述，不能把成文段落当原始逐时日志；受控物理实验不能原样代表社会反馈；这是方法迁移而非电学技术实现"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU08",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity,%20Volume%201,%20by%20Michael%20Faraday.html",
+          "kind": "原始论文汇编的大学博物馆转载",
+          "read_scope": "第一系列§1关键实验段1—21及部分后续更正；非全部14个系列"
+        }
+      ],
+      "mechanism": "把看似没有效应的问题分解为持续状态与变化瞬间；保留失败/弱信号，变化条件后验证方向与持续时间",
+      "limits": "论文明确不是严格按发现顺序叙述，不能把成文段落当原始逐时日志；受控物理实验不能原样代表社会反馈；这是方法迁移而非电学技术实现",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "AO04",
+      "title": "John Dewey（约翰·杜威）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "从感到困难到界定问题，提出互相竞争的解法，推演后再以观察/试验接受或拒绝；不要过早锁定第一种诊断。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "用户“卡住”时保留两个可区分的解释，用最能区分它们的一项材料/反馈决定走哪条路。"
+      ],
+      "artifact": "竞争解释表：观察到的事实/解释A/B/哪项新证据能区分/行动后更改什么。",
+      "observations": [
+        "衡量错误诊断纠正速度、无谓行动减少及现实路径变化；不奖励追问数量。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "原文是反思与教育的理论分析，不是对所有人生问题都能实验、都能控制结果的证明。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO04",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://brocku.ca/MeadProject/Dewey/Dewey_1910a/Dewey_1910_f.html",
+          "kind": "原始理论章节及日常推理例子",
+          "read_scope": "原始章节关键段落已读，目录核实；不是全书已读"
+        }
+      ],
+      "mechanism": "从感到困难到界定问题，提出互相竞争的解法，推演后再以观察/试验接受或拒绝；不要过早锁定第一种诊断。",
+      "limits": "原文是反思与教育的理论分析，不是对所有人生问题都能实验、都能控制结果的证明。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "H02",
+      "title": "对比可能的卡点",
+      "kind": "earlier_human_understanding_method",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "两种解释会导向不同决定",
+      "inputs": [
+        "当轮语境、用户意图、相关事实与反馈"
+      ],
+      "steps": [
+        "并排写两种解释的支持与反证、一个低成本区分动作、如果错了会损失什么"
+      ],
+      "artifact": "并排写两种解释的支持与反证、一个低成本区分动作、如果错了会损失什么",
+      "observations": [
+        "检查实际产物与下一信号"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "两种解释对当前行动无影响，或动作风险超过所得信息"
+      ],
+      "source_context": {
+        "document": "破局AI_人性理解与现实破局_深度研究报告.md",
+        "sha256": "cf776e58d20970ba73bcf4d7ec00d9563a57a8509749ed518b4412bc1578243e",
+        "locator": "第10节六张方法卡第2行",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "R01",
+      "original_case_id": "A01",
+      "title": "Airbnb早期房东走访",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-hypothesis-discrimination",
+      "trigger": "内部推测不能区分需求不足和呈现不清",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "先记录未访谈前的解释与原动作，再写至少两个会导致不同动作的解释。",
+        "对真实、愿意参与的对象准备有界问题或观察；分行为、自述和推测。",
+        "只选一个可逆改动，保留同期其他变化、同口径观察及负面影响；无对照时只作描述。"
+      ],
+      "artifact": "问题与观察稿、一项改动及可追溯反馈",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "对象撤回、负担超限、无操作权限或观察不能区分时换核验，不把见过用户算验证成功。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "A01 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

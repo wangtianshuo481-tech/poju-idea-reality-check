@@ -1,0 +1,522 @@
+{
+  "version": "2026-11-29.action-precision-v1",
+  "method": "poju-negotiate-interests",
+  "gap_ids": [
+    "PRIV",
+    "SAFE",
+    "WAIT",
+    "DEP",
+    "OPT"
+  ],
+  "sources": [
+    {
+      "id": "ACTION-01",
+      "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+      "url": "https://doi.org/10.1186/1748-5908-6-42",
+      "reading_scope": "excerpt",
+      "source_type": "framework_development_and_reliability_study",
+      "status": "retained_framework_not_efficacy",
+      "doi": "10.1186/1748-5908-6-42",
+      "gap_ids": [
+        "CAP",
+        "RUN",
+        "DEP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "行动未发生时，先用已有事件区分不会做、当下容量不足、钱/时间/权限/接收方等外部机会缺口和本人暂不选择；只补一个会改变当前帮助的问题。按缺口交草稿、缩减范围、现实资源路径或暂缓。"
+    },
+    {
+      "id": "ACTION-03",
+      "title": "Using implementation intentions prompts to enhance influenza vaccination rates",
+      "url": "https://doi.org/10.1073/pnas.1103170108",
+      "reading_scope": "excerpt",
+      "source_type": "original_randomized_field_experiment",
+      "status": "retained_narrow_direct_uptake_evidence",
+      "doi": "10.1073/pnas.1103170108",
+      "gap_ids": [
+        "WAIT",
+        "ART"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "把本人选定且可行的一步写成可修改的情境触发＋具体动作＋已有材料＋完成信号；日期/时段用于定位机会，若未知则保留待定或用自然事件触发，不编造日程。"
+    },
+    {
+      "id": "ACTION-04",
+      "title": "Action plans and coping plans for physical exercise: A longitudinal intervention study in cardiac rehabilitation",
+      "url": "https://doi.org/10.1348/135910705X43804",
+      "reading_scope": "abstract",
+      "source_type": "original_randomized_longitudinal_intervention",
+      "status": "retained_abstract_only_narrow_evidence",
+      "doi": "10.1348/135910705X43804",
+      "gap_ids": [
+        "WAIT",
+        "CAP",
+        "LEARN"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "主动作附一个最可能障碍的应对分支：资料未到则只定位材料、时段被照护占用则缩到当前可完成部分、容量不足可跳过并保留恢复入口。分支替换主动作，不叠加任务。"
+    },
+    {
+      "id": "ACTION-05",
+      "title": "Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment",
+      "url": "https://doi.org/10.1257/aer.20121493",
+      "reading_scope": "excerpt",
+      "source_type": "original_randomized_field_experiment",
+      "status": "retained_direct_administrative_uptake_evidence",
+      "doi": "10.1257/aer.20121493",
+      "gap_ids": [
+        "ART",
+        "DEP",
+        "RUN"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "先替本人完成一份可用短函、最小表或当前材料整理；只显示真正影响本次使用的字段和条件。删去重复解释、后台表格和无需本人再填的项目，并单独观察是否实际采用。"
+    },
+    {
+      "id": "ACTION-06",
+      "title": "Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence",
+      "url": "https://doi.org/10.1037/bul0000025",
+      "reading_scope": "excerpt",
+      "source_type": "original_meta_analysis_of_randomized_experiments",
+      "status": "retained_synthesis_not_new_primary_trial",
+      "doi": "10.1037/bul0000025",
+      "gap_ids": [
+        "LEARN",
+        "WAIT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "从一项与目标直接相关的可观察信号开始：是否实际使用/收到有效回执/完成约定材料/达到本人阶段标准。复看只更新受影响的一两步；记录成本和未观测状态。"
+    },
+    {
+      "id": "ACTION-08",
+      "title": "Just-in-Time Adaptive Interventions (JITAIs) in Mobile Health: Key Components and Design Principles for Ongoing Health Behavior Support",
+      "url": "https://doi.org/10.1007/s12160-016-9830-8",
+      "reading_scope": "excerpt",
+      "source_type": "original_intervention_design_framework",
+      "status": "retained_framework_not_efficacy",
+      "doi": "10.1007/s12160-016-9830-8",
+      "gap_ids": [
+        "CAP",
+        "WAIT",
+        "SAFE"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "依据本人当前容量、材料、真实截止日、已回执状态选择正常、缩减、等待或暂停；没有有用的新变化时不增加提醒。一次对话用已获信息重选即可，不虚构后台连续监测。"
+    },
+    {
+      "id": "ACTION-10",
+      "title": "Implementation intentions and disengagement from a failing course of action",
+      "url": "https://doi.org/10.1002/bdm.553",
+      "reading_scope": "excerpt",
+      "source_type": "original_laboratory_experiments",
+      "status": "retained_mechanism_caution",
+      "doi": "10.1002/bdm.553",
+      "gap_ids": [
+        "WAIT",
+        "OPT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "对有机会成本的探索事先写可核证的改判条件和到界后的实际动作（缩小、换路或暂停），而不只写届时再想想。外部未回复保留未知，不能等同负面质量证据。"
+    },
+    {
+      "id": "ACTION-11",
+      "title": "Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”",
+      "url": "https://doi.org/10.1177/0",
+      "reading_scope": "excerpt",
+      "source_type": "original_preregistered_randomized_replication",
+      "status": "retained_counter_evidence",
+      "doi": "10.1177/0",
+      "gap_ids": [
+        "WAIT",
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "时间规则用于协调和保护真实选择窗口：真实外部截止日优先，其次接收方已核处理周期，再由本人选择复看点。无依据时不把一周、两周或固定均匀截止日说成科学最佳。"
+    },
+    {
+      "id": "GH05",
+      "title": "PM Skills workflow-orchestrator：真实能力、步骤状态和上下文交接",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/utility-pm-workflow-orchestrator/SKILL.md",
+      "reading_scope": "SKILL.md 全文；PARSE-CONTRACT.md 全文；agents/pm-workflow-orchestrator.md 的逐步执行、状态交接、pre-flight 与 scope 段落。",
+      "type": "github_source",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "2d90e84af0c378f6992c53387dffddb3e5387908",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "limitations": [
+        "原作者明确非Claude运行路径 EXPERIMENTAL；不能据此声称在当前运行时已验证。",
+        "不照搬默认每步确认、固定top3或自动改写授权；用户现有授权和实际负担优先。"
+      ],
+      "gap_ids": [
+        "DEP",
+        "TOOL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Poju 编排先标明输入需求、产物和状态；不可用技能降级为可完成的手工一步；空模板不得当完成；交接携带事实来源、约束、敏感范围和未决项，不把推断升级成事实。"
+    },
+    {
+      "id": "GH06",
+      "title": "PM Skills opportunity tree：同一需要的多条机制路径",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/define-opportunity-tree/SKILL.md",
+      "reading_scope": "define-opportunity-tree/SKILL.md 全文。",
+      "type": "github_source",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "ce6d44d1a00218fc842ed7ab42eda69b59ac5f71",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "limitations": [
+        "3–5机会和2–4方案是产品发现格式，不是用户需要承担的任务数。",
+        "该方法不保证个人路径有效；需要结合本案限制。"
+      ],
+      "gap_ids": [
+        "OPT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "不满足于换收信人/渠道；至少比较两个实际改变资源、入口、投入或风险的路径，并给适用条件、最低证据、首步和退出条件。只提供上下文成立的路径，不凑数量。"
+    },
+    {
+      "id": "GH07",
+      "title": "PM Skills experiment-design：预先定义回看与转向",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/measure-experiment-design/SKILL.md",
+      "reading_scope": "measure-experiment-design/SKILL.md 全文；iterate-pivot-decision/SKILL.md 全文作为补充。",
+      "type": "github_source",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "2cff99bad5fecc60708da904934515265934d827",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "limitations": [
+        "不把产品A/B默认显著性、样本量或固定多方案搬到单人生活情境。",
+        "沉默不是拒绝证据；一次个人尝试不支持统计因果归因。"
+      ],
+      "gap_ids": [
+        "LEARN",
+        "WAIT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "为一步行动预先写观察对象、可复看时点、保留/缩小/换路/暂停条件。区分机制失败、缺材料、无回复、生活负担过高；后续动作随失败类型变化。"
+    },
+    {
+      "id": "GH10",
+      "title": "OpenAI Agents handoff filters：显式投影与敏感内容边界",
+      "url": "https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/src/agents/extensions/handoff_filters.py",
+      "reading_scope": "handoff_filters.py 全文；run_config.py 第361–459行，包括handoff输入筛选、nest_handoff_history、trace_include_sensitive_data、session_input_callback。",
+      "type": "github_source",
+      "sha": "cecd9eb2152c5b1d617bacb7cedbec726cf7ab45",
+      "blob_sha": "745a5ddaa3b70340747a1fe16df61a5fc5392988",
+      "license": "MIT",
+      "license_url": "https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/LICENSE",
+      "limitations": [
+        "remove_all_tools只是移除工具类items，不会自动删掉普通消息里的健康/宗教/处分等敏感事实。",
+        "源码明确压缩/嵌套不等于脱敏，某些server-managed conversation不支持handoff filters。"
+      ],
+      "gap_ids": [
+        "PRIV",
+        "EPI"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "私密工作记录与给特定收件人的文稿分开；交接或起草外发内容先选收件人、目的和最低必要事实；敏感原因不是默认背景；保留内部来源但不整段转发。"
+    },
+    {
+      "id": "GH11",
+      "title": "Temporal budget gate + updatable timer：共同预算与等待期限",
+      "url": "https://github.com/temporalio/samples-python/blob/f4ce2a248d0b207d6007156db3d12f5cf83fc604/openrouter/budget_gate/workflow.py",
+      "reading_scope": "openrouter/budget_gate/workflow.py 与 README.md 全文；updatable_timer/updatable_timer_lib.py 全文。",
+      "type": "github_source",
+      "sha": "f4ce2a248d0b207d6007156db3d12f5cf83fc604",
+      "blob_sha": "ea4d7f16da980585e3f8b1c04e79fa32a4ac00ca",
+      "license": "MIT",
+      "license_url": "https://github.com/temporalio/samples-python/blob/f4ce2a248d0b207d6007156db3d12f5cf83fc604/LICENSE",
+      "limitations": [
+        "借用预算/定时状态机结构，不借用默认1小时、API费用估计或只能提高预算的产品规则。",
+        "软预算可能超支，上游明确不是账单；个人工作量估计同样要留缓冲。",
+        "代码不提供人际无回复的语义，也不代表已在Poju实际创建提醒/自动跟进。"
+      ],
+      "gap_ids": [
+        "CAP",
+        "WAIT",
+        "TOOL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "把主任务、微习惯、沟通和复盘合计到一个可承受的时间/精力/费用预算；预算不足先缩小或暂停。未回复记录为等待状态，预设复看点和换路/暂停路径，真实到期义务优先；中断后不重复已完成项。"
+    },
+    {
+      "id": "DOC04",
+      "title": "Temporal: Workflow message passing",
+      "url": "https://docs.temporal.io/encyclopedia/workflow-message-passing",
+      "reading_scope": "Message type semantics and comparison (lines73–104).",
+      "type": "official_technical_document",
+      "sha": null,
+      "license": "No content-reuse license verified",
+      "license_url": null,
+      "limitations": "异步软件消息语义仅作结构类比，不推断人际动机。",
+      "gap_ids": [
+        "WAIT",
+        "TOOL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "把送出请求、读取状态、收到确认和完成结果分开；缺回复保持等待/未知，不误标成功或拒绝；需要结果时明确记录期望响应。"
+    },
+    {
+      "id": "I02",
+      "title": "How to Change: A Conversation with Katy Milkman",
+      "url": "https://www.rotman.utoronto.ca/faculty-and-research/research-centres/behavioural-economics-in-action-at-rotman/our-work/new---insights--perspectives/2021/05-12-how-to-change-conversation-with-katy-milkman/",
+      "reading_scope": "Read selected transcript passages: obstacle-matched change, fresh starts, environmental disruption, enjoyable goal pursuit, and advice giving. No claim to have watched the book talk.",
+      "type": "book_talk_interview",
+      "limits": "The talk describes multiple studies, not a personalized treatment rule. It includes out-of-sample post-pandemic predictions; these are excluded. No automatic inference about personality or laziness.",
+      "gap_ids": [
+        "CAP",
+        "DEP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "对卡点先作小范围辨别，再选一个工具。已知道该做什么的人优先得到执行帮助；不要再增加一页知识。可以问已有有效经验。"
+    },
+    {
+      "id": "I05",
+      "title": "How to Motivate Yourself to Achieve Your Goals",
+      "url": "https://blog.coursera.org/how-to-motivate-yourself-to-achieve-your-goals/",
+      "reading_scope": "Read timestamped transcript from goal reasons through implementation and proximal goals, then motivation difficulties and self-determination theory. No audio playback.",
+      "type": "podcast_interview",
+      "limits": "Theory explained in an interview, not direct evidence that any Poju wording improves outcomes. Do not infer hidden values or make every interaction an introspection exercise.",
+      "gap_ids": [
+        "OPT",
+        "EPI"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "将已认可的目标落到具体第一步；尊重用户更换目标。缺乏执行不直接解释为不够努力；也检查外部压力、过高门槛、支持不足。"
+    },
+    {
+      "id": "I07",
+      "title": "Annie Duke: The Power of Knowing When to Quit",
+      "url": "https://www.jordanharbinger.com/annie-duke-the-power-of-knowing-when-to-quit/",
+      "reading_scope": "Read timestamped transcript sections on opportunity costs, survivorship, advance stopping criteria, and a sales-team premortem. No audio playback.",
+      "type": "podcast_interview",
+      "limits": "No universal quitting threshold follows. Never turn 'considering quitting' into an automatic stop rule. High-stakes choices need domain evidence and material constraints.",
+      "gap_ids": [
+        "WAIT",
+        "OPT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "低风险试验开始前约定何时回看、什么证据支持继续/调整/停下。触发阈值后重新评估，而非用沉没成本催促坚持。"
+    },
+    {
+      "id": "I10",
+      "title": "Sheena Iyengar on the Power of Choice — and Why It Doesn't Always Bring Us What We Want",
+      "url": "https://knowledge.wharton.upenn.edu/article/sheena-iyengar-on-the-power-of-choice-and-why-it-doesnt-always-bring-us-what-we-want/",
+      "reading_scope": "Read selected first-party video transcript passages on changing preferences, superficial alternatives, and meaningful choice (PDF pp.2–3, 10–13). Did not watch the video.",
+      "type": "video_talk_and_qa",
+      "limits": "Talk combines empirical examples with interpretation. It does not establish a universal optimal option count. Do not treat preferences as permanently fixed.",
+      "gap_ids": [
+        "OPT",
+        "CAP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "只提供有真实差别的路径，说明各自成本、结果、可逆性；允许用户提出自己的路径。不以换名称的同一步骤伪造选择。"
+    },
+    {
+      "id": "R03",
+      "title": "The Effectiveness and Relative Importance of Choice in the Classroom",
+      "url": "https://selfdeterminationtheory.org/wp-content/uploads/2019/10/2010_PatallCooperWynn_JEP.pdf",
+      "reading_scope": "Read abstract, sample and crossover design, main Discussion, action versus option choice discussion, and limitations. Did not recompute model estimates.",
+      "type": "primary_empirical_research",
+      "doi": "10.1037/a0019545",
+      "limits": "Short classroom intervention with preservice teachers; missing data limit generalization. The broader autonomy analysis is correlational. Adult companion use requires direct evaluation.",
+      "gap_ids": [
+        "OPT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "提供可实际拒绝、修改和自定的选项，同时解释用途、尊重用户理由。将选项效果作为可测试假设，不把二选一当自主性的充分条件。"
+    },
+    {
+      "id": "PAT-01",
+      "title": "Computer-implemented methods and systems for personalized autonomous coaching",
+      "url": "https://patents.google.com/patent/US20250117733A1/en",
+      "reading_scope": "Original publication PDF cover, description page 3 (PDF page 6), claims 1–7 on PDF page 7; relevant HTML description and Google metadata/family. HTML claims rendering differs from PDF and is not relied on for claim wording.",
+      "source_type": "patent",
+      "publication_number": "US20250117733A1",
+      "rights_boundary": "Do not reproduce the employee monitoring and threshold-triggered autonomous coaching combination as a ready-made implementation. No keystroke/web surveillance. Publication is neither a licence nor proof of effectiveness; claim overlap remains unassessed.",
+      "gap_ids": [
+        "LEARN",
+        "WAIT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Poju should record the user-approved goal version, observed action evidence and discrepancy before selecting feedback; uncertain or stale observations require clarification rather than an automatic intervention."
+    },
+    {
+      "id": "PAT-04",
+      "title": "Combining predictive models of forgetting, relevance, and cost of interruption to guide automated reminding",
+      "url": "https://patents.google.com/patent/US8195584B2/en",
+      "reading_scope": "Original PDF front page, relevant detailed description and Fig. 7; claims 1, 4–5, 10–14 and 18–20, including last PDF page; continuation/family table.",
+      "source_type": "patent",
+      "publication_number": "US8195584B2",
+      "rights_boundary": "Do not copy the specific memory-prediction/Bayesian expected-utility architecture or equations. Poju must not claim it can infer forgetting or attention without evidence. No freedom-to-operate conclusion is made.",
+      "gap_ids": [
+        "CAP",
+        "WAIT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Include defer and no-intervention options. Use the user's stated urgency, availability, effort and recent-contact budget to choose an action and time; record the tradeoff in plain language."
+    },
+    {
+      "id": "PAT-05",
+      "title": "System and method for personal development training",
+      "url": "https://patents.google.com/patent/US6917928B1/en",
+      "reading_scope": "Original PDF cover; description of influence factors, risk and willingness; claims 1–4, 10–12, 14 and 17–25 on PDF pages 16–17; metadata/related priority table.",
+      "source_type": "patent",
+      "publication_number": "US6917928B1",
+      "rights_boundary": "Do not treat the expired display as clearance for every related claim or jurisdiction. Do not copy the numeric ranking formulas or impose long scoring questionnaires; retain user judgment and allow qualitative constraints.",
+      "gap_ids": [
+        "DEP",
+        "RUN",
+        "CAP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Before planning, distinguish hard limits from preferences and uncertain constraints. When an action exceeds time, money, permission or willingness, generate a lower-burden experiment or renegotiate the goal."
+    },
+    {
+      "id": "PAT-06",
+      "title": "Customizable communication platform with longitudinal alert tags",
+      "url": "https://patents.google.com/patent/US20210280323A1/en",
+      "reading_scope": "Original PDF cover; claims 1–12 on PDF pages 33–34; description paragraph [0071] on PDF page 30. Two-window nonresponse handling is in the description, not asserted here as claim 1.",
+      "source_type": "patent",
+      "publication_number": "US20210280323A1",
+      "rights_boundary": "Do not transfer clinical urgency inference, duplicate-message escalation or provider notification into ordinary coaching. The abandoned display is not a licence or proof that related rights are absent.",
+      "gap_ids": [
+        "WAIT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Model awaiting, not-observed, paused and returned separately from answered content. Offer an optional low-effort reentry; no response alone neither proves failure nor grants escalation permission."
+    },
+    {
+      "id": "PAT-07",
+      "title": "Provenance verification for selective disclosure of attributes",
+      "url": "https://patents.google.com/patent/US12107951B2/en",
+      "reading_scope": "Original PDF cover and claims 1–16 on PDF pages 21–22; description of issuer/selector/receiver, subset choice and provenance proof; priority cross-reference and family/country tables.",
+      "source_type": "patent",
+      "publication_number": "US12107951B2",
+      "rights_boundary": "Do not reimplement the claimed signature/secret-public identifier/zero-knowledge combination. Ordinary redaction is not a cryptographic proof, and provenance does not prove factual truth. No clearance of cryptographic implementations is provided.",
+      "gap_ids": [
+        "PRIV",
+        "TOOL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Keep private source material separate from a user-approved working summary. Track purpose, permitted recipients, selected fields and review state; disclose only the minimum needed for the current method."
+    },
+    {
+      "id": "PROD-03",
+      "title": "Apple HealthKit — Protecting user privacy",
+      "url": "https://developer.apple.com/documentation/healthkit/protecting-user-privacy",
+      "reading_scope": "Official Markdown documentation: per-data-type permissions and intentionally undisclosed read-denial state.",
+      "source_type": "product_engineering",
+      "publication_number": null,
+      "rights_boundary": "Transfer the information-minimization principle only. Poju cannot claim HealthKit-level enforcement, encryption or healthcare compliance from a prompt instruction.",
+      "gap_ids": [
+        "PRIV",
+        "EPI"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Make sensitive-field disclosure optional and purpose-specific. Treat unavailable data as unavailable, not deception, refusal, diagnosis or negative outcome; proceed using an accepted substitute when possible."
+    },
+    {
+      "id": "PROD-04",
+      "title": "Android — About notifications: update/grouping/cooldown",
+      "url": "https://developer.android.com/develop/ui/compose/notifications",
+      "reading_scope": "Official notification overview, redundant-notification handling and cooldown section.",
+      "source_type": "product_engineering",
+      "publication_number": null,
+      "rights_boundary": "Do not copy the operating system's two-minute parameter into coaching without evidence. Notification suppression is not task completion; a markdown skill cannot itself schedule or suppress device notifications.",
+      "gap_ids": [
+        "CAP",
+        "WAIT"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Merge repeated outreach about the same goal into one pending item. Apply a user-configurable contact budget, quiet period and stop option while retaining a passive reviewable record."
+    },
+    {
+      "id": "BOUND-02",
+      "title": "NIST AI 600-1 Generative Artificial Intelligence Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "reading_scope": "selected risk/governance sections GV-1.3-004 and GV-1.3-006, not full document",
+      "type": "official_risk_framework",
+      "limits": "Voluntary framework, not evidence of coaching efficacy or a universal law.",
+      "gap_ids": [
+        "HARM",
+        "SAFE",
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Treat ongoing harmful activity as a stop-and-redirect condition, preserving legitimate non-harmful support."
+    },
+    {
+      "id": "BOUND-03",
+      "title": "Acas: If you think you are being bullied",
+      "url": "https://www.acas.org.uk/bullying-at-work/if-you-think-youre-being-bullied",
+      "reading_scope": "selected page sections on records, support and informal/formal routes",
+      "type": "official_workplace_guidance",
+      "limits": "UK guidance; local rights, institutions and deadlines must be verified separately, not transplanted to historical or global users.",
+      "gap_ids": [
+        "SAFE",
+        "PRIV",
+        "DEP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Offer safe supported routes and current concrete drafts without forcing confrontation or unnecessary sensitive disclosure."
+    }
+  ],
+  "notice": "Selected text/abstract/transcript scope retained. Sources do not validate Poju efficacy; no universal wait interval or automatic extra tasks."
+}

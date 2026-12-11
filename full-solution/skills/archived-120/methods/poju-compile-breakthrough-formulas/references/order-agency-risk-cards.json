@@ -1,0 +1,620 @@
+{
+  "version": "2026-11-28.order-agency-risk-v2",
+  "existing_formula_catalog_size": 40,
+  "new_cards": 8,
+  "new_formula_count": 0,
+  "cards": [
+    {
+      "id": "OAR01",
+      "name": "恢复足够秩序并减少在办事项",
+      "trigger": "多项建议争用同一时间/现金，目标仍混乱",
+      "method_names": [
+        "poju-restore-working-order",
+        "poju-orchestrate-skill-system"
+      ],
+      "formula_ids": [
+        "F39"
+      ],
+      "source_ids": [
+        "R10",
+        "R11",
+        "U01",
+        "U02",
+        "U03"
+      ],
+      "steps": [
+        "先保住眼前义务与可用容量",
+        "把同一资源的别名和重叠时段合并",
+        "交付一项当轮有用成果，其余延后/取消/合并",
+        "以真实使用与反馈决定是否补充任务"
+      ],
+      "artifact": "共享承诺账、当前成果及明确暂不做项",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "任务持续积压则减少输入或处理瓶颈",
+        "unknown": "未核截止不编造时点；未知容量不当无限"
+      },
+      "transfer_limit": "F39原为需求拉动机制，只借用限制无效补充的结构；生活照护不等同库存。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR02",
+      "name": "按阶段区分学习、交付、维持与恢复",
+      "trigger": "用户不知道该补能力、找入口还是立即交付",
+      "method_names": [
+        "poju-contract-stage-goals",
+        "poju-deliver-next-step"
+      ],
+      "formula_ids": [
+        "F07",
+        "F23"
+      ],
+      "source_ids": [
+        "R07",
+        "R16",
+        "T01"
+      ],
+      "steps": [
+        "核实际任务和已有能力",
+        "选择本轮是学习、交付、探索、维持或恢复",
+        "保留支出与代价，不把成本自动改名收益",
+        "只在目标/条件改变时改阶段合同"
+      ],
+      "artifact": "有阶段用途和真实代价的短合同",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "任务失败后查能力、入口或假设，不全归学习不足",
+        "unknown": "未确定终局时仍可做有边界的探索"
+      },
+      "transfer_limit": "阶段用途是项目设计，不是论文证明每一阶段都盈利。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR03",
+      "name": "把被动拆为可控行动与真实机会条件",
+      "trigger": "有能力但等待他人、入口或授权",
+      "method_names": [
+        "poju-build-active-options",
+        "poju-audit-binding-constraint",
+        "poju-redesign-access-path"
+      ],
+      "formula_ids": [
+        "F04",
+        "F05",
+        "F10"
+      ],
+      "source_ids": [
+        "R05",
+        "R13",
+        "R16"
+      ],
+      "steps": [
+        "区分意愿、能力、机会、权限和未知",
+        "生成准备、有限请求、协商、替代入口或自愿等待",
+        "直接交付所需稿件或演示材料",
+        "以真实回应与机会变化复看"
+      ],
+      "artifact": "可直接编辑的有限请求及进入条件",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "被拒绝时不自动追联或翻倍投入",
+        "unknown": "对方条件未明只标待核，不编造回复日期"
+      },
+      "transfer_limit": "主动性不是联系次数；外部制度障碍不能靠心态取代。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR04",
+      "name": "建立情境触发、可恢复的个人习惯",
+      "trigger": "本人认可的重复行为容易漏做",
+      "method_names": [
+        "poju-design-anchor-commitments",
+        "poju-build-learning-loop"
+      ],
+      "formula_ids": [],
+      "source_ids": [
+        "R02",
+        "R11",
+        "R14"
+      ],
+      "steps": [
+        "用已有情境触发当前愿意做的具体行为",
+        "设可承受的最小动作与外部记录",
+        "漏做后允许恢复，不补成惩罚任务",
+        "由真实使用检查是否减少负担"
+      ],
+      "artifact": "触发—动作—反馈—恢复的一条个人规则",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "持续不适合时改触发或取消，而非加压",
+        "unknown": "本人意愿或条件未明时不强推自动执行"
+      },
+      "transfer_limit": "不强行对应既有公式；无统一习惯天数或人生效果保证。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR05",
+      "name": "把过程错误与结果好坏分别记录",
+      "trigger": "赚钱就认为做对，亏损就认为决策错",
+      "method_names": [
+        "poju-prevent-decision-errors",
+        "poju-review-outcomes"
+      ],
+      "formula_ids": [
+        "F22",
+        "F07"
+      ],
+      "source_ids": [
+        "R01",
+        "R03",
+        "T02"
+      ],
+      "steps": [
+        "记录事前可得信息与本人边界",
+        "分别列过程观察、结果、代价及未知",
+        "发现必要条件违反时不以好结果抵消",
+        "不利结果也核隐藏遗漏，不自动免责"
+      ],
+      "artifact": "过程/结果分栏的决策记录",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "既有错误进入纠正与恢复",
+        "unknown": "缺事前记录时标不能判定，不倒写先见"
+      },
+      "transfer_limit": "二分表只是起点；实际允许混合结果、证据不足及多个过程问题。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR06",
+      "name": "控制整体承诺与等待代价",
+      "trigger": "局部方案均能负担，合用却冲突",
+      "method_names": [
+        "poju-prevent-decision-errors",
+        "poju-orchestrate-skill-system"
+      ],
+      "formula_ids": [
+        "F04",
+        "F07",
+        "F08"
+      ],
+      "source_ids": [
+        "T03",
+        "T04",
+        "F01",
+        "F02",
+        "P05",
+        "P06"
+      ],
+      "steps": [
+        "先确认资源同一性、总义务和不可挪用部分",
+        "将未必到账收益排除出已可用资源",
+        "比较行动、延迟与替代路线",
+        "只限制超限/缺必要条件的具体承诺，保留低后果准备"
+      ],
+      "artifact": "统一资源账、暴露上限与行动/等待比较",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "超额则缩小、替换或暂缓该承诺",
+        "unknown": "成本未知保留未知，算术通过不当授权"
+      },
+      "transfer_limit": "不能将Kelly比例或交易止损数字直接作为人生投入规则。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR07",
+      "name": "既预防，也检测、纠正和恢复",
+      "trigger": "旧方法已失配，或错误后果仍在扩散",
+      "method_names": [
+        "poju-prevent-decision-errors",
+        "poju-review-outcomes",
+        "poju-revalidate-dependent-results"
+      ],
+      "formula_ids": [
+        "F24",
+        "F22"
+      ],
+      "source_ids": [
+        "R01",
+        "T02",
+        "F01",
+        "U05",
+        "U07",
+        "G04"
+      ],
+      "steps": [
+        "确认具体失配条件与影响范围",
+        "停止新增后果，保留仍可做的替代",
+        "记录旧版本、修订依据与未恢复损失",
+        "按新证据复看相关结果，不批量宣称全部修好"
+      ],
+      "artifact": "版本化纠正记录和恢复责任项",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "恢复失败则保留损失，重新核条件",
+        "unknown": "影响范围未知时不声称已完全消除"
+      },
+      "transfer_limit": "软件回退不等于现实后果可逆；零错误保证不成立。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    },
+    {
+      "id": "OAR08",
+      "name": "以持续可行动能力检查长期累积",
+      "trigger": "为了每阶段都向上而加码、掩盖损失或透支",
+      "method_names": [
+        "poju-contract-stage-goals",
+        "poju-review-score-profiles",
+        "poju-review-outcomes"
+      ],
+      "formula_ids": [
+        "F23",
+        "F39"
+      ],
+      "source_ids": [
+        "T01",
+        "T04",
+        "R05",
+        "R07"
+      ],
+      "steps": [
+        "分别保留成果、能力、机会、资源和已付代价",
+        "允许合理学习、维持与恢复阶段",
+        "不把权利或生活底线用收益总分抵消",
+        "按事前合同检查变化与真实反馈"
+      ],
+      "artifact": "多维阶段记录与下一轮可行动空间",
+      "branches": {
+        "supportive": "按本人意愿在已核范围内继续；不外推成功率",
+        "adverse": "连续受损时缩减暴露/改路径，不靠累积任务证明进步",
+        "unknown": "长期收益未观察则不算复利已发生"
+      },
+      "transfer_limit": "人生没有天然单一货币；本框架不能推出阶段必赚或必然增长。",
+      "status": "conditional_synthesis_not_validated_universal_formula",
+      "new_independent_formula": false
+    }
+  ],
+  "source_records": [
+    {
+      "id": "R01",
+      "category": "论文",
+      "title": "Reason (2000), Human error",
+      "url": "https://qi.elft.nhs.uk/wp-content/uploads/2026/02/r_03-james-reason-2000-human-error.pdf",
+      "reading_scope": "原论文重印PDF第1—2页及第3页部分",
+      "finding": "从个人疏忽扩展到条件、系统防线与错误后果控制。",
+      "transfer_limit": "不能靠增加清单承诺所有错误消失；不是本产品的效果试验。",
+      "web_reference": "turn935218085search0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "R02",
+      "category": "论文",
+      "title": "Gollwitzer & Sheeran (2006), Implementation intentions meta-analysis",
+      "url": "https://www.socmot.uni-konstanz.de/sites/default/files/06_Gollwitzer_Sheeran_Implementation_Intentions_And_Goal.pdf",
+      "reading_scope": "49页扫描PDF；已OCR并读第1—3页摘要与引言，非全文精读",
+      "finding": "把已认可的意图接到具体情境与响应。",
+      "transfer_limit": "研究平均效果不能转成人生破局成功率；条件不成立时不能机械执行。",
+      "web_reference": "turn613215198view1",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "R03",
+      "category": "论文",
+      "title": "Baron & Hershey (1988), Outcome bias in decision evaluation",
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf",
+      "reading_scope": "原论文PDF摘要与引言开头约4400字符",
+      "finding": "事后结果可能影响人们对同一事前决策的评价。",
+      "transfer_limit": "应分开检查过程与结果；不等于任何坏结果都可免于复盘。",
+      "web_reference": "turn616050220search8",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "R05",
+      "category": "论文",
+      "title": "Ryan & Deci (2000), Self-determination theory",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+      "reading_scope": "原论文摘要、引言及自主/外部调节的部分选段",
+      "finding": "自主、胜任与关系支持应进入系统；遵从任务数量不等于主动。",
+      "transfer_limit": "框架不能替代对真实资源、权利与具体处境的核查。",
+      "web_reference": "turn180683395search49",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "R07",
+      "category": "论文",
+      "title": "Seijts & Latham (2005), Learning versus performance goals",
+      "url": "https://www.wku.edu/cebs/doctorate/documents/readings/seijts_latham_2005_learning_vs_performance_goals.pdf",
+      "reading_scope": "原论文PDF第1—5页正文",
+      "finding": "新复杂任务可能需要学习策略；已有能力者可能需要明确交付或真实入口。",
+      "transfer_limit": "不能把所有受阻用户都送回学习；目标类型须匹配阶段。",
+      "web_reference": "turn180683395search51",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "R10",
+      "category": "论文",
+      "title": "Mani et al. (2013), Poverty impedes cognitive function",
+      "url": "https://zhaolab.psych.ubc.ca/pdfs/Zhao_2013_Science.pdf",
+      "reading_scope": "原论文PDF摘要及引言开头约4400字符",
+      "finding": "资源压力和处境负担不能简单改写为缺乏自律。",
+      "transfer_limit": "特定实验与农户观察不用于推断某一用户的能力或人格。",
+      "web_reference": null,
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "R11",
+      "category": "论文",
+      "title": "Gilbert (2015), Strategic offloading of delayed intentions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25404057/",
+      "reading_scope": "原论文PubMed完整摘要",
+      "finding": "提醒和外部记录可帮助指定任务中的延迟意图执行。",
+      "transfer_limit": "任务实验不等于生活整体效果；更多提醒也可能增加负担。",
+      "web_reference": "turn937215335view2",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "R13",
+      "category": "论文",
+      "title": "Michie et al. (2011), Behaviour change wheel / COM-B",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21513547/",
+      "reading_scope": "原论文PubMed完整结构化摘要",
+      "finding": "能力、机会、动机共同参与行为，不能仅增加激励或任务。",
+      "transfer_limit": "论文框架分类与编码可靠性不证明本系统有现实破局效果。",
+      "web_reference": "turn139319407view2",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "R14",
+      "category": "论文",
+      "title": "Lally et al. (2010), How are habits formed",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674",
+      "reading_scope": "出版社所载完整摘要",
+      "finding": "稳定情境中的重复与自动性形成相关，个体速度有差异。",
+      "transfer_limit": "不设人人相同的21天或66天习惯保证；缺一次不作人格失败。",
+      "web_reference": "turn885923903view1",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "R16",
+      "category": "论文",
+      "title": "Sarasvathy (2001), Causation and effectuation",
+      "url": "https://effectuation.org/publications-library/causation-and-effectuation-toward-a-theoretical-shift-from-economic-inevitability-to-entrepreneurial-contingency",
+      "reading_scope": "原作者研究机构所载论文完整摘要",
+      "finding": "高度不确定的创业情境可从现有手段出发形成可选行动。",
+      "transfer_limit": "理论、思想实验与可检验命题，不是随机试验或普遍人生定律。",
+      "web_reference": "turn885923903view2",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "T01",
+      "category": "实践者原文",
+      "title": "Berkshire Hathaway, 2014 shareholder letter",
+      "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+      "reading_scope": "原信第1页历史年度表，以及风险/波动/资金期限选段",
+      "finding": "长期增长与中间负年度可以并存；用途和期限影响风险含义。",
+      "transfer_limit": "历史经营记录不能保证未来，也不提供本轮证券买卖建议。",
+      "web_reference": "turn214931801view0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "T02",
+      "category": "实践者原文",
+      "title": "Berkshire Hathaway, 2024 shareholder letter",
+      "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "reading_scope": "原信第1—2页关于mistakes和纠正的段落",
+      "finding": "承认判断错误并及时纠正，比宣称永不犯错更接近实际。",
+      "transfer_limit": "作者经验不是因果试验；不将避免错误等同于保证每次盈利。",
+      "web_reference": "turn416881153view0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "T03",
+      "category": "实践者原文",
+      "title": "Edward O. Thorp (1979), The Kelly money management system",
+      "url": "https://www.edwardothorp.com/wp-content/uploads/2016/11/TheKellyMoneyManagementSystem.pdf",
+      "reading_scope": "3页扫描PDF均OCR检查；本篇文章实在前2页，第3页是别的问答/广告，不作Thorp证据",
+      "finding": "重复下注即使有优势也有失败；投入大小及模型假设影响生存与增长。",
+      "transfer_limit": "不把已知概率模型、下注比例或长期渐近性质机械移植到人生。",
+      "web_reference": "turn654344781search8",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "T04",
+      "category": "实践者原文",
+      "title": "Howard Marks (2024), The indispensability of risk",
+      "url": "https://www.oaktreecapital.com/insights/memo/the-indispensability-of-risk",
+      "reading_scope": "官方备忘录主体段落",
+      "finding": "承担风险仍可能失败；一律不行动也有机会成本。",
+      "transfer_limit": "投资者观点用于方法启发；不能据此鼓励用户承担特定风险。",
+      "web_reference": "turn214931801view1",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "F01",
+      "category": "失败事件官方材料",
+      "title": "SEC (2013), Knight Capital controls failure",
+      "url": "https://www.sec.gov/newsroom/press-releases/2013-222",
+      "reading_scope": "SEC通报主体；行政命令PDF已下载但未全文精读",
+      "finding": "部署、告警、总体暴露与应急响应会共同影响错误后果。",
+      "transfer_limit": "证券市场个案不能证明所有生活任务都需同等检查；不作现行法律解释。",
+      "web_reference": "turn411073074view0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "F02",
+      "category": "失败事件官方材料",
+      "title": "US President’s Working Group (1999), Hedge funds / LTCM",
+      "url": "https://www.cftc.gov/sites/default/files/tm/tmhedgefundreport.htm",
+      "reading_scope": "官方报告引言及杠杆、集中、流动性/对手方选段；140页PDF未全文读",
+      "finding": "声誉与局部控制不能代替总体承诺、相关性和流动性检查。",
+      "transfer_limit": "历史金融案例仅作机制对照，不直接估算某用户失败概率。",
+      "web_reference": "turn411073074view1",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "P05",
+      "category": "专利公开文本",
+      "title": "WO2017017530A1 — Real-time pre-trade risk assessment",
+      "url": "https://patents.google.com/patent/WO2017017530A1/en",
+      "reading_scope": "说明书关于检查、拒绝及错误消息副作用的选段，非全文权利要求审查",
+      "finding": "承诺前检查之外，还要考虑拦截方式本身的副作用",
+      "transfer_limit": "不照搬交易网络实现，更不将资料分析当可自由实施结论；未评估有效性、家族去重、权利范围或实施许可。",
+      "web_reference": "turn722174827view0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "P06",
+      "category": "专利公开文本",
+      "title": "WO2012151490A1 — Zero-latency risk management",
+      "url": "https://patents.google.com/patent/WO2012151490A1/en",
+      "reading_scope": "说明书警示、拒绝与终止机制的选段",
+      "finding": "提示、阻止、终止是不同控制强度",
+      "transfer_limit": "标题不证明零时延性能；目录或警示不能自行授权执行；未评估有效性、家族去重、权利范围或实施许可。",
+      "web_reference": "turn691625285view3",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "U01",
+      "category": "产品/实践方法官方文档",
+      "title": "GTD, five steps",
+      "url": "https://gettingthingsdone.com/what-is-gtd/",
+      "reading_scope": "官网五步主体",
+      "finding": "收集、澄清、整理、复看、行动，可减少未处理承诺散落。",
+      "transfer_limit": "方法说明不证明产品效果；不强制用户先建立完整管理系统。",
+      "web_reference": "turn254211183view2",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "U02",
+      "category": "产品/实践方法官方文档",
+      "title": "Sunsama, daily planning basics",
+      "url": "https://help.sunsama.com/docs/getting-started/basics/daily-planning-the-basics/",
+      "reading_scope": "官方帮助页主体",
+      "finding": "估计工作量、延后任务、结合日历与收工。",
+      "transfer_limit": "已读文档，未登录实测或验证实际收益；不能把日程越满当越好。",
+      "web_reference": "turn254211183view1",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "U03",
+      "category": "产品/实践方法官方文档",
+      "title": "Atlassian / Jira, WIP limits",
+      "url": "https://www.atlassian.com/agile/kanban/wip-limits/",
+      "reading_scope": "官方方法页WIP定义、作用、团队使用与限制选段",
+      "finding": "限制同时在办事项、显示瓶颈，再根据能力与流程调整。",
+      "transfer_limit": "团队软件流程经验不能成为每个人统一任务数量；不采纳保证性宣传。",
+      "web_reference": "turn744122006view0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "U05",
+      "category": "产品/实践方法官方文档",
+      "title": "LaunchDarkly, managing guarded rollouts",
+      "url": "https://launchdarkly.com/docs/home/releases/managing-guarded-rollouts",
+      "reading_scope": "官方帮助页监控、指标、退回选段",
+      "finding": "有限范围试行、监测退化、保留停止和回退条件。",
+      "transfer_limit": "软件回退不能抹消既往后果；人生许多决定不可撤销。",
+      "web_reference": "turn245918494view0",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": true,
+      "novelty_note": "本轮实际核查；相同URL存在于旧快照"
+    },
+    {
+      "id": "U07",
+      "category": "产品/实践方法官方文档",
+      "title": "SafetyCulture-published iAuditor connector",
+      "url": "https://learn.microsoft.com/en-us/connectors/safetyculture/",
+      "reading_scope": "官方连接器页操作表及CreateAction字段",
+      "finding": "把检查项接到责任人、状态、期限和可复查行动。",
+      "transfer_limit": "产品原网站链接失败后改读发行方连接器文档；未调用接口、未验证真人改善。",
+      "web_reference": "turn744122006view2",
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    },
+    {
+      "id": "G04",
+      "category": "GitHub方法/技术",
+      "title": "npryce/adr-tools",
+      "url": "https://github.com/npryce/adr-tools",
+      "reading_scope": "README全文；LICENSE路径404",
+      "finding": "记录决策背景、选择、后果与被后续版本替代的关系。",
+      "transfer_limit": "未复制代码；未核完整许可。决策日志不等于决策一定正确。",
+      "web_reference": null,
+      "checked_date": "2026-11-28",
+      "evidence_status": "read_at_stated_scope_not_a_product_effect_trial",
+      "exact_url_found_in_old_snapshot": false,
+      "novelty_note": "本轮核查；旧快照未检出相同URL，不据此声称文献全新或以前未读"
+    }
+  ]
+}
