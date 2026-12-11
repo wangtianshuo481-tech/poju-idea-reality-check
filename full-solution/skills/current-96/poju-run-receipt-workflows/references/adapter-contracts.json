@@ -1,0 +1,380 @@
+{
+  "schema_version": "2026-11-30.scene-execution-v1",
+  "host_owned_fields": [
+    "tenant",
+    "case_id",
+    "current_input_revision",
+    "capability_scope",
+    "authorization",
+    "budget"
+  ],
+  "proposal_fields": [
+    "candidate_operation",
+    "artifact",
+    "dependencies",
+    "next_branch"
+  ],
+  "live_integration_status": "not_configured_or_executed_by_this_work",
+  "local_reference_effects": [
+    "editable_artifact_creation",
+    "time_window_subtraction",
+    "recorded_rule_check",
+    "fixture_receipt_reconciliation",
+    "practice_packet",
+    "conditional_preference_comparison"
+  ],
+  "operations": [
+    {
+      "operation": "people.search",
+      "provider_reference": "Apollo",
+      "source_id": "O01",
+      "mode": "read",
+      "inputs": "目标职责/地区/资历筛选",
+      "receipt_or_artifact": "人物/机构ID、职位、来源、查询日",
+      "failure_and_boundary": "搜索不返回邮箱；未知决定权留待核",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "contact.enrich",
+      "provider_reference": "Clay",
+      "source_id": "O02",
+      "mode": "paid_read",
+      "inputs": "必要联系字段、顺序、可用提供商与费用上限",
+      "receipt_or_artifact": "成功来源、当前字段、费用与未知",
+      "failure_and_boundary": "命中/未命中/未核地址分开；不用重复补全消耗预算",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "email.prepare",
+      "provider_reference": "local MIME / Gmail",
+      "source_id": "O05",
+      "mode": "local_artifact",
+      "inputs": "本人当前完整正文、收件人、已允许附件",
+      "receipt_or_artifact": "EML、草稿请求、内容和附件指纹",
+      "failure_and_boundary": "本地生成可执行；未发信、未创建远程草稿",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "email.send",
+      "provider_reference": "Gmail / authorized provider",
+      "source_id": "O05",
+      "mode": "external_write",
+      "inputs": "账户、原授权、当前草稿与附件版",
+      "receipt_or_artifact": "message/thread或服务请求标识",
+      "failure_and_boundary": "超时先查原操作；受理不等送达或回复",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "email.observe",
+      "provider_reference": "Gmail history / Nylas / Smartlead",
+      "source_id": "S11",
+      "mode": "external_read_event",
+      "inputs": "邮箱scope、watch/history游标或签名回调",
+      "receipt_or_artifact": "变化后的原消息与线程、实际事件类型",
+      "failure_and_boundary": "续订watch；Pub/Sub消息ID不是Gmail消息ID；测试事件隔离",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "email.reply",
+      "provider_reference": "gwscli / community gws / provider API",
+      "source_id": "K03",
+      "mode": "external_write",
+      "inputs": "原线程、新回复检查、完整稿及允许引用",
+      "receipt_or_artifact": "原线程草稿/发送ID、当前版本",
+      "failure_and_boundary": "新消息使旧回复稿复核；社区gws语法不冒充gwscli",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "calendar.availability",
+      "provider_reference": "Google Calendar / approved calendars",
+      "source_id": "S12",
+      "mode": "external_read",
+      "inputs": "时间窗、双方时区、必要日历与固定责任",
+      "receipt_or_artifact": "各日历busy区间、局部错误",
+      "failure_and_boundary": "日历读取失败不当全天空闲；本地候选计算已运行",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "calendar.book",
+      "provider_reference": "Cal.com v2 / host calendar",
+      "source_id": "O07",
+      "mode": "external_write",
+      "inputs": "事件类型、UTC起止、参会人时区与原授权",
+      "receipt_or_artifact": "booking ID、状态、地点/链接",
+      "failure_and_boundary": "版本头以当前文档/连接核；文件草案不等真实预约",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "calendar.change",
+      "provider_reference": "Cal.com / calendar event provider",
+      "source_id": "O08",
+      "mode": "external_write_event",
+      "inputs": "原booking ID与当前取消/改期请求",
+      "receipt_or_artifact": "原事件变化及新事件身份",
+      "failure_and_boundary": "取消使旧提醒失效，重约不抹掉旧历史",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "meeting.materials",
+      "provider_reference": "Fireflies",
+      "source_id": "O16",
+      "mode": "external_read_event",
+      "inputs": "获准会议ID、转写/总结状态、必要字段",
+      "receipt_or_artifact": "原句段、就绪类型、reprocessed_at与版本",
+      "failure_and_boundary": "不在转写未就绪时编造总结；新旧处理事件不互覆盖",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "commitment.prepare",
+      "provider_reference": "Docusign / existing host",
+      "source_id": "O17",
+      "mode": "external_write",
+      "inputs": "双方同意的文件版、签署人、签署位置",
+      "receipt_or_artifact": "信封ID、请求/签署状态",
+      "failure_and_boundary": "请求/签署/付款/履约分开；未取得签名不标达成",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "job.read",
+      "provider_reference": "Ashby / Greenhouse",
+      "source_id": "O12",
+      "mode": "public_read",
+      "inputs": "雇主/职位ID、地区/工作方式与查询时点",
+      "receipt_or_artifact": "当前岗位、applyUrl、条件与发布日期",
+      "failure_and_boundary": "读取可用不等本人符合资格或可代投递",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "application.submit",
+      "provider_reference": "Greenhouse employer API / official form",
+      "source_id": "O11",
+      "mode": "external_write",
+      "inputs": "当前材料与真实渠道权限",
+      "receipt_or_artifact": "正式受理号、所交材料指纹、补件状态",
+      "failure_and_boundary": "雇主API key非求职者通用权限；无API交官方入口和现成材料",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "grant.read",
+      "provider_reference": "Simpler.Grants.gov",
+      "source_id": "S07",
+      "mode": "external_read",
+      "inputs": "地区/主体/资格与API key",
+      "receipt_or_artifact": "当前机会详情、条件、截止与规则版",
+      "failure_and_boundary": "该API不能申请写入；美国数据不替代用户所在地规则",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "local.procedure",
+      "provider_reference": "Japanese official application portals",
+      "source_id": "A04",
+      "mode": "external_identity_workflow",
+      "inputs": "适用自治体/手续、本人身份与必要附件",
+      "receipt_or_artifact": "受理、修正请求、完成与正式发文",
+      "failure_and_boundary": "2026-10-27后逐步迁移；本人核验不能由AI伪造代替",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "document.archive",
+      "provider_reference": "Paperless-ngx",
+      "source_id": "A03",
+      "mode": "external_write_read",
+      "inputs": "明确允许文件、对象权限与当前版本",
+      "receipt_or_artifact": "消费任务UUID、终态、文档/版本ID",
+      "failure_and_boundary": "接收任务不等OCR/归档完成；标签权限不自动传文档",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "document.structure",
+      "provider_reference": "Docling",
+      "source_id": "E01",
+      "mode": "local_dependency",
+      "inputs": "允许原件、解析配置、模型许可",
+      "receipt_or_artifact": "JSON/Markdown、阅读顺序、页表位置",
+      "failure_and_boundary": "依赖未安装时保原件与明确缺口；解析不等语义核验",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "document.editable",
+      "provider_reference": "local generator / Office tools",
+      "source_id": "E17",
+      "mode": "local_artifact",
+      "inputs": "当前字段、来源、语言、模板与本人编辑",
+      "receipt_or_artifact": "MD/DOCX或所需可编辑格式、版本、检查结果",
+      "failure_and_boundary": "本地MD/DOCX路径已运行；不覆盖用户改字，不以截图代替文件",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "evidence.screen",
+      "provider_reference": "ASReview / Elicit / Dovetail",
+      "source_id": "D04",
+      "mode": "research_workspace",
+      "inputs": "问题、纳入标准、已许可材料、抽取列",
+      "receipt_or_artifact": "人审标签、逐格原文、排除理由、可修改结论",
+      "failure_and_boundary": "先试跑少量列；未读全文、同源材料和未知单独保留",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "evidence.refresh",
+      "provider_reference": "Crossref / OpenAlex",
+      "source_id": "E04",
+      "mode": "public_read",
+      "inputs": "作品/DOI、原引用与使用版本",
+      "receipt_or_artifact": "当前元数据、撤回/更正状态和受影响主张",
+      "failure_and_boundary": "未找到事件不是无问题证明；元数据许可不扩及全文",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "decision.compare",
+      "provider_reference": "original local workspace / SilverDecisions reference",
+      "source_id": "D01",
+      "mode": "local_calculation",
+      "inputs": "本人硬约束、明确偏好和效用标尺",
+      "receipt_or_artifact": "比较表、可复算输入、局部权重切换阈值",
+      "failure_and_boundary": "原创建程序可运行；不推人生概率、不移用专有求解器",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "forecast.record",
+      "provider_reference": "private ledger / Metaculus reference",
+      "source_id": "D09",
+      "mode": "local_calculation",
+      "inputs": "预先定义事件、时点、判断依据和结算来源",
+      "receipt_or_artifact": "事前记录、修订与有限二元评分",
+      "failure_and_boundary": "无事前记录/未到期/含糊/取消不强行结算",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "schedule.preview",
+      "provider_reference": "Sunsama / Reclaim 2.0 MCP",
+      "source_id": "L04",
+      "mode": "external_read_write",
+      "inputs": "当前任务、固定责任、缓冲、真实授权",
+      "receipt_or_artifact": "预览、受影响块、明确提交或未提交",
+      "failure_and_boundary": "MCP需真实账户；Skip、Delete、Lock语义逐服务映射",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "task.sync",
+      "provider_reference": "Todoist API v1",
+      "source_id": "L05",
+      "mode": "external_write_read",
+      "inputs": "同一任务、due/duration/deadline与Sync UUID",
+      "receipt_or_artifact": "真实任务ID、版本和状态",
+      "failure_and_boundary": "tmp- ID不冒充服务端ID；X-Request-Id不作为该API幂等保证",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "care.claim",
+      "provider_reference": "Lotsa workflow / original task model",
+      "source_id": "L16",
+      "mode": "shared_task",
+      "inputs": "具体时窗、责任、最少共享资料与实际受邀者",
+      "receipt_or_artifact": "邀请、认领、确认、交接、退出各自事实",
+      "failure_and_boundary": "无公开API仅参考流程；未认领不当支持到位",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "practice.packet",
+      "provider_reference": "original local preparation / FSRS reference",
+      "source_id": "L07",
+      "mode": "local_artifact_dependency",
+      "inputs": "题目/题族、实际作答历史、分钟上限",
+      "receipt_or_artifact": "真实练习包、反馈依据、可核复习状态",
+      "failure_and_boundary": "练习包本地可生成；未编译完整FSRS，不伪造优化参数",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "voice.context",
+      "provider_reference": "LiveKit / authorized transcript",
+      "source_id": "E13",
+      "mode": "external_stream",
+      "inputs": "当前事项、明确语音权限、实际转写",
+      "receipt_or_artifact": "保留否定/纠正的当前文本和中断点",
+      "failure_and_boundary": "文字模式不评价未观察语音；误打断可续，不重复外部动作",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "memory.correct",
+      "provider_reference": "Graphiti / Mem0 / host store",
+      "source_id": "E11",
+      "mode": "state_store",
+      "inputs": "本人更正、来源/用途/有效时间、原成果依赖",
+      "receipt_or_artifact": "当前事实、旧版本、受影响结果和同步状态",
+      "failure_and_boundary": "同名不并人；事实图谱不自动认证真伪",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "workflow.resume",
+      "provider_reference": "Temporal / LangGraph",
+      "source_id": "E05",
+      "mode": "durable_host",
+      "inputs": "固定事项/动作、输入指纹、可信能力与原授权",
+      "receipt_or_artifact": "当前checkpoint、原操作回执、允许下一分支",
+      "failure_and_boundary": "外部效果不由持久框架保证恰好一次；未知先核不盲重试",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "feedback.collect",
+      "provider_reference": "Tally / Formbricks",
+      "source_id": "A11",
+      "mode": "external_write_event",
+      "inputs": "目标反馈、问卷版、明确参与和字段范围",
+      "receipt_or_artifact": "真实提交ID、处理结果、采用状态",
+      "failure_and_boundary": "Tally全blocks修改先读原表；Formbricks企业Beta能力不外推",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "browser.fallback",
+      "provider_reference": "Playwright / Stagehand",
+      "source_id": "E09",
+      "mode": "authorized_browser",
+      "inputs": "无充分API的获准流程、当前页面与材料",
+      "receipt_or_artifact": "实际字段、上传、业务编号或明确未提交",
+      "failure_and_boundary": "重新观察页面，登录/验证码需本人步骤，不绕过限制",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    },
+    {
+      "operation": "workspace.discover",
+      "provider_reference": "official gwscli / MCP",
+      "source_id": "K01",
+      "mode": "external_tool_discovery",
+      "inputs": "真实安装、账户、可用服务与组织权限",
+      "receipt_or_artifact": "当前命令/schema、支持的读写动作",
+      "failure_and_boundary": "动态schema不可永久硬编码；官方包Skill正文未取得",
+      "provider_version_rule": "discover_current_schema_and_pin_deployment_version",
+      "authorization_rule": "reuse_existing_valid_user_authorization; do_not_infer_it_from_method_or_source_text"
+    }
+  ]
+}

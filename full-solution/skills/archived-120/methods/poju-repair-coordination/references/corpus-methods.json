@@ -1,0 +1,339 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-repair-coordination",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F15",
+      "title": "用共同标准把多人学习接起来",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-repair-coordination",
+      "trigger": "团队经验孤岛或重复犯错",
+      "inputs": [
+        "共同任务",
+        "真实问题",
+        "可共享资料",
+        "参与者"
+      ],
+      "preconditions": [
+        {
+          "condition": "边界和共享用途明确",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "围绕具体任务做互访/对照而非只开会",
+        "把经验写成可试规则与共同词汇",
+        "在不同现场测试并保留差异和失败"
+      ],
+      "artifact": "共同方法与跨现场验证记录",
+      "observations": [
+        "工作方式或质量实际改善"
+      ],
+      "branches": {
+        "supportive": "扩展已验证环节",
+        "adverse": "改分组/规则或停止",
+        "unknown": "不把多次同源汇报当独立验证"
+      },
+      "stop_conditions": [
+        "只增加会议和角色数量"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F15",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html",
+          "kind": "primary",
+          "read_scope": "已读L18–34；标准作业、预防维护、1954行业报道及后工序取件"
+        },
+        {
+          "url": "https://www.researchgate.net/publication/37592825_Creating_and_managing_a_high-performance_knowledge-sharing_network_the_Toyota_case",
+          "kind": "primary",
+          "read_scope": "已读摘要、方法节开头L733–750，TSSC L1622–1758，jishuken/PDA L1805–1992；另核作者库摘要"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-02",
+          "original_bottleneck": "早期依赖个人调度尚能应付低产量；产量上升后，运输、批量和零件配套成为系统问题。",
+          "original_action": [
+            "先标准化加工、工位与作业表，落实检查和预防维护。",
+            "从行业报道所描述的超市取货方式推导：后工序作为顾客，到前工序取所需部件。",
+            "用看板携带品名、数量等补充生产指令，再逐步部署到工厂和供应商。",
+            "对会鼓励提前装配的终端指令做回撤，把指令附着于实际车体，减少脱离对象的抢做。"
+          ],
+          "intermediate_change": [
+            "过量生产从默认行为变为无看板授权的异常。",
+            "调度信息与实际物料/车体连接，跨工序库存和错误更易看见。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "企业档案记载看板在1963年用于全部工厂，并于1965年前后扩至供应商取件；也记录后来纠正电子终端诱发提前装配的做法。",
+            "numbers": [],
+            "causal_limit": "部署与失误纠正有记录；未取得同期独立库存/工时对照数据，不宣称某个看板动作造成整体竞争优势。"
+          },
+          "transfer_limits": [
+            "有可观察的实际消耗、清晰交接件和可预期补充周期。",
+            "先用一条流程测试消耗—授权—补充，再改变全链库存政策。",
+            "信号若诱发提前做、错误或排队转移，停止扩大并更换触发位置。"
+          ],
+          "counterexample": {
+            "type": "documented_reversal",
+            "content": "丰田自身撤回促使下游提前作业的终端指令，并改用附在车体上的指令；技术升级曾破坏拉动控制。",
+            "source_ids": [
+              "E04"
+            ]
+          }
+        },
+        {
+          "case_id": "ENT-03",
+          "original_bottleneck": "生产方法虽已公开，供应商仍有不愿共享、不会落地、只索取不贡献及找不到合适经验等障碍。",
+          "original_action": [
+            "由丰田先提供现场改进人员与示范，降低加入网络的初始成本。",
+            "形成供应商协会、驻场辅导、互访小组等不同强度通道。",
+            "按相近工艺与地理条件分组，避开直接竞争者，由有经验成员带动；围绕具体示范线做检查、诊断试验、展示、回访。",
+            "发现北美小组中熟练者被反复基础讲解拖住后，按能力重新编组。"
+          ],
+          "intermediate_change": [
+            "可泛读的信息变成在本工厂验证的操作能力。",
+            "网络有了低成本寻找专家、互访和轮流贡献的固定通道。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "原始案例记录了北美学习网络的实际建立与组别调整。另一项同供应商不同客户业务的观察研究报告丰田业务改善更快。",
+            "numbers": [
+              {
+                "value": "50% 对 26%",
+                "unit": "1990–1996缺陷下降幅度",
+                "source_id": "E06",
+                "interpretation": "同一批向丰田和美国车厂供货的供应商：丰田业务与其最大美国客户业务比较；仅核摘要，非随机因果估计"
+              }
+            ],
+            "causal_limit": "不能把TSSC、互访、客户要求和供应商选择效应分离；数字不可外推为培训的通用收益。"
+          },
+          "transfer_limits": [
+            "参与者能共享一类工艺问题，又不会因公开核心商业秘密而被直接竞争者伤害。",
+            "保留现场辅导预算、示范线和复查记录。",
+            "先测基础能力；小组节奏被差距拖垮就分层，而非继续要求互相配合。"
+          ],
+          "counterexample": {
+            "type": "within_case_failed_group_design",
+            "content": "北美PDA混合熟练程度的编组未总有效；丰田在1996年调整分组，说明‘多元成员放一起’不是充分条件。",
+            "source_ids": [
+              "E05"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "共同方法与跨现场验证记录",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "扩展已验证环节",
+          "adverse": "改分组/规则或停止",
+          "unknown": "不把多次同源汇报当独立验证"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-repair-coordination"
+    },
+    {
+      "id": "F39",
+      "title": "让真实下游消耗而非上游猜测驱动补充",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-repair-coordination",
+      "trigger": "任务或库存越做越多却没用上",
+      "inputs": [
+        "实际消耗",
+        "补充时延",
+        "批量",
+        "质量",
+        "标准"
+      ],
+      "preconditions": [
+        {
+          "condition": "流程稳定程度允许有限拉动试验",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "先核标准作业、信息和质量基础",
+        "把补充授权连接到实际使用信号",
+        "观察缺货、等待和抢做，出现恶化则撤回调整"
+      ],
+      "artifact": "需求信号与补充规则",
+      "observations": [
+        "真正使用与供给节奏相接"
+      ],
+      "branches": {
+        "supportive": "小范围扩大",
+        "adverse": "改规则/恢复备用",
+        "unknown": "数据不足保持草稿"
+      },
+      "stop_conditions": [
+        "把更多自动指令当更好协调"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F39",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html",
+          "kind": "secondary",
+          "read_scope": "已读L18–34；标准作业、预防维护、1954行业报道及后工序取件",
+          "source_limits": "企业编史；不能作为独立生产率效果评估"
+        },
+        {
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section4/item4.html",
+          "kind": "secondary",
+          "read_scope": "已读L16–41；1963/1965部署、平准化、1966以后终端指令诱发抢做及撤回",
+          "source_limits": "保存企业自述的失误；未取得同期独立库存数列"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-02",
+          "original_bottleneck": "早期依赖个人调度尚能应付低产量；产量上升后，运输、批量和零件配套成为系统问题。",
+          "original_action": [
+            "先标准化加工、工位与作业表，落实检查和预防维护。",
+            "从行业报道所描述的超市取货方式推导：后工序作为顾客，到前工序取所需部件。",
+            "用看板携带品名、数量等补充生产指令，再逐步部署到工厂和供应商。",
+            "对会鼓励提前装配的终端指令做回撤，把指令附着于实际车体，减少脱离对象的抢做。"
+          ],
+          "intermediate_change": [
+            "过量生产从默认行为变为无看板授权的异常。",
+            "调度信息与实际物料/车体连接，跨工序库存和错误更易看见。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "企业档案记载看板在1963年用于全部工厂，并于1965年前后扩至供应商取件；也记录后来纠正电子终端诱发提前装配的做法。",
+            "numbers": [],
+            "causal_limit": "部署与失误纠正有记录；未取得同期独立库存/工时对照数据，不宣称某个看板动作造成整体竞争优势。"
+          },
+          "transfer_limits": [
+            "有可观察的实际消耗、清晰交接件和可预期补充周期。",
+            "先用一条流程测试消耗—授权—补充，再改变全链库存政策。",
+            "信号若诱发提前做、错误或排队转移，停止扩大并更换触发位置。"
+          ],
+          "counterexample": {
+            "type": "documented_reversal",
+            "content": "丰田自身撤回促使下游提前作业的终端指令，并改用附在车体上的指令；技术升级曾破坏拉动控制。",
+            "source_ids": [
+              "E04"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "需求信号与补充规则",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "小范围扩大",
+          "adverse": "改规则/恢复备用",
+          "unknown": "数据不足保持草稿"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-repair-coordination"
+    },
+    {
+      "id": "AA03",
+      "title": "大野耐一（丰田生产体系还包括丰田佐吉、喜一郎及众多团队）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-repair-coordination",
+      "trigger": "按需要拉动工作、现场看异常、发现错误即停、先理解人工过程再自动化",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "skill按当前需要拉取；矛盾证据/权限错误触发暂停复查；记录等待点和返工；任务队列限制，保留不确定环境所需缓冲。"
+      ],
+      "artifact": "skill按当前需要拉取；矛盾证据/权限错误触发暂停复查；记录等待点和返工；任务队列限制，保留不确定环境所需缓冲。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "制造流程有较高重复性；不直接证明开放式人生决策有效。不能把精益理解成无限削减缓冲、人员或让用户承受更高压力。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA03",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/?region=japan",
+          "kind": "组织一手机制说明；访谈入口未读",
+          "read_scope": "丰田官方机制页关键段落已读；东京大学原始访谈PDF书目已核实，扫描件未读"
+        }
+      ],
+      "mechanism": "按需要拉动工作、现场看异常、发现错误即停、先理解人工过程再自动化",
+      "limits": "制造流程有较高重复性；不直接证明开放式人生决策有效。不能把精益理解成无限削减缓冲、人员或让用户承受更高压力。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "P02",
+      "title": "US2292387A：同步规则的设计启发",
+      "kind": "patent_design_question",
+      "enabled": true,
+      "owner": "poju-repair-coordination",
+      "trigger": "双方步骤不同步导致交付失败",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "只取同步关系的抽象启发，明确接口、顺序、谁确认和失步后的核验；不生成原专利的军事用途操作。"
+      ],
+      "artifact": "同步与异常处理稿",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "不据此宣称发明现代通信标准，不复制军事实现。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "四件已打开的技术专利第2行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false,
+      "source_note": "原报告只读相关说明/权利要求片段；未核当前权利状态与全部家族，不作自由实施判断。"
+    }
+  ]
+}

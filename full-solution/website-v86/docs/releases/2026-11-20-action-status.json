@@ -1,0 +1,344 @@
+{
+  "baseline": "534c822cbca2cdfdb502b79882426d1b633638dc",
+  "purpose": "Engineering mapping does not certify human or real-model outcomes. See the fresh checks report for actual suites.",
+  "actions": [
+    {
+      "id": "A01",
+      "title": "换方法后保住合法历史稿",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "A→B→A后手工独有正文仍可读取、导出；真实撤权和其他账户访问仍被拒绝。"
+    },
+    {
+      "id": "A02",
+      "title": "从合法旧稿继续，并处理跨客户端版本冲突",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "旧版不被篡改；恢复追加新版本；并发不覆盖新编辑；独立会话读回的账户正文与版本一致。"
+    },
+    {
+      "id": "A03",
+      "title": "把合法成果真正带进账户备份与恢复",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "固定手工标记及允许范围内完整记录进入备份；同owner恢复后可续做；不复制失效授权、不跨账户搬授权、不隐去冲突。"
+    },
+    {
+      "id": "A04",
+      "title": "把确有使用范围的资料接入一次完整任务",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "符合已确认任务用途的测试材料能实际用于交付；未知、超范围、未解析和越权材料分别给出准确拒绝原因。"
+    },
+    {
+      "id": "A05",
+      "title": "授权撤回后看清影响，并用剩余合法资料续做",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "读取、搜索、快照、导出、恢复和继续生成都遵从真实撤权；可分离的合法内容有依据地保留；不凭手改标记绕过来源限制。"
+    },
+    {
+      "id": "A06",
+      "title": "多份文件、文字和网址进入同一任务，能核对使用版本",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "部分导入失败不影响已成功资料；重试不造重复记录；生成与引用指向用户选定的允许版本；不绕过登录或付费来源。"
+    },
+    {
+      "id": "A07",
+      "title": "让首页说明与常见任务直接带到眼前工作",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "普通职场、研究和学习任务均可开始；不强制身份或学校信息；点击例子得到可编辑任务草稿，不能只有介绍页。"
+    },
+    {
+      "id": "A08",
+      "title": "原位解决体验与服务前置条件，保住草稿",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "领取前后目标逐字保留；刷新/返回能恢复；重复操作不重复领取或建任务；没有让人误以为必须丢输入才能继续的确认路径。"
+    },
+    {
+      "id": "A09",
+      "title": "跑通第一次目标到成品、保存、返访和导出",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "既验证账户读回与导出，也人工检查真实输出的关键事实和要求；失败保留草稿；一次提交只形成一个明确任务。"
+    },
+    {
+      "id": "A10",
+      "title": "第一轮就按确认的方法执行",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "首轮实际请求与执行记录包含所确认方法版本；选方法再返回不丢目标或材料；不先付出一轮无方法执行。"
+    },
+    {
+      "id": "A11",
+      "title": "在对话、资料、方法与成果之间切换并回到原位置",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "取消选择不改已采用范围；切换不重建任务或丢手改；从任一入口回到同一份工作；返回落点可预测。"
+    },
+    {
+      "id": "A12",
+      "title": "AI修改与人工编辑共同更新同一份当前稿",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "AI不覆盖提交后的新手改；未接受的建议不改变账户稿；保存后可读回并继续修改，旧版本和原依据可查。"
+    },
+    {
+      "id": "A13",
+      "title": "按任务目标找到可执行方法，并看懂采用效果",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "目录条目不冒充执行方法；零结果能调整查询；用户能在采用前看到具体交付与适用范围。"
+    },
+    {
+      "id": "A14",
+      "title": "把事实资料、执行方法、教学练习接成清楚的使用路径",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "三类对象可区分且能实际完成各自后续动作；不必先理解收藏、安装等内部状态；引用同一原对象而非无意义复制。"
+    },
+    {
+      "id": "A15",
+      "title": "验证共享方法的支持范围，并在兼容任务中真正采用",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "兼容样本可在首轮实际采用；不兼容样本说明具体限制且不假装执行；作者版本/来源/撤回有效；不把任意SKILL文件都承诺为可运行。"
+    },
+    {
+      "id": "A16",
+      "title": "打开我的分身，就能查看、建立并进入一位协作者",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "无分身和已有多分身都能从首屏进入或创建；导航与主标题一致；创建后回到可用分身，不只有静态介绍卡。"
+    },
+    {
+      "id": "A17",
+      "title": "让分身承接同一任务，多个职责共同遵守约束",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "从任务和分身两处进入同一当前稿；未经授权资料不扩散；不同建议可识别来源与冲突；分身运行状态对应真实执行记录。"
+    },
+    {
+      "id": "A18",
+      "title": "分身创建、提醒部分成功、暂停和恢复形成可控闭环",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "不吞失败、不重复建分身；重试只补提醒；暂停后按约定停止触达且记录仍在；不把尚未接通的外部通道显示为已送达。"
+    },
+    {
+      "id": "A19",
+      "title": "背景可复用、可更正、可限定到具体任务",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "不重复索要已明确的信息；任务间不自动扩散私密背景；更正进入后续上下文但不篡改历史原文；不把推断变成用户事实。"
+    },
+    {
+      "id": "A20",
+      "title": "新条件直接形成当前方案与稿件的可审阅更新",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "旧180分钟稿保留且标背景；新稿反映用户确认的90分钟；未受影响内容和手工独有文字保留；取消不改变当前安排。"
+    },
+    {
+      "id": "A21",
+      "title": "多个目标和分身最后汇成一份放得下的安排",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "固定容量下降与期限冲突样本能给出可执行安排；不把每个分身的全部建议直接相加；无变化时允许维持计划，暂停的角色不制造新待办。"
+    },
+    {
+      "id": "A22",
+      "title": "从任务问题查到能支撑结论的原文",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "关键事实逐项能回原文；未读到、部分读取、过时与矛盾分别显示；不给失败来源补造摘录或把机构目录当完整要求。"
+    },
+    {
+      "id": "A23",
+      "title": "跨语言和方向检索有候选、有恢复路径、能继续核对",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "零结果不等于不存在；候选不冒充事实；固定中日英查询记录相关性与漏项；是否增加语义/向量检索由实际召回缺口决定。"
+    },
+    {
+      "id": "A24",
+      "title": "来源变化时定位影响，并更新相关任务",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "只更新有据受影响内容；保留旧依据及适用状态；原文暂不可读不假装已核实；真实撤权后不能借历史继续引用受限原文。"
+    },
+    {
+      "id": "A25",
+      "title": "从讲义到可编辑的方法，并保留作者补充责任",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "实际确认解析/保存完成；不编造讲义原意；师生视图均为可理解要求，内部键与CSV格式不作为学生必须懂的知识。"
+    },
+    {
+      "id": "A26",
+      "title": "同一固定内容先完整试做，再确认发布版本",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "试用与待发布内容一致；规则测试通过不冒充学习效果；失败可定位修改；发布差异与版本固定，旧学员任务不静默升级。"
+    },
+    {
+      "id": "A27",
+      "title": "作者发布、学员获得使用范围、反馈回到准确版本",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "完整双身份链有真实记录；教师仅看获准作品；新版本不覆盖旧作品依据；撤回/停用按既有语义验证，不扩张当前生产访问范围。"
+    },
+    {
+      "id": "A28",
+      "title": "把方法要求变成人能直接完成的练习与提交",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "无需知道evidence_csv等内部键即可交作业；缺项定位到行/字段；保留原稿；机器格式通过明确只表示格式通过。"
+    },
+    {
+      "id": "A29",
+      "title": "每次反馈指向当前作品，并能改一版再交",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "不会拿旧稿问题批评新稿；格式检查、AI判断和教师确认分开；建议能在当前稿实施；真实反馈质量经人工核对。"
+    },
+    {
+      "id": "A30",
+      "title": "按独立迁移和真实行动调整进度与学习安排",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "复制示范或填写完成不被当成掌握；完成信号来自对应作品/执行反馈；可暂停与缩小安排，不用模拟分数宣称学习效果。"
+    },
+    {
+      "id": "A31",
+      "title": "从模糊处境或当前卡点进入一次有边界的探索",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "只在用户触发或明确授权的任务中运行；不要求重填已有背景；限制进入实际执行，取消时不丢原稿或探索输入。"
+    },
+    {
+      "id": "A32",
+      "title": "让多个分身提供可区分、能质疑、有依据的方向",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "不以动画或角色数冒充实际独立执行；同一结论重复不算更多证据；不符硬约束路线单列；质量用固定任务评审，不宣称准确预测。"
+    },
+    {
+      "id": "A33",
+      "title": "选中方向后，带着依据进入下一项实际工作",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "返回同一探索与继续任务均可找到；只创建一次交接工作；取消不创建；进入任务后仍能回查为何选择，现实反馈可形成新版本。"
+    },
+    {
+      "id": "A34",
+      "title": "在任务内找回早期讨论并继续",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "55轮及更长样本可原位发现；分页期间新增内容不重漏；定位后回当前工作；不能把可查看全部历史等同于模型永久记住。"
+    },
+    {
+      "id": "A35",
+      "title": "从完整资料库找出旧材料并实际引用",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "最早材料可查并能加入允许任务；同名版本可区分；分页与搜索不泄露其他owner的名称、内容或数量。"
+    },
+    {
+      "id": "A36",
+      "title": "统一找回任务、计划、探索和作品，保留已有管理能力",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "各类测试工作均可找到并回同一对象；不复制成新任务冒充继续；归档/删除状态一致，既有管理菜单能力不回退。"
+    },
+    {
+      "id": "A37",
+      "title": "统一产品解释、对象名称、导航和继续位置",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "导航名称与进入页面一致；用户可从主要入口完成一次对应行为；产品总名称只作候选评估，不用旧资料自动更名或宣称独有优势。"
+    },
+    {
+      "id": "A38",
+      "title": "键盘、读屏和手机导航可完整操作核心路径",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "斜杠与@有合理落点且保护中文IME；菜单项可到达；纠错可定位字段；无焦点困住或关键控件遮挡；未测设备单独标明。"
+    },
+    {
+      "id": "A39",
+      "title": "空白、长内容、等待、失败和返访状态都能接着做",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "不把未提交、进行中和失败都叫完成；长内容可编辑保存；失败后能补完同一工作；测试自动化和环境错误不混报生产故障。"
+    },
+    {
+      "id": "A40",
+      "title": "用熟悉的语言名称切换界面，并继续原工作",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "日语/日本語/英语/English均可找到并实际切换；返回及刷新后的语言状态符合产品约定；原输入、引用范围和任务位置保留，切换失败不破坏工作。"
+    },
+    {
+      "id": "A41",
+      "title": "原文、译文和混合方向内容能正确阅读与操作",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "切界面语言不改事实原文；中英阿混排及URL顺序可读；读屏语义与原文语言相符；未测组合不宣称支持通过。"
+    },
+    {
+      "id": "A42",
+      "title": "目标语言的当前成果能完整导出并被打开核对",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "en/zh/ja/ar/hi/th/my/ne/ko逐例核对字符与实际版式；文本完整而非只生成文件；减少短文件体积但不缺字；真实撤权仍影响导出。"
+    },
+    {
+      "id": "A43",
+      "title": "让执行、额度和实际使用记录对得上",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "缺价/上限/权限时按既有规则拒绝；预估、预留和实结不混淆；记录能关联真实请求，合成账本不冒充提供方结算。"
+    },
+    {
+      "id": "A44",
+      "title": "长任务与探索可停止，并知道恢复会做什么",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "停止后不再派发不应启动的新调用；已发生用量如实结算；未知结果先查状态不盲目重发；恢复不重复扣费或重建同一工作。"
+    },
+    {
+      "id": "A45",
+      "title": "故障发生后保住稿件，并只补未完成步骤",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "提交成功但响应丢失、明确失败、版本已变分别处理；手改不被覆盖；不重复业务副作用；支持记录不泄露材料与密钥。"
+    },
+    {
+      "id": "A46",
+      "title": "建立稳定、隔离、可重放的固定验收基线",
+      "engineering": "implemented_with_internal_evidence",
+      "acceptance": "internal_checks_only_real_outcome_not_inferred",
+      "acceptanceCriteria": "环境归属可确认、不同owner隔离、重启后可重放；未知schema不伪造成功；产品失败/环境阻塞/未覆盖分别记录；验收能力就绪不等于功能通过。"
+    },
+    {
+      "id": "A47",
+      "title": "用真实模型与强替代方案做可复核的同题比较",
+      "engineering": "comparison_capture_and_blinding_tooling_ready",
+      "acceptance": "blocked_requires_real_calls_and_manual_blind_review",
+      "acceptanceCriteria": "逐例保存输入、模型/方法版本、来源、成本、成品与盲评依据；不冒充真人收益或用单次结果外推优势；失败回到具体改造卡。"
+    },
+    {
+      "id": "A48",
+      "title": "让获准真人完成关键工作，并验证候选发布和恢复",
+      "engineering": "release_and_recovery_engineering_checked",
+      "acceptance": "pending_actual_participants",
+      "acceptanceCriteria": "有实际参与者及逐步记录才算真人验证；当前私密范围内完成候选核验，扩大访问另有授权依赖；权限/数据/预算关键反例不通过则阻止相应发布；未测范围明确。"
+    }
+  ],
+  "realProviderCallsThisRound": 0,
+  "productionTestWrites": 0
+}

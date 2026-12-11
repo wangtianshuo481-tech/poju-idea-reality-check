@@ -1,0 +1,399 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-redesign-access-path",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F05",
+      "title": "重设合法进入路径",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-redesign-access-path",
+      "trigger": "目标可取但一个入口受阻",
+      "inputs": [
+        "真实目标",
+        "入口规则",
+        "已有成果",
+        "受理主体"
+      ],
+      "preconditions": [
+        {
+          "condition": "存在可查的门槛及本人底线",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "判断门槛约束目标本身还是特定入口/证明",
+        "核合法等效证明、载体、渠道或次序",
+        "按实际规则交可复制核实稿与当前成果"
+      ],
+      "artifact": "入口比较与资格核实材料",
+      "observations": [
+        "受理条件明确或新增合法可用路径"
+      ],
+      "branches": {
+        "supportive": "准备/提交相应材料",
+        "adverse": "保留目标，换入口或作必要取舍",
+        "unknown": "不升级资格状态，继续不依赖它的准备"
+      },
+      "stop_conditions": [
+        "询问过就标已获许可"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F05",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nasa.gov/people/mary-w-jackson-biography/",
+          "kind": "secondary",
+          "read_scope": "已读传记正文L258–267，含1951岗位、导师、课业门槛及1958晋升。",
+          "source_limits": "本轮未读本人许可申请原件与全部人事档；不是当事原信。"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "EDN03",
+          "original_bottleneck": "已有数理学历和工作经验，但晋升训练要求的课在隔离学校开设，不能直接进入。",
+          "original_action": [
+            "转入风洞实验岗位积累相关工作",
+            "由工程师提出训练晋升路径",
+            "针对特定上课入口核特别许可",
+            "完成课程并于1958进入工程师岗位"
+          ],
+          "intermediate_change": [
+            "现场经验及被看见的能力",
+            "课程进入条件",
+            "正式岗位条件"
+          ],
+          "actual_endpoint": "NASA机构传记记载1958晋升及同年合著研究报告；支持阶段真实发生，不分离个人/导师/制度因果份额。",
+          "transfer_limits": [
+            "门槛可明确定位",
+            "存在合法替代/特别受理途径或可满足标准",
+            "不能把历史权利限制正常化为今天用户应承受的负担"
+          ],
+          "counterexample": "法律绝无替代且要求不可满足时，不能将询问草稿冒充新路径已经开放。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "入口比较与资格核实材料",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "准备/提交相应材料",
+          "adverse": "保留目标，换入口或作必要取舍",
+          "unknown": "不升级资格状态，继续不依赖它的准备"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-redesign-access-path"
+    },
+    {
+      "id": "F06",
+      "title": "把外部阻力换成牵引机制",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-redesign-access-path",
+      "trigger": "原路线与环境持续对抗",
+      "inputs": [
+        "目标",
+        "外部作用",
+        "载体",
+        "续航",
+        "备用方案"
+      ],
+      "preconditions": [
+        {
+          "condition": "有证据支持可利用的环境机制",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "寻找环境是否也提供需求、流向或可利用载体",
+        "重设计承载条件而非只要求更努力",
+        "比较时间/资源与退出窗口，先作可逆验证"
+      ],
+      "artifact": "机制—载体—资源—备份方案",
+      "observations": [
+        "外部机制实际帮助推进而成本可承担"
+      ],
+      "branches": {
+        "supportive": "分阶段继续",
+        "adverse": "恢复备用或退出",
+        "unknown": "先核机制，不因想象而冒险"
+      },
+      "stop_conditions": [
+        "只说借势却没有承载资源"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F06",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.cyberlibrary.org/en/books/farthest-north-vol-i-being-the-record-of-a-voyage-of-exploratio-5c8dcf5a/chapters/1/",
+          "kind": "self_report",
+          "read_scope": "前轮已读第一章路线证据、承载与备份关键段；不是全书通读"
+        }
+      ],
+      "historical_bridge": [],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "机制—载体—资源—备份方案",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "分阶段继续",
+          "adverse": "恢复备用或退出",
+          "unknown": "先核机制，不因想象而冒险"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-redesign-access-path"
+    },
+    {
+      "id": "F10",
+      "title": "将信息和实际申请摩擦一起处理",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-redesign-access-path",
+      "trigger": "有资格却没申请或申请范围过窄",
+      "inputs": [
+        "本人条件",
+        "真实净成本",
+        "渠道",
+        "截止",
+        "材料"
+      ],
+      "preconditions": [
+        {
+          "condition": "适用资格与费用事实已核",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "校正本人对可选机会和真实成本的理解",
+        "处理手续、费减免和材料组织等实际摩擦",
+        "交可提交材料及由本人选择的清晰选项"
+      ],
+      "artifact": "机会比较与申请包",
+      "observations": [
+        "实际申请/受理/录取选择变化"
+      ],
+      "branches": {
+        "supportive": "按反馈进入下一阶段",
+        "adverse": "核是否目标不符或门槛未过",
+        "unknown": "不把材料准备计录取"
+      },
+      "stop_conditions": [
+        "只给泛泛信息就宣称扩大机会"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F10",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://eml.berkeley.edu/~saez/course131/Hoxby-Turner13.pdf",
+          "kind": "empirical_study",
+          "read_scope": "已读摘要、样本/分配pp.17–19、结果与组件比较pp.24–32和结论p.39；未审计原始微观数据或逐表复算。",
+          "source_limits": "有多阶段、多处理和问卷响应；不能把TOT与ITT混为一谈。"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "EDN01",
+          "original_bottleneck": "许多学生未申请匹配院校；误解净成本、缺申请指导，已有费减免也未被利用。",
+          "original_action": [
+            "比较不同收入学生的申请差异并筛选高成绩低收入人群",
+            "早期试点后把申请指导、净成本信息和低手续费减免组合",
+            "随机分配干预和对照，记录申请、录取与实际入学",
+            "用问卷与NSC登记交叉检查，区分意向处理与接受处理估计"
+          ],
+          "intermediate_change": [
+            "认识真实净成本和匹配选项",
+            "费减免使用和申请组合变化"
+          ],
+          "actual_endpoint": "原随机试验报告更多申请与录取、入读资源更充足且准备程度更匹配院校；是特定人群及阶段结果。",
+          "transfer_limits": [
+            "存在因信息和手续造成的机会损失",
+            "官方条件和本人实际负担可核",
+            "保留本人偏好",
+            "验证下游选择而非只发信息"
+          ],
+          "counterexample": "本人确知成本且偏好当地学校时，增加申请或院校选择性未必是其破局。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "机会比较与申请包",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "按反馈进入下一阶段",
+          "adverse": "核是否目标不符或门槛未过",
+          "unknown": "不把材料准备计录取"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-redesign-access-path"
+    },
+    {
+      "id": "EU04",
+      "title": "Fridtjof Nansen（弗里乔夫·南森）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-redesign-access-path",
+      "trigger": "用漂流遗物、洋流与漂木证据提出替代路线；把原来阻挡航行的冰流变成运输力；同时改变船体/补给以适应该路线",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "输出阻力能否成为外部牵引的机制图、承载条件/成本、失败备份和改路阈值；不只劝用户更努力"
+      ],
+      "artifact": "输出阻力能否成为外部牵引的机制图、承载条件/成本、失败备份和改路阈值；不只劝用户更努力",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "原书回顾可能选择性叙述；漂流没有完成抵达北极的全部目标，后续雪橇尝试因时间与补给折返；不能从“借势”口号跳过工程/生存条件"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU04",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.cyberlibrary.org/en/books/farthest-north-vol-i-being-the-record-of-a-voyage-of-exploratio-5c8dcf5a/chapters/1/",
+          "kind": "原书章节转载+大学馆藏专题核查结果边界",
+          "read_scope": "原书第一章关键段及方案、备用安排、反对意见；来源为Gutenberg文本转载，尚未逐字校勘原版扫描"
+        }
+      ],
+      "mechanism": "用漂流遗物、洋流与漂木证据提出替代路线；把原来阻挡航行的冰流变成运输力；同时改变船体/补给以适应该路线",
+      "limits": "原书回顾可能选择性叙述；漂流没有完成抵达北极的全部目标，后续雪橇尝试因时间与补给折返；不能从“借势”口号跳过工程/生存条件",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "AA06",
+      "title": "穆罕默德·尤努斯",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-redesign-access-path",
+      "trigger": "从具体交易找出限制：缺少微量周转资金并受排他收购约束；通过担保/另建服务入口改变条件",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "把“缺钱”拆成金额/期限/抵押/担保/订单/付款约束；比较补助、合作、预付款、节流、担保等条件变化，不自动推荐借贷。"
+      ],
+      "artifact": "把“缺钱”拆成金额/期限/抵押/担保/订单/付款约束；比较补助、合作、预付款、节流、担保等条件变化，不自动推荐借贷。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "演讲是本人回顾，不能独立证明因果；2015年六项微贷随机研究综述报告平均效果温和，非普遍转型。新增贷款也可能不适合个体。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA06",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.muhammadyunus.org/post/220/nobel-prize-ceremony-speech",
+          "kind": "本人原始演讲+独立研究校验",
+          "read_scope": "本人机构转载演讲L110—118已读；诺贝尔主站403；本次未读传记全书"
+        }
+      ],
+      "mechanism": "从具体交易找出限制：缺少微量周转资金并受排他收购约束；通过担保/另建服务入口改变条件",
+      "limits": "演讲是本人回顾，不能独立证明因果；2015年六项微贷随机研究综述报告平均效果温和，非普遍转型。新增贷款也可能不适合个体。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "AA08",
+      "title": "R. A. 卡蒂妮",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-redesign-access-path",
+      "trigger": "不是仅凭坚持：把专业选择、家人许可、支持者、正式申请和替代教育路径组合，并能修订原路径",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "制作条件图：谁同意、谁决定、要什么材料、哪项可并行；准备主线和退路；收到新信息后允许把出国改成本地路径而不算失败。"
+      ],
+      "artifact": "制作条件图：谁同意、谁决定、要什么材料、哪项可并行；准备主线和退路；收到新信息后允许把出国改成本地路径而不算失败。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "英文译者说明仅选约原书三分之二，编者筛选可能改变呈现；不能把寄信或获得赞同等同获准入学。殖民与性别结构条件不同。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA08",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.gutenberg.net.au/ebooks10/1000871h.html",
+          "kind": "本人书信的编辑选译，非完整原信档案",
+          "read_scope": "译本说明及职业/父母许可/机构申请、1903年改道相关书信关键段落已读；未读全书"
+        }
+      ],
+      "mechanism": "不是仅凭坚持：把专业选择、家人许可、支持者、正式申请和替代教育路径组合，并能修订原路径",
+      "limits": "英文译者说明仅选约原书三分之二，编者筛选可能改变呈现；不能把寄信或获得赞同等同获准入学。殖民与性别结构条件不同。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

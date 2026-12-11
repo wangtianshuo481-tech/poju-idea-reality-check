@@ -1,0 +1,427 @@
+[
+  {
+    "id": "D10",
+    "product": "Loomio",
+    "title": "把建议、异议与最终决定留在同一记录",
+    "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals",
+    "kind": "official_product_docs_and_open_source",
+    "claims": [
+      "官方提案流程按询问目的区分征求建议、试探方向、同意试行和共识；回答可修改，结束后发布决定/下一步。"
+    ],
+    "public_operations": [
+      "先选择与当前决策权相符的提案类型，定义问题及响应选项。",
+      "参与者选择立场并说明理由，在开放期间可更改回答。",
+      "处理具体异议和修订方案，关闭后记录 outcome。"
+    ],
+    "applicable_touchpoints": [
+      "用户与同事明确谁负责决定、谁提供建议、谁有受影响的约束。",
+      "试行前收集有理由的风险/伤害异议，决定减小范围、加护栏或停止。",
+      "将商定责任、下一步与复查点接到执行记录，保留未解决分歧。"
+    ],
+    "mapped_skills": [
+      "poju-map-stakeholders",
+      "poju-design-shared-rules",
+      "poju-negotiate-interests",
+      "poju-repair-coordination",
+      "poju-stage-commitments",
+      "poju-roles-council",
+      "poju-clarify-values"
+    ],
+    "license_or_unknown": {
+      "status": "AGPL-3.0",
+      "evidence": "官方仓库标 AGPL-3.0；已打开 LICENSE.txt。",
+      "adoption_route": "先独立实现本项目的建议/异议/决策记录；若直接采用服务端代码，再按部署方式满足许可。"
+    },
+    "limitations": [
+      "投票结果不自动给予外部操作授权。",
+      "同意试行不等于每个人最偏好此方案；AI 角色讨论不能冒充真实当事人同意。",
+      "本轮未创建群组、邀请、提案或发送通知。"
+    ],
+    "read_scope": "讨论、提案与决定记录的总体流程；提案类型、回答修改与 outcome；同意试行、具体异议与修订方式；README、搜索记录用途与 AGPL-3.0 标识；官方 LICENSE.txt 的许可文件入口；未做逐条法律解释",
+    "evidence_pages": [
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/overview",
+        "tool_refs": [
+          "turn253107733view6",
+          "turn541734950view4"
+        ],
+        "read_scope": "讨论、提案与决定记录的总体流程"
+      },
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals",
+        "tool_refs": [
+          "turn276531698view5",
+          "turn663648852view1",
+          "turn222074009view3"
+        ],
+        "read_scope": "提案类型、回答修改与 outcome"
+      },
+      {
+        "url": "https://www.loomio.com/docs/en/user_manual/polls/proposals/consent",
+        "tool_refs": [
+          "turn276531698view6",
+          "turn663648852view2"
+        ],
+        "read_scope": "同意试行、具体异议与修订方式"
+      },
+      {
+        "url": "https://github.com/loomio/loomio",
+        "tool_refs": [
+          "turn579270007view0",
+          "turn964907993view0"
+        ],
+        "read_scope": "README、搜索记录用途与 AGPL-3.0 标识"
+      },
+      {
+        "url": "https://github.com/loomio/loomio/blob/master/LICENSE.txt",
+        "tool_refs": [
+          "turn222074009view0"
+        ],
+        "read_scope": "官方 LICENSE.txt 的许可文件入口；未做逐条法律解释"
+      }
+    ],
+    "tool_refs": [
+      "turn253107733view6",
+      "turn541734950view4",
+      "turn276531698view5",
+      "turn663648852view1",
+      "turn222074009view3",
+      "turn276531698view6",
+      "turn663648852view2",
+      "turn579270007view0",
+      "turn964907993view0",
+      "turn222074009view0"
+    ],
+    "checked_on": "2026-11-30",
+    "adoption_status": "researched_not_integrated",
+    "proposed_adoption": [
+      "建立 shared_decision_record：决策权人、被咨询人、议题、选项、理由、异议、修订、决定与下一步。",
+      "外部执行仍需具体操作范围的真实授权，不能拿内部投票当发信/提交许可。"
+    ],
+    "proposed_acceptance": [
+      "建议与正式决定状态不同；未解决异议不会消失；授权人和决定人可追溯；复查点能生成后续任务。"
+    ],
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_decision_products.json"
+  },
+  {
+    "id": "K04",
+    "product": "community gws Calendar",
+    "title": "空闲查询与创建日历事件",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar-insert/SKILL.md",
+    "related_urls": [
+      "https://github.com/googleworkspace/cli/blob/main/skills/recipe-find-free-time/SKILL.md"
+    ],
+    "kind": "open-source SKILL and recipe",
+    "citation_ref": "turn130093849view2",
+    "read_scope": "insert完整1793字节已取；free-time recipe正文步骤已读",
+    "claims": [
+      "公开recipe先查询多日历free/busy再挑交集；insert使用起止时间、事件标题和可选参会者/Meet。"
+    ],
+    "license_or_unknown": "Apache-2.0，insert git blob dd2989d8cd738e3c8fe5335f49e4dc55d3a50f38",
+    "trigger": "需要安排真实会议或个人时段",
+    "call_pattern": "先gws calendar freebusy query；再按当前help构造gws calendar +insert，时间用带时区RFC3339；未执行",
+    "inputs": [
+      "已授权日历ID",
+      "时间窗口",
+      "开始/结束",
+      "参与者与会议目的"
+    ],
+    "outputs": [
+      "可见忙闲",
+      "新事件或明确失败"
+    ],
+    "account_conditions": [
+      "真实Calendar读权限",
+      "创建需写权限",
+      "对方忙闲数据仅在可访问范围"
+    ],
+    "limits": [
+      "无权读取不能声称对方空闲",
+      "日历创建不等对方接受或实际到会",
+      "recipe旧示例时间不能用于当前",
+      "本次没有实际日历查询"
+    ],
+    "adoption_for_poju": "纳入双方时区与共同容量，创建/接受/改期/取消/到会分层保存。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "K05",
+    "product": "community gws workflow",
+    "title": "只读会前准备Skill",
+    "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow-meeting-prep/SKILL.md",
+    "kind": "open-source SKILL",
+    "citation_ref": "turn259964264view5",
+    "read_scope": "完整1212字节、版本0.22.5已取并验blob",
+    "claims": [
+      "会前帮助器只读地提供下一场事件的参与者和描述，可指定日历及输出格式。"
+    ],
+    "license_or_unknown": "Apache-2.0，git blob f0edea82e4c23d7074668fa941f1256e477580df",
+    "trigger": "临近会议需要找回上下文和相关材料",
+    "call_pattern": "gws workflow +meeting-prep --calendar <ID>，未执行",
+    "inputs": [
+      "可读取日历",
+      "当前下场事件"
+    ],
+    "outputs": [
+      "下一事件、参与者、描述等会前资料"
+    ],
+    "account_conditions": [
+      "真实gws与授权Calendar读取"
+    ],
+    "limits": [
+      "不会代替获准读取所有链接文档",
+      "得到事件描述不代表已核每条承诺",
+      "本次只有源码读取"
+    ],
+    "adoption_for_poju": "把会前资料和原事项连接，交一个决策目标、必要问题及已有成果，避免重新访谈。",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_source_read_not_executed",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_ready_skills.json"
+  },
+  {
+    "id": "L02",
+    "title": "Tasks and MCP scheduling operations",
+    "url": "https://help.reclaim.ai/en/articles/16558552-tasks-overview-decide-what-to-work-on-when",
+    "ref_id": "turn115901067view2",
+    "kind": "official_help",
+    "product": "Reclaim 2.0",
+    "claims": [
+      "2.0默认在已保护工作块中推荐Relevant Now/At Risk任务，不再每条任务自动建独立事件。",
+      "官方MCP为https://mcp.reclaim.ai，变更进入Preview Mode；缓冲与会议负荷保护另有规则。"
+    ],
+    "read_scope": "Tasks正文及MCP、Buffer、Overload 2.0正文",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [
+      {
+        "url": "https://help.reclaim.ai/en/articles/17507556-mcp-overview-use-reclaim-in-your-ai-tools",
+        "ref_id": "turn165536921view0"
+      },
+      {
+        "url": "https://help.reclaim.ai/en/articles/17125050-buffer-agent-overview-auto-schedule-travel-time-meeting-prep-and-breaks",
+        "ref_id": "turn165536921view2"
+      },
+      {
+        "url": "https://help.reclaim.ai/en/articles/17124996-defend-meeting-overload-agent-overview-limit-time-spent-in-meetings",
+        "ref_id": "turn165536921view1"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "L03",
+    "title": "Auto-scheduling and Rescheduling",
+    "url": "https://help.sunsama.com/docs/usage-guides/timeboxing/timeboxing-auto-scheduling/",
+    "ref_id": "turn242386284view2",
+    "kind": "official_help",
+    "product": "Sunsama",
+    "claims": [
+      "按工作时间与阻塞事件找可用时段，使用任务剩余计划时长。",
+      "支持拆分、间隔和重排；当前日不排已过去时间。"
+    ],
+    "read_scope": "官方操作文档正文；非内部求解算法",
+    "license_or_unknown": "未核得可复制实现许可；可依据公开机制独立实现或按正式接口接入",
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "our_integration": "尚未连接该账户或运行该产品；下述迁移为工程方案",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_life.json"
+  },
+  {
+    "id": "O07",
+    "title": "Cal.com Create a booking API v2",
+    "url": "https://cal.com/docs/api-reference/v2/bookings/create-a-booking",
+    "kind": "API documentation",
+    "product": "Cal.com",
+    "citation_ref": "turn420499242view2",
+    "claims": [
+      "创建需UTC开始时间、参会者时区及当前API版本；取消、改期、缺席有独立字段/接口。"
+    ],
+    "read_scope": "创建、响应与头字段；另用turn797095823view2定位",
+    "license_or_unknown": "商业服务API；与cal.diy源代码许可分别核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O08",
+    "title": "Cal.com Webhooks",
+    "url": "https://cal.com/features/webhooks",
+    "kind": "product/event documentation",
+    "product": "Cal.com",
+    "citation_ref": "turn579565061view6",
+    "claims": [
+      "预约创建、改期、取消、未到会等事件可回传；签名使用HMAC-SHA256；测试与真实回传分开。"
+    ],
+    "read_scope": "全文88行",
+    "license_or_unknown": "公开机制；未复制闭源服务实现",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O09",
+    "title": "cal.diy LICENSE",
+    "url": "https://raw.githubusercontent.com/calcom/cal.diy/main/LICENSE",
+    "kind": "source license",
+    "product": "cal.diy",
+    "citation_ref": "turn104364887view0",
+    "claims": [
+      "本次calcom/cal.com的许可证链接跳至cal.diy；该特定文件显示MIT，保留版权和许可。"
+    ],
+    "read_scope": "完整19行许可证",
+    "license_or_unknown": "MIT，仅对所读cal.diy路径，不泛化成所有Cal.com组件",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O10",
+    "title": "HubSpot CRM Meetings guide",
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/crm/activities/meetings/guide",
+    "kind": "API documentation",
+    "product": "HubSpot",
+    "citation_ref": "turn420499242view4",
+    "claims": [
+      "会议记录可关联联系人/公司/交易；结果区分计划、完成、改期、缺席、取消。写入completed本身不证明到会。"
+    ],
+    "read_scope": "创建、属性及turn797095823view3结果字段",
+    "license_or_unknown": "商业API文档；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O13",
+    "title": "Attio REST API overview",
+    "url": "https://docs.attio.com/rest-api/overview",
+    "kind": "API documentation",
+    "product": "Attio",
+    "citation_ref": "turn579565061view0",
+    "claims": [
+      "公开JSON/HTTPS API提供记录、属性、引用、任务与事件接口导航，适合关系—事项关联。"
+    ],
+    "read_scope": "全文121行",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O14",
+    "title": "Attio Configuring webhooks",
+    "url": "https://docs.attio.com/rest-api/guides/webhooks",
+    "kind": "API/event documentation",
+    "product": "Attio",
+    "citation_ref": "turn104364887view5",
+    "claims": [
+      "可订阅记录等变化，API或设置页创建；按目标变化推送适合做状态更新，仍需鉴权去重。"
+    ],
+    "read_scope": "创建、过滤与接收指导",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O15",
+    "title": "Fireflies API introduction",
+    "url": "https://docs.fireflies.ai/getting-started/introduction",
+    "kind": "API documentation",
+    "product": "Fireflies",
+    "citation_ref": "turn579565061view1",
+    "claims": [
+      "GraphQL可取所需会议信息，也支持上传会议音频；仅能在已获授权的数据范围使用。"
+    ],
+    "read_scope": "全文149行，重点GraphQL介绍",
+    "license_or_unknown": "商业API；未核实现许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O16",
+    "title": "Fireflies Webhooks V2",
+    "url": "https://docs.fireflies.ai/graphql-api/webhooks-v2",
+    "kind": "API/event documentation",
+    "product": "Fireflies",
+    "citation_ref": "turn104364887view4",
+    "claims": [
+      "转写就绪与总结就绪独立；更新重发用reprocessed_at排序，签名校验并避免重试覆盖新版本。"
+    ],
+    "read_scope": "全文456行；生命周期、变更重发和认证段",
+    "license_or_unknown": "商业API文档；未核示例代码许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O17",
+    "title": "Docusign request a signature by email",
+    "url": "https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-email-remote/",
+    "kind": "API guide",
+    "product": "Docusign",
+    "citation_ref": "turn579565061view2",
+    "claims": [
+      "以收件人、文件、签署位置和OAuth创建签署请求；请求发出不等于完成签署或实际履约。"
+    ],
+    "read_scope": "所需输入、OAuth、信封创建与回执段",
+    "license_or_unknown": "商业API；示例代码许可未单独核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "S09",
+    "title": "US20260065233A1 Automated scheduling of meetings",
+    "url": "https://patents.google.com/patent/US20260065233A1/en",
+    "product": "meeting scheduling patent disclosure",
+    "kind": "patent_publication",
+    "citation_ref": "turn259233597view1",
+    "claims": [
+      "公开文本说明将邮件意图、参与者可用性、时段偏好与日期代价联动；提醒设计者把冲突和重排独立处理。"
+    ],
+    "read_scope": "书目信息、摘要、调度描述与主权利要求1；不是全部专利族或自由实施分析",
+    "license_or_unknown": "专利公开文本不是实施许可；本轮程序未采用其具体评分/重排实现",
+    "verification_status": "primary_publication_sections_read",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S12",
+    "title": "Google Calendar Freebusy query",
+    "url": "https://developers.google.com/workspace/calendar/api/v3/reference/freebusy/query",
+    "product": "Google Calendar",
+    "kind": "official_api",
+    "citation_ref": "turn109074132view1",
+    "claims": [
+      "可返回各日历busy区间与局部错误；某个日历查询失败不能当成空闲。"
+    ],
+    "read_scope": "请求、scope、RFC3339时间、响应和错误；未连接日历",
+    "license_or_unknown": "官方API文档；未移植实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]

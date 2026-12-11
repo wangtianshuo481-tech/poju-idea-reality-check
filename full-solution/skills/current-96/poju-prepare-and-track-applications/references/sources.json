@@ -1,0 +1,442 @@
+[
+  {
+    "id": "A01",
+    "product": "GOV.UK Forms",
+    "title": "Using routes; minimal relevant questions and review",
+    "url": "https://www.forms.service.gov.uk/about/using-routes",
+    "ref_id": "turn579576495view5",
+    "kind": "official_service_design",
+    "claims": [
+      "可按答案跳过不相关问题、进入分支或说明不能继续的退出页；路由只能向前。",
+      "现有Features列有One Login保存再继续、提交前复核；Webhook仍在2026-11-23路线图。"
+    ],
+    "read_scope": "路由全文、Features的保存/复核/提交处理、Get started及路线图",
+    "license_or_unknown": "指导页面标OGLv3；本轮未取得产品源码许可，不复制其政府身份",
+    "existing_skills": [
+      "poju-question-next",
+      "poju-neutral-interview",
+      "poju-redesign-access-path",
+      "poju-deliver-next-step"
+    ],
+    "operation_chain": [
+      "先定每条正式材料所需字段与规则版本",
+      "复用本人已确认字段，只问会改变路径的缺口",
+      "只展示当前相关分支，无法使用给具体替代入口",
+      "生成完整待核材料并让本人复核",
+      "把草稿、确认、提交、接收分别记录"
+    ],
+    "limitations": [
+      "创建者须符合政府团队与管理员条件，非通用私人账户可用平台",
+      "不能声称Webhook已上线或替人声明事实"
+    ],
+    "related_sources": [
+      {
+        "url": "https://www.forms.service.gov.uk/about/features",
+        "ref_id": "turn433874169view3"
+      },
+      {
+        "url": "https://www.forms.service.gov.uk/get-started",
+        "ref_id": "turn534986175view1"
+      },
+      {
+        "url": "https://www.forms.service.gov.uk/about/forthcoming-features",
+        "ref_id": "turn968154818view1"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A02",
+    "product": "Paperless-ngx",
+    "title": "Document archive, versions, permissions and workflow usage",
+    "url": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/usage.md",
+    "ref_id": "turn749375109view0",
+    "kind": "open_source_documentation",
+    "claims": [
+      "文档支持全文/元数据检索、文件版本和处理触发器，版本与根文档元数据分开。",
+      "权限分全局与对象层；标签权限不自动改变带该标签文档权限。"
+    ],
+    "read_scope": "官方仓库dev文档中版本、检索、工作流、权限段落；非逐行全项目审计",
+    "license_or_unknown": "GPLv3（已读LICENSE）；采用时固定提交并核部署版本",
+    "existing_skills": [
+      "poju-ingest-decision-materials",
+      "poju-maintain-case-memory",
+      "poju-organize-avatar-context",
+      "poju-ground-retrieval"
+    ],
+    "operation_chain": [
+      "导入原件并保留来源与所有者",
+      "解析OCR/文本并核提取状态",
+      "按类型/发件方/日期/字段归档",
+      "按当前任务找回精确原件和版本",
+      "由本人决定共享必要对象而非整类标签"
+    ],
+    "limitations": [
+      "文档读取为dev分支，未认证所有字段已经包含于某稳定部署",
+      "家庭共享需逐文档权限，不以标签名当隔离"
+    ],
+    "related_sources": [
+      {
+        "url": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/LICENSE",
+        "ref_id": "turn968154818view8"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A03",
+    "product": "Paperless-ngx",
+    "title": "REST API: queued consumption, search and version-specific retrieval",
+    "url": "https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/api.md",
+    "ref_id": "turn749375109view1",
+    "kind": "official_api_source",
+    "claims": [
+      "post_document返回消费任务UUID，任务开始不等于文档处理成功。",
+      "可查任务状态、文档全文检索与具体文件版本；搜索排名不代表证据可信度。"
+    ],
+    "read_scope": "官方dev API文档的认证、查询、上传任务、版本与异步批量段落",
+    "license_or_unknown": "GPLv3项目；API使用另需实际实例与合法账户权限",
+    "existing_skills": [
+      "poju-ingest-decision-materials",
+      "poju-recover-skill-runs",
+      "poju-ground-retrieval",
+      "poju-verify-tool-capabilities"
+    ],
+    "operation_chain": [
+      "上传最少必要原件并保存同一操作号",
+      "保存返回消费UUID",
+      "查任务直至成功/失败/未知",
+      "成功后绑定真实document_id及version_id",
+      "检索时按权限与版本读原文锚点"
+    ],
+    "limitations": [
+      "HTTP200仅表任务开始，不能标OCR完成",
+      "异步批处理可能只排下一级处理，不直接等于最终可检索",
+      "无账户权限不调用或猜他人文档ID"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A04",
+    "product": "マイナ自治体申請",
+    "title": "Digital Agency: current municipal application service migration",
+    "url": "https://www.digital.go.jp/policies/administrative_procedures_online",
+    "ref_id": "turn968154818view4",
+    "kind": "government_primary",
+    "claims": [
+      "数字厅于2026-10-27启用新自治体手续申请服务，旧ぴったり手续逐步迁移，未迁移仍旧入口。",
+      "新服务所有手续要求Mynaportal/MyNumber本人核验；可见审查、修正请求、完成和发文状态。"
+    ],
+    "read_scope": "2026-10-27更新正文、功能与迁移段落",
+    "license_or_unknown": "政府公开资料仅作流程/入口依据；本轮不主张可复制内部系统或取得代理申报权",
+    "existing_skills": [
+      "poju-redesign-access-path",
+      "poju-adapt-context-and-locale",
+      "poju-explain-stage-progress",
+      "poju-recover-skill-runs"
+    ],
+    "operation_chain": [
+      "以本人明确自治体和手续用途定位当前入口",
+      "核该手续当前是否迁入新服务",
+      "整理最少材料与未知字段",
+      "由本人在正式入口完成身份与必要确认",
+      "按正式状态和补件/发文继续处理"
+    ],
+    "limitations": [
+      "各自治体/手续适用范围逐项核，不从全国启用推全部已在线",
+      "本人登录和电子身份不由AI方法代替",
+      "完成手续状态不等于现金/服务已经到账"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A05",
+    "product": "ぴったりサービス",
+    "title": "Region-specific procedure discovery and application preparation",
+    "url": "https://app.oss.myna.go.jp/Application/resources/about/index.html",
+    "ref_id": "turn749375109view4",
+    "kind": "government_service_help",
+    "claims": [
+      "可按地域和关键词/分类找手续与必要附件；部分支持在线填表、保存、打印或电子申请。",
+      "提交后仍可能要求补充本人核验资料。"
+    ],
+    "read_scope": "官方About利用流程全文；与A04迁移通知一起采用",
+    "license_or_unknown": "公开服务帮助；不推定开放API、源码或第三方代办权",
+    "existing_skills": [
+      "poju-discover-evidence",
+      "poju-redesign-access-path",
+      "poju-deliver-next-step",
+      "poju-question-next"
+    ],
+    "operation_chain": [
+      "选择明确地域与事项",
+      "打开具体手续详情",
+      "逐项整理所需附件与当前缺口",
+      "给可复制核询或填表材料",
+      "接正式入口并保留下一状态"
+    ],
+    "limitations": [
+      "该介绍不可覆盖2026年10月后的迁移差异",
+      "找到手续不等于本人具备资格或名额"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A06",
+    "product": "ハローワーク",
+    "title": "Official job search and registration-specific visibility",
+    "url": "https://www.hellowork.mhlw.go.jp/member/job_offer_search01.html",
+    "ref_id": "turn433874169view0",
+    "kind": "government_service_help",
+    "claims": [
+      "未登记者也可按条件检索公开岗位，部分雇主名称只向求职登记者公开。",
+      "可按岗位种类、地点、职业和关键词等筛选；全职/兼职工资口径不同。"
+    ],
+    "read_scope": "官方检索操作、用户类别与条件说明正文；未实际检索个人岗位",
+    "license_or_unknown": "公开门户操作指导；无本轮已核可用公开批量API或代理申请权",
+    "existing_skills": [
+      "poju-plan-career-transition",
+      "poju-connect-opportunity-feedback",
+      "poju-discover-evidence",
+      "poju-redesign-access-path"
+    ],
+    "operation_chain": [
+      "取本人明确地点/职业/最低条件",
+      "先宽后窄查公开岗位",
+      "保留求人番号与实际条件",
+      "核资格、成本与申请渠道",
+      "准备必要材料并由真实入口获取回执"
+    ],
+    "limitations": [
+      "未公开雇主信息不可猜补",
+      "目录匹配不等于雇主认可或正式录用",
+      "登录功能与申请另需真实账户和授权"
+    ],
+    "related_sources": [
+      {
+        "url": "https://www.hellowork.mhlw.go.jp/",
+        "ref_id": "turn968154818view9"
+      }
+    ],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A07",
+    "product": "GOV.UK benefits calculators",
+    "title": "Estimate benefit possibilities and check applicability",
+    "url": "https://www.gov.uk/benefits-calculators",
+    "ref_id": "turn968154818view3",
+    "kind": "government_guidance",
+    "claims": [
+      "政府链接独立、免费、匿名的计算器，用财务与家庭信息估计可能福利。",
+      "官方列出不适用/结果可能不准确人群，包括学生、非英国或爱尔兰公民、境外居住等。"
+    ],
+    "read_scope": "官方用途、所需资料与Who cannot use them完整段落；未输入个人资料或采用具体金额",
+    "license_or_unknown": "政府公开指导；所链第三方计算器条款与接口本轮未审",
+    "existing_skills": [
+      "poju-redesign-access-path",
+      "poju-manage-runway",
+      "poju-adapt-context-and-locale",
+      "poju-check-evidence-coverage"
+    ],
+    "operation_chain": [
+      "先核辖区与适用对象",
+      "确认本人愿用于估算的最少信息",
+      "按正式计算器需要整理材料",
+      "把估计和正式资格/申请分开",
+      "交给当地正式申请/咨询入口继续"
+    ],
+    "limitations": [
+      "不能给日本用户套英国规则",
+      "不把计算器估算作批准、应收或到账",
+      "不据本页断定某个人符合某项补助"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "A08",
+    "product": "GOV.UK Find a job",
+    "title": "Jurisdiction-correct official job entry",
+    "url": "https://www.gov.uk/find-a-job",
+    "ref_id": "turn579576495view1",
+    "kind": "government_service_entry",
+    "claims": [
+      "官方入口针对England、Scotland和Wales的全职/兼职岗位；Northern Ireland指向另一服务。"
+    ],
+    "read_scope": "官方入口全文；跳转实时岗位页本轮超时，未读岗位库存",
+    "license_or_unknown": "政府公开入口；未取得职位API或代投递权限",
+    "existing_skills": [
+      "poju-plan-career-transition",
+      "poju-redesign-access-path",
+      "poju-adapt-context-and-locale"
+    ],
+    "operation_chain": [
+      "核所在辖区与想找的工作",
+      "选择正确官方入口",
+      "在真实岗位页核当前条款",
+      "准备所需材料而非泛化求职建议",
+      "分别记录申请与实际回应"
+    ],
+    "limitations": [
+      "不可说已搜索或匹配当前具体岗位",
+      "不能将英国入口统一套北爱尔兰或其他国家"
+    ],
+    "related_sources": [],
+    "checked_at": "2026-11-30",
+    "integration_status": "公开材料研究；未连接账户或代提交",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_admin_products.json"
+  },
+  {
+    "id": "O11",
+    "title": "Greenhouse Job Board API",
+    "url": "https://docs.greenhouse.io/job-board.html",
+    "kind": "API documentation",
+    "product": "Greenhouse",
+    "citation_ref": "turn420499242view5",
+    "claims": [
+      "公开职位可JSON读取；申请提交POST需该雇主Job Board API key，不是任意求职者的通用投递权。"
+    ],
+    "read_scope": "读取职位、验证与提交段",
+    "license_or_unknown": "商业招聘API；未复用实现",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O12",
+    "title": "Ashby Job Postings API",
+    "url": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "kind": "API documentation",
+    "product": "Ashby",
+    "citation_ref": "turn420499242view6",
+    "claims": [
+      "可读取已发布职位、地区、工作方式、申请URL，薪酬字段可选。搜索命中不等于候选人符合资格。"
+    ],
+    "read_scope": "全文194行；请求与响应字段",
+    "license_or_unknown": "商业招聘API；未复用实现",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O17",
+    "title": "Docusign request a signature by email",
+    "url": "https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-email-remote/",
+    "kind": "API guide",
+    "product": "Docusign",
+    "citation_ref": "turn579565061view2",
+    "claims": [
+      "以收件人、文件、签署位置和OAuth创建签署请求；请求发出不等于完成签署或实际履约。"
+    ],
+    "read_scope": "所需输入、OAuth、信封创建与回执段",
+    "license_or_unknown": "商业API；示例代码许可未单独核",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "O19",
+    "title": "Teal Leveraging Job Tracker Tools",
+    "url": "https://help.tealhq.com/en/articles/9525013-leveraging-your-job-tracker-tools",
+    "kind": "product workflow documentation",
+    "product": "Teal",
+    "citation_ref": "turn579565061view5",
+    "claims": [
+      "职位绑定笔记、联系人、所用简历和随阶段变化的邮件模板/清单，减少脱离阶段的重复求职建议。"
+    ],
+    "read_scope": "全文98行",
+    "license_or_unknown": "产品文档；页面Intercom脚本许可不等于Teal产品许可",
+    "checked_date": "2026-11-30",
+    "verification_status": "primary_page_opened",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_outreach.json"
+  },
+  {
+    "id": "S01",
+    "title": "USAJOBS Search jobs API",
+    "url": "https://developer.usajobs.gov/api-reference/get-api-search",
+    "product": "USAJOBS",
+    "kind": "official_api",
+    "citation_ref": "turn626678328view1",
+    "claims": [
+      "API key读取当前岗位并按地点、职位和条件过滤；搜索不是投递，也不确认本人资格。"
+    ],
+    "read_scope": "认证、查询参数和返回说明；未申请API key或运行账户",
+    "license_or_unknown": "公开服务API条款；未拷贝实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S05",
+    "title": "Docassemble guided interviews and document assembly",
+    "url": "https://docassemble.org/",
+    "product": "Docassemble",
+    "kind": "official_product",
+    "citation_ref": "turn476655019view1",
+    "claims": [
+      "Python/YAML依赖驱动追问可生成可编辑文档，并通过API接入；只问取得当前成果必要的变量。"
+    ],
+    "read_scope": "功能、条件依赖访谈、API与许可；未部署服务",
+    "license_or_unknown": "MIT code; CC BY 3.0 docs",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  },
+  {
+    "id": "S07",
+    "title": "Simpler.Grants.gov developers",
+    "url": "https://simpler.grants.gov/developers",
+    "product": "Simpler.Grants.gov",
+    "kind": "official_api",
+    "citation_ref": "turn485672961view1",
+    "claims": [
+      "当前可查询机会和详情，不能通过API申请或写入机会；需API key并服从现行限流。"
+    ],
+    "read_scope": "全文当前能力、限制和开发入口；旧Grants Search2页面两次超时未作全文核读",
+    "license_or_unknown": "官方API使用条款；未复制实现",
+    "verification_status": "primary_page_opened",
+    "checked_date": "2026-11-30",
+    "implementation_status": "public_reference_or_source_snapshot; no_production_connection_in_this_work",
+    "record_file": "sources_root.json"
+  }
+]

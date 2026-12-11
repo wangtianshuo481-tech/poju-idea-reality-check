@@ -1,0 +1,422 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B02",
+  "sources": [
+    {
+      "id": "E05",
+      "title": "Bettinger等，2012：FAFSA申请协助与信息的随机现场实验",
+      "url": "https://gsbpreserve.stanford.edu/view/43896",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "B06",
+        "D03"
+      ],
+      "reading_scope": "作者所属大学保存的原摘要；未阅读全文",
+      "finding": "结合实际申请协助的信息干预，与只给信息有不同结果。",
+      "proposed_use": "把资源介绍延伸为材料取得、草稿、正式提交、补件、决定、真实受益；分别记录。",
+      "limits": "特定美国助学金场景的结果不等于所有国家、所有申请或AI代办的效果。",
+      "retrieval_keys": [
+        "read_access",
+        "papers_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E06",
+      "title": "Moynihan、Herd与Harvey，2015：行政负担",
+      "url": "https://scholars.uky.edu/en/publications/administrative-burden-learning-psychological-and-compliance-costs/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "C01"
+      ],
+      "reading_scope": "作者机构原摘要",
+      "finding": "获取公共服务包含学习、心理和合规成本，负担也受制度安排影响。",
+      "proposed_use": "逐段问清不知道哪里、难以承受哪里、缺哪份材料、能由谁减少负担。",
+      "limits": "不能把制度排除归咎于用户思维，也不能仅凭减轻填写负担承诺资格。",
+      "retrieval_keys": [
+        "read_burden"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E18",
+      "title": "Olson等，2025：用户从闭环转介中寻找和获得社会支持的体验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052525/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "B08"
+      ],
+      "reading_scope": "混合方法研究摘要、样本与主要发现选段",
+      "finding": "用户与工作人员对是否得到有用帮助的评价可能不同；需要用户自己的结果报告。",
+      "proposed_use": "外部处理状态、服务方记录和本人是否真正受益分别收集，并保留不一致。",
+      "limits": "调查回应样本有限；不能当成转介平台整体的因果效果。",
+      "retrieval_keys": [
+        "read_referral_results",
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E19",
+      "title": "NCCARE360实施案例，2024：资金与转介解决",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13368327/",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "摘要、结果与限制选段",
+      "finding": "服务资金可用与耗尽的时期，转介活动和解决率明显不同。",
+      "proposed_use": "给资源目录加入容量、资金与服务实际可用性；无容量时切到替代渠道。",
+      "limits": "观察性前后时期比较，不能排除其他变化；不能把差别直接归因于平台。",
+      "retrieval_keys": [
+        "read_referral_results"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P06",
+      "title": "法国Immersion Facilitée：真实工作情境试行",
+      "url": "https://immersion-facile.beta.gouv.fr/accueil-entreprises",
+      "kind": "公共服务",
+      "gaps": [
+        "C02",
+        "B02"
+      ],
+      "reading_scope": "官方页面与协定、陪同机构说明检索选段",
+      "finding": "真实场所体验依赖企业、本人和规定的陪同或转介安排。",
+      "proposed_use": "参考体验前条件核查、实际参与、反馈与后续决定。",
+      "limits": "法国特定制度；不能向其他地区用户承诺资格、保险或岗位。",
+      "retrieval_keys": [
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "baseline_overlap": "BASE:N44；本轮扩到具体服务环节",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P07",
+      "title": "Open Referral：Human Services Data Specification",
+      "url": "https://docs.openreferral.org/en/latest/hsds/overview.html",
+      "kind": "数据标准",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "官方概述与对象关系说明全文",
+      "finding": "把机构、服务、地点、材料、开放时间和适用条件等以关系数据组织。",
+      "proposed_use": "建立可以更新、溯源的资源目录；为每条服务保留辖区和核验日期。",
+      "limits": "目录交换规范不代表数据新鲜、具备名额或转介已经完成。",
+      "retrieval_keys": [
+        "verify_access",
+        "read_docs_a"
+      ],
+      "checked_date": "2026-11-28",
+      "rights": "当前仓库LICENSE为CC BY-SA 4.0；官网latest与仓库默认分支版本不同",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P08",
+      "title": "OpenFisca：按司法辖区编码税收与福利规则",
+      "url": "https://openfisca.org/doc/key-concepts/tax_and_benefit_system.html",
+      "kind": "规则引擎",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "官方概念页全文与API检索说明",
+      "finding": "核心引擎依赖具体地区的变量、参数与规则模型。",
+      "proposed_use": "将资格判断与自由文本解释分离，保留适用日期、缺失输入及计算依据。",
+      "limits": "并非开箱即覆盖所有国家；模拟值不等于正式批准。",
+      "retrieval_keys": [
+        "read_docs_a",
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P09",
+      "title": "Unite Us：社会服务闭环转介",
+      "url": "https://uniteus.com/products/closed-loop-referral-system/",
+      "kind": "产品",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "官方产品页与FAQ选段",
+      "finding": "转介被发出之后还需跟踪处理、状态和结果。",
+      "proposed_use": "参考跨服务方的责任、跟进和不可完成原因，而非只保存链接。",
+      "limits": "企业自述不是因果效果证据；需真实合作服务网络、权限和接口。",
+      "retrieval_keys": [
+        "read_docs_a",
+        "products_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P10",
+      "title": "findhelp：转介分析与终结状态的官方定义",
+      "url": "https://go.findhelp.com/findhelp/analytic-definitions",
+      "kind": "产品文档",
+      "gaps": [
+        "B02",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方定义表；闭环说明页",
+      "finding": "闭环包含得到帮助，也包含无容量、不合资格、联系不上等结局。",
+      "proposed_use": "将流程结束、得到帮助、需要已解决三个字段分开；保留转介出处和状态来源。",
+      "limits": "点击联系方式只是连接活动；不能计作本人已经获取资源。",
+      "retrieval_keys": [
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P17",
+      "title": "日本厚生劳动省：マイジョブ・カード",
+      "url": "https://www.job-card.mhlw.go.jp/guidance/jobseeker",
+      "kind": "公共服务",
+      "gaps": [
+        "C02",
+        "B02",
+        "B08"
+      ],
+      "reading_scope": "官方求职者页面与职业计划辅助表的检索选段",
+      "finding": "把职业经历、学习经历和证明资料连接到职业计划及咨询。",
+      "proposed_use": "参考可带去咨询或申请的可用材料，允许已填信息转用。",
+      "limits": "表单完成不等于获得工作；不照搬所有问题或强迫用户披露经历。",
+      "retrieval_keys": [
+        "practice_sources",
+        "read_referral_research"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G17",
+      "title": "thoughtfulllc/careerbot · add-application",
+      "url": "https://github.com/thoughtfulllc/careerbot/blob/cf4b05446921ba0c95a792a738a6999173ba2bc9/.agents/skills/add-application/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B02",
+        "B06",
+        "D02"
+      ],
+      "reading_scope": "职责、依赖、岗位识别与去重前段选读；14007字符主文未全文审读；根LICENSE",
+      "finding": "给具体岗位建立稳定标识，去重并组织申请草稿。",
+      "proposed_use": "参考材料复用、职位ID和状态；补上提交、回执、补件及决定。",
+      "limits": "MIT；草稿文件不等于真实申请；训练记忆不能用来填当前公司政策，不能编造申请人的经历。",
+      "retrieval_keys": [
+        "skill_application"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ef85257e7f5f41d9ed7d7eb0279cf29d24af56c7",
+      "source_characters": 14007,
+      "license_url": "https://github.com/thoughtfulllc/careerbot/blob/cf4b05446921ba0c95a792a738a6999173ba2bc9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；材料阶段参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K01",
+      "title": "openreferral/specification",
+      "url": "https://github.com/openreferral/specification",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "HSDS的数据模型与交换结构",
+      "proposed_use": "目录结构、数据验证和更新来源",
+      "limits": "已核根LICENSE为CC BY-SA 4.0；官网latest与仓库默认分支不同；未审代码或数据内容。",
+      "retrieval_keys": [
+        "repo_openreferral/specification"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openreferral/specification",
+        "default_branch": "3.3.1",
+        "archived": false,
+        "pushed_at": "2026-10-29T11:01:40Z"
+      },
+      "metadata_license": "NOASSERTION",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K02",
+      "title": "openfisca/openfisca-core",
+      "url": "https://github.com/openfisca/openfisca-core",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "地区规则的可计算核心",
+      "proposed_use": "选择正确地区与日期的规则模型，给缺失输入保留未知",
+      "limits": "API元数据为AGPL-3.0；代码和具体地区模型未审读、未运行，不能直接承诺资格。",
+      "retrieval_keys": [
+        "repo_openfisca/openfisca-core"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openfisca/openfisca-core",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-24T15:46:34Z"
+      },
+      "metadata_license": "AGPL-3.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K03",
+      "title": "gip-inclusion/immersion-facile（历史入口）",
+      "url": "https://github.com/gip-inclusion/immersion-facile",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "C02",
+        "B02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "现实职业体验服务的代码入口",
+      "proposed_use": "仅作为寻找当前官方实现的线索",
+      "limits": "API返回迁移，按返回目标继续访问未成功；当前仓库、许可和分支均未核实，不列为可直接采用。",
+      "retrieval_keys": [
+        "repo_gip-inclusion/immersion-facile"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": null,
+        "default_branch": null,
+        "archived": null,
+        "pushed_at": null
+      },
+      "metadata_license": null,
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q02",
+      "title": "US20230230011A1：Skill-gap analysis and recommender system",
+      "url": "https://patents.google.com/patent/US20230230011A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B06"
+      ],
+      "reading_scope": "权利要求1—4及出版物关联选段",
+      "finding": "将学生目标、技能差距、学校及招聘资料与时效性建议连接。",
+      "proposed_use": "把当前能力、目标要求、缺口依据和补足动作分别记录。",
+      "limits": "不可只靠履历相似度决定人生方向；相同申请的US12106250B2另列为同族出版物，不算第二项发明。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20230230011A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q05",
+      "title": "JP2024524115A：Automatic Generation and Recommendation of Goal-Directed Tasks",
+      "url": "https://patents.google.com/patent/JP2024524115A/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "B02",
+        "B07",
+        "D02"
+      ],
+      "reading_scope": "权利要求1及相关从属项选段",
+      "finding": "从对话识别目标和时间框架，生成可选任务组并跟踪实施、更新资料。",
+      "proposed_use": "把建议、本人选择、真实执行和后续改判分开存储。",
+      "limits": "机器翻译与日文权利要求选段；自动识别目标须本人核对。当前权利状态及同族未完整核查。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "JP2024524115A",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q06",
+      "title": "US20240412127A1：Automated recommendation and curation of tasks for experiences",
+      "url": "https://patents.google.com/patent/US20240412127A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B05",
+        "D02"
+      ],
+      "reading_scope": "权利要求1—6选段",
+      "finding": "查询可用体验资源、结合偏好、选择后生成任务并反馈更新。",
+      "proposed_use": "给真实试行连接可用资源、必要材料和执行任务。",
+      "limits": "附属项涉及认知负荷估计；不能把无依据的负荷分数作为容量真值。与目标任务系列关系待完整合并。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20240412127A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}
