@@ -1,0 +1,80 @@
+{
+  "scope": "synthetic inputs only; no real learner, material rights or effects certified",
+  "request": {
+    "task_id": "SYN-TASK",
+    "target_task": "用本人说明完成一页结果解释",
+    "gap_kind": "skill",
+    "case_revision": 1,
+    "current_case_revision": 1,
+    "scope_revision": 1,
+    "current_scope_revision": 1,
+    "condition_id": "COND-1",
+    "budget_minutes": 25,
+    "materials": [
+      {
+        "id": "SYN-M1",
+        "source_ref": "SYNTHETIC-SOURCE",
+        "available": true,
+        "allowed_use": true
+      }
+    ],
+    "segments": [
+      {
+        "id": "D",
+        "kind": "demo",
+        "task_ids": [
+          "T-DEMO"
+        ],
+        "condition_id": "COND-1",
+        "minutes": 5,
+        "material_refs": [
+          "SYN-M1"
+        ],
+        "depends_on": []
+      },
+      {
+        "id": "P",
+        "kind": "practice",
+        "task_ids": [
+          "T-PRACTICE"
+        ],
+        "condition_id": "COND-1",
+        "minutes": 7,
+        "material_refs": [
+          "SYN-M1"
+        ],
+        "depends_on": [
+          "D"
+        ]
+      },
+      {
+        "id": "F",
+        "kind": "feedback",
+        "task_ids": [
+          "T-PRACTICE"
+        ],
+        "condition_id": "COND-1",
+        "minutes": 3,
+        "material_refs": [
+          "SYN-M1"
+        ],
+        "depends_on": [
+          "P"
+        ]
+      },
+      {
+        "id": "H",
+        "kind": "heldout",
+        "task_ids": [
+          "T-NEW"
+        ],
+        "condition_id": "COND-1",
+        "minutes": 5,
+        "material_refs": [],
+        "depends_on": [
+          "F"
+        ]
+      }
+    ]
+  }
+}
