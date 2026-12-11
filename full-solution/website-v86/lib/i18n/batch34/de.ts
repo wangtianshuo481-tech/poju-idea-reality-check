@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Beide Änderungen vergleichen und zusammenführen",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Änderungen überschneiden sich. Behalten Sie den benötigten Text und entfernen Sie die Konfliktmarkierungen.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Jeder Doppelgänger hat eine Rolle und kann über die Methodenseite derselben Aufgabe mitarbeiten.",
+ "已合并两边修改，请核对后保存。": "Beide Änderungen wurden zusammengeführt. Vor dem Speichern prüfen.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Überarbeiten Sie das Ergebnis anhand des erlaubten Kontexts und Zeitplans. Erhalten Sie hilfreiche Inhalte und erklären Sie Zusammenlegungen, Kürzungen oder Pausen.",
+ "翻页": "Seitennavigation",
+ "本轮可使用的背景": "Verfügbarer Kontext für diesen Durchgang",
+ "全部工作与成果": "Alle Arbeiten und Ergebnisse",
+ "没有匹配结果": "Keine passenden Ergebnisse",
+ "查找早期对话": "Frühere Gespräche finden",
+ "搜索提问": "Fragen durchsuchen",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Die Verlaufssuche lässt Ihre Eingabe unverändert. Die KI nutzt nur die in diesem Durchgang tatsächlich gelesenen Inhalte.",
+ "参与这个任务的分身": "Mitwirkende Doppelgänger dieser Aufgabe",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Die Rollen bearbeiten dieselbe Aufgabe und verwenden nur deren gewählte Materialien und Methode. Private Materialien eines Doppelgängers werden nicht automatisch übernommen.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Doppelgänger liefern Perspektiven innerhalb dieser Anfrage. Der Ausführungsstatus folgt den tatsächlichen Aufgabenprotokollen.",
+ "按新背景继续修改成果": "Mit neuem Kontext weiter überarbeiten",
+ "跨事项时间安排": "Zeitplanung über mehrere Ziele",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Alle Ziele teilen diese Zeit. Fristen und Voraussetzungen zuerst einplanen, dann vorgeschlagene Pausen prüfen.",
+ "优先保留": "Vorrangig beibehalten",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Tragen Sie zuerst nächste Schritte und Zeitbedarf in Kontext und Planung der Aufgabe ein.",
+ "优先事项超过可用时间，请调整后重新预览。": "Prioritäten überschreiten die verfügbare Zeit. Anpassen und erneut prüfen.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Methoden unterstützen Aufgaben; Hochschulen und Betreuer liefern Faktenquellen. Lehrübungen haben eigene Übungsseiten.",
+ "搜索内容太长。": "Der Suchtext ist zu lang."
+};

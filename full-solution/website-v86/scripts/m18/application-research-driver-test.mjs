@@ -1,0 +1,18 @@
+import '../b34/ts-hooks.mjs';
+import assert from 'node:assert/strict';
+const {requestedApplicationResearch,resumeApplicationResearch}=await import('../../lib/server/unified/application-research-driver.ts');
+let checks=0;const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;};
+const id='jpr-'+'a'.repeat(40),path='/api/v2/guidance/plan-own/japan/application-guide';
+for(const method of ['GET','POST'])for(const state of ['queued','running'])eq(requestedApplicationResearch(path,method,{research:{id,state}}),[id],'only requested research can resume');
+for(const state of ['ready','succeeded','failed','cancelled',null])eq(requestedApplicationResearch(path,'GET',{research:{id,state}}),[],'finished or absent research does not run');
+for(const bad of ['guide.tutor','jpr-'+'a'.repeat(39),'../other-owner','jpr-'+'x'.repeat(40),42])eq(requestedApplicationResearch(path,'GET',{research:{id:bad,state:'queued'}}),[],'other target shapes are refused');
+for(const wrong of ['/api/v2/guidance/other/japan/checks','/api/v2/settings','/api/v2/guidance/own/steps/s/tutor'])eq(requestedApplicationResearch(wrong,'POST',{research:{id,state:'queued'}}),[],'other routes cannot dispatch research');
+const calls=[],pending=[],db={},env={};const ctx={waitUntil:p=>pending.push(p)},run=async(...args)=>{calls.push(args);return[];};
+const res=(state='queued',status=200)=>new Response(JSON.stringify({data:{research:{id,state}}}),{status,headers:{'content-type':'application/json'}});
+await resumeApplicationResearch(new Request('https://app.example'+path),res(),db,env,ctx,run);eq(calls.length,0,'no trusted owner means no dispatch');
+await resumeApplicationResearch(new Request('https://app.example'+path,{headers:{'oai-authenticated-user-id':'owner-a'}}),res(),db,env,ctx,run);await Promise.all(pending);eq(calls.length,1,'signed-in polling can resume the existing job');
+eq(calls[0][2],{owner:'owner-a',targetId:id,kinds:['japan.application_research'],maxSlices:1,budgetMs:25000},'execution is restricted to this owner, target and non-model job');
+await resumeApplicationResearch(new Request('https://app.example'+path+'?space=demo',{headers:{'oai-authenticated-user-id':'owner-a'}}),res(),db,env,ctx,run);await Promise.all(pending);eq(calls[1][2].owner,'demo::owner-a','sample requests remain isolated');
+const before=calls.length;await resumeApplicationResearch(new Request('https://app.example'+path,{headers:{'oai-authenticated-user-id':'owner-a'}}),res('failed',400),db,env,ctx,run);eq(calls.length,before,'failed requests never start work');
+eq(pending.length,2,'only two intended background continuations were scheduled');
+console.log(JSON.stringify({passed:true,checks,realNetworkRequests:0,modelCalls:0,productionWrites:0}));

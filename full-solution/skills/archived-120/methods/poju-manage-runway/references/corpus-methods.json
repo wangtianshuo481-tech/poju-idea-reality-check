@@ -1,0 +1,45 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-manage-runway",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M08",
+      "title": "《论持久战》（1938）——按变化条件推进，而非无限坚持",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-manage-runway",
+      "trigger": "资金仅支持两个月的路线，不能安排半年无收入试错；必须补过渡资源或缩小承诺。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "把长期目标拆成能改变下一阶段条件的步骤，同时算等待成本、生活缓冲、条件变化与退出窗口。"
+      ],
+      "artifact": "阶段路线、继续/改道触发、预算和可恢复方案。",
+      "observations": [
+        "资金仅支持两个月的路线，不能安排半年无收入试错；必须补过渡资源或缩小承诺。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "时间不自动站在用户一边；没有资源续航、没有外部改善机制时，“持久”可能只是扩大损失。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M08",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "反对只看当下强弱，分析阶段、条件与行动；篇中也承认具体时长不能预断。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193805b.htm)，特点、阶段和主动性相关段落已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

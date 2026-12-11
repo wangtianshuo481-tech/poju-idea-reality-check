@@ -1,0 +1,43 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-maintain-case-memory",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "HF07",
+      "title": "资料最少化、用途限定与撤回派生影响｜保留原则，限定应用",
+      "kind": "retained_earlier_foundation",
+      "enabled": true,
+      "owner": "poju-maintain-case-memory",
+      "trigger": "资料最少化、用途限定与撤回派生影响",
+      "inputs": [
+        "当前用户要求、处境和适用资料版本"
+      ],
+      "steps": [
+        "按本人实际授权读取必要内容；更正/撤回后停用相关来源、复核当前可见派生结果。删除/缓存/收回第三方副本没有回执就不说已完成。"
+      ],
+      "artifact": "与该原则对应的可用产物及实际状态记录",
+      "observations": [
+        "只核当前任务适用的部分，不恢复旧业务范围"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "以全量留痕为由永久存账号/证件；撤回后仍用摘要画像；只因来源公开就跨事项、训练或外发。"
+      ],
+      "source_context": {
+        "document": "破局AI_七条主线深度补强与资料定稿_20261126.md",
+        "sha256": "20258fe631ec7cccb0b840c5457c2bda38e5900807cb079ba22db523df9bd50b",
+        "locator": "HF07",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "original_analysis": "旧文明确路径留史不等于永久存完整隐私、公开不等于任意复用，应保留。不能继承“逐次”二字而对已授权范围内每一步重复索取同意。\n\n当前处理：按本人实际授权读取必要内容；更正/撤回后停用相关来源、复核当前可见派生结果。删除/缓存/收回第三方副本没有回执就不说已完成。\n\n避免：以全量留痕为由永久存账号/证件；撤回后仍用摘要画像；只因来源公开就跨事项、训练或外发。\n\n旧文定位：12_MatchEdu_数据与信任白皮书_V1_20260906.txt 第4行（公开信息也不等于任意使用许可）；12_MatchEdu_数据与信任白皮书_V1_20260906.txt 第58行（复用不等于自动共享给每家研究室）；12_MatchEdu_数据与信任白皮书_V1_20260906.txt 第63行（它不能直接解释为永久保留个人全部输入）。\n\n11月依据：破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第21行；破局AI_本次语音完整整理与执行顺序_20261126 (1).md 第25行。",
+      "causal_status": "retained_design_principle",
+      "universal_guarantee": false
+    }
+  ]
+}

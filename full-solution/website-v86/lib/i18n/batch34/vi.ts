@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "So sánh và gộp hai bản sửa",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Các thay đổi chồng lấn. Giữ nội dung cần thiết và xóa dấu xung đột.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Mỗi phân thân có vai trò riêng và có thể tham gia cùng công việc từ trang phương pháp của nhiệm vụ.",
+ "已合并两边修改，请核对后保存。": "Đã gộp hai bản sửa. Kiểm tra trước khi lưu.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Sửa kết quả theo bối cảnh được phép và kế hoạch thời gian hiện tại. Giữ nội dung hữu ích, giải thích phần gộp, giảm hoặc hoãn.",
+ "翻页": "Chuyển trang",
+ "本轮可使用的背景": "Bối cảnh dùng được trong lượt này",
+ "全部工作与成果": "Tất cả công việc và kết quả",
+ "没有匹配结果": "Không có kết quả phù hợp",
+ "查找早期对话": "Tìm hội thoại trước đây",
+ "搜索提问": "Tìm câu hỏi",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Tìm lịch sử không đổi nội dung đang nhập. AI chỉ dùng nội dung thực sự đọc trong lượt đó.",
+ "参与这个任务的分身": "Phân thân tham gia nhiệm vụ này",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Các vai trò cùng xử lý một nhiệm vụ, chỉ dùng tài liệu và phương pháp đã chọn cho nhiệm vụ. Tài liệu riêng của phân thân không tự được nhập.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Phân thân cung cấp các góc nhìn trong yêu cầu này. Trạng thái thực thi theo bản ghi thực tế của nhiệm vụ.",
+ "按新背景继续修改成果": "Tiếp tục sửa theo bối cảnh mới",
+ "跨事项时间安排": "Kế hoạch thời gian giữa các mục tiêu",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Mọi mục tiêu dùng chung quỹ thời gian. Ưu tiên hạn chót và việc tiên quyết, rồi xem trước việc cần hoãn.",
+ "优先保留": "Ưu tiên giữ lại",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Trước tiên ghi hành động tiếp theo và thời gian dự tính trong bối cảnh và kế hoạch của nhiệm vụ.",
+ "优先事项超过可用时间，请调整后重新预览。": "Việc ưu tiên vượt thời gian khả dụng. Điều chỉnh rồi xem trước lại.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Phương pháp hướng dẫn nhiệm vụ; trường và giảng viên cung cấp thông tin thực tế. Bài tập giảng dạy có trang thực hành riêng.",
+ "搜索内容太长。": "Nội dung tìm kiếm quá dài."
+};

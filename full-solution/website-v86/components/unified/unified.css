@@ -1,0 +1,53 @@
+/* Unified workspace (2026-11-12): neutral background, dark grey text, blue accents (tokens from poju.css); no green as
+   the main colour. Module pages add their own u-<module>.css. */
+.u-demo{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:#FBF3E6;border:1px solid #F0D9A8;color:#5C3D00;border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.u-demo b{font-weight:700}
+.u-error{border:1px solid #E7B9B9;background:#FDF3F3;color:#7A1F1F;border-radius:10px;padding:10px 14px;margin:10px 0}
+.u-error p{margin:0 0 4px}.u-next{color:#4A5565;font-size:.92em}
+.u-loading{color:var(--muted,#526079);margin:12px 0}
+.u-empty{border:1px dashed var(--line,#D9E0EB);border-radius:12px;padding:20px;text-align:left;color:var(--muted,#526079)}
+.u-empty-t{font-weight:600;color:var(--ink,#172033);margin:0 0 6px}
+.u-badge{display:inline-block;font-size:.8em;line-height:1.5;padding:1px 8px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.u-ok{background:#EDECFD;color:#3627A3;border-color:#CBC7F5}
+.u-info{background:#F1F4F8;color:#3B4A5E;border-color:#DCE2EA}
+.u-warn{background:#FBF3E6;color:#8A4B0F;border-color:#F0D9A8}
+.u-bad{background:#FDF0F0;color:#9B2434;border-color:#EBC2C2}
+.u-mute{background:#F7F8FC;color:#526079;border-color:#D9E0EB}
+.u-sec{margin:18px 0}
+.u-sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.u-sec-h h2{font-size:1.05rem;margin:0 0 8px}
+.u-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.u-kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font-size:.94em}
+.u-kv dt{color:var(--muted,#526079)}.u-kv dd{margin:0}
+.u-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.u-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em}
+@media (max-width:640px){.u-grid{grid-template-columns:1fr}.u-kv{grid-template-columns:1fr}}
+/* shell: workbench and settings */
+.u-work-head h1{margin:0 0 4px}
+.u-entries{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.u-entry{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--surface,#fff);border:1px solid var(--line,#D9E0EB);border-radius:12px;padding:14px 16px;cursor:pointer;color:var(--ink,#172033);font:inherit}
+.u-entry b{color:var(--accent,#4338CA);font-size:1.05rem}.u-entry span{color:var(--muted,#526079);font-size:.92em;line-height:1.5}
+.u-entry:hover,.u-entry:focus-visible{border-color:var(--accent,#4338CA);outline:none;box-shadow:0 0 0 3px var(--soft,#EDECFD)}
+.u-conn{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:4px 0 12px;font-size:.92em}
+.u-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.u-list li{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:10px 12px;border:1px solid var(--line,#D9E0EB);border-radius:10px;background:var(--surface,#fff)}
+.u-table{width:100%;border-collapse:collapse;font-size:.92em}.u-table th,.u-table td{border-bottom:1px solid var(--line,#D9E0EB);padding:6px 8px;text-align:left;vertical-align:top}
+.u-table input{width:100%;min-width:70px}
+.u-upload,.u-fact-form{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;margin:10px 0}
+.u-upload label,.u-fact-form label,.u-actions label,.u-inline label{display:flex;flex-direction:column;gap:4px;font-size:.9em;color:var(--muted,#526079)}
+.u-grow{flex:1 1 240px}.u-check{flex-direction:row!important;align-items:center}
+.u-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.u-chunks ol{padding-left:20px;max-height:340px;overflow:auto}.u-chunks li{margin:4px 0}
+.u-settings .pj-tabs{margin:8px 0 12px}
+@media (max-width:760px){.u-entries{grid-template-columns:1fr}.u-table{display:block;overflow-x:auto}}
+/* 2026-11-12 (续八): import by link, where a material came from, outside sources of a method */
+.u-url{margin-top:4px}.u-url input[type=url]{min-width:0;width:100%}
+.u-wide{flex:1 1 100%;margin:0}
+.u-small{font-size:.88em}
+.u-origin a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.u-choices{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.u-choices button{text-align:left;width:100%}
+
+/* 续十: system notifications and calendar files */
+.u-desktop p,.u-calendar p{margin:4px 0}
+.u-calendar{margin-top:6px}

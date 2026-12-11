@@ -1,0 +1,56 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-test-agent-outcomes",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO01",
+      "id": "EMO01",
+      "title": "AI can help people feel heard, but an AI label diminishes this impact",
+      "url": "https://pdfs.semanticscholar.org/32be/fd3b5faf6c31c981f39dd05f71000962b27a.pdf",
+      "reading_scope": "原始PNAS论文PDF的2×2设计、参与者筛选、主要结果与讨论；未逐项核补充材料。",
+      "limitation": "美国英语、单次文字回应；人类对照为普通参与者，不是专业治疗；未验证长期成长，标签效果不构成隐瞒AI身份的理由。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO03",
+      "id": "EMO03",
+      "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Controlled Study",
+      "url": "https://dam-prod.media.mit.edu/x/2025/03/21/Randomized_Control_Study_on_Chatbot_Psychosocial_Effect.pdf",
+      "reading_scope": "MIT官方出版页及50页作者报告的方法、结果解释与局限相关段落。",
+      "limitation": "没有不使用AI的对照；使用量未随机，不能推出高频使用致害；四周、英语和特定接口限制外推。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO05",
+      "id": "EMO05",
+      "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42932588/",
+      "reading_scope": "期刊/PubMed原始摘要及Dartmouth研究团队报道；期刊全文403，注册页面未取到详细正文。",
+      "limitation": "不是普通暖心聊天实验，也没有同期真人治疗师随机对照；完整治疗包与研究监督不可外推为破局AI疗效。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO06",
+      "id": "EMO06",
+      "title": "Systematic review and meta-analysis of AI-based conversational agents for promoting mental health and well-being",
+      "url": "https://www.nature.com/articles/s41746-023-00979-5.pdf",
+      "reading_scope": "原始综述PDF的纳入范围、合并结果、偏倚与GRADE、异质性及讨论。",
+      "limitation": "异质性高、样本与技术混杂；亚组差异不是随机证明某设计更好；与其他元分析含重叠试验。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO09",
+      "id": "EMO09",
+      "title": "How emotional response styles of generative AI companions shape adaptive emotion regulation and short-term AI reliance",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1950163/full",
+      "reading_scope": "原文方法、样本排除、操纵与结果、近迁移、预先计划和局限。",
+      "limitation": "内部预先计划非公开预注册；无长期依赖证据；真实再请求行为差异未显著；中介未随机。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

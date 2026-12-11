@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Porównaj i scal obie zmiany",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Zmiany nakładają się. Zachowaj potrzebny tekst i usuń znaczniki konfliktu.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Każdy sobowtór ma rolę i może dołączyć do tej samej pracy na stronie metod zadania.",
+ "已合并两边修改，请核对后保存。": "Obie zmiany scalono. Sprawdź przed zapisaniem.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Popraw wynik zgodnie z dozwolonym kontekstem i planem czasu. Zachowaj przydatne treści i wyjaśnij, co scalić, ograniczyć lub wstrzymać.",
+ "翻页": "Stronicowanie",
+ "本轮可使用的背景": "Kontekst dostępny w tej turze",
+ "全部工作与成果": "Wszystkie prace i wyniki",
+ "没有匹配结果": "Brak pasujących wyników",
+ "查找早期对话": "Znajdź wcześniejsze rozmowy",
+ "搜索提问": "Szukaj pytań",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Wyszukiwanie historii zachowuje bieżący wpis. AI używa tylko treści rzeczywiście odczytanych w danej turze.",
+ "参与这个任务的分身": "Sobowtóry uczestniczące w zadaniu",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Role pracują nad jednym zadaniem, używając tylko wybranych w nim materiałów i metody. Prywatne materiały sobowtóra nie są automatycznie przenoszone.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Sobowtóry przedstawiają perspektywy w tym żądaniu. Stan wykonania wynika z rzeczywistych zapisów zadania.",
+ "按新背景继续修改成果": "Kontynuuj poprawki z nowym kontekstem",
+ "跨事项时间安排": "Plan czasu dla wielu celów",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Wszystkie cele dzielą ten czas. Najpierw terminy i warunki wstępne, potem przegląd działań do wstrzymania.",
+ "优先保留": "Zachowaj priorytetowo",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Najpierw zapisz kolejne działania i szacowany czas w kontekście i planie zadania.",
+ "优先事项超过可用时间，请调整后重新预览。": "Priorytety przekraczają dostępny czas. Dostosuj je i ponów podgląd.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Metody wspierają zadania; szkoły i opiekunowie dostarczają danych faktograficznych. Ćwiczenia dydaktyczne mają osobne strony.",
+ "搜索内容太长。": "Tekst wyszukiwania jest zbyt długi."
+};

@@ -1,0 +1,62 @@
+[
+  {
+    "repo": "l4ci/skills",
+    "commit": "dbfdca4dd1a0d0348a390732591b2b6f0abf5d70",
+    "license": "MIT",
+    "path": "plugins/latticework/skills/com-b/SKILL.md",
+    "url": "https://github.com/l4ci/skills/blob/dbfdca4dd1a0d0348a390732591b2b6f0abf5d70/plugins/latticework/skills/com-b/SKILL.md",
+    "sha256": "c8bb0870604908957fbb30ff07dc4a3370eb8d39a72305045653c179ff6169e1",
+    "reading_scope": "selected workflow, synthesis and guardrail sections",
+    "role": "comparison original; never automatically executed",
+    "stored_basename": "original_SKILL.md.txt",
+    "reference_only": true
+  },
+  {
+    "repo": "l4ci/skills",
+    "commit": "dbfdca4dd1a0d0348a390732591b2b6f0abf5d70",
+    "license": "MIT",
+    "path": "plugins/latticework/skills/force-field-analysis/SKILL.md",
+    "url": "https://github.com/l4ci/skills/blob/dbfdca4dd1a0d0348a390732591b2b6f0abf5d70/plugins/latticework/skills/force-field-analysis/SKILL.md",
+    "sha256": "2888575c370d58c94d80471938e35ec2e062d025caecacf837bc0340cd6f6615",
+    "reading_scope": "selected workflow, synthesis and guardrail sections",
+    "role": "comparison original; never automatically executed",
+    "stored_basename": "original_SKILL.md.txt",
+    "reference_only": true
+  },
+  {
+    "repo": "l4ci/skills",
+    "commit": "dbfdca4dd1a0d0348a390732591b2b6f0abf5d70",
+    "license": "MIT",
+    "path": "plugins/latticework/skills/cynefin/SKILL.md",
+    "url": "https://github.com/l4ci/skills/blob/dbfdca4dd1a0d0348a390732591b2b6f0abf5d70/plugins/latticework/skills/cynefin/SKILL.md",
+    "sha256": "9fa8aac5c954deabdedcfd6fd453594abc7c085bc15f12412c3ffce8b04647fb",
+    "reading_scope": "selected workflow, synthesis and guardrail sections",
+    "role": "comparison original; never automatically executed",
+    "stored_basename": "original_SKILL.md.txt",
+    "reference_only": true
+  },
+  {
+    "repo": "johnpcutler/change-lenses-and-actions",
+    "commit": "8ed82c2c2a74545c4bb9aa466b378ce29072893e",
+    "license": "MIT",
+    "path": "SKILL.md",
+    "url": "https://github.com/johnpcutler/change-lenses-and-actions/blob/8ed82c2c2a74545c4bb9aa466b378ce29072893e/SKILL.md",
+    "sha256": "16d8083b74e7e4ed038d7bf4b658071653d5a68ed4cfe89d7df78da51f33992f",
+    "reading_scope": "selected workflow, synthesis and guardrail sections",
+    "role": "comparison original; never automatically executed",
+    "stored_basename": "original_SKILL.md.txt",
+    "reference_only": true
+  },
+  {
+    "repo": "mthines/agent-skills",
+    "commit": "5c7853319a3d5d386bc3d508ef7fb1ee4a336658",
+    "license": "MIT",
+    "path": "skills/design/behavioral-design/SKILL.md",
+    "url": "https://github.com/mthines/agent-skills/blob/5c7853319a3d5d386bc3d508ef7fb1ee4a336658/skills/design/behavioral-design/SKILL.md",
+    "sha256": "53c6ae58c039cf4c5ceaed984f893265b61fe8626533f1b0de627880f04a91b3",
+    "reading_scope": "selected workflow, synthesis and guardrail sections",
+    "role": "comparison original; never automatically executed",
+    "stored_basename": "original_SKILL.md.txt",
+    "reference_only": true
+  }
+]

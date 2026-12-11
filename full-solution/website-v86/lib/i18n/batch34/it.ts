@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Confronta e unisci entrambe le modifiche",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Le modifiche si sovrappongono. Conserva il testo necessario e rimuovi i marcatori di conflitto.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Ogni doppio ha un ruolo e può partecipare allo stesso lavoro dalla pagina dei metodi dell’attività.",
+ "已合并两边修改，请核对后保存。": "Le modifiche sono state unite. Controlla prima di salvare.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Rivedi il risultato usando il contesto consentito e il piano del tempo attuale. Conserva il contenuto utile e spiega cosa unire, ridurre o sospendere.",
+ "翻页": "Paginazione",
+ "本轮可使用的背景": "Contesto disponibile per questo turno",
+ "全部工作与成果": "Tutti i lavori e risultati",
+ "没有匹配结果": "Nessun risultato corrispondente",
+ "查找早期对话": "Trova conversazioni precedenti",
+ "搜索提问": "Cerca domande",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "La ricerca nella cronologia conserva il testo che stai scrivendo. L’IA usa solo ciò che ha effettivamente letto per quel turno.",
+ "参与这个任务的分身": "Doppi che partecipano a questa attività",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "I ruoli lavorano alla stessa attività usando solo i materiali e il metodo selezionati. I materiali privati di un doppio non vengono importati automaticamente.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "I doppi forniscono prospettive nella stessa richiesta. Lo stato di esecuzione segue i registri reali dell’attività.",
+ "按新背景继续修改成果": "Continua la revisione con il nuovo contesto",
+ "跨事项时间安排": "Piano del tempo tra obiettivi",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Tutti gli obiettivi condividono questo tempo. Dai precedenza a scadenze e prerequisiti, poi verifica cosa sospendere.",
+ "优先保留": "Mantieni con priorità",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Registra prima le prossime azioni e le durate nel contesto e nel piano dell’attività.",
+ "优先事项超过可用时间，请调整后重新预览。": "Le priorità superano il tempo disponibile. Modificale e visualizza di nuovo l’anteprima.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "I metodi guidano le attività; scuole e docenti forniscono riferimenti fattuali. Gli esercizi didattici hanno pagine di pratica separate.",
+ "搜索内容太长。": "Il testo di ricerca è troppo lungo."
+};

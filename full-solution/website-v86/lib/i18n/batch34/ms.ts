@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Banding dan gabungkan kedua-dua suntingan",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Suntingan bertindih. Kekalkan teks yang diperlukan dan buang penanda konflik.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Setiap diri mempunyai peranan dan boleh menyertai kerja yang sama melalui halaman kaedah tugasan.",
+ "已合并两边修改，请核对后保存。": "Kedua-dua suntingan telah digabungkan. Semak sebelum menyimpan.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Semak hasil mengikut konteks yang dibenarkan dan rancangan masa semasa. Kekalkan isi berguna dan jelaskan bahagian yang digabung, dikurangkan atau ditangguh.",
+ "翻页": "Navigasi halaman",
+ "本轮可使用的背景": "Konteks tersedia untuk giliran ini",
+ "全部工作与成果": "Semua kerja dan hasil",
+ "没有匹配结果": "Tiada hasil sepadan",
+ "查找早期对话": "Cari perbualan terdahulu",
+ "搜索提问": "Cari soalan",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Carian sejarah mengekalkan input semasa. AI hanya menggunakan kandungan yang benar-benar dibaca pada giliran itu.",
+ "参与这个任务的分身": "Diri yang menyertai tugasan ini",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Pelbagai peranan mengerjakan satu tugasan, hanya menggunakan bahan dan kaedah yang dipilih bagi tugasan ini. Bahan peribadi diri tidak dibawa masuk secara automatik.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Diri memberikan perspektif dalam permintaan ini. Status pelaksanaan mengikut rekod sebenar tugasan.",
+ "按新背景继续修改成果": "Teruskan semakan dengan konteks baharu",
+ "跨事项时间安排": "Rancangan masa merentas matlamat",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Semua matlamat berkongsi masa ini. Utamakan tarikh akhir dan prasyarat, kemudian semak tindakan yang perlu ditangguh.",
+ "优先保留": "Utamakan untuk dikekalkan",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Catat dahulu tindakan seterusnya dan anggaran masa dalam konteks dan rancangan tugasan.",
+ "优先事项超过可用时间，请调整后重新预览。": "Tindakan utama melebihi masa tersedia. Laraskan dan pratonton semula.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Kaedah memandu tugasan; sekolah dan penyelia menyediakan rujukan fakta. Latihan pengajaran menggunakan halaman latihan tersendiri.",
+ "搜索内容太长。": "Teks carian terlalu panjang."
+};

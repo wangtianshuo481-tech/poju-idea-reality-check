@@ -1,0 +1,72 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-link-case-mechanisms",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F02",
+      "title": "跨案例抽取关系结构",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-link-case-mechanisms",
+      "trigger": "有很多案例却不会迁移",
+      "inputs": [
+        "两个以上结构可比较节点",
+        "当前用户处境"
+      ],
+      "preconditions": [
+        {
+          "condition": "关键动作和结果有实际出处",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "比较障碍、动作、中介变化、角色及资源，不只比较人物标签",
+        "抽取共同关系并列出最强差异",
+        "把共同结构转成当前可检验的一步"
+      ],
+      "artifact": "关系映射与最小试探",
+      "observations": [
+        "新任务中出现可用策略且条件真实"
+      ],
+      "branches": {
+        "supportive": "保留该机制并局部细化",
+        "adverse": "换结构或承认不适用",
+        "unknown": "补决定性条件资料"
+      },
+      "stop_conditions": [
+        "只因同职业或名人身份就套用"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F02",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://reasoninglab.psych.ucla.edu/wp-content/uploads/sites/273/2021/04/Gick_Holyoak1983_SchemaInduction.pdf",
+          "kind": "empirical_study",
+          "read_scope": "本轮已读原文摘要、实验比较和讨论关键段；未复跑实验"
+        }
+      ],
+      "historical_bridge": [],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "关系映射与最小试探",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "保留该机制并局部细化",
+          "adverse": "换结构或承认不适用",
+          "unknown": "补决定性条件资料"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-link-case-mechanisms"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "version": "2026-11-30.situation-care-v1",
+  "retrieved_date": "2026-11-30",
+  "scope": "针对分享讨论新增缺口；与此前40条来源对照，不声称穷尽互联网",
+  "sources": [
+    {
+      "id": "SA04",
+      "category": "豆包技术",
+      "title": "Doubao realtime voice model，2025-01-20",
+      "url": "https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq",
+      "read_level": "官方技术文章主体读取",
+      "claim": "公开联合语音文本建模及后训练对语气和情绪表达的作用。",
+      "adopt": "内容选择与表达方式分别设计。",
+      "limit": "2025厂商特定测试不能代表2026所有产品与破局结果；无完整模型复制。",
+      "methods": [
+        "poju-provide-emotional-support",
+        "poju-handoff-across-devices"
+      ],
+      "license": "短摘要；未复制训练材料",
+      "disposition": "adopt"
+    },
+    {
+      "id": "SA05",
+      "category": "豆包技术",
+      "title": "Seed全双工Seeduplex发布，2026-04-09",
+      "url": "https://seed.bytedance.com/zh/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+      "read_level": "官方技术文章主体读取；嵌入视频未播放",
+      "claim": "公开语音语义联合判停、抗干扰和响应打断，并称已在豆包App上线。",
+      "adopt": "可选语音输入保留思考停顿、打断、纠正；文字流程独立可用。",
+      "limit": "产品上线与指标为厂商披露；没有据此声称我方具备全双工引擎。",
+      "methods": [
+        "poju-handoff-across-devices",
+        "poju-orchestrate-skill-system"
+      ],
+      "license": "机制参考；未复制模型",
+      "disposition": "adopt"
+    },
+    {
+      "id": "SA08",
+      "category": "论文",
+      "title": "Chain-Talker，Findings ACL2025",
+      "url": "https://aclanthology.org/2025.findings-acl.101/",
+      "read_level": "论文页面摘要与元数据读取；未称全文读完",
+      "claim": "研究区分上下文情绪理解、语义与语音表达。",
+      "adopt": "将支持内容与声音表达拆开验收。",
+      "limit": "论文有字节作者不证明豆包线上采用此架构；不输出隐藏推理链。",
+      "methods": [
+        "poju-handoff-across-devices",
+        "poju-provide-emotional-support"
+      ],
+      "license": "机制参考，未复制论文正文",
+      "disposition": "mechanism_only"
+    },
+    {
+      "id": "SA09",
+      "category": "GitHub",
+      "title": "AI-S2-Lab/Chain-Talker",
+      "url": "https://github.com/AI-S2-Lab/Chain-Talker",
+      "read_level": "目录、README、LICENSE头部和MODEL_SOURCE.json读取；未训练运行",
+      "claim": "代码仓库列Apache-2.0，含训练推理流程及外部模型来源清单。",
+      "adopt": "保留语音技术候选与模型来源核验要求。",
+      "limit": "未安装模型；代码许可不自动覆盖全部数据、音色、权重与依赖。",
+      "methods": [
+        "poju-handoff-across-devices"
+      ],
+      "license": "代码Apache-2.0；未复制或训练",
+      "disposition": "candidate"
+    }
+  ],
+  "upstream_code_copied": false,
+  "original_project_procedures": true
+}

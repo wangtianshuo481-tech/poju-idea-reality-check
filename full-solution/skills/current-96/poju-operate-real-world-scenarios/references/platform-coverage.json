@@ -1,0 +1,74 @@
+[
+  {
+    "platform": "Facebook",
+    "searched": "career/AI与特定产品公开检索、官方产品公告、社区入口",
+    "obtained": "Meta官方业务与API文档；部分官方社区入口",
+    "limits": "组页封锁、429、未读取组内帖子",
+    "read_level": "公开检索+选定官方正文；无账号/受控Content Library权限",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "Instagram",
+    "searched": "Tiimo Rosebud Finch等公开检索与直开",
+    "obtained": "官网/帮助页交叉核组件和陪伴机制",
+    "limits": "部分账号页失败/429；未读完整feed",
+    "read_level": "公开索引+产品文档；不以镜像冒充一手帖子",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "X Twitter",
+    "searched": "Lindy Omi Mina LangChain等产品/作者发布",
+    "obtained": "当前官网、官方README和官方Grok帮助",
+    "limits": "动态索引不等帖子全文；未读私域",
+    "read_level": "公开检索与选定一手正文；未调用付费全档案",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "YouTube",
+    "searched": "产品演示、访谈与研究演示；官方API路线",
+    "obtained": "索引说明/章节、原产品文档和论文",
+    "limits": "部分直开限流或失败；未看完整视频/全片转写",
+    "read_level": "元数据与文档核查；不将说明当完整视频",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "GitHub",
+    "searched": "新仓库检索、README、Skill、源码、LICENSE及固定ref",
+    "obtained": "37仓库元数据/指定正文；22完整原文件；8完整Skill主文",
+    "limits": "不是所有依赖/全部目录都下载或执行",
+    "read_level": "固定版本选择性正文；无未知项目自动安装",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "Product Hunt",
+    "searched": "产品发布发现与当前入口",
+    "obtained": "转当前产品官方文档核机制",
+    "limits": "排名 评分 评论不能证明效果",
+    "read_level": "选定公开发布页及一手复核",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "Hacker News Reddit",
+    "searched": "制作人产品帖与具体使用讨论",
+    "obtained": "当前README/官网核现状与许可",
+    "limits": "旧帖可能停服或产品转向；未读所有讨论",
+    "read_level": "公开发现及选定帖子/正文；非平台遍历",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "B站 小红书 即刻",
+    "searched": "定向关键词、负责人访谈、公开求职工具目录",
+    "obtained": "WorkBuddy现行官方文档和公开榜单",
+    "limits": "B站412；部分只得到索引或无相关结果；榜单非完整Skill正文",
+    "read_level": "公开线索与指定官方页，不绕过登录",
+    "checked_date": "2026-11-30"
+  },
+  {
+    "platform": "官方论文 专利与标准",
+    "searched": "按新增业务缺口找研究/公开披露/技术标准",
+    "obtained": "选定研究正文/摘要/API/标准相关节",
+    "limits": "研究样本不可推我方成效；专利非复制许可",
+    "read_level": "每条保留actual read_scope，不称论文全文全部读完",
+    "checked_date": "2026-11-30"
+  }
+]

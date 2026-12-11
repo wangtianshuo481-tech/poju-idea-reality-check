@@ -1,0 +1,11 @@
+# Application information by selection
+
+2026-11-18. Retains existing private Site and all stored tasks and submissions.
+
+Application creation, the first Japan preparation step in the workbench, and later target editing now share one accessible option component. Entry year/month, degree, research area and admission category start empty and can be chosen without typing. Exact undecided values are available; Other reveals an optional custom editor. Existing custom, multiline or older-date answers remain exact, visible and editable. The choice is a student's intended plan, not proof that the institution offers that admission route.
+
+Labels use all24 interface languages. Saved values follow the plan's existing Chinese/Japanese/English field schema; language changes recognize all canonical spellings without rewriting answers or invoking a save. Original IDs, field limits, explicit submission and unknown-write handling remain. A known year with no chosen month has a required month selector; no month is selected automatically. Generic/teacher-created task fields are unchanged.
+
+ISO intake month and canonical category/degree values now retain their meaning in existing original-source evidence checks. Explicit wrong intake months cannot pass through academic-year headings. Undecided targets, negated programmes, eligibility-only degree mentions and raw student option strings remain unverified. Quote/source/authority requirements remain. Options are based on planning categories, with a note that the actual target-year official guidelines decide eligibility and available routes. Public context: https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/ .
+
+Checks:323 choice/value/actual-control-handler assertions including no default/no writes/cross-language recognition/custom preservation;113 evidence compatibility assertions;75 existing main-flow assertions;350 guide assertions/54renders;2946 workbench assertions/72renders/24languages;249 internationalization assertions;2542 lazy-locale completeness assertions. TypeScript/diff and official build/package required before publication. Live verification uses choice controls without submitting or creating student records. No AI provider, secrets, prices, budget, reference catalogue or access-policy changes.

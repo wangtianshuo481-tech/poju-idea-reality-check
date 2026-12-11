@@ -1,0 +1,43 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-breakthrough-dialogue",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "W10",
+      "title": "陪伴有边界且能离开",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-breakthrough-dialogue",
+      "trigger": "持续陪伴可能变为依赖或无限任务",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "按本人当轮意图回应，允许只被听见、拒绝和结束；不以连续签到或关系排他性制造需求，恢复时复用必要事实。"
+      ],
+      "artifact": "支持方式与暂停恢复安排",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不宣称助手具有真人关系或以流失指标否定本人退出。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第10节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    }
+  ]
+}

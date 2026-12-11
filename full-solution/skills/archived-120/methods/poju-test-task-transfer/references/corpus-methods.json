@@ -1,0 +1,78 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-test-task-transfer",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "U14",
+      "title": "学习从现实任务返回",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-test-task-transfer",
+      "trigger": "用户需要本人掌握某项能力",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "可选择直接交付或短练；练后回到原任务；新题/新情境检查迁移"
+      ],
+      "artifact": "可选择直接交付或短练；练后回到原任务；新题/新情境检查迁移",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "产物可用不等于本人会用；换题ID不等于新题"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U14",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "build-learning-loop、test-independent-performance、test-task-transfer",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "B03",
+      "title": "王阳明，《传习录》相关书信/问答",
+      "kind": "additional_thought_line",
+      "enabled": true,
+      "owner": "poju-test-task-transfer",
+      "trigger": "只讨论而不落实会使知与行分离；在具体事务中反省",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "需要本人掌握的能力，把短练习放进真实任务，再测能否在新任务独立用；由用户自定价值目标"
+      ],
+      "artifact": "需要本人掌握的能力，把短练习放进真实任务，再测能否在新任务独立用；由用户自定价值目标",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "是心性与修养理论，不是现代行为科学证明；良知不能替代外部证据，也不能把结构受阻归为修养不足"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "七条思想线索第3行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false
+    }
+  ]
+}

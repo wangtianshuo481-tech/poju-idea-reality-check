@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import vm from 'node:vm';import ts from 'typescript';
+let checks=0;const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;},ok=(v,m)=>{assert.ok(v,m);checks++;};
+function host(){let states=[],refs=[],effects=[],si=0,ri=0,ei=0,tree,paths=[],reloads=0;let response={data:{items:[],offset:0,limit:20,total:825},error:null,loading:false};
+ const txt=n=>n==null||typeof n==='boolean'?'':Array.isArray(n)?n.map(txt).join(''):typeof n==='object'?txt(n.props?.children):String(n),nodes=(n,p)=>n==null||typeof n!=='object'?[]:Array.isArray(n)?n.flatMap(x=>nodes(x,p)):[...(p(n)?[n]:[]),...nodes(n.props?.children,p)];
+ const React={useState(v){const i=si++;if(!(i in states))states[i]=typeof v==='function'?v():v;return [states[i],x=>states[i]=typeof x==='function'?x(states[i]):x];},useRef(v){return refs[ri++]??={current:v};},useEffect(fn,deps){const i=ei++;if(!effects[i]||deps.some((d,j)=>!Object.is(d,effects[i].deps[j])))effects[i]={fn,deps,pending:true};},useId:()=> 'test'};
+ const jsx=(type,props)=>({type,props});const i18n={t:(k,v={})=>k.replace(/\{(\w+)\}/g,(_,n)=>String(v[n]??'{'+n+'}')),tx:s=>s,keep:s=>s,currentLang:()=> 'zh'};
+ const compiled=ts.transpileModule(readFileSync(new URL('../../components/unified/u-japan.tsx',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2022}}).outputText,module={exports:{}};
+ vm.runInNewContext('(function(require,module,exports){'+compiled+'})',{URLSearchParams,URL})(name=>name==='react'?React:name==='react/jsx-runtime'?{jsx,jsxs:jsx}:name.endsWith('poju-i18n')?i18n:name.endsWith('u-catalogue-discovery-state')?{useCatalogueDiscoveryState:initial=>React.useState(initial)}:name.endsWith('u-catalogue-query')?{useCatalogueQuery:p=>{paths.push(p);return {...response,dataPath:p,reload:async()=>{reloads++;}};}}:new Proxy({},{get:()=>()=>null}),module,module.exports);
+ return{render(){si=ri=ei=0;tree=module.exports.Finder({library:true,allowFaculty:true,onChoose(){}});for(const e of effects)if(e.pending){e.pending=false;e.fn();}return tree;},set(v){response={...response,...v};},button:t=>nodes(tree,n=>n.type==='button'&&txt(n)===t)[0],select:label=>nodes(tree,n=>n.type==='select'&&n.props['aria-label']===label)[0],pageSize:()=>nodes(tree,n=>n.type==='label'&&txt(n).startsWith('每页条数'))[0].props.children[2],find:p=>nodes(tree,p)[0],get paths(){return paths.filter(p=>p.startsWith('/ref/search'));},get reloads(){return reloads;},get text(){return txt(tree);}};
+}
+{
+ const h=host();h.render();h.button('下一页').props.onClick();h.button('下一页').props.onClick();h.render();eq(new URLSearchParams(h.paths.at(-1).split('?')[1]).get('offset'),'20','rapid Next uses one confirmed-page target');h.set({loading:true});h.render();ok(h.button('下一页').props.disabled,'pending next disabled');h.set({loading:false,error:Error('failed')});h.render();h.button('下一页').props.onClick();eq(h.reloads,1,'same failed target explicitly reloads');
+}
+{
+ const h=host();h.render();h.pageSize().props.onChange({target:{value:'50'}});h.render();h.set({loading:true});h.render();h.set({loading:false,error:Error('failed size')});h.render();eq(h.pageSize().props.value,20,'failed size retains confirmed displayed size');h.button('下一页').props.onClick();h.render();const p=new URLSearchParams(h.paths.at(-1).split('?')[1]);eq([p.get('offset'),p.get('limit')],['20','20'],'after failed size next remains aligned with confirmed page');
+}
+{
+ const h=host();h.render();h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});eq(h.reloads,1,'unchanged search explicitly reloads');h.find(n=>n.type==='input'&&n.props.maxLength===100).props.onChange({target:{value:'unsubmitted'}});h.render();h.button('下一页').props.onClick();h.render();ok(!h.paths.at(-1).includes('unsubmitted'),'paging never submits unfinished text');
+}
+{const h=host();h.set({loading:true});h.render();h.find(n=>n.type==='input'&&n.props.maxLength===100).props.onChange({target:{value:'東京情報大学'}});h.render();h.find(n=>n.type==='form').props.onSubmit({preventDefault(){}});h.render();eq(new URLSearchParams(h.paths.at(-1).split('?')[1]).get('q'),'東京情報大学','new search replaces an initial in-flight read immediately');}
+console.log(JSON.stringify({checks}));

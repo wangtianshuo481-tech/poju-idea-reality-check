@@ -1,0 +1,65 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-core-skill-architecture",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:T-P01",
+      "id": "T-P01",
+      "title": "Empathetic personal virtual digital assistant",
+      "url": "https://patents.google.com/patent/US10522143B2/en",
+      "reading_scope": "题录、优先权、摘要、说明书相关段落、独立权利要求1（Google Patents行817—833）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-P03",
+      "id": "T-P03",
+      "title": "Dialogue system and a dialogue method",
+      "url": "https://patents.google.com/patent/US20260024525A1/en",
+      "reading_scope": "题录、优先权、摘要、双模块相关说明、独立权利要求1（行2851—2865）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-P05",
+      "id": "T-P05",
+      "title": "Generating communicative behaviors for anthropomorphic virtual agents based on user's affect",
+      "url": "https://patents.google.com/patent/WO2018093770A2/en",
+      "reading_scope": "题录、优先权、摘要、情绪/心境/人格行为模型说明、独立权利要求1（行1374—1379）。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-P08",
+      "id": "T-P08",
+      "title": "Method and system for personalized multimodal response generation through virtual agents",
+      "url": "https://patents.google.com/patent/US20240095491A1/en",
+      "reading_scope": "题录、优先权、摘要、个性化/情绪自适应说明、独立权利要求1（行774—781）及相关从属项。",
+      "limitation": "已按申请人、优先权与主题归为不同来源族；family_key为本报告内部标识，不是官方家族ID。未做侵权、可专利性或自由实施意见。",
+      "transformation_status": "patent_landscape_only"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T-R08",
+      "id": "T-R08",
+      "title": "PEER — Yunxiao-Wang/PEER",
+      "url": "https://github.com/Yunxiao-Wang/PEER",
+      "reading_scope": "README、LICENSE、data/README.md格式说明、peer_grpo/train.sh及plugin.py实际代码。",
+      "limitation": "使用模型评审和训练代理目标；模型奖励与用户长期受益不同。依赖本地模型服务/GPU等，未安装、训练或运行。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    },
+    {
+      "source_id": "emotion-habits-20261129:T01",
+      "id": "T01",
+      "title": "Hume Audio Decisions API（旧EVI入口现重定向）",
+      "url": "https://dev.hume.ai/audio-decisions/docs/overview",
+      "reading_scope": "现行文档的输入、概率输出、用途和兼容性说明",
+      "limitation": "不是当前EVI对话能力或读出内在情绪的证明；模型更新可改变答案。",
+      "transformation_status": "technical_mechanism_reference_no_code_copied"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

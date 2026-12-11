@@ -1,0 +1,45 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-orchestrate-skill-system",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M15",
+      "title": "《党委会的工作方法》（1949）——统筹、互通、数量与节奏",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-orchestrate-skill-system",
+      "trigger": "同一时间段不能同时被三个Agent重复占用；“准备100%”不能升级为“拿到offer”。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "三Agent共享同一目标与有效事实，按依赖调度，限制同时进行的任务，保证必要维护事项；数字只反映明确定义的对象。"
+      ],
+      "artifact": "主线、必要并行项、等待项、冲突与共同事实版本。",
+      "observations": [
+        "同一时间段不能同时被三个Agent重复占用；“准备100%”不能升级为“拿到offer”。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "集中重点不等于停掉生计和照护；多Agent说法一致也可能共享同一错误来源。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M15",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "信息交流、向知情者请教、工作协调、数量分析和简明交付。[共产党员网全文](https://news.12371.cn/2016/02/25/ARTI0.shtml)，十二项已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

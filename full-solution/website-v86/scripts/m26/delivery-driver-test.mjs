@@ -1,0 +1,16 @@
+import '../b34/ts-hooks.mjs';import assert from 'node:assert/strict';
+const {resumeStudentChats,requestedStudentChats}=await import('../../lib/server/unified/student-chat-driver.ts');
+let checks=0;const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;},ok=(x,m)=>{assert.ok(x,m);checks++;};
+const path='https://fixture.test/api/v2/workspace/conversations/general',request=(method='GET',headers={})=>new Request(path,{method,headers:{'oai-authenticated-user-id':'owner-one',...headers}});
+const envelope=()=>Response.json({data:{messages:[{id:'job-message',state:'queued'}]}},{headers:{'Cache-Control':'private, no-store'}});
+let release,refreshes=0;const calls=[],waits=[],pending=new Promise(resolve=>release=resolve);
+const response=await resumeStudentChats(request(),envelope(),{}, {},{waitUntil:p=>waits.push(p)},async(db,env,options)=>{calls.push(options);await pending;return[];},async()=>{refreshes++;return Response.json({data:{messages:[{id:'job-message',state:'ready'}]}});});
+eq(response.headers.get('Cache-Control'),'private, no-store');eq(calls[0].owner,'owner-one');eq(calls[0].targetId,'job-message');eq(calls[0].kinds,['student.workspace_chat']);
+const reader=response.body.getReader();eq(new TextDecoder().decode((await reader.read()).value),' ','connection opens before the bounded job finishes');eq(refreshes,0);release();let text='';while(true){const result=await reader.read();if(result.done)break;text+=new TextDecoder().decode(result.value);}eq(JSON.parse(text).data.messages[0].state,'ready','fresh actual task state closes the JSON response');eq(refreshes,1);await Promise.all(waits);
+let extra=0;const post=envelope();eq(await resumeStudentChats(request('POST'),post,{}, {},{waitUntil(){}},async()=>{extra++;return[];}),post,'POST acknowledgement stays prompt and never starts a detached model call');eq(extra,0);
+const ready=Response.json({data:{messages:[{id:'job-message',state:'ready'}]}});eq(await resumeStudentChats(request(),ready,{}, {},{waitUntil(){}},async()=>{extra++;return[];}),ready);eq(extra,0,'reading completed work never starts model execution');
+eq(requestedStudentChats('/api/v2/workspace/profile','GET',{messages:[{id:'job-message',state:'queued'}]}),[]);
+let finish,refreshAfterCancel=0;const blocked=new Promise(resolve=>finish=resolve),waits2=[];
+const streaming=await resumeStudentChats(request(),envelope(),{}, {},{waitUntil:p=>waits2.push(p)},async()=>{await blocked;return[];},async()=>{refreshAfterCancel++;return ready;});
+await streaming.body.cancel();finish();await Promise.all(waits2);await new Promise(setImmediate);eq(refreshAfterCancel,0,'disconnected stream does not emit or refresh a discarded UI');
+console.log(JSON.stringify({checks,realProviderCalls:0,networkRequests:0}));

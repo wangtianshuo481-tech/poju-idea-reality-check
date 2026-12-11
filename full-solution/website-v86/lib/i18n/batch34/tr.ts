@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "İki düzenlemeyi karşılaştır ve birleştir",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Düzenlemeler çakışıyor. Gerekli metni koruyup çakışma işaretlerini kaldırın.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Her benliğin bir rolü vardır; görevin yöntem sayfasından aynı çalışmaya katılabilir.",
+ "已合并两边修改，请核对后保存。": "İki düzenleme birleştirildi. Kaydetmeden önce inceleyin.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Çalışmayı izin verilen bağlam ve mevcut zaman planına göre düzeltin. Yararlı içeriği koruyup birleştirilecek, azaltılacak veya ertelenecek kısımları açıklayın.",
+ "翻页": "Sayfalama",
+ "本轮可使用的背景": "Bu turda kullanılabilen bağlam",
+ "全部工作与成果": "Tüm işler ve çıktılar",
+ "没有匹配结果": "Eşleşen sonuç yok",
+ "查找早期对话": "Önceki konuşmaları bul",
+ "搜索提问": "Soruları ara",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Geçmiş araması mevcut girdinizi değiştirmez. Yapay zekâ yalnızca bu turda gerçekten okunan içeriği kullanır.",
+ "参与这个任务的分身": "Bu göreve katılan benlikler",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Roller tek görevde, yalnızca görev için seçilmiş kaynak ve yöntemi kullanır. Benliğin özel kaynakları otomatik aktarılmaz.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Benlikler bu istekte farklı bakış açıları sunar. Yürütme durumu görevin gerçek kayıtlarına dayanır.",
+ "按新背景继续修改成果": "Yeni bağlamla düzeltmeye devam et",
+ "跨事项时间安排": "Hedefler arası zaman planı",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Tüm hedefler bu zamanı paylaşır. Önce son tarihler ve ön koşulları koruyun, sonra ertelenecek işleri inceleyin.",
+ "优先保留": "Öncelikle koru",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Önce görevin bağlam ve planına sonraki adımları ve süre tahminlerini kaydedin.",
+ "优先事项超过可用时间，请调整后重新预览。": "Öncelikler mevcut süreyi aşıyor. Düzenleyip yeniden önizleyin.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Yöntemler görevleri yönlendirir; okullar ve danışmanlar olgusal kaynak sağlar. Eğitim alıştırmalarının ayrı uygulama sayfaları vardır.",
+ "搜索内容太长。": "Arama metni çok uzun."
+};

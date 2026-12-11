@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-11-21T04:26:15.621Z",
+  "scope": "Real routes and isolated SQLite with synthetic model/network boundaries; no paid production model or payment transaction.",
+  "results": [
+    {
+      "name": "types",
+      "command": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "--pretty",
+        "false"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": ""
+    },
+    {
+      "name": "three-agents",
+      "command": [
+        "node",
+        "scripts/growth/three-agents-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"passed\":true,\"checks\":42,\"syntheticModelCalls\":8,\"realModelCalls\":0}"
+    },
+    {
+      "name": "contracts",
+      "command": [
+        "node",
+        "scripts/growth/contracts-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"passed\":true,\"checks\":280,\"translatedStrings\":131,\"networkCalls\":0}"
+    },
+    {
+      "name": "access",
+      "command": [
+        "node",
+        "scripts/b18/access-policy-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"checks\":1092}"
+    },
+    {
+      "name": "languages",
+      "command": [
+        "node",
+        "scripts/b33/i18n-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"passed\":true,\"checks\":249,\"catalogKeys\":10941,\"uiFiles\":126,\"serverFiles\":245,\"sampleEnglishError\":\"Please describe the situation (at least a few characters); up to 6 materials.\",\"realProviderCalls\":0,\"networkRequests\":0}"
+    },
+    {
+      "name": "agent-regression",
+      "command": [
+        "node",
+        "scripts/m22/student-agent-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "student agent: 45 checks passed"
+    },
+    {
+      "name": "method-regression",
+      "command": [
+        "node",
+        "scripts/b12/task-method-continuity-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "{\"passed\":true,\"checks\":62,\"syntheticProviderCalls\":2,\"realProviderCalls\":0,\"realStripeRequests\":0,\"productionWrites\":0,\"scope\":\"Actual HTTP/isolated SQLite: library trial → direct formal → library formal, same saved artifact, no self or automatic calls, new offer blocked, revoked right blocked, complete backup roundtrips and restored data grants no rights. Not real payment or browser.\"}"
+    },
+    {
+      "name": "artifact-regression",
+      "command": [
+        "node",
+        "scripts/m24/workspace-artifacts-test.mjs"
+      ],
+      "exitCode": 0,
+      "passed": true,
+      "output": "workspace artifact lifecycle: 58 checks passed"
+    }
+  ]
+}

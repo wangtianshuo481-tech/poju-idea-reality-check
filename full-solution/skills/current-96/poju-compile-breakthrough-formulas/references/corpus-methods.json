@@ -1,0 +1,54 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-compile-breakthrough-formulas",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "EU06",
+      "title": "Charles Babbage（查尔斯·巴贝奇）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-compile-breakthrough-formulas",
+      "trigger": "将操作规则、变量、存储和可复用程序分离；从有限硬件加时间复用获得更广的能力；设计思想与交付/资源是两个问题",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "让Skill具有规则、变量、存储、输出与恢复机制；另外检查执行器、预算、部署与交接是否真实存在"
+      ],
+      "artifact": "让Skill具有规则、变量、存储、输出与恢复机制；另外检查执行器、预算、部署与交接是否真实存在",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "本人对政府及个人遭遇的叙述不是独立归因；差分机部分建造/项目中止与分析机整体未完成应区分；无限组合不等于无限可用计算资源"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU06",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.fourmilab.ch/babbage/lpae.html",
+          "kind": "原始回忆录、设计说明",
+          "read_scope": "第VIII章关键设计说明；第VI章及原书前言/目录有关项目历史记录已打开；非整本回忆录逐章读完"
+        }
+      ],
+      "mechanism": "将操作规则、变量、存储和可复用程序分离；从有限硬件加时间复用获得更广的能力；设计思想与交付/资源是两个问题",
+      "limits": "本人对政府及个人遭遇的叙述不是独立归因；差分机部分建造/项目中止与分析机整体未完成应区分；无限组合不等于无限可用计算资源",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

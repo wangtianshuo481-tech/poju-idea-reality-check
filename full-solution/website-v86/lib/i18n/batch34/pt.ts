@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Comparar e combinar as duas edições",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "As edições se sobrepõem. Mantenha o texto necessário e remova os marcadores de conflito.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Cada duplo tem uma função e pode participar do mesmo trabalho pela página de métodos da tarefa.",
+ "已合并两边修改，请核对后保存。": "As duas edições foram combinadas. Revise antes de salvar.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Revise o resultado com o contexto permitido e o plano de tempo atual. Preserve o conteúdo útil e explique o que combinar, reduzir ou pausar.",
+ "翻页": "Paginação",
+ "本轮可使用的背景": "Contexto disponível nesta rodada",
+ "全部工作与成果": "Todos os trabalhos e resultados",
+ "没有匹配结果": "Nenhum resultado correspondente",
+ "查找早期对话": "Buscar conversas anteriores",
+ "搜索提问": "Buscar perguntas",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "A busca no histórico preserva a entrada atual. A IA usa apenas o conteúdo realmente lido para aquela rodada.",
+ "参与这个任务的分身": "Duplos que participam desta tarefa",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "As funções compartilham uma tarefa e usam apenas os materiais e o método selecionados nela. Materiais privados de um duplo não são importados automaticamente.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Os duplos oferecem perspectivas nesta solicitação. O estado da execução segue os registros reais da tarefa.",
+ "按新背景继续修改成果": "Continuar a revisão com o novo contexto",
+ "跨事项时间安排": "Plano de tempo entre objetivos",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Todos os objetivos compartilham este tempo. Priorize prazos e pré-requisitos e depois revise o que pausar.",
+ "优先保留": "Manter com prioridade",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Primeiro registre as próximas ações e suas durações no contexto e plano da tarefa.",
+ "优先事项超过可用时间，请调整后重新预览。": "As prioridades excedem o tempo disponível. Ajuste e visualize novamente.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Métodos orientam tarefas; escolas e professores fornecem referências factuais. Exercícios de ensino têm suas próprias páginas de prática.",
+ "搜索内容太长。": "O texto da busca é longo demais."
+};

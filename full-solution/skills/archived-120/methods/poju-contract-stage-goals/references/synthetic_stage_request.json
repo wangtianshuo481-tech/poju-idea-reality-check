@@ -1,0 +1,91 @@
+{
+  "operation": "stage",
+  "spec": {
+    "goal_id": "SYNTHETIC-GOAL",
+    "stage_id": "S1",
+    "spec_version": 1,
+    "strategy_version": 1,
+    "title": "整理出本轮可确认的需求",
+    "window_id": "SYNTHETIC-WINDOW",
+    "starts_on": "2026-11-01",
+    "ends_on": "2026-11-30",
+    "success_criteria": [
+      {
+        "predicate_id": "done",
+        "description": "约定的三项需求已写出并被本人确认",
+        "evidence_rule": "合成观察记录，不是真实来源核验",
+        "task_condition": "仅该指定产物或回应；不测独立能力",
+        "support_policy": "允许工具和经同意的支持，支持本身不扣分",
+        "subject": "shared",
+        "required": true
+      }
+    ],
+    "hard_gates": [
+      {
+        "predicate_id": "permission",
+        "description": "示例中的允许条件已明确",
+        "evidence_rule": "合成允许状态",
+        "task_condition": "仅此示例任务",
+        "support_policy": "不代替真实权限确认",
+        "subject": "environment",
+        "required": true
+      }
+    ],
+    "budget": {
+      "node_id": "criteria",
+      "local_weight": 1,
+      "leaf_id": null,
+      "children": [
+        {
+          "node_id": "done-node",
+          "local_weight": 1,
+          "leaf_id": "done",
+          "children": []
+        }
+      ]
+    },
+    "required_level": 100,
+    "baseline": {
+      "snapshot_id": "S1-baseline",
+      "captured_on": "2026-11-01",
+      "facts": [
+        "合成起点：该里程碑尚未达成"
+      ]
+    },
+    "hard_gates_reviewed": true,
+    "value_interpretation": "frozen criterion-budget completion; not probability, ability or life value"
+  },
+  "observations": [
+    {
+      "goal_id": "SYNTHETIC-GOAL",
+      "stage_id": "S1",
+      "spec_version": 1,
+      "strategy_version": 1,
+      "window_id": "SYNTHETIC-WINDOW",
+      "predicate_id": "done",
+      "status": "observed",
+      "value": true,
+      "observed_on": "2026-11-20",
+      "known_on": "2026-11-20",
+      "evidence_ids": [
+        "SYNTHETIC-S1-done"
+      ]
+    },
+    {
+      "goal_id": "SYNTHETIC-GOAL",
+      "stage_id": "S1",
+      "spec_version": 1,
+      "strategy_version": 1,
+      "window_id": "SYNTHETIC-WINDOW",
+      "predicate_id": "permission",
+      "status": "observed",
+      "value": true,
+      "observed_on": "2026-11-20",
+      "known_on": "2026-11-20",
+      "evidence_ids": [
+        "SYNTHETIC-S1-permission"
+      ]
+    }
+  ],
+  "as_of": "2026-11-25"
+}

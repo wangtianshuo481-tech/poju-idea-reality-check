@@ -1,0 +1,38 @@
+{
+  "version": "2026-11-29.emotion-habits-v1",
+  "owner": "poju-evaluate-skill-system",
+  "adaptation": "project-authored, source-aware procedures and compatible business payloads",
+  "effect_verified": false,
+  "source_records": [
+    {
+      "source_id": "emotion-habits-20261129:EMO03",
+      "id": "EMO03",
+      "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Controlled Study",
+      "url": "https://dam-prod.media.mit.edu/x/2025/03/21/Randomized_Control_Study_on_Chatbot_Psychosocial_Effect.pdf",
+      "reading_scope": "MIT官方出版页及50页作者报告的方法、结果解释与局限相关段落。",
+      "limitation": "没有不使用AI的对照；使用量未随机，不能推出高频使用致害；四周、英语和特定接口限制外推。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO07",
+      "id": "EMO07",
+      "title": "Conversational Agent Interventions for Mental Health Problems: Systematic Review and Meta-analysis of Randomized Controlled Trials",
+      "url": "https://www.jmir.org/2023/1/e43862",
+      "reading_scope": "原文方法、32项研究的合并短长期结果、元回归与局限。",
+      "limitation": "多为较早系统、不同人群/对照；研究级剂量相关不能推出对每个用户多发消息更好，且与其他综述重叠。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    },
+    {
+      "source_id": "emotion-habits-20261129:EMO12",
+      "id": "EMO12",
+      "title": "Sycophantic AI makes human interaction feel more effortful and less satisfying over time",
+      "url": "https://arxiv.org/html/2605.07912v3",
+      "reading_scope": "作者预印本的操纵、5研究、三周试验、缺失处理与局限。",
+      "limitation": "预印本、自报为主、三周、特定英语文化与模型；统计中介不等于因果机制。",
+      "transformation_status": "bounded_research_or_author_method_reference"
+    }
+  ],
+  "upstream_skills_copied_for_comparison": [],
+  "upstream_code_executed": false,
+  "patent_implementation_clearance": false
+}

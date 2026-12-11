@@ -1,0 +1,22 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),fixture=resolve(root,'components/studio-app-test.mjs'),source=readFileSync(fixture,'utf8'),cut=source.indexOf('const h=harness();let world=w(),tree=h.render(world);');
+const prefix=source.slice(0,cut).replaceAll('import.meta.url',JSON.stringify(pathToFileURL(fixture).href));
+const tests=String.raw`
+const flush=()=>new Promise(resolve=>setTimeout(resolve,15));
+const label=n=>n==null||typeof n==='boolean'?'':['string','number'].includes(typeof n)?String(n):Array.isArray(n)?n.map(label).join(''):label(n.props?.children);
+const button=(t,s)=>find(t,n=>['button','Button'].includes(n.type?.name??n.type)&&label(n)===s);
+const ws={id:'ws-A',selfId:'A',profileId:null,profileVersion:null,profileSnapshot:null,profileContextVersion:1,purpose:'合成用途',situationTags:[],situationText:'仍在考虑',situationKind:'considering',publicTopics:[],autoResearch:false,skills:[],customSkills:[],version:1,createdAt:stamp,updatedAt:stamp};
+const h=harness(),world={...w(),ai:{...w().ai,configured:true},workspaces:[ws],drafts:[{selfId:'A',text:'请给约1500字的五节说明。',version:1,updatedAt:stamp}]},requests=[],sent=[];
+const node=find(h.render(world,'A','situation'),n=>n.type?.name==='SituationPanel');
+const props={...node.props,beginChat:async(...args)=>{sent.push(args);return false;},request:async(path,body)=>{requests.push({path,body});if(path==='/api/runs/preflight')return{preflight:{ownerKey:world.ownerKey,generation:world.generation,selfId:'A',lifecycleVersion:0,selfVersion:world.selves[0].version,profileContextVersion:1,contextHash:'a'.repeat(64),serializedChars:2000,limit:18000,fits:true,replyLimit:body.responseMode==='long_v1'?3000:1200,contributions:{input:2000,identity:0,history:0,materials:0,method:0,structure:0},materials:[]}};if(path.includes('/history'))return{events:[],nextCursor:null};if(path.startsWith('/api/drafts?'))return{draft:world.drafts[0]};if(path==='/api/drafts'&&body)return{draft:{selfId:body.selfId,text:body.text,preparation:body.preparation,version:body.baseVersion+1,operationId:body.operationId,updatedAt:stamp}};return world;},onDraftSaved(){},notify:s=>requests.push({notice:s})};
+const type=node.type;let tree=h.child(type,props);for(const effect of h.effects())effect();await flush();const render=()=>tree=h.rerenderChild(type,props);render();
+const toggle=()=>find(tree,n=>n.type==='input'&&n.props['aria-label']==='使用长文模式');
+ok(toggle(),'Long response selection is available');eq(toggle().props.checked,false,'Ordinary replies remain the default');ok(label(tree).includes('3000'),'The actual longer reply limit is shown before sending');
+toggle().props.onChange({target:{checked:true}});render();eq(toggle().props.checked,true);eq(h.states[0],'请给约1500字的五节说明。','Selecting long mode keeps the original draft');
+await button(tree,'检查本次读取范围').props.onClick();render();eq(requests.find(x=>x.path==='/api/runs/preflight').body.responseMode,'long_v1');eq(sent.length,0,'Inspection does not send');
+await find(tree,n=>n.type==='form'&&n.props.className==='studio-composer').props.onSubmit({preventDefault(){}});render();eq(sent.length,1);eq(sent[0][0],'请给约1500字的五节说明。');eq(sent[0][9],'a'.repeat(64));eq(sent[0][10],'long_v1','The same selected contract is submitted');eq(h.states[0],'请给约1500字的五节说明。','Unsuccessful dispatch preserves draft');
+console.log(JSON.stringify({passed:true,checks,scope:'Actual controlled React composer handlers, synthetic requests; no real provider',realProviderCalls:0,productionWrites:0}));
+`;
+mkdirSync(resolve(root,'outputs/a6'),{recursive:true});const generated=resolve(root,'outputs/a6/long-composer.generated.mjs');writeFileSync(generated,"import {writeFileSync} from 'node:fs';const root="+JSON.stringify(root)+";const resolve=(...a)=>a.join('/');\n"+prefix+'\n'+tests);await import(pathToFileURL(generated).href);

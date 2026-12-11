@@ -1,0 +1,25 @@
+.experience-panel{margin:16px 0;padding:12px 14px;border:1px solid #dce5df;border-radius:12px;background:#fbfcfb;max-width:100%;box-sizing:border-box}
+.experience-panel>summary{cursor:pointer;font-weight:650;min-height:40px;padding:9px 0;box-sizing:border-box}
+.experience-panel h4{margin:16px 0 6px;font-size:15px}.experience-panel h5{margin:4px 0;font-size:14px}
+.experience-panel section{border-top:1px solid #e5ece7;margin-top:10px}
+.xp-muted{font-size:13px;color:#5a6b66;line-height:1.6;margin:6px 0}
+.xp-error{color:#a43b30}.xp-notice{color:#285c53}.xp-warn{color:#8a5a12;font-size:13px;margin:4px 0}
+.xp-form{display:flex;flex-direction:column;gap:8px;margin:10px 0;padding:10px;border-radius:10px;background:#fff;border:1px solid #e5ece7}
+.xp-row{display:flex;flex-wrap:wrap;gap:10px}
+.xp-field{display:flex;flex-direction:column;gap:4px;font-size:13px;flex:1;min-width:0}
+.xp-field small{color:#5a6b66}
+.xp-field textarea,.xp-field input,.xp-field select,.xp-judge select,.xp-judge input{min-height:40px;padding:6px 10px;border:1px solid #cbd6dc;border-radius:8px;font:inherit;box-sizing:border-box;max-width:100%}
+.xp-card{margin:10px 0;padding:10px;border:1px solid #e5ece7;border-radius:10px;background:#fff;overflow-wrap:anywhere}
+.xp-card p{margin:6px 0;font-size:14px;line-height:1.6}
+.xp-check{display:flex;align-items:center;gap:8px;min-height:40px;font-size:13px}
+.xp-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.experience-panel .st-btn{min-height:42px}
+.xp-link{border:0;background:transparent;color:#356b4b;text-decoration:underline;text-underline-offset:3px;min-height:40px;padding:8px 4px;cursor:pointer;font:inherit}
+.xp-conds{margin:6px 0;padding-left:20px;font-size:13px}
+.xp-judge{border:1px solid #e5ece7;border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.xp-judge legend{font-size:13px;padding:0 4px}
+.xp-repair{margin:8px 0;padding:10px;border-radius:10px;background:#fff7ea;border:1px solid #f0dcb8}
+.xp-target blockquote,.xp-target-preview{margin:4px 0;padding:6px 10px;border-left:3px solid #9cc3ad;background:#f4f8f5;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;max-height:12em;overflow:auto}
+.xp-field select{width:100%}
+.experience-panel :focus-visible{outline:3px solid #558da1;outline-offset:3px}
+@media(max-width:480px){.xp-row{flex-direction:column}.xp-actions{flex-direction:column;align-items:stretch}.experience-panel .st-btn{width:100%}}

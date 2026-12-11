@@ -1,0 +1,32 @@
+.pw-language{position:relative}
+.pw-language-trigger{display:inline-flex;align-items:center;gap:.4rem;min-height:44px}
+.pw-language-trigger>svg{flex:none}
+.pw-language-trigger:hover,.pw-language-trigger[aria-expanded="true"]{background:var(--soft)}
+.pw-language .pw-language-options{
+ position:absolute;z-index:50;inset-block-start:calc(100% + 7px);inset-inline-end:0;
+ display:grid;gap:.6rem;width:23rem;max-width:calc(100vw - 1.5rem);padding:.8rem;
+ border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 8px 30px #18233b25;text-align:start;
+}
+.pw-language .pw-language-options[hidden]{display:none}
+.pw-language .pw-language-title{margin:0;font:inherit;font-weight:700;color:var(--ink)}
+.pw-language .pl-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:.42rem;max-height:min(55dvh,23rem)}
+.pw-language .pl-choices button{
+ display:flex;position:relative;min-height:48px;border:1px solid var(--line);padding:.4rem .52rem;
+ background:var(--surface);text-align:start;width:auto;
+}
+.pw-language .pl-choices button[aria-pressed="true"]{border-color:var(--accent);background:var(--soft);padding-inline-end:1.6rem}
+.pw-language .pl-choices button>svg{position:absolute;inset-inline-end:.5rem;inset-block-start:calc(50% - 7px)}
+.pw-language .pw-language-error{margin:0;color:var(--err);font-size:.85rem}
+.pj-side .pw-language .pw-language-options{inset-inline-end:auto;inset-inline-start:0;width:100%}
+.pj-lang-gate .pw-language-options,.pw-startup .pw-language .pw-language-options{inset-inline-end:50%;transform:translateX(50%)}
+[dir="rtl"] .pj-lang-gate .pw-language-options,[dir="rtl"] .pw-startup .pw-language .pw-language-options{transform:translateX(-50%)}
+@media(max-width:600px){
+ .pw-header .pw-language .pw-language-options,.pw-startup .pw-language .pw-language-options,.pj-lang-gate .pw-language-options{
+  position:fixed;inset-inline:12px;inset-block-start:calc(env(safe-area-inset-top) + 3.5rem);width:auto;max-width:none;transform:none;
+ }
+ [dir="rtl"] .pw-startup .pw-language .pw-language-options,[dir="rtl"] .pj-lang-gate .pw-language-options{transform:none}
+}
+@media(max-width:520px){
+ .pw-header .pw-language-trigger{max-width:28vw}
+ .pw-header .pw-language-trigger span{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}

@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Ihambing at pagsamahin ang dalawang pagbabago",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Magkapatong ang mga pagbabago. Panatilihin ang kailangang teksto at alisin ang mga marka ng salungatan.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "May tungkulin ang bawat sarili at puwedeng sumali sa parehong gawain mula sa pahina ng pamamaraan ng gawain.",
+ "已合并两边修改，请核对后保存。": "Pinagsama na ang dalawang pagbabago. Suriin bago i-save.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Baguhin ang resulta ayon sa pinahihintulutang konteksto at kasalukuyang plano ng oras. Panatilihin ang kapaki-pakinabang at ipaliwanag ang pagsasama, pagbawas o pagpapaliban.",
+ "翻页": "Paglipat ng pahina",
+ "本轮可使用的背景": "Kontekstong magagamit sa palitang ito",
+ "全部工作与成果": "Lahat ng gawain at resulta",
+ "没有匹配结果": "Walang katugmang resulta",
+ "查找早期对话": "Hanapin ang mga naunang usapan",
+ "搜索提问": "Maghanap ng tanong",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Hindi binabago ng paghahanap sa kasaysayan ang kasalukuyang input. Ginagamit lang ng AI ang aktuwal na nabasa sa palitang iyon.",
+ "参与这个任务的分身": "Mga sarili na kasali sa gawaing ito",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Iisang gawain ang ginagawa ng mga tungkulin gamit lang ang mga piniling materyal at pamamaraan nito. Hindi awtomatikong dinadala ang pribadong materyal ng sarili.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Nagbibigay ng mga pananaw ang mga sarili sa loob ng kahilingang ito. Ang katayuan ng pagpapatupad ay ayon sa totoong tala ng gawain.",
+ "按新背景继续修改成果": "Ipagpatuloy ang pagbabago sa bagong konteksto",
+ "跨事项时间安排": "Plano ng oras sa iba’t ibang layunin",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Pinagsasaluhan ng lahat ng layunin ang oras na ito. Unahin ang mga takdang petsa at kailangang mauna, saka suriin ang ipagpapaliban.",
+ "优先保留": "Panatilihin bilang prayoridad",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Itala muna ang susunod na hakbang at tinatayang oras sa konteksto at plano ng gawain.",
+ "优先事项超过可用时间，请调整后重新预览。": "Lampas sa magagamit na oras ang mga prayoridad. Ayusin at tingnan muli ang paunang resulta.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Gumagabay sa gawain ang mga pamamaraan; nagbibigay ng katotohanang sanggunian ang paaralan at tagapayo. May hiwalay na pahina ang pagsasanay sa aralin.",
+ "搜索内容太长。": "Masyadong mahaba ang teksto ng paghahanap."
+};

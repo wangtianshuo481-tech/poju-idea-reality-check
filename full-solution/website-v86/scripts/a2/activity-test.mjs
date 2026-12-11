@@ -1,0 +1,32 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
+const fixture=resolve(root,'components/studio-app-test.mjs'),source=readFileSync(fixture,'utf8');
+const prefix=source.slice(0,source.indexOf('const h=harness();let world=w(),tree=h.render(world);')).replaceAll('import.meta.url',JSON.stringify(pathToFileURL(fixture).href));
+const tests=String.raw`
+const label=n=>n==null||typeof n==='boolean'?'':typeof n==='string'?n:typeof n==='number'?String(n):Array.isArray(n)?n.map(label).join(''):label(n.props?.children);
+const h=harness(),Component=h.exports.ChatActivity;
+const run=(id,status,attempt=1)=>({id,selfId:'A',kind:'talk',generation:1,profileContextVersion:1,status,attempt,version:1,input:'合成原输入，非本人',beats:[],index:0,createdAt:stamp,updatedAt:stamp});
+const event=(id,runId)=>({id,selfId:'A',type:'speech',runId,text:'PRIVATE_BODY_MUST_NOT_BE_ANNOUNCED',createdAt:stamp});
+let props={scope:'owner:1:A:life0:profile1',actorName:'合成A',runs:[run('old','completed')],events:[event('old-message','old')],onJump:id=>jumped=id},jumped='';
+let tree=h.child(Component,props);
+const settle=next=>{Object.assign(props,next);tree=h.rerenderChild(Component,props);for(const effect of h.effects())effect();tree=h.rerenderChild(Component,props);return tree;};
+const status=()=>find(tree,n=>n.props?.['aria-label']==='回应状态');
+for(const effect of h.effects())effect();tree=h.rerenderChild(Component,props);
+eq(label(status()),'','Initial history is silent');eq(status().props.role,'status');eq(status().props['aria-live'],'polite');eq(status().props['aria-atomic'],'true');
+settle({runs:[...props.runs,run('new','planning')]});ok(label(status()).includes('正在等待回复'));const first=label(status());
+settle({runs:props.runs.map(x=>({...x,version:2}))});eq(label(status()),first,'Version-only refresh does not announce again');
+settle({runs:[props.runs[0],run('new','ready')]});ok(label(status()).includes('尚未加入对话'));ok(!find(tree,n=>n.type==='button'),'Ready is not a saved reply');
+settle({runs:[props.runs[0],run('new','completed')],events:[...props.events,event('new-message','new')]});ok(label(status()).includes('合成A已回复'));ok(!label(status()).includes('PRIVATE_BODY'));find(tree,n=>n.type==='button').props.onClick();eq(jumped,'new-message','Jump requires explicit user action');
+const completed=label(status());settle({events:[event('older','old'),...props.events]});eq(label(status()),completed,'Loading earlier history is silent');
+settle({runs:[...props.runs,run('failed','failed')]});ok(label(status()).includes('未完成'));ok(!find(tree,n=>n.type==='button'));
+settle({runs:[...props.runs.filter(x=>x.id!=='failed'),run('failed','failed',2)]});ok(label(status())!==first);ok(label(status()).includes('未完成'));
+const retried=label(status());settle({runs:[...props.runs]});eq(label(status()),retried,'Same attempt replays silently');
+settle({runs:[...props.runs,run('stop','cancelled')]});ok(label(status()).includes('已停止'));
+settle({runs:[...props.runs,run('withheld','completed')]});ok(!label(status()).includes('已回复'),'No speech means no false reply success');ok(label(status()).includes('查看记录'));
+for(const scope of ['owner:1:B:life0:profile1','other-owner:1:A','owner:2:A','owner:1:A:life1:profile2']){settle({scope});eq(label(status()),'','Changing authorization scope never announces old content');}
+eq(jumped,'new-message','No automatic focus/jump on any status transition');
+const result={passed:true,checks,scope:'Actual ChatActivity hook and JSX through controlled React; no real screen reader/browser/provider',realProviderCalls:0,productionWrites:0};console.log(JSON.stringify(result));writeFileSync(resolve(root,'outputs/a2/activity-result.json'),JSON.stringify(result,null,2)+'\n');
+`;
+mkdirSync(resolve(root,'outputs/a2'),{recursive:true});const generated=resolve(root,'outputs/a2/activity.generated.mjs');writeFileSync(generated,"import {writeFileSync} from 'node:fs';const root="+JSON.stringify(root)+";const resolve=(...a)=>a.join('/');\n"+prefix+'\n'+tests);await import(pathToFileURL(generated).href);

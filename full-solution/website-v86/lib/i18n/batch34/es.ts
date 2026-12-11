@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Comparar y combinar ambas ediciones",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Las ediciones se superponen. Conserva el texto necesario y elimina las marcas de conflicto.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Cada doble tiene un rol y puede participar en el mismo trabajo desde la página de métodos de la tarea.",
+ "已合并两边修改，请核对后保存。": "Se combinaron ambas ediciones. Revisa antes de guardar.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Revisa el resultado con el contexto permitido y el plan de tiempo actual. Conserva contenido útil y explica qué combinar, reducir o pausar.",
+ "翻页": "Paginación",
+ "本轮可使用的背景": "Contexto disponible para este turno",
+ "全部工作与成果": "Todos los trabajos y resultados",
+ "没有匹配结果": "No hay resultados coincidentes",
+ "查找早期对话": "Buscar conversaciones anteriores",
+ "搜索提问": "Buscar preguntas",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "Buscar en el historial conserva tu entrada actual. La IA solo utiliza el contenido leído realmente en ese turno.",
+ "参与这个任务的分身": "Dobles que participan en esta tarea",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Los roles comparten una tarea y solo usan sus materiales y método seleccionados. Los materiales privados de un doble no se importan automáticamente.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Los dobles aportan perspectivas en esta solicitud. El estado de ejecución sigue los registros reales de la tarea.",
+ "按新背景继续修改成果": "Seguir revisando con el nuevo contexto",
+ "跨事项时间安排": "Plan de tiempo entre objetivos",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Todos los objetivos comparten este tiempo. Prioriza plazos y requisitos previos y luego revisa qué pausar.",
+ "优先保留": "Conservar con prioridad",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Primero registra las próximas acciones y su duración en el contexto y plan de la tarea.",
+ "优先事项超过可用时间，请调整后重新预览。": "Las prioridades superan el tiempo disponible. Ajústalas y vuelve a previsualizar.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Los métodos orientan tareas; escuelas y tutores aportan referencias factuales. Los ejercicios docentes tienen sus propias páginas de práctica.",
+ "搜索内容太长。": "El texto de búsqueda es demasiado largo."
+};

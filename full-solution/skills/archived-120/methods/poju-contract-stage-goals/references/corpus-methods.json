@@ -1,0 +1,43 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-contract-stage-goals",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "HF11",
+      "title": "长期方向可保留，不能靠宏愿替代当前证据｜保留原则，限定应用",
+      "kind": "retained_earlier_foundation",
+      "enabled": true,
+      "owner": "poju-contract-stage-goals",
+      "trigger": "长期方向可保留，不能靠宏愿替代当前证据",
+      "inputs": [
+        "当前用户要求、处境和适用资料版本"
+      ],
+      "steps": [
+        "新任务出现时重新核需要、条件与可持续价值；传播/网络/数据学习三类效果分开，不能凭规模自证。"
+      ],
+      "artifact": "与该原则对应的可用产物及实际状态记录",
+      "observations": [
+        "只核当前任务适用的部分，不恢复旧业务范围"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "把用户给链接等同数据壁垒；新增一千过期资源当价值增加；以前远景变本轮必须交付。"
+      ],
+      "source_context": {
+        "document": "破局AI_七条主线深度补强与资料定稿_20261126.md",
+        "sha256": "20258fe631ec7cccb0b840c5457c2bda38e5900807cb079ba22db523df9bd50b",
+        "locator": "HF11",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "original_analysis": "保留长期意图、阶段验证与反封闭数据壁垒的原则；旧人群/地区/机构付费四阶段不作为当前路线图。\n\n当前处理：新任务出现时重新核需要、条件与可持续价值；传播/网络/数据学习三类效果分开，不能凭规模自证。\n\n避免：把用户给链接等同数据壁垒；新增一千过期资源当价值增加；以前远景变本轮必须交付。\n\n旧文定位：17_MatchEdu_长期战略白皮书_V1_20260906.txt 第11行（不规定未经确认的年份）；17_MatchEdu_长期战略白皮书_V1_20260906.txt 第61行（传播效果）；17_MatchEdu_长期战略白皮书_V1_20260906.txt 第66行（把隐私数据锁住则不能）。\n\n11月依据：破局AI_本次语音完整整理与执行顺序_20261126 (1).md 第47行；破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第16行。",
+      "causal_status": "retained_design_principle",
+      "universal_guarantee": false
+    }
+  ]
+}

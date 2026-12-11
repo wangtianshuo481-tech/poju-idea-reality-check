@@ -1,0 +1,43 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-calibrate-forecasts",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "HF04",
+      "title": "预测能力保留，生成路线不等于已校准概率｜保留原则，限定应用",
+      "kind": "retained_earlier_foundation",
+      "enabled": true,
+      "owner": "poju-calibrate-forecasts",
+      "trigger": "预测能力保留，生成路线不等于已校准概率",
+      "inputs": [
+        "当前用户要求、处境和适用资料版本"
+      ],
+      "steps": [
+        "把路线推演与定义清楚、到期可判的概率预测分开。现在可以研究后者；样本/校准/结果未得时如实保留，不报任意成功率。"
+      ],
+      "artifact": "与该原则对应的可用产物及实际状态记录",
+      "observations": [
+        "只核当前任务适用的部分，不恢复旧业务范围"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "把预测弱化为纯静态更新，或因能生成三条建议就称预测准确率提升。"
+      ],
+      "source_context": {
+        "document": "破局AI_七条主线深度补强与资料定稿_20261126.md",
+        "sha256": "20258fe631ec7cccb0b840c5457c2bda38e5900807cb079ba22db523df9bd50b",
+        "locator": "HF04",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "original_analysis": "不能因担心不确定就删掉预测。旧文已保留路径推演，并明确它不证明录取概率准确；这一边界仍有用。\n\n当前处理：把路线推演与定义清楚、到期可判的概率预测分开。现在可以研究后者；样本/校准/结果未得时如实保留，不报任意成功率。\n\n避免：把预测弱化为纯静态更新，或因能生成三条建议就称预测准确率提升。\n\n旧文定位：09_MatchEdu_学生发展路径与预测系统白皮书_V1_20260906.txt 第21行（本轮多次纠正“不是预测，只是动态更新”）；19_MatchEdu_产品验证与证据白皮书_V1_20260906.txt 第120行（不用“越用越准”替代具体检验）。\n\n11月依据：破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第48行；破局AI_本次语音完整整理与执行顺序_20261126 (1).md 第10行。",
+      "causal_status": "retained_design_principle",
+      "universal_guarantee": false
+    }
+  ]
+}

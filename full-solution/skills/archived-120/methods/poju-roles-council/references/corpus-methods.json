@@ -1,0 +1,78 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-roles-council",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "W03",
+      "title": "不同视角不等于不同真相票数",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-roles-council",
+      "trigger": "多分身对同一问题给出意见",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "区分功能视角、情绪表达、模拟人物与真实外部人；为视角指定不同问题、可见证据、盲区，合并时保留分歧与同源关系。"
+      ],
+      "artifact": "问题与证据分工稿",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不能把模拟名人意见或多个同源赞同当独立专家回馈。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第3节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    },
+    {
+      "id": "B06",
+      "title": "钱学森、于景元、戴汝为，1993英文《开放的复杂巨系统及其方法论》论文，第3—5页等",
+      "kind": "additional_thought_line",
+      "enabled": true,
+      "owner": "poju-roles-council",
+      "trigger": "专家经验、数据、理论与计算机模型相互结合与修订",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "多Agent不是互相投票；要有来源分工、模型假设、现实数据与外部检验，最终选择仍交用户"
+      ],
+      "artifact": "多Agent不是互相投票；要有来源分工、模型假设、现实数据与外部检验，最终选择仍交用户",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "属方法论论文；“唯一可行”等作者强主张未在本研究得到普遍证明。社会模型的输入与结构须另外验证"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "七条思想线索第6行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false
+    }
+  ]
+}

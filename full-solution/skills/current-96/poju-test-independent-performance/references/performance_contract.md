@@ -1,0 +1,21 @@
+# 表现观察合同
+
+输入为spec、attempts、as_of。spec包括assessment_id、case_revision、scope_revision、condition_id、subject_id、target_task_family、rubric_ref、allowed_support、training_task_ids。只有明确要求保持，或输入保持观察时，才必须提供retention_min_days和practice_ended_on；当前任务不应为通过检查而编造学习日期。延迟天数只来自本次用途约定，脚本不提供通用“多久算掌握”。
+
+每次attempt保存attempt_id、同一assessment/frame、task_id、purpose、status。purpose为training/current_task/heldout/retention；status为observed/pending/not_observed/unknown/not_applicable。
+
+只有observed带bool passed、非空evidence_refs、observed_on/known_on、support_used与artifact_actor。未知/未观察/等待/不适用不能带通过或失败值。不适用还需applicability_reason。
+
+已观察的同一次尝试只有一个身份，不靠重复导入放大证据。对同一任务的多次真实尝试须有各自事件与条件；本脚本不把次数变成人群概率或独立样本。
+
+artifact_actor为person/ai/shared/unknown。person标签只代表输入声明，实际来源仍需核查。允许工具/辅助支持写入allowed_support；帮助产生答案与可达支持分开定义。脚本不从人的身体、身份或支持需要推断能力。
+
+保持以本次明确的practice_ended_on和retention_min_days作条件；它不会自动证明期间没有额外练习。额外练习、同题记忆与任务差异需另存，以免比较失真。
+
+输出按观察分类，含eligible_observation_count和已通过的有限任务范围。脚本始终claims_capability_gain=false/claims_universal_mastery=false：需要变化结论时须另有同口径基线，仍不能由结构检查证明因果。
+
+典型交回：条件不匹配→重定评估范围；任务已训练→新留出；未满延迟→等待；无法判断作品领域质量→相应核查能力；明确缺口→学习闭环。无合适评估也可直接帮助用户完成工作，不以“没测”阻挡所需产物。
+
+可运行示例：在本技能根目录执行 `python3 scripts/check_performance_evidence.py < references/synthetic_cases.json`。例子为合成声明，不是本人事实或实际学习结果。
+
+若只是当前任务观察，可以省略保持字段。缺少学习结束时点的未见任务表现只能解释为当前有限任务观察，不能据此归因于学习或称学习后迁移增益。

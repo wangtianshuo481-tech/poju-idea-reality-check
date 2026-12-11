@@ -1,0 +1,26 @@
+import type {LocaleMessages} from '../core';
+export const MESSAGES:LocaleMessages={
+ "比较并合并两边修改": "Comparer et fusionner les deux modifications",
+ "两边修改有重叠，请在正文中保留所需内容并移除冲突标记。": "Les modifications se chevauchent. Conservez le texte nécessaire et retirez les marqueurs de conflit.",
+ "每个分身负责一种职责，可在任务的方法页参与同一份工作。": "Chaque double a un rôle et peut rejoindre le même travail depuis la page des méthodes de la tâche.",
+ "已合并两边修改，请核对后保存。": "Les deux modifications sont fusionnées. Vérifiez avant de sauvegarder.",
+ "按当前允许使用的背景和时间安排修改这份成果，保留有效内容，并说明合并、缩减或暂缓的部分。": "Révisez ce travail selon le contexte autorisé et le temps prévu. Gardez le contenu utile et expliquez les fusions, réductions ou reports.",
+ "翻页": "Pagination",
+ "本轮可使用的背景": "Contexte disponible pour cet échange",
+ "全部工作与成果": "Tous les travaux et livrables",
+ "没有匹配结果": "Aucun résultat correspondant",
+ "查找早期对话": "Rechercher les conversations anciennes",
+ "搜索提问": "Rechercher des questions",
+ "查找记录不会改变当前输入；每次 AI 处理只使用本轮实际读取的内容。": "La recherche conserve votre saisie actuelle. L’IA utilise uniquement le contenu réellement lu pour cet échange.",
+ "参与这个任务的分身": "Doubles participant à cette tâche",
+ "不同职责共同处理同一份任务，只使用本任务已选资料和方法；分身自己的私有资料不会自动带入。": "Les rôles partagent une tâche et n’utilisent que ses documents et sa méthode sélectionnés. Les documents privés d’un double ne sont pas importés automatiquement.",
+ "分身在本次请求中提供不同视角，执行状态以任务中的实际记录为准。": "Les doubles apportent des perspectives dans cette requête. Le statut d’exécution suit les traces réelles de la tâche.",
+ "按新背景继续修改成果": "Poursuivre la révision avec le nouveau contexte",
+ "跨事项时间安排": "Répartition du temps entre objectifs",
+ "所有目标共用这份时间。先保留有期限和前置依赖的事项，再预览要暂缓的安排。": "Tous les objectifs partagent ce temps. Priorisez échéances et prérequis, puis vérifiez ce qui sera reporté.",
+ "优先保留": "Garder en priorité",
+ "请先在任务的背景与安排中记录下一步和所需时间。": "Indiquez d’abord les prochaines actions et leur durée dans le contexte et le planning de la tâche.",
+ "优先事项超过可用时间，请调整后重新预览。": "Les priorités dépassent le temps disponible. Ajustez-les puis relancez l’aperçu.",
+ "方法用于推进任务，学校与导师提供事实资料，教学练习在独立练习页完成。": "Les méthodes guident les tâches ; écoles et enseignants fournissent les références factuelles. Les exercices pédagogiques ont leurs propres pages.",
+ "搜索内容太长。": "Le texte de recherche est trop long."
+};

@@ -1,0 +1,54 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-negotiate-interests",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "AA10",
+      "title": "纳尔逊·曼德拉",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-negotiate-interests",
+      "trigger": "把目标落实为受影响者福利和共同参与决定未来，并认可多个组织、谈判与外部支持的作用",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "结果指标由用户的具体福利与选择来定义；合作方不是“被说服对象”，列明共同目标、各自底线与有权决定的人。"
+      ],
+      "artifact": "结果指标由用户的具体福利与选择来定义；合作方不是“被说服对象”，列明共同目标、各自底线与有权决定的人。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "获奖演讲是规范性与回顾性材料，不能据此重建具体让步、谈判机制或把成果归于一人；本次尚未核实逐轮谈判文件。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA10",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.hollandpublicschools.org/downloads/virtual_tech/nelson_mandela_-nobel_lecture.pdf",
+          "kind": "本人公开演讲转载",
+          "read_scope": "演讲P0—P2相关段落已读；诺贝尔主站403，当前为学校转载文本；未读全部谈判档案/传记"
+        }
+      ],
+      "mechanism": "把目标落实为受影响者福利和共同参与决定未来，并认可多个组织、谈判与外部支持的作用",
+      "limits": "获奖演讲是规范性与回顾性材料，不能据此重建具体让步、谈判机制或把成果归于一人；本次尚未核实逐轮谈判文件。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}
