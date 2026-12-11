@@ -1,0 +1,280 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "D02",
+  "sources": [
+    {
+      "id": "T01",
+      "title": "Temporal：Activity、重试与幂等",
+      "url": "https://docs.temporal.io/activity-definition",
+      "kind": "技术文档",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "官方定义、幂等与最佳实践选段；官方Skill另见G10",
+      "finding": "外部操作可能重试，业务副作用必须自己做幂等处理。",
+      "proposed_use": "将提交或预约变成带操作标识、恢复状态与回执的过程。",
+      "limits": "工作流成功不能代替外部服务确已受理；宿主与版本尚待集成验证。",
+      "retrieval_keys": [
+        "read_docs_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T04",
+      "title": "LangGraph：重试边界、恢复和幂等",
+      "url": "https://github.com/langchain-ai/docs/blob/main/src/oss/langgraph/fault-tolerance.mdx",
+      "kind": "技术文档",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "官方文档关于at-least-once、checkpoint和外部副作用的选段",
+      "finding": "重跑节点可能再次触发外部行为；持久化不自动产生恰好一次业务效果。",
+      "proposed_use": "将已经完成、尚未开始、外部结果未知拆开，未知时先查回执。",
+      "limits": "仍需真实API、授权与业务幂等；本轮未选定或安装运行框架。",
+      "retrieval_keys": [
+        "read_durable_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T05",
+      "title": "OpenFGA：细粒度授权",
+      "url": "https://openfga.dev/",
+      "kind": "技术文档",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "官方首页功能与授权模型说明",
+      "finding": "可表达对象、关系和权限检查。",
+      "proposed_use": "区分用户、分身、资料、外部操作等权限；在真正写入前由服务端检查。",
+      "limits": "授权引擎不负责判断建议是否合适，也不自动保留用户的知情选择。",
+      "retrieval_keys": [
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T07",
+      "title": "PostgreSQL：事务与行锁",
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "kind": "技术文档",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "官方行锁、事务结束及死锁说明选段",
+      "finding": "行锁可协调并发更新，但也需要处理等待与死锁。",
+      "proposed_use": "真实预算或时段的占用需原子检查与预留，取消时释放并保留版本。",
+      "limits": "不是让聊天模型口头承诺不冲突；具体数据库版本及事务逻辑待开发时确认。",
+      "retrieval_keys": [
+        "read_durable_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T08",
+      "title": "Stripe：幂等请求的官方示例",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "kind": "技术文档",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "官方请求幂等页；用于设计示例，不接入支付",
+      "finding": "请求键、参数和返回结果的对应可用于避免重复业务动作。",
+      "proposed_use": "借鉴同一操作稳定标识与结果核对，设计申请提交或预约的恢复策略。",
+      "limits": "该服务的规则不能自动套到其他网站；目标服务不支持时必须另设计核对。",
+      "retrieval_keys": [
+        "read_durable_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G05",
+      "title": "LucianFord/openclaw-habit-coach · habit-coach",
+      "url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/skills/habit-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "C01",
+        "D02"
+      ],
+      "reading_scope": "主文全文；根LICENSE；未运行插件",
+      "finding": "讨论计划后更新任务，并保留已经完成或跳过的状态。",
+      "proposed_use": "借鉴计划与工具状态同步、避免覆盖已完成事项。",
+      "limits": "MIT；依赖OpenClaw工具与状态文件。惩罚、支配服从、lieFlag和按连续打卡加压均不作为通用用户默认。",
+      "retrieval_keys": [
+        "file_habitcoach"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "556ab8ec7e7db136d8b9abdde744334a69505e5d",
+      "source_characters": 6887,
+      "license_url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "只取状态同步；排除惩罚机制",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G10",
+      "title": "temporalio/skill-temporal-developer · temporal-developer",
+      "url": "https://github.com/temporalio/skill-temporal-developer/blob/main/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "主文全文；gotchas第1—120行选读；根LICENSE",
+      "finding": "确定性重放与外部Activity分离，重试需业务幂等，版本不同会影响恢复。",
+      "proposed_use": "补执行恢复、重复提交防护与运行版本匹配的开发依据。",
+      "limits": "MIT；是开发技术，不是用户破局策略；必须具备相应宿主和真实回执。",
+      "retrieval_keys": [
+        "skill_temporal"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "e73f2ea700bad115866d5289443100b1fad3b48f",
+      "source_characters": 13107,
+      "license_url": "https://github.com/temporalio/skill-temporal-developer/blob/main/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "工程候选；未安装或试运行",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K01",
+      "title": "openreferral/specification",
+      "url": "https://github.com/openreferral/specification",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "HSDS的数据模型与交换结构",
+      "proposed_use": "目录结构、数据验证和更新来源",
+      "limits": "已核根LICENSE为CC BY-SA 4.0；官网latest与仓库默认分支不同；未审代码或数据内容。",
+      "retrieval_keys": [
+        "repo_openreferral/specification"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openreferral/specification",
+        "default_branch": "3.3.1",
+        "archived": false,
+        "pushed_at": "2026-10-29T11:01:40Z"
+      },
+      "metadata_license": "NOASSERTION",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K02",
+      "title": "openfisca/openfisca-core",
+      "url": "https://github.com/openfisca/openfisca-core",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B02",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "地区规则的可计算核心",
+      "proposed_use": "选择正确地区与日期的规则模型，给缺失输入保留未知",
+      "limits": "API元数据为AGPL-3.0；代码和具体地区模型未审读、未运行，不能直接承诺资格。",
+      "retrieval_keys": [
+        "repo_openfisca/openfisca-core"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openfisca/openfisca-core",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-24T15:46:34Z"
+      },
+      "metadata_license": "AGPL-3.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K04",
+      "title": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D01",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "持久化的智能体图运行框架",
+      "proposed_use": "以真实状态、恢复和副作用处理为评估点",
+      "limits": "元数据MIT；官方重试文档已选读，仓库代码未审读。不要因此另建不必要的多智能体结构。",
+      "retrieval_keys": [
+        "repo_langchain-ai/langgraph"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "langchain-ai/langgraph",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-26T01:12:20Z"
+      },
+      "metadata_license": "MIT",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K07",
+      "title": "openfga/openfga",
+      "url": "https://github.com/openfga/openfga",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "关系与权限引擎",
+      "proposed_use": "把可看、可改、可对外操作的权限落到后端",
+      "limits": "元数据Apache-2.0；官方概念已读，代码未审读，权限正确仍不等于操作获真实受理。",
+      "retrieval_keys": [
+        "repo_openfga/openfga"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "openfga/openfga",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T01:34:08Z"
+      },
+      "metadata_license": "Apache-2.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

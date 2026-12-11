@@ -1,0 +1,299 @@
+[
+  {
+    "id": "GC01",
+    "title": "把观测瓶颈转成判别任务",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F03",
+      "F31"
+    ],
+    "case_ids": [
+      "GL01",
+      "GL05",
+      "GL06"
+    ],
+    "trigger": "现有结果无法区分至少两个解释，且有可合法调整的观测条件。",
+    "steps": [
+      "列出竞争解释及不同结果会改变的行动。",
+      "区分信号、噪声、观察对象与方法。",
+      "在承受范围内比较可区分的条件，并保留无结果。"
+    ],
+    "artifact_template": "解释—关键观察—可用条件—结果分支比较表",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "没有可区分观察、资源超限或需要专业条件时，先补条件或换问题。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S01",
+      "G-S05",
+      "G-S06"
+    ],
+    "original_source_urls": [
+      "https://openbooks.library.umass.edu/giftsofspeech/chapter/marie-curie-radium-and-the-new-concepts-in-chemistry-december-11-1911/",
+      "https://www.nobelprize.org/uploads/2018/06/cajal-lecture.pdf",
+      "https://www.nobelprize.org/uploads/2018/06/raman-lecture.pdf"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC02",
+    "title": "把共同成果的信用与公开安排分开",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F15",
+      "F25"
+    ],
+    "case_ids": [
+      "GL03"
+    ],
+    "trigger": "多方贡献相近或公开方式有分歧，仍可核对原材料与有权同意者。",
+    "steps": [
+      "列贡献、时间、原材料及存佚。",
+      "核谁能同意何种公开或使用。",
+      "提出有明确信用、范围和异议处理的安排。"
+    ],
+    "artifact_template": "贡献—材料—权限—公开范围对照稿",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "原始同意或关键材料不明时保留未知，不把转述当全体授权。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S03",
+      "G-S04"
+    ],
+    "original_source_urls": [
+      "https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2285",
+      "https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2299"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC03",
+    "title": "把核心能力接到实际采用的互补条件",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F04",
+      "F12",
+      "F35"
+    ],
+    "case_ids": [
+      "GL09",
+      "GL10"
+    ],
+    "trigger": "已存在部分核心能力，但交付、接收、维护或资源中的一项仍卡住。",
+    "steps": [
+      "把发现、可用、交付、采用和持续分别列出。",
+      "找到每一关的真实接收者、资源与权限。",
+      "先补会阻断整体的条件，再观察实际采用与负担。"
+    ],
+    "artifact_template": "采用链与必要条件表",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "核心效果未知或维护代价不可承受时，不以发布和曝光替代效果。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S10",
+      "G-S11",
+      "G-S12",
+      "G-S13"
+    ],
+    "original_source_urls": [
+      "https://www.archive.globalpolicy.org/component/content/article/176-general/31892.html",
+      "https://www.greenbeltmovement.org/key-speeches-articles/",
+      "https://www.nobelprize.org/prizes/medicine/2023/advanced-information/",
+      "https://www.scienceopen.com/document?vid=ad8f8ac1-7992-4f68-b176-772e158b64b8"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC04",
+    "title": "同时处理入口承认与实际履行",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F05",
+      "F25"
+    ],
+    "case_ids": [
+      "GL08",
+      "GL11"
+    ],
+    "trigger": "问题涉及谁有权接收、承认或批准，且存在可以核查的合法路径。",
+    "steps": [
+      "找出决定入口的具体规则和主体。",
+      "核凭据或协议被谁接受、适用到哪里。",
+      "把接收、支付、资源和实际履行另设关卡。"
+    ],
+    "artifact_template": "入口—承认方—履约条件图",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "规则未知时先核规则；历史身份或社会地位不能当当前客户已具备资源。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S08",
+      "G-S09",
+      "G-S14",
+      "G-S15"
+    ],
+    "original_source_urls": [
+      "https://blogs.icrc.org/cross-files/fridtjof-nansen/",
+      "https://www.nationalarchives.gov.za/sites/default/files/ITEM_NEG-0059-0002-_-014.pdf",
+      "https://www.nelsonmandela.org/talking-to-the-enemy-1985-to-1994",
+      "https://www.nobelprize.org/prizes/peace/1922/nansen/lecture/"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC05",
+    "title": "保护持续工作所需的成套条件",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F07",
+      "F14",
+      "F23"
+    ],
+    "case_ids": [
+      "GL13",
+      "GL15"
+    ],
+    "trigger": "目标仍获本人认可，但事务、处境或资料限制使持续工作困难。",
+    "steps": [
+      "核安全、生活、时间、资料和支持的实际条件。",
+      "保留可用积累，调整可减少的干扰或任务。",
+      "观察能否持续，允许暂停、换路或改目标。"
+    ],
+    "artifact_template": "持续工作条件与减负清单",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "生活底线或本人意愿不支持时，不以名人成就要求继续承受损失。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S17",
+      "G-S18",
+      "G-S20"
+    ],
+    "original_source_urls": [
+      "https://de.wikisource.org/wiki/Heiligenst%C3%A4dter_Testament",
+      "https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf",
+      "https://www.iranicaonline.org/articles/ebn-kaldun/"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC06",
+    "title": "保留目标并改变参与载体",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F28",
+      "F23"
+    ],
+    "case_ids": [
+      "GL16",
+      "GL17"
+    ],
+    "trigger": "原有形式受限，且替代形式可由本人、接收者与支持方共同核实。",
+    "steps": [
+      "分开目标、原形式和不可接受代价。",
+      "比较替代场所、载体、节奏和分工。",
+      "核接收、照护或辅助负担及完成信号。"
+    ],
+    "artifact_template": "目标—形式—支持—代价选项表",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "替代形式不安全、超承受力或本人不愿意时暂停，不把历史特殊安排变成要求。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S21"
+    ],
+    "original_source_urls": [
+      "https://www.museofridakahlo.org.mx/frida/?lang=en"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC07",
+    "title": "使可形式化部分清楚并保留边界",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F27",
+      "F30",
+      "F31"
+    ],
+    "case_ids": [
+      "GL07",
+      "GL06",
+      "GL12"
+    ],
+    "trigger": "某个子问题可明确输入、步骤和判断条件，而整体仍有开放情境。",
+    "steps": [
+      "明确能检查的输入、状态、动作和结果。",
+      "区分技术论证、思想主张、叙述与实测结果。",
+      "记录不适用范围、外部条件和仍需人的判断。"
+    ],
+    "artifact_template": "可形式化子任务与开放条件说明",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "不能定义关键状态或证据不支持时，保留开放问题，不输出人生必胜方程。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S06",
+      "G-S07",
+      "G-S16"
+    ],
+    "original_source_urls": [
+      "https://crab.rutgers.edu/users/goertzel/NerudaNobel.html",
+      "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf",
+      "https://www.nobelprize.org/uploads/2018/06/cajal-lecture.pdf"
+    ],
+    "universal_guarantee": false
+  },
+  {
+    "id": "GC08",
+    "title": "将技术成果、资金与控制权分账",
+    "record_kind": "source_specific_refinement_not_new_independent_formula",
+    "existing_formula_ids": [
+      "F08",
+      "F13",
+      "F25"
+    ],
+    "case_ids": [
+      "GL14",
+      "GL02"
+    ],
+    "trigger": "一项成果需要外部资源，或公共成就与本人收益出现不同方向。",
+    "steps": [
+      "分别记投入、真实到账、资产、使用与收益。",
+      "核条件承诺、对账、责任和退出。",
+      "保留第三方代价和不同维度的未改善状态。"
+    ],
+    "artifact_template": "资金—资产—使用—收益—责任台账",
+    "branches": {
+      "supportive": "按已核条件继续下一小步并记录实际结果。",
+      "adverse": "关键条件只凭愿景或口头意向时先核实，不用技术名气替代现实资源。",
+      "unknown": "保留未知并提出能改变下一步的核查，不把未知当失败或扣分。"
+    },
+    "evidence_status": "source_informed_candidate_not_causal_or_user_effect_validation",
+    "source_ids": [
+      "G-S02",
+      "G-S19"
+    ],
+    "original_source_urls": [
+      "https://history.aip.org/exhibits/curie/scandal2_text.htm",
+      "https://www.tha.de/~harsch/germanica/Chronologie/15Jh/Helmasperger/hel_text.html"
+    ],
+    "universal_guarantee": false
+  }
+]

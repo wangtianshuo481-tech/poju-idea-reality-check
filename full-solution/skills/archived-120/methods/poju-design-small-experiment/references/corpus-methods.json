@@ -1,0 +1,190 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-design-small-experiment",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F32",
+      "title": "把难设计的解法变成受约束的变体筛选",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-small-experiment",
+      "trigger": "直接推导最优解不可行",
+      "inputs": [
+        "明确结果",
+        "变体范围",
+        "评价条件",
+        "成本"
+      ],
+      "preconditions": [
+        {
+          "condition": "可安全适当地生成和比较变体",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "先固定相关评价场景与不可牺牲条件",
+        "生成足够不同的候选并保留稳定对照",
+        "依据可重复结果筛选，换场景复核后再累积"
+      ],
+      "artifact": "变体比较与保留理由",
+      "observations": [
+        "在目标条件下可重复改善且未破底线"
+      ],
+      "branches": {
+        "supportive": "继续有限迭代",
+        "adverse": "回退保留对照",
+        "unknown": "不把未评估候选默认更好"
+      },
+      "stop_conditions": [
+        "只优化一个易测数字损伤真实目标"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F32",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://cheme.caltech.edu/groups/fha/publications/Chen%2BArnold_PNAS_1993.pdf",
+          "kind": "empirical_study",
+          "read_scope": "已读摘要、选择问题的逻辑、迭代筛选结果和结构解释；不转录实验方法。",
+          "source_limits": "研究者报告，未在本轮核独立复现"
+        },
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/10/arnold-lecture.pdf",
+          "kind": "self_report",
+          "read_scope": "已读知识瓶颈、Chen具体贡献、测定系统和后续扩散回顾；未核所有产业效果例。",
+          "source_limits": "本人事后叙述；泛称产业采用不计已独立证实受益"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN11",
+          "original_bottleneck": "原文说明，结构知识不足或性质机制不清时，逐点理性设计低效；自然酶适应的环境不等于工业需求。",
+          "original_action": [
+            "把新环境中的功能损失定义成可测目标。",
+            "从已有改善起点反复生成变体、筛选并保留有用变化。",
+            "检查组合后性能，而非仅依赖事先结构解释。",
+            "取得结果后分析变化位置，为后续更有针对性的设计积累知识。"
+          ],
+          "intermediate_change": [
+            "从难以预先设计的结构问题转为可逐轮选择的性能问题；产物反过来帮助解释。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "1993论文报告PC3变体在指定高有机溶剂条件下，对所测底物的效率为野生型同条件的256倍。"
+            ],
+            "attribution_limits": "特定酶、底物和体外环境的指标；不是工业利润、全类酶效率或环境净效益的倍数。"
+          },
+          "transfer_limits": [
+            "评价可及时、可信且与真实目标一致；留基准并复测组合；需同时约束不可牺牲的其他指标。"
+          ],
+          "counterexample": "若没有有效筛选、目标需跨越大幅性能下降或隐性成本被忽略，局部迭代不能保证找到解；不能把此法当通用必胜算法。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "变体比较与保留理由",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "继续有限迭代",
+          "adverse": "回退保留对照",
+          "unknown": "不把未评估候选默认更好"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-design-small-experiment"
+    },
+    {
+      "id": "M11",
+      "title": "《关于领导方法的若干问题》（1943）——具体试点、真实需求、反馈回路",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-design-small-experiment",
+      "trigger": "换地区或资源条件时重查受影响部分，不能只翻译成功案例。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "先在少数有代表性处境试走一条完整路径；保留失败和差异，再决定扩展。用户需求要回到本人及实际行为中核对。"
+      ],
+      "artifact": "有上下文的试点记录、修订及可推广/不可推广条件。",
+      "observations": [
+        "换地区或资源条件时重查受影响部分，不能只翻译成功案例。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "试点成功不代表所有国家、身份都适用；用户多数意见也不等于客观事实。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M11",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "一般与个别结合、从具体对象取得经验，再返回实践检验。[纪念馆原文](https://www.ssmzd.com/content/645546/55/12851503.html)，第I、II、IV、VI、VIII项已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AO06",
+      "title": "Alberto Santos-Dumont（阿尔贝托·桑托斯-杜蒙）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-design-small-experiment",
+      "trigger": "把目标变成外部可检查的真实表现；从具体失败修改系统，注意环境条件和验收口径，而不是靠宣称创新。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "每次小实验先规定目标、环境、计时/验收规则和止损；把工程或组织的薄弱环节显式记录。"
+      ],
+      "artifact": "实验合约：验收人/环境/成功证据/失败诊断/风险边界。",
+      "observations": [
+        "有外部验收的阶段突破率、重试成本与伤害；不能只用“再次坚持”作为结果。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "是自述，需独立飞行档案交叉核验；早期航空的生命危险不适合作为普通用户“勇敢尝试”的模版；有资金/技术/团队条件。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO06",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://en.wikisource.org/wiki/My_Airships/Chapter_15",
+          "kind": "历史原作者自传/文章，不是对人生干预的因果研究",
+          "read_scope": "第15章及1902文章有关失败、改进、目标验收的关键段落已读；Gutenberg原入口503，改用原文转录"
+        }
+      ],
+      "mechanism": "把目标变成外部可检查的真实表现；从具体失败修改系统，注意环境条件和验收口径，而不是靠宣称创新。",
+      "limits": "是自述，需独立飞行档案交叉核验；早期航空的生命危险不适合作为普通用户“勇敢尝试”的模版；有资金/技术/团队条件。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

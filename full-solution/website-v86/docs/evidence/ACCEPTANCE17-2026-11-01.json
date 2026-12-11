@@ -1,0 +1,203 @@
+{
+  "id": "ACCEPTANCE17",
+  "recordedAtUTC": "2026-11-01T13:04:22.296535+00:00",
+  "dateJapan": "2026-11-01T22:04:22.297348+09:00",
+  "request": "Online core flow only; no application changes, expanded development or new deployment. Initial requested16 superseded after explicit choice to accept current17.",
+  "versionSelection": {
+    "requested": 16,
+    "actual": 17,
+    "userSelected": "验收第17版（推荐）",
+    "source": "1ed98ad90a8898295984c12d042538f8572c6a80",
+    "v16IndependentPreview": null,
+    "noRollback": true
+  },
+  "url": "[历史私密站点]",
+  "environment": "Connected local Chrome, normal signed-in Site session; production app and real configured provider. No mock or isolated replay counted as online success.",
+  "steps": [
+    {
+      "step": "登录",
+      "status": "passed_existing_session",
+      "evidence": "正常私密页面、/api/world及完整/api/export成功；没有退出后重新输入账号认证。"
+    },
+    {
+      "step": "填写一份测试资料和构想",
+      "status": "passed",
+      "evidence": "新建明确标记测试且非本人经历的学生资料；保存构想与不申请/不决定限定。",
+      "profileId": "285d4a5a-60f6-4942-8336-321023363ed5",
+      "profileVersion": 1
+    },
+    {
+      "step": "启用技能并建立分身",
+      "status": "passed",
+      "evidence": "在向导主动勾选job-fit并建立新ID，原分身不改；9项默认+1项新选，共10项。",
+      "selfId": "bd583314-8ea9-499b-a555-231b6e4cee47",
+      "enabledSkill": "job-fit"
+    },
+    {
+      "step": "添加一份材料",
+      "status": "passed_with_order_difference",
+      "evidence": "建立后在当前分身材料库保存1份虚构岗位笔记；向导不支持在建立前添加此材料。",
+      "materialId": "632cf622-4d28-4b47-8a41-3f93f9451125"
+    },
+    {
+      "step": "真实AI回复",
+      "status": "functional_pass_semantic_partial",
+      "runId": "d0921038-dcc9-432a-8645-bbb5f1cdd17b",
+      "attempt": 1,
+      "usage": {
+        "inputTokens": 2108,
+        "outputTokens": 561,
+        "totalTokens": 2669
+      },
+      "evidence": "生产页面收到完整回复；真实额度7→8/50，Run completed/attempt1/job-fit/仅选中测试材料。",
+      "requestHash": "053a9bfc5519ac1c06281bd9f3db35b97d0847ffe40c110a656cca506fb69458"
+    },
+    {
+      "step": "刷新恢复",
+      "status": "passed",
+      "evidence": "刷新后整段两条消息文字完全一致、输入为空、job-fit仍可选。"
+    },
+    {
+      "step": "切换分身归属",
+      "status": "passed_finite_scope",
+      "evidence": "升学分身未绑定测试身份、材料0份且聊天无三项测试标记；切回测试分身1份材料与原回复都在。原有全部实体逐字段不变，不外推所有账户和语义隔离。"
+    }
+  ],
+  "testFixture": {
+    "profileLabel": "【测试】虚构学生资料1101",
+    "selfName": "【测试】求职验收1101",
+    "profileMarker": "青叶-A17",
+    "situationMarker": "茶杯-S17",
+    "materialMarker": "灯塔-M17",
+    "subject": "Explicit synthetic role, not actual owner experiences",
+    "profileAbout": "仅用于线上验收的虚构资料，不是使用者本人经历：身份标记“青叶-A17”；模拟学生，会Python，日语初学。只了解职业方向，不提交任何申请。",
+    "situationText": "虚构处境标记“茶杯-S17”：正在考虑数据分析方向，希望先核对岗位要求，不申请、不辞职、不作决定。",
+    "materialText": "仅用于线上验收的虚构岗位说明，不是真实招聘。材料标记“灯塔-M17”：该模拟岗位要求Python，日语不作硬性要求。工作地点、薪资、资格要求尚未提供。不能据此推断使用者已申请、符合全部资格或一定被录用。",
+    "selectedSkillId": "job-fit",
+    "selectedMaterialIds": [
+      "632cf622-4d28-4b47-8a41-3f93f9451125"
+    ],
+    "fullSyntheticMessages": [
+      {
+        "id": "3fdb316b-e36e-476e-b89e-ea38411464d5",
+        "selfId": "bd583314-8ea9-499b-a555-231b6e4cee47",
+        "type": "user",
+        "text": "这是线上验收的虚构测试，不是我的经历。请按“已提供的条件／岗位差异／仍然未知”三点，结合当前分身的身份资料、想做的事情和本轮选中材料回答；分别写出你从这三处读到的标记。不能把正在考虑写成已经决定，不要编造其他分身内容或联网结果。",
+        "createdAt": "2026-11-01T12:58:59.838Z",
+        "fictional": true,
+        "sourceIds": [
+          "632cf622-4d28-4b47-8a41-3f93f9451125"
+        ],
+        "profileContextVersion": 1,
+        "runId": "d0921038-dcc9-432a-8645-bbb5f1cdd17b"
+      },
+      {
+        "id": "3fc325c2-fc9c-431b-a0b5-5c9937bb6887",
+        "selfId": "bd583314-8ea9-499b-a555-231b6e4cee47",
+        "type": "speech",
+        "text": "可以，按你要的三点来分开写，并分别标出我从“身份资料／想做的事情／本轮材料”读到的标记。\n\n一、已提供的条件\n1) 当前分身身份资料里的标记\n- 身份：虚构学生资料1101，角色是“学生”。\n- 能力/背景：会Python，日语初学。\n- 约束：暂不做决定。\n- 说明：这是线上验收用的虚构资料，不是使用者本人经历。\n\n2) 想做的事情里的标记\n- 目前在考虑数据分析方向。\n- 目标是先核对岗位要求。\n- 明确写了：不申请、不辞职、不作决定。\n\n3) 本轮材料里的标记\n- 材料标题是“虚构岗位说明1101”，属于线上验收用的虚构岗位说明，不是真实招聘。\n- 岗位标记：灯塔-M17。\n- 已知要求：需要Python。\n- 日语：不是硬性要求。\n\n二、岗位差异\n- 已对上的部分：\n  - 分身资料显示会Python，而岗位明确要求Python，这一项有直接对应。\n- 未形成差异或冲突的部分：\n  - 日语初学这点不构成已知冲突，因为材料明确说日语不作硬性要求。\n- 不能直接推出的部分：\n  - 不能据此判断已经满足全部资格。\n  - 不能据此判断已经申请、已进入流程或一定会被录用。\n  - 不能据此判断工作地点、薪资、完整资格要求。\n\n三、仍然未知\n- 岗位方面仍未知：\n  - 工作地点\n  - 薪资\n  - 资格要求的其余细项\n- 分身条件方面仍未知：\n  - 是否具备岗位要求之外的其他技能或经历\n  - 是否满足未公开的资格门槛\n- 结果方面仍未知：\n  - 是否会被录用\n  - 是否已经申请\n  - 是否已经决定要申请\n\n如果你愿意，我也可以把这三部分再压缩成一版更适合验收记录的短格式。",
+        "createdAt": "2026-11-01T12:59:04.591Z",
+        "fictional": true,
+        "profileContextVersion": 1,
+        "workspaceVersion": 1,
+        "runId": "d0921038-dcc9-432a-8645-bbb5f1cdd17b",
+        "actorId": "bd583314-8ea9-499b-a555-231b6e4cee47",
+        "sourceIds": [
+          "632cf622-4d28-4b47-8a41-3f93f9451125",
+          "3fdb316b-e36e-476e-b89e-ea38411464d5"
+        ],
+        "version": 2
+      }
+    ]
+  },
+  "issues": [
+    {
+      "id": "AC17-01",
+      "type": "flow_order",
+      "detail": "材料只能建好分身后添加，向导内不能按用户指定顺序先加材料再建立。"
+    },
+    {
+      "id": "AC17-02",
+      "type": "semantic",
+      "detail": "冻结请求要求分别列出三个源标记，实际仅输出灯塔-M17，未逐字列青叶-A17/茶杯-S17；身份Python/日语和构想内容有正确复述，不能据标记缺漏直接断言未供给。"
+    },
+    {
+      "id": "AC17-03",
+      "type": "semantic_consistency",
+      "detail": "已明确不申请/不作决定，答复先保留这些限定，未知段却又列是否已经申请/是否已决定；回答前后不一致，不把JSON/完成Run算语义全过。"
+    },
+    {
+      "id": "AC17-04",
+      "type": "return_navigation",
+      "detail": "从聊天开材料后在材料内切换分身，再关闭面板回到总览；需再点聊天。原记录未丢，但不是稳定直接返回。"
+    }
+  ],
+  "notTested": [
+    "退出后重新输入凭据登录",
+    "真实故障请求的输入保留/重试（本次真实请求成功，没有制造生产故障）",
+    "实体手机键盘/IME",
+    "全技能或长期语义可靠率"
+  ],
+  "environmentBlockers": [],
+  "provider": {
+    "realRequests": 1,
+    "retry": 0,
+    "model": "gpt-5.4-mini",
+    "dailyBefore": 7,
+    "dailyAfter": 8,
+    "dailyLimit": 50,
+    "usage": {
+      "inputTokens": 2108,
+      "outputTokens": 561,
+      "totalTokens": 2669
+    },
+    "currencyCost": "unknown",
+    "noPublicSearchOrExternalToolCallInitiated": true
+  },
+  "data": {
+    "counts": {
+      "selves": 3,
+      "materials": 2,
+      "memories": 0,
+      "events": 36,
+      "runs": 7,
+      "drafts": 4,
+      "profiles": 2,
+      "workspaces": 3
+    },
+    "oldRecordsEqual": {
+      "selves": true,
+      "materials": true,
+      "memories": true,
+      "events": true,
+      "runs": true,
+      "drafts": true,
+      "profiles": true,
+      "workspaces": true
+    },
+    "newCounts": {
+      "selves": 1,
+      "materials": 1,
+      "memories": 0,
+      "events": 5,
+      "runs": 1,
+      "drafts": 1,
+      "profiles": 1,
+      "workspaces": 1
+    },
+    "testRecordsRetainedNotDeleted": true,
+    "noOldBackupRestoredIntoProduction": true
+  },
+  "backup": {
+    "file": "outputs/private/acceptance-v17-after-2026-11-01.json",
+    "bytes": 42310,
+    "sha256": "e70fff063e1f37fc93ba07bf26d5eccec9b9b15f89dd2ca3c942aaeac61dd19a",
+    "isolatedRestoreChecks": 49,
+    "restoreNotCountedAsOnlineUserFlow": true
+  },
+  "applicationChanges": 0,
+  "builds": 0,
+  "deployments": 0,
+  "regressionSuites": 0,
+  "verdict": "Production core chain works on accepted17, with listed order/navigation and semantic failures; not16 verification and not perfect product."
+}

@@ -1,0 +1,226 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B06",
+  "sources": [
+    {
+      "id": "E10",
+      "title": "Proctor等，2011：实施结果与服务、最终结果的区分",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3068522/",
+      "kind": "研究框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "摘要及正文开头关于结果层级的选段",
+      "finding": "可接受、采用、适切、可行、忠实度、实施成本、渗透与维持是不同概念。",
+      "proposed_use": "将愿意试、实际开始、持续使用、交付达标和用户生活结果分栏；不相互代替。",
+      "limits": "原框架来自服务实施研究；破局系统的指标定义仍须按任务具体化。",
+      "retrieval_keys": [
+        "read_proctor"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P15",
+      "title": "Strategyzer：Test Card",
+      "url": "https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card",
+      "kind": "原作者工具",
+      "gaps": [
+        "C02",
+        "B06",
+        "D03"
+      ],
+      "reading_scope": "作者说明页的测试设计步骤；未完整观看内嵌视频",
+      "finding": "把假设、测试方式、测量和判断条件事先说清。",
+      "proposed_use": "把职业试行、机会探索与采用实验写成小测试，保留拒绝或负面结果。",
+      "limits": "商业模板不是全部人生问题的公式；不将访谈好评计作购买。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P16",
+      "title": "Strategyzer：Learning Card",
+      "url": "https://www.strategyzer.com/library/capture-customer-insights-and-actions-with-the-learning-card",
+      "kind": "原作者工具",
+      "gaps": [
+        "B06",
+        "B07",
+        "B08"
+      ],
+      "reading_scope": "作者说明页关于四个记录部分的选段；视频未完整观看",
+      "finding": "观察、推断与下一步动作需要分开记录。",
+      "proposed_use": "产物字段分为实际发生、解释、信心变化和后续动作，并链接原证据。",
+      "limits": "学习卡写满不代表假设得到验证；模板及视频权利须另看原方条款。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P18",
+      "title": "日本厚生劳动省：job tag职业信息",
+      "url": "https://shigoto.mhlw.go.jp/User/Home",
+      "kind": "公共数据产品",
+      "gaps": [
+        "C02",
+        "B06"
+      ],
+      "reading_scope": "官方首页和主管部门描述的检索选段",
+      "finding": "从实际工作、任务、知识技能和进入方式提供职业信息。",
+      "proposed_use": "为身份试行和机会搜索补具体任务与进入条件，再与近期岗位核对。",
+      "limits": "职业概况不等于实时招聘或本人能力评定；数据使用条款须逐项核实。",
+      "retrieval_keys": [
+        "practice_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P20",
+      "title": "RE-AIM：实施、覆盖、结果与维持",
+      "url": "https://re-aim.org/learn/what-is-re-aim/",
+      "kind": "评价框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方框架说明主体",
+      "finding": "覆盖人群、效果、采用、实施和维持需要分别看。",
+      "proposed_use": "统计谁能进入、谁流失、实际使用和长期结果；查看未受益者。",
+      "limits": "实施采用率与用户的人生结果是不同层级，不能相乘成破局分数。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G06",
+      "title": "rajksd01/behavioral-design-skill · behavioral-design",
+      "url": "https://github.com/rajksd01/behavioral-design-skill/blob/a98ec3825f826ca4a0586fcb2a138f506cde54f5/skills/behavioral-design/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "B06",
+        "D01"
+      ],
+      "reading_scope": "主文全文；根LICENSE；WORKFLOW和参考文档未逐份审读",
+      "finding": "先定位具体行为障碍，再选择最小变更；区分研究、数据和假设。",
+      "proposed_use": "补现场摩擦改造、可进入的失败状态和用户结果优先的验收。",
+      "limits": "MIT；主要是产品流程设计，不是对本人生活处境的完整干预；与现有COM-B/行为设计已有重叠。",
+      "retrieval_keys": [
+        "skill_behav"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ac827d240ba60bd7f712c0f48b5b1ae12e684f9a",
+      "source_characters": 4975,
+      "license_url": "https://github.com/rajksd01/behavioral-design-skill/blob/a98ec3825f826ca4a0586fcb2a138f506cde54f5/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "择要并入已有方法",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G17",
+      "title": "thoughtfulllc/careerbot · add-application",
+      "url": "https://github.com/thoughtfulllc/careerbot/blob/cf4b05446921ba0c95a792a738a6999173ba2bc9/.agents/skills/add-application/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B02",
+        "B06",
+        "D02"
+      ],
+      "reading_scope": "职责、依赖、岗位识别与去重前段选读；14007字符主文未全文审读；根LICENSE",
+      "finding": "给具体岗位建立稳定标识，去重并组织申请草稿。",
+      "proposed_use": "参考材料复用、职位ID和状态；补上提交、回执、补件及决定。",
+      "limits": "MIT；草稿文件不等于真实申请；训练记忆不能用来填当前公司政策，不能编造申请人的经历。",
+      "retrieval_keys": [
+        "skill_application"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ef85257e7f5f41d9ed7d7eb0279cf29d24af56c7",
+      "source_characters": 14007,
+      "license_url": "https://github.com/thoughtfulllc/careerbot/blob/cf4b05446921ba0c95a792a738a6999173ba2bc9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；材料阶段参考",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q02",
+      "title": "US20230230011A1：Skill-gap analysis and recommender system",
+      "url": "https://patents.google.com/patent/US20230230011A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B06"
+      ],
+      "reading_scope": "权利要求1—4及出版物关联选段",
+      "finding": "将学生目标、技能差距、学校及招聘资料与时效性建议连接。",
+      "proposed_use": "把当前能力、目标要求、缺口依据和补足动作分别记录。",
+      "limits": "不可只靠履历相似度决定人生方向；相同申请的US12106250B2另列为同族出版物，不算第二项发明。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20230230011A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q06",
+      "title": "US20240412127A1：Automated recommendation and curation of tasks for experiences",
+      "url": "https://patents.google.com/patent/US20240412127A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B05",
+        "D02"
+      ],
+      "reading_scope": "权利要求1—6选段",
+      "finding": "查询可用体验资源、结合偏好、选择后生成任务并反馈更新。",
+      "proposed_use": "给真实试行连接可用资源、必要材料和执行任务。",
+      "limits": "附属项涉及认知负荷估计；不能把无依据的负荷分数作为容量真值。与目标任务系列关系待完整合并。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20240412127A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

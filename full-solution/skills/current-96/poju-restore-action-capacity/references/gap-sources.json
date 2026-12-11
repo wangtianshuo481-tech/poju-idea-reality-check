@@ -1,0 +1,287 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "C01",
+  "sources": [
+    {
+      "id": "E01",
+      "title": "Klimczak等，2023：自助在线ACT系统综述与元分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36847182/",
+      "kind": "研究",
+      "gaps": [
+        "C01",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "原摘要；期刊页面检索选段；未逐篇评审纳入试验",
+      "finding": "对照组不同会改变结论；对等待名单的优势不能替代对其他有效支持的比较。",
+      "proposed_use": "支持方式可以短小、可选择；同时记录本人负担、是否恢复活动，设置有效比较条件。",
+      "limits": "这些研究评估结构化在线干预；不能移植成任意AI对话的治疗效果。",
+      "retrieval_keys": [
+        "papers_states",
+        "read_act"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E02",
+      "title": "WHO，2026：个别递送心理自助干预实施手册",
+      "url": "https://www.who.int/publications/i/item/9789240120785",
+      "kind": "实施指南",
+      "gaps": [
+        "C01",
+        "B03",
+        "D04"
+      ],
+      "reading_scope": "官网概述；141页手册正文未阅读全文",
+      "finding": "官网区分有指导与无指导的递送，并面向实施者讨论组织和支持。",
+      "proposed_use": "先明确提供什么一般支持、由谁提供、何时转接；把具体程序和递送条件分别写清。",
+      "limits": "手册的效果依据属于其特定干预与研究；本轮不将临床流程直接移作破局教练。",
+      "retrieval_keys": [
+        "read_who"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P01",
+      "title": "How We Feel情绪识别工具",
+      "url": "https://howwefeel.org/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B08"
+      ],
+      "reading_scope": "官网检索简介；正文未成功提取",
+      "finding": "提供理解本人情绪的产品形态。",
+      "proposed_use": "可参考让用户选择感受、需要和支持方式的入口。",
+      "limits": "尚未体验产品或核查效果研究；不把情绪记录等同于行动恢复。",
+      "retrieval_keys": [
+        "product_extra",
+        "read_products_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P02",
+      "title": "Goblin Tools：Magic ToDo等小工具",
+      "url": "https://android.goblin.tools/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "官网工具列表与介绍",
+      "finding": "用小工具降低复杂任务的启动负担。",
+      "proposed_use": "将拆小任务、改写草稿作为可直接提供的帮助，减少要求用户先学习体系。",
+      "limits": "自动拆分仍可能过细、失真或增加任务；需允许删除和合并。",
+      "retrieval_keys": [
+        "product_extra"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P11",
+      "title": "Focusmate：真人共同工作与可选安静模式",
+      "url": "https://www.focusmate.com/faq/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B03",
+        "D04"
+      ],
+      "reading_scope": "官方FAQ关于工作方式、安静模式、隐私和规范的选段",
+      "finding": "以约定时段开始、各自做事、最后简短反馈组织支持。",
+      "proposed_use": "作为用户自愿选择的一种真人支持形式，提供退出和其他方式。",
+      "limits": "摄像头和陌生人不适合所有人；没有由本轮资料建立对破局的因果效果。页面出现服务异常提示，不据此保证即时可用。",
+      "retrieval_keys": [
+        "read_practice_actions"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G02",
+      "title": "abernier/claudia · exercise",
+      "url": "https://github.com/abernier/claudia/blob/6ee843d543b6cd028a0fe21e473e5ebfd1b154b2/plugin/skills/exercise/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C01",
+        "B08"
+      ],
+      "reading_scope": "主文全文；根LICENSE",
+      "finding": "可选择练习、可拒绝、分步产物与反思。",
+      "proposed_use": "只借鉴一般支持的选择权和短小产物结构。",
+      "limits": "MIT代码许可不证明治疗有效。需移除治疗师身份、临床推断和项目专用会话工具。",
+      "retrieval_keys": [
+        "file_exercise"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "d8966fc8f58cbe715ddd1443b4d860e5d837e6d3",
+      "source_characters": 3272,
+      "license_url": "https://github.com/abernier/claudia/blob/6ee843d543b6cd028a0fe21e473e5ebfd1b154b2/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "只采用非临床结构",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G03",
+      "title": "github/awesome-copilot · daily-focus-board",
+      "url": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/skills/daily-focus-board/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C01",
+        "B01",
+        "D01"
+      ],
+      "reading_scope": "主文全文；根LICENSE；参考资料仅检索选段",
+      "finding": "将当天任务、暂不做、完成与简短回顾变成可见产物。",
+      "proposed_use": "参考减负、任务状态与继续入口，接到现有秩序方法。",
+      "limits": "MIT。不要照搬固定任务数和未核实的ADHD/多巴胺或AI陪伴效果说法；浏览器localStorage不是共享真实账本。",
+      "retrieval_keys": [
+        "file_focusboard"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ca4f9c93f966bc57ba2be7418dace757c4189b4b",
+      "source_characters": 11849,
+      "license_url": "https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "适配交互与状态；不单立同名能力",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G05",
+      "title": "LucianFord/openclaw-habit-coach · habit-coach",
+      "url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/skills/habit-coach/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B01",
+        "C01",
+        "D02"
+      ],
+      "reading_scope": "主文全文；根LICENSE；未运行插件",
+      "finding": "讨论计划后更新任务，并保留已经完成或跳过的状态。",
+      "proposed_use": "借鉴计划与工具状态同步、避免覆盖已完成事项。",
+      "limits": "MIT；依赖OpenClaw工具与状态文件。惩罚、支配服从、lieFlag和按连续打卡加压均不作为通用用户默认。",
+      "retrieval_keys": [
+        "file_habitcoach"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "556ab8ec7e7db136d8b9abdde744334a69505e5d",
+      "source_characters": 6887,
+      "license_url": "https://github.com/LucianFord/openclaw-habit-coach/blob/f6ea92a27bdd7b3e8ebf29f54d02e305662bb4d9/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "只取状态同步；排除惩罚机制",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V02",
+      "title": "KC Davis：How to do laundry when you’re depressed",
+      "url": "https://www.ted.com/talks/kc_davis_how_to_do_laundry_when_you_re_depressed_sep_2022",
+      "kind": "视频",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "TED官方介绍；未完整观看",
+      "finding": "从日常照料难以启动的体验切入。",
+      "proposed_use": "可参考不羞辱、降低任务负担的语言，再核原内容与研究。",
+      "limits": "涉及特定心理困扰语境，不把演讲变成诊断或治疗程序。",
+      "retrieval_keys": [
+        "media_zh_jp"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V03",
+      "title": "How to ADHD：How I Finally Faced My Biggest Wall of Awful",
+      "url": "https://www.youtube.com/watch?v=nxGAPc7GihQ",
+      "kind": "博主视频",
+      "gaps": [
+        "C01",
+        "B01"
+      ],
+      "reading_scope": "原频道视频检索元数据；页面限流、未读完整字幕",
+      "finding": "将难以启动任务作为讲解主题。",
+      "proposed_use": "记录为用户体验语言与障碍叙述的候选材料。",
+      "limits": "尚未逐段核查；不把博主比喻当普遍心理机制或疾病判断。",
+      "retrieval_keys": [
+        "media_more",
+        "read_media_2"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V11",
+      "title": "WHO：Doing What Matters in Times of Stress介绍视频",
+      "url": "https://www.youtube.com/watch?v=E3Cts45FNrk",
+      "kind": "官方视频",
+      "gaps": [
+        "C01"
+      ],
+      "reading_scope": "原发布页检索简介；未完整观看",
+      "finding": "介绍一般压力应对指南。",
+      "proposed_use": "原视频作为一般支持的解释材料，优先链接原指南的多语言版本。",
+      "limits": "视频存在不等于产品接受了对应训练、实施或效果验证。",
+      "retrieval_keys": [
+        "papers_capacity"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V13",
+      "title": "KC Davis：Struggle Care节目与文字稿档案",
+      "url": "https://www.strugglecare.com/podcast-rss",
+      "kind": "博主播客档案",
+      "gaps": [
+        "C01",
+        "B01",
+        "B03"
+      ],
+      "reading_scope": "档案说明、日常组织主题文字稿选段；未逐集听读",
+      "finding": "包含日常事务、负担和支持方式的经验交流。",
+      "proposed_use": "参考减少羞耻、简化日常环境的提问方式。",
+      "limits": "嘉宾的性格分类和经验数字不直接采纳；档案说明节目已停止录制，不称其仍持续更新。",
+      "retrieval_keys": [
+        "read_media_2"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

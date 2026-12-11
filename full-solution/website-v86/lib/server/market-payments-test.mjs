@@ -1,0 +1,73 @@
+import assert from 'node:assert/strict';
+import ts from 'typescript';
+import {readFileSync,writeFileSync,mkdtempSync,rmSync} from 'node:fs';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {pathToFileURL} from 'node:url';
+
+// Runs the actual adapter with synthetic HTTP responses. No Stripe account,
+// sandbox, external request, real payment, card data or user content is used.
+const dir=mkdtempSync(join(tmpdir(),'island-market-payments-'));let checks=0;
+const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;};
+const ok=(v,m)=>{assert.ok(v,m);checks++;};
+const bad=async(fn,code)=>{await assert.rejects(fn,e=>e.code===code,code);checks++;};
+try{
+ for(const name of ['store','market-payments']){let source=readFileSync(new URL(name+'.ts',import.meta.url),'utf8').replace("from './store'","from './store.mjs'");writeFileSync(join(dir,name+'.mjs'),ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText);}
+ const m=await import(pathToFileURL(join(dir,'market-payments.mjs')).href);
+ const proof={orderId:'synthetic-order-22',orderHash:'a'.repeat(64),amount:1200,currency:'jpy'};
+ const input={...proof,name:'合成指导包',returnURL:'https://island.test/?view=market'};
+ const env={STRIPE_TEST_SECRET_KEY:'sk_test_SYNTHETIC_ONLY_NOT_A_REAL_KEY'};
+ const paymentIntent='pi_synthetic_22';
+ const session=()=>({object:'checkout.session',id:'cs_test_SYNTHETIC22',livemode:false,mode:'payment',client_reference_id:proof.orderId,metadata:{order_id:proof.orderId,order_hash:proof.orderHash},amount_total:1200,currency:'jpy',payment_status:'unpaid',status:'open',payment_intent:null,expires_at:2000000000,url:'https://checkout.stripe.com/c/pay/cs_test_SYNTHETIC22',line_items:{object:'list',has_more:false,data:[{quantity:1,amount_total:1200,currency:'jpy'}]}});
+ const paid=()=>({...session(),status:'complete',payment_status:'paid',payment_intent:paymentIntent,url:null});
+ const expired=()=>({...session(),status:'expired',url:null});
+ const pi=()=>({object:'payment_intent',id:paymentIntent,livemode:false,status:'succeeded',amount:1200,amount_received:1200,currency:'jpy',metadata:{order_id:proof.orderId,order_hash:proof.orderHash}});
+ const refund=(status='succeeded')=>({object:'refund',id:'re_synthetic22',payment_intent:paymentIntent,amount:1200,currency:'jpy',status,metadata:{order_id:proof.orderId,order_hash:proof.orderHash}});
+ const response=(value,status=200,headers={})=>new Response(typeof value==='string'?value:JSON.stringify(value),{status,headers:{'content-type':'application/json',...headers}});
+ let calls=[];const capture=(value,status=200)=>async(url,init)=>{calls.push({url,init});return response(typeof value==='function'?value():value,status);};
+ eq(m.paymentCapabilities({}).configured,false);eq(m.paymentCapabilities(env).configured,true);eq(m.paymentCapabilities(env).livePayments,false);eq(m.paymentCapabilities(env).webhookAvailable,false);ok(!JSON.stringify(m.paymentCapabilities(env)).includes(env.STRIPE_TEST_SECRET_KEY),'safe metadata contains no secret');
+ await bad(()=>m.createCheckout(input,{},capture(session)),'payment_not_configured');eq(calls.length,0);
+ await bad(()=>m.createCheckout(input,{STRIPE_TEST_SECRET_KEY:'sk_live_SYNTHETIC_REFUSED'},capture(session)),'payment_test_only');eq(calls.length,0);
+ for(const patch of [{amount:0},{amount:-1},{amount:1.5},{currency:'usd'},{orderHash:'invalid'},{orderId:'short'}])await bad(()=>m.createCheckout({...input,...patch},env,capture(session)),'payment_order');
+ await bad(()=>m.createCheckout({...input,returnURL:'http://island.test/'},env,capture(session)),'payment_return_url');
+ await bad(()=>m.createCheckout({...input,returnURL:'https://user:redacted@example.com/'},env,capture(session)),'payment_return_url');
+ eq(calls.length,0);
+ const one=await m.createCheckout(input,env,capture(session));eq(one.state,'waiting');eq(one.testOnly,true);eq(one.id,'cs_test_SYNTHETIC22');
+ const first=calls[0],form=new URLSearchParams(first.init.body);eq(first.url,'https://api.stripe.com/v1/checkout/sessions');eq(first.init.method,'POST');eq(first.init.redirect,'manual');eq(first.init.headers['Stripe-Version'],'2026-10-28.endive');eq(form.get('mode'),'payment');eq(form.get('line_items[0][price_data][unit_amount]'),'1200');eq(form.get('line_items[0][price_data][currency]'),'jpy');eq(form.get('payment_method_types[0]'),'card');eq(form.get('expand[]'),'line_items');eq(form.get('metadata[order_hash]'),proof.orderHash);eq(form.get('payment_intent_data[metadata][order_id]'),proof.orderId);ok(!form.has('customer_email'));ok(!form.has('subscription_data'));ok(!form.has('application_fee_amount'));
+ const returnURL=new URL(form.get('success_url'));eq(returnURL.origin,'https://island.test');eq(returnURL.searchParams.get('market_order'),proof.orderId);eq(returnURL.searchParams.get('checkout'),'returned');eq(new URL(form.get('cancel_url')).searchParams.get('checkout'),'cancelled');
+ await m.createCheckout(input,env,capture(session));eq(calls[1].init.headers['Idempotency-Key'],first.init.headers['Idempotency-Key']);eq(calls[1].init.body,first.init.body,'identical frozen retry body');
+ const got=await m.reconcileCheckout(one.id,proof,env,capture(paid));eq(got.state,'paid');eq(got.paymentIntentId,paymentIntent);eq(calls.at(-1).init.method,'GET');ok(calls.at(-1).url.endsWith('?expand%5B%5D=line_items'));
+ eq((await m.reconcileCheckout(one.id,proof,env,capture(expired))).state,'expired');
+ eq((await m.reconcileCheckout(one.id,proof,env,capture(()=>({...session(),status:'complete',url:null})))).state,'waiting','completed but unpaid does not grant');
+ for(const [change,code]of [[{livemode:true},'payment_proof'],[{id:'cs_test_another'},'payment_proof'],[{currency:'usd'},'payment_proof'],[{amount_total:1},'payment_proof'],[{client_reference_id:'foreign-order'},'payment_proof'],[{metadata:{order_id:proof.orderId,order_hash:'b'.repeat(64)}},'payment_proof'],[{payment_status:'no_payment_required'},'payment_status'],[{payment_status:'paid'},'payment_status'],[{line_items:{object:'list',has_more:true,data:[]}},'payment_line_items'],[{url:'https://evil.test/pay'},'payment_checkout_url']])await bad(()=>m.reconcileCheckout(one.id,proof,env,capture(()=>({...session(),...change}))),code);
+ await bad(()=>m.reconcileCheckout('cs_live_REFUSED',proof,env,capture(session)),'payment_session');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,capture('not-json')),'payment_response');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,capture({error:{message:'must not surface secret'}},401)),'payment_configuration');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,capture({},429)),'payment_rate_limited');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,capture({},302)),'payment_provider_unconfirmed');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,async()=>response({},200,{'content-length':'9999999'})),'payment_response_size');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,async()=>new Response(new Uint8Array(262145))),'payment_response_size');
+ await bad(()=>m.reconcileCheckout(one.id,proof,env,async()=>{throw Error('synthetic network loss');}),'payment_transport_unknown');
+ calls=[];let n=0;const cancelHTTP=async(url,init)=>{calls.push({url,init});return response(n++===0?session():expired());};eq((await m.cancelCheckout(one.id,proof,env,cancelHTTP)).state,'expired');eq(calls.map(x=>x.init.method),['GET','POST','GET']);ok(calls[1].url.endsWith('/expire'));
+ calls=[];eq((await m.cancelCheckout(one.id,proof,env,capture(paid))).state,'paid');eq(calls.length,1,'paid cancellation does not expire or undo payment');
+ calls=[];eq((await m.cancelCheckout(one.id,proof,env,capture(expired))).state,'expired');eq(calls.length,1);
+ n=0;eq((await m.cancelCheckout(one.id,proof,env,async()=>{n++;if(n===1)return response(session());if(n===2)return response({},400);return response(paid());})).state,'paid','payment wins cancellation race');
+ n=0;eq((await m.cancelCheckout(one.id,proof,env,async()=>{n++;if(n===1)return response(session());if(n===2)throw Error('synthetic lost expiry ACK');return response(expired());})).state,'expired','lost expiry acknowledgement resolves read-only');
+ await bad(()=>m.cancelCheckout(one.id,proof,env,capture(session)),'payment_cancel_unconfirmed');
+ let refundRows=[],refundWrites=0;const refundHTTP=async(url,init)=>{calls.push({url,init});if(url.includes('/checkout/sessions/'))return response(paid());if(url.includes('/payment_intents/'))return response(pi());if(url.includes('/refunds?'))return response({object:'list',has_more:false,data:refundRows});if(url.endsWith('/refunds')&&init.method==='POST'){refundWrites++;refundRows=[refund()];return response(refund());}throw Error('unexpected synthetic route');};
+ eq((await m.reconcileRefund(one.id,proof,env,refundHTTP)).state,'not_refunded');eq(refundWrites,0,'readonly refund lookup never starts refund');
+ eq((await m.refundCheckout(one.id,proof,env,refundHTTP)).state,'refunded');eq(refundWrites,1);eq(calls.at(-1).init.headers['Idempotency-Key'],'island-test-refund:'+proof.orderId+':'+proof.orderHash);eq(new URLSearchParams(calls.at(-1).init.body).get('amount'),'1200');
+ eq((await m.refundCheckout(one.id,proof,env,refundHTTP)).state,'refunded');eq(refundWrites,1,'existing full refund is returned without another request');
+ refundRows=[refund('pending')];eq((await m.refundCheckout(one.id,proof,env,refundHTTP)).state,'refund_pending');eq(refundWrites,1);
+ refundRows=[refund('failed')];eq((await m.refundCheckout(one.id,proof,env,refundHTTP)).state,'refund_failed');eq(refundWrites,1);
+ refundRows=[refund('requires_action')];eq((await m.reconcileRefund(one.id,proof,env,refundHTTP)).state,'refund_pending');
+ refundRows=[refund('canceled')];eq((await m.reconcileRefund(one.id,proof,env,refundHTTP)).state,'refund_failed');
+ refundRows=[{...refund(),amount:600}];await bad(()=>m.refundCheckout(one.id,proof,env,refundHTTP),'refund_partial_unsupported');eq(refundWrites,1);
+ refundRows=[{...refund(),livemode:true}];await bad(()=>m.reconcileRefund(one.id,proof,env,refundHTTP),'refund_proof');
+ refundRows=[{...refund(),payment_intent:'pi_foreign'}];await bad(()=>m.reconcileRefund(one.id,proof,env,refundHTTP),'refund_proof');
+ refundRows=[];await bad(()=>m.refundCheckout(one.id,proof,env,async(url,init)=>url.includes('/payment_intents/')?response({...pi(),livemode:true}):refundHTTP(url,init)),'refund_payment_proof');
+ await bad(()=>m.refundCheckout(one.id,proof,env,async(url,init)=>url.includes('/payment_intents/')?response({...pi(),amount_received:1199}):refundHTTP(url,init)),'refund_payment_proof');
+ await bad(()=>m.refundCheckout(one.id,proof,env,capture(session)),'refund_not_paid');
+ await bad(()=>m.reconcileRefund(one.id,proof,env,async(url,init)=>url.includes('/refunds?')?response({object:'list',has_more:true,data:[]}):refundHTTP(url,init)),'refund_list');
+ console.log(JSON.stringify({passed:true,checks,scope:'Actual Stripe HTTP adapter with synthetic fetch responses; no real Stripe sandbox/account or payment verification',networkRequests:0,realCharges:0,configurationSecretRead:false}));
+}finally{rmSync(dir,{recursive:true,force:true});}

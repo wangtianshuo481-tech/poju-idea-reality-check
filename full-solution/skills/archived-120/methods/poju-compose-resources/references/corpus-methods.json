@@ -1,0 +1,263 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-compose-resources",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F07",
+      "title": "用可承受投入换取下一轮信息",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-compose-resources",
+      "trigger": "市场和条件高度不确定",
+      "inputs": [
+        "当前可用资源",
+        "不可挪用底线",
+        "试探成本"
+      ],
+      "preconditions": [
+        {
+          "condition": "损失边界由本人认可",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "从已有资源和真实关系出发形成小步",
+        "预先写明最多承担什么及何时停止",
+        "按实际反馈新增/收缩承诺而非提前豪赌"
+      ],
+      "artifact": "可承受试探与预算分支",
+      "observations": [
+        "获得影响路线的反馈或实际小承诺"
+      ],
+      "branches": {
+        "supportive": "有限扩展",
+        "adverse": "停止或换假说",
+        "unknown": "等待窗口内保留未知"
+      },
+      "stop_conditions": [
+        "可承受被误写成无限小投入永远最优"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F07",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://effectuation.org/hubfs/Journal%20Articles/2016/06/entrepreneurial-decision-making-existence-and-bounds-1.pdf",
+          "kind": "empirical_study",
+          "read_scope": "本轮已读样本/口述协议摘要、风险与不确定性、可承受损失和边界相关段"
+        }
+      ],
+      "historical_bridge": [],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "可承受试探与预算分支",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "有限扩展",
+          "adverse": "停止或换假说",
+          "unknown": "等待窗口内保留未知"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-compose-resources"
+    },
+    {
+      "id": "F33",
+      "title": "按真正缺口决定授权还是自营",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-compose-resources",
+      "trigger": "原型存在但交易/制造堵塞",
+      "inputs": [
+        "技术",
+        "合同履行",
+        "制造",
+        "资本",
+        "控制权"
+      ],
+      "preconditions": [
+        {
+          "condition": "有可比较交易结构和可承受边界",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "分别定位许可、制造、销售与控制的缺口",
+        "比较授权、合作和自营的责任与全成本",
+        "用最小可交付和真实履约证据决定下一投入"
+      ],
+      "artifact": "交易边界比较与首段交付稿",
+      "observations": [
+        "交付控制与资源条件实际改善"
+      ],
+      "branches": {
+        "supportive": "有限增加承诺",
+        "adverse": "换结构或停止",
+        "unknown": "不把会制造当资本已到位"
+      },
+      "stop_conditions": [
+        "个人坚持故事掩盖团队和现金约束"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F33",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://anthillonline.com/james-dyson-cleaning-up/",
+          "kind": "self_report",
+          "read_scope": "已读L16–61；许可失败、日本许可、自行制造、融资与Lloyds",
+          "source_limits": "债务、抄袭与出借方动机来自Dyson叙述，未据此认定对方违法或投资者真实动机"
+        },
+        {
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co49526/g-force-cyclonic-vacuum-cleaner",
+          "kind": "primary",
+          "read_scope": "已读L33–76；制造期1985–1990、Dyson/Apex设计制造署名",
+          "source_limits": "实物目录可核产品存在及合作方；不能证明销量、利润或许可收入"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-07",
+          "original_bottleneck": "工程原型不等于可售产品；Dyson叙述欧洲许可未成、美国合作取消后纠纷耗时，开发债务使其不能无限等待。",
+          "original_action": [
+            "先寻求已有制造商许可，记录未签、取消和兑现问题。",
+            "与日本Apex合作把技术做成G-Force，获得一个具体制造和市场路径。",
+            "当许可路径不能满足目标时，转向自有生产，筹借制造资金并建立DC01生产线。",
+            "保留技术、制造、销售三项独立验证，不能以原型数量代替商业可行性。"
+          ],
+          "intermediate_change": [
+            "日本合作将原型转成可见商品，提供技术以外的商业实践。",
+            "自行生产把部分许可方不履行风险换成自身融资和运营风险。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "科学博物馆实物目录确认G-Force在1985–1990年由Dyson/Apex合作设计制造；1993年DC01及其生产线有创办者图文记录。",
+            "numbers": [],
+            "causal_limit": "商品存在和制造路径有物证；访谈中的财务成功、融资拒绝原因与侵权指控未独立核定。"
+          },
+          "transfer_limits": [
+            "先列出真正卡住的是技术、许可履约、渠道还是制造资金。",
+            "换市场或伙伴前核清技术授权、付款与退出安排；自行制造前取得足够需求和现金周期证据。",
+            "无法承担资本或售后责任时，应保留许可、合资或委托制造选项。"
+          ],
+          "counterexample": {
+            "type": "within_case_contract_failure",
+            "content": "原型完成且已有许可方并未自动转成稳定交付；Dyson对取消后的纠纷有当事叙述，法律责任不在本轮认定。",
+            "source_ids": [
+              "E13"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "交易边界比较与首段交付稿",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "有限增加承诺",
+          "adverse": "换结构或停止",
+          "unknown": "不把会制造当资本已到位"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-compose-resources"
+    },
+    {
+      "id": "U08",
+      "title": "组合现实支持",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-compose-resources",
+      "trigger": "技能、机会与生活缓冲缺一不可",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "做“可得资源/机会＋过渡缓冲＋必要训练＋持续跟进”组合；逐项写来源和成本"
+      ],
+      "artifact": "做“可得资源/机会＋过渡缓冲＋必要训练＋持续跟进”组合；逐项写来源和成本",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "没有资源供应就不能假装BRAC式服务已成立；不自动推荐借贷"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U08",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "compose-resources、manage-runway、build-support-network",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AA07",
+      "title": "法兹勒·哈桑·阿贝德及BRAC团队",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-compose-resources",
+      "trigger": "可持续机会/资产、生活缓冲、培训、持续陪伴协同；而非只提供建议或贷款",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "生成“改变可用条件＋实践支持”组合：外部资源可得性、过渡期间可承受性、必要能力、反馈及退出条件；逐项核验承诺是否真实。"
+      ],
+      "artifact": "生成“改变可用条件＋实践支持”组合：外部资源可得性、过渡期间可承受性、必要能力、反馈及退出条件；逐项核验承诺是否真实。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "10,495户六国试验支持受测组合的平均结果，不检验每项是否必需，不证明AI替代线下团队有效；Honduras结果较弱，资产受疾病冲击。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA07",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://economics.mit.edu/sites/default/files/2022-08/science.1260799.pdf",
+          "kind": "原始多国随机研究；组织自述另标",
+          "read_scope": "原研究摘要、干预组成、研究设计和Honduras异质结果段已读；BRAC机构创办史正文已读"
+        }
+      ],
+      "mechanism": "可持续机会/资产、生活缓冲、培训、持续陪伴协同；而非只提供建议或贷款",
+      "limits": "10,495户六国试验支持受测组合的平均结果，不检验每项是否必需，不证明AI替代线下团队有效；Honduras结果较弱，资产受疾病冲击。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

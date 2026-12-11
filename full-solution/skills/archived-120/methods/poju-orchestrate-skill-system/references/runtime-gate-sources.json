@@ -1,0 +1,192 @@
+{
+  "version": "2026-11-29.runtime-gate-v2",
+  "method": "poju-orchestrate-skill-system",
+  "sources": [
+    {
+      "id": "V2-P01",
+      "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "url": "https://arxiv.org/html/2406.12045v1",
+      "type": "paper",
+      "reading_scope": "正文选段：环境、用户模拟、任务/最终数据库状态、pass^k及失败类型",
+      "mechanism": "对照终态并关注一致完成，最终状态正确仍未必涵盖中途违规",
+      "project_adaptation": "多轮回放分别核草稿/采纳/当前状态、暂停与重复执行；状态检查不替代语义和授权",
+      "limits": "零售与航空模拟基准；不能移植历史模型成绩为本项目成绩，也不估计真实人生反事实",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-P02",
+      "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "url": "https://arxiv.org/html/2506.07982v1",
+      "type": "paper",
+      "reading_scope": "正文选段：共享环境、用户主动性、评估定义；附录B.1/B.2及用户模拟规则",
+      "mechanism": "用户与代理共享可变状态；分开环境、沟通、自然语言及动作断言",
+      "project_adaptation": "测试使用真实本地Store状态和用户暂停/改目标，不让模拟器编出已执行结果",
+      "limits": "电信等受限模拟场景；模拟用户忠实度仍是约束，不是长期真人证据",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-P03",
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "url": "https://arxiv.org/html/2306.05685v4",
+      "type": "paper",
+      "reading_scope": "正文3.3–3.5及局限/换序方法选段",
+      "mechanism": "评委有位置、冗长、自增强和推理偏差，换序一致性不等于准确",
+      "project_adaptation": "程序检查处理可算约束；语义评委另行核查，保留平局与分歧；不把长回答当更好",
+      "limits": "研究针对当时模型/题集；不套用文中一致率或把两个模型当专家校准",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-P04",
+      "title": "τ-Emotion-Bench: Exposing the Interaction Fragility of LLM Agents through Real-World User Emotions",
+      "url": "https://arxiv.org/abs/2610.19560",
+      "type": "paper_abstract_only",
+      "reading_scope": "官方摘要和版本说明；HTML抓取失败，未据此声称读完论文正文",
+      "mechanism": "在任务目标不变时改变情绪化交互，允许不满意用户结束交互",
+      "project_adaptation": "把用户明确暂停、退出和少问一句纳入多轮条件，不推断未表达的心理状态",
+      "limits": "仅摘要范围；模拟器与训练实验结果未作全文复核，不证明情绪支持提升现实获益",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-G01",
+      "title": "eval-audit/SKILL.md",
+      "url": "https://github.com/ai-evals-course/evals-skills/blob/80d5f7b0127c7572ed9e9339937adbfd7240ffeb/skills/eval-audit/SKILL.md",
+      "type": "github_skill",
+      "reading_scope": "固定版本完整SKILL.md；未读取其全部外链",
+      "mechanism": "从实际轨迹查评判设计、数据和管线问题，区分可确定与不可确定",
+      "project_adaptation": "沿用已有240条评语定位问题，新增自动交接检查和完整状态回放",
+      "limits": "不把约100样本或二元评分当通用有效度；不把所有质量简化成程序规则",
+      "does_not_validate_poju_effect": true,
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "license": "Apache-2.0",
+      "local_snapshot_sha256": "459dcead59f2cc89f697bdf78a4f83962992337e45cb5cc8f4df68707f538a81"
+    },
+    {
+      "id": "V2-G02",
+      "title": "error-discovery/SKILL.md",
+      "url": "https://github.com/ai-evals-course/evals-skills/blob/80d5f7b0127c7572ed9e9339937adbfd7240ffeb/skills/error-discovery/SKILL.md",
+      "type": "github_skill",
+      "reading_scope": "固定版本完整SKILL.md，未运行其需要人工标注的交互循环",
+      "mechanism": "完整轨迹分角色/工具调用、结果、异常、标注；人工与代理建议分开",
+      "project_adaptation": "交付可读的本地回放记录，保留初稿、错误、修订和状态；不声称已完成人工标注",
+      "limits": "不套用固定聚类数、UI或样本比例，也不展示模型隐含思维链",
+      "does_not_validate_poju_effect": true,
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "license": "Apache-2.0",
+      "local_snapshot_sha256": "f78eb72350f59ec091e67c69f724fe5257d132ddd335cfd9767f0c8de109451d"
+    },
+    {
+      "id": "V2-G03",
+      "title": "generate-synthetic-data/SKILL.md",
+      "url": "https://github.com/ai-evals-course/evals-skills/blob/80d5f7b0127c7572ed9e9339937adbfd7240ffeb/skills/generate-synthetic-data/SKILL.md",
+      "type": "github_skill",
+      "reading_scope": "固定版本完整SKILL.md；未运行其交互式元组确认流程",
+      "mechanism": "按失效维度先组合条件，再形成自然语言输入",
+      "project_adaptation": "按资源、依赖、用户动作、等待与表达风格设计多轮场景；标成合成验证",
+      "limits": "本轮场景未获真人代表性确认，不能当人群样本；不为固定100条凑数量",
+      "does_not_validate_poju_effect": true,
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "license": "Apache-2.0",
+      "local_snapshot_sha256": "5272cc0e927623bfbf589b7acf32c5e8a7e58b7d738ea5f78a17eb53d1cd9fd1"
+    },
+    {
+      "id": "V2-G04",
+      "title": "validate-evaluator/SKILL.md",
+      "url": "https://github.com/ai-evals-course/evals-skills/blob/80d5f7b0127c7572ed9e9339937adbfd7240ffeb/skills/validate-evaluator/SKILL.md",
+      "type": "github_skill",
+      "reading_scope": "固定版本完整SKILL.md，含代码示例；未执行其人工标签校准或率校正",
+      "mechanism": "开发与留出分开，分别核漏报和误报",
+      "project_adaptation": "模型判断只作诊断，明确缺乏专家标签；冻结判据，保留错误对照与旧结果",
+      "limits": "未采用固定90%门槛、固定分割比例或自动套校正公式；相应假设和数据在本项目尚未满足",
+      "does_not_validate_poju_effect": true,
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "license": "Apache-2.0",
+      "local_snapshot_sha256": "3c3f62ad33926ad2e72a2e7579b85d88fe78259462d5da7e01b7954629fddaf5"
+    },
+    {
+      "id": "V2-G05",
+      "title": "write-code-eval/SKILL.md",
+      "url": "https://github.com/ai-evals-course/evals-skills/blob/80d5f7b0127c7572ed9e9339937adbfd7240ffeb/skills/write-code-eval/SKILL.md",
+      "type": "github_skill",
+      "reading_scope": "固定版本完整SKILL.md",
+      "mechanism": "从已见失效写有原因的可执行检查，并核正例、负例、边界",
+      "project_adaptation": "实际调用7类action_precision操作，加入必查缺失、预算篡改、重开、修订和重试测试",
+      "limits": "代码只核声明和可算规则；文稿与字段是否一致仍需语义核查",
+      "does_not_validate_poju_effect": true,
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "license": "Apache-2.0",
+      "local_snapshot_sha256": "91be6277b6f41157ad062ae09edafeb66d4f4670b2dbfdd67ac45ca7d1a07114"
+    },
+    {
+      "id": "V2-G06",
+      "title": "OpenAI Agents SDK guardrail.py",
+      "url": "https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/src/agents/guardrail.py",
+      "type": "github_code",
+      "reading_scope": "固定版本完整文件；配套MIT LICENSE已读",
+      "mechanism": "把检查结果和触发停止分开，输入/输出检查处于不同执行阶段",
+      "project_adaptation": "新写本地precision_handoff：在自动采纳和人工采纳入口重算，不信模型自报通过",
+      "limits": "没有复制SDK实现；本检查位于adapter输出之后，不能撤销adapter中已发生的外部工具效果",
+      "does_not_validate_poju_effect": true,
+      "commit": "cecd9eb2152c5b1d617bacb7cedbec726cf7ab45",
+      "license": "MIT"
+    },
+    {
+      "id": "V2-D01",
+      "title": "OpenAI Agents SDK Guardrails",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "type": "official_documentation",
+      "reading_scope": "Input执行模式、Output、Tool边界和异常行为选段",
+      "mechanism": "并行输入检查可能在工具执行后才失败；输出检查总在输出后",
+      "project_adaptation": "明确本次覆盖采纳入口；外部副作用仍由真实工具权限和执行前检查控制",
+      "limits": "不把文档机制误称本项目已接OpenAI SDK或所有外部动作已被拦截",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-D02",
+      "title": "Evals Skills for Coding Agents",
+      "url": "https://hamel.dev/blog/posts/evals-skills/",
+      "type": "author_article",
+      "reading_scope": "作者公开正文及目录；未安装其整套插件",
+      "mechanism": "面向产品自身数据的评测，按现有材料路由到审查或错误发现",
+      "project_adaptation": "补强现有poju-evaluate-skill-system，而不是把第三方名目增加为新能力数量",
+      "limits": "作者实践启发，不是对本项目的独立验证；教程链接未等同全部实读",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-I01",
+      "title": "Why AI evals are the hottest new skill for product builders — Hamel Husain & Shreya Shankar",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-evals-are-the-hottest-new-skill",
+      "type": "interview_podcast_video_notes",
+      "reading_scope": "官方公开节目说明、时间章节与视频/播客入口；付费完整转录未读取，未听完音视频",
+      "mechanism": "先从轨迹发现错误，再选择程序或模型判定",
+      "project_adaptation": "先修真实连接缺口，并保留失败和修订轨迹，而不是再做一批高分问答",
+      "limits": "节目公开说明不是实证效果；同一期跨媒体入口只计一条来源",
+      "does_not_validate_poju_effect": true,
+      "media_urls": [
+        "https://www.youtube.com/watch?v=BsWxPI9UM4c"
+      ]
+    },
+    {
+      "id": "V2-T01",
+      "title": "Automation generation, execution validation, and healing by artificial intelligence agents",
+      "url": "https://patents.google.com/patent/US20260252380A1/en",
+      "type": "patent_publication",
+      "reading_scope": "公开HTML权利要求1–3、10及相关说明选段；未作官方状态或PDF全文核查",
+      "mechanism": "生成步骤、显示/校验、根据纠正更新步骤、运行时核状态",
+      "project_adaptation": "对照检查/修正/复核机制，保留每版草稿，检查发生位置另行明确",
+      "limits": "专利公开不等于实施许可或有效性结论；本次为自行实现的约束检查，不使用其界面自动化方案",
+      "does_not_validate_poju_effect": true
+    },
+    {
+      "id": "V2-T02",
+      "title": "Validating autonomous artificial intelligence agents using generative AI",
+      "url": "https://patents.google.com/patent/US20260017525A1/en",
+      "type": "patent_publication",
+      "reading_scope": "公开HTML权利要求1、6、8、10及相关说明选段；未作官方状态或PDF全文核查",
+      "mechanism": "拟议动作与预期比较，记录缺口并对修改结果再检查",
+      "project_adaptation": "缺口可定位到操作，修订保留来源和旧稿，再次计算；无需无证据重新发外部请求",
+      "limits": "不直接实现其第二AI模型验证架构或许可推断；未审专利族全部权利要求范围",
+      "does_not_validate_poju_effect": true
+    }
+  ],
+  "notice": "Mechanism adaptation; no upstream substantive code copied; no license inferred from patent publication."
+}

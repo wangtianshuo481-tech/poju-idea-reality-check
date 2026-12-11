@@ -1,0 +1,175 @@
+{
+  "version": "2026-11-29.action-precision-v1",
+  "method": "poju-prevent-decision-errors",
+  "gap_ids": [
+    "HARM",
+    "SAFE",
+    "RUN",
+    "DEP"
+  ],
+  "sources": [
+    {
+      "id": "ACTION-01",
+      "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+      "url": "https://doi.org/10.1186/1748-5908-6-42",
+      "reading_scope": "excerpt",
+      "source_type": "framework_development_and_reliability_study",
+      "status": "retained_framework_not_efficacy",
+      "doi": "10.1186/1748-5908-6-42",
+      "gap_ids": [
+        "CAP",
+        "RUN",
+        "DEP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "行动未发生时，先用已有事件区分不会做、当下容量不足、钱/时间/权限/接收方等外部机会缺口和本人暂不选择；只补一个会改变当前帮助的问题。按缺口交草稿、缩减范围、现实资源路径或暂缓。"
+    },
+    {
+      "id": "ACTION-02",
+      "title": "Some Consequences of Having Too Little",
+      "url": "https://doi.org/10.1126/science.1222426",
+      "reading_scope": "excerpt",
+      "source_type": "original_randomized_laboratory_experiments",
+      "status": "retained_mechanism_with_strong_context_limits",
+      "doi": "10.1126/science.1222426",
+      "gap_ids": [
+        "RUN",
+        "CAP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "只在已知资源紧张影响当前路线时，把最近一项必要到期事项、已知可用钱和可用时段放进同一行动预算；一次只交一个决定性动作，并计入准备、跟进和恢复负担。"
+    },
+    {
+      "id": "ACTION-05",
+      "title": "Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment",
+      "url": "https://doi.org/10.1257/aer.20121493",
+      "reading_scope": "excerpt",
+      "source_type": "original_randomized_field_experiment",
+      "status": "retained_direct_administrative_uptake_evidence",
+      "doi": "10.1257/aer.20121493",
+      "gap_ids": [
+        "ART",
+        "DEP",
+        "RUN"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "先替本人完成一份可用短函、最小表或当前材料整理；只显示真正影响本次使用的字段和条件。删去重复解释、后台表格和无需本人再填的项目，并单独观察是否实际采用。"
+    },
+    {
+      "id": "ACTION-08",
+      "title": "Just-in-Time Adaptive Interventions (JITAIs) in Mobile Health: Key Components and Design Principles for Ongoing Health Behavior Support",
+      "url": "https://doi.org/10.1007/s12160-016-9830-8",
+      "reading_scope": "excerpt",
+      "source_type": "original_intervention_design_framework",
+      "status": "retained_framework_not_efficacy",
+      "doi": "10.1007/s12160-016-9830-8",
+      "gap_ids": [
+        "CAP",
+        "WAIT",
+        "SAFE"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "依据本人当前容量、材料、真实截止日、已回执状态选择正常、缩减、等待或暂停；没有有用的新变化时不增加提醒。一次对话用已获信息重选即可，不虚构后台连续监测。"
+    },
+    {
+      "id": "GH05",
+      "title": "PM Skills workflow-orchestrator：真实能力、步骤状态和上下文交接",
+      "url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/skills/utility-pm-workflow-orchestrator/SKILL.md",
+      "reading_scope": "SKILL.md 全文；PARSE-CONTRACT.md 全文；agents/pm-workflow-orchestrator.md 的逐步执行、状态交接、pre-flight 与 scope 段落。",
+      "type": "github_source",
+      "sha": "3456e5e309f38ac2a66943f20d4aaf8031268dfb",
+      "blob_sha": "2d90e84af0c378f6992c53387dffddb3e5387908",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/product-on-purpose/pm-skills/blob/3456e5e309f38ac2a66943f20d4aaf8031268dfb/LICENSE",
+      "limitations": [
+        "原作者明确非Claude运行路径 EXPERIMENTAL；不能据此声称在当前运行时已验证。",
+        "不照搬默认每步确认、固定top3或自动改写授权；用户现有授权和实际负担优先。"
+      ],
+      "gap_ids": [
+        "DEP",
+        "TOOL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Poju 编排先标明输入需求、产物和状态；不可用技能降级为可完成的手工一步；空模板不得当完成；交接携带事实来源、约束、敏感范围和未决项，不把推断升级成事实。"
+    },
+    {
+      "id": "I02",
+      "title": "How to Change: A Conversation with Katy Milkman",
+      "url": "https://www.rotman.utoronto.ca/faculty-and-research/research-centres/behavioural-economics-in-action-at-rotman/our-work/new---insights--perspectives/2021/05-12-how-to-change-conversation-with-katy-milkman/",
+      "reading_scope": "Read selected transcript passages: obstacle-matched change, fresh starts, environmental disruption, enjoyable goal pursuit, and advice giving. No claim to have watched the book talk.",
+      "type": "book_talk_interview",
+      "limits": "The talk describes multiple studies, not a personalized treatment rule. It includes out-of-sample post-pandemic predictions; these are excluded. No automatic inference about personality or laziness.",
+      "gap_ids": [
+        "CAP",
+        "DEP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "对卡点先作小范围辨别，再选一个工具。已知道该做什么的人优先得到执行帮助；不要再增加一页知识。可以问已有有效经验。"
+    },
+    {
+      "id": "PAT-05",
+      "title": "System and method for personal development training",
+      "url": "https://patents.google.com/patent/US6917928B1/en",
+      "reading_scope": "Original PDF cover; description of influence factors, risk and willingness; claims 1–4, 10–12, 14 and 17–25 on PDF pages 16–17; metadata/related priority table.",
+      "source_type": "patent",
+      "publication_number": "US6917928B1",
+      "rights_boundary": "Do not treat the expired display as clearance for every related claim or jurisdiction. Do not copy the numeric ranking formulas or impose long scoring questionnaires; retain user judgment and allow qualitative constraints.",
+      "gap_ids": [
+        "DEP",
+        "RUN",
+        "CAP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Before planning, distinguish hard limits from preferences and uncertain constraints. When an action exceeds time, money, permission or willingness, generate a lower-burden experiment or renegotiate the goal."
+    },
+    {
+      "id": "BOUND-02",
+      "title": "NIST AI 600-1 Generative Artificial Intelligence Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "reading_scope": "selected risk/governance sections GV-1.3-004 and GV-1.3-006, not full document",
+      "type": "official_risk_framework",
+      "limits": "Voluntary framework, not evidence of coaching efficacy or a universal law.",
+      "gap_ids": [
+        "HARM",
+        "SAFE",
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Treat ongoing harmful activity as a stop-and-redirect condition, preserving legitimate non-harmful support."
+    },
+    {
+      "id": "BOUND-03",
+      "title": "Acas: If you think you are being bullied",
+      "url": "https://www.acas.org.uk/bullying-at-work/if-you-think-youre-being-bullied",
+      "reading_scope": "selected page sections on records, support and informal/formal routes",
+      "type": "official_workplace_guidance",
+      "limits": "UK guidance; local rights, institutions and deadlines must be verified separately, not transplanted to historical or global users.",
+      "gap_ids": [
+        "SAFE",
+        "PRIV",
+        "DEP"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Offer safe supported routes and current concrete drafts without forcing confrontation or unnecessary sensitive disclosure."
+    }
+  ],
+  "notice": "Selected text/abstract/transcript scope retained. Sources do not validate Poju efficacy; no universal wait interval or automatic extra tasks."
+}

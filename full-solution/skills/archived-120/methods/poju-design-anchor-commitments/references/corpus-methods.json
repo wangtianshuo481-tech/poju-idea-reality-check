@@ -1,0 +1,275 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-design-anchor-commitments",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F08",
+      "title": "把互相观望转为条件承诺",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-anchor-commitments",
+      "trigger": "各方都等对方先投入",
+      "inputs": [
+        "真实双方",
+        "权限",
+        "投入",
+        "验收",
+        "退出"
+      ],
+      "preconditions": [
+        {
+          "condition": "双方存在可讨论的共同价值",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "找谁有权承诺并核实际资源",
+        "写清只有哪些条件满足才生效的范围和责任",
+        "交小范围、可拒绝的完整提案并按授权求证"
+      ],
+      "artifact": "条件承诺表与提案正文",
+      "observations": [
+        "原话明确、权限匹配且条件被逐项兑现"
+      ],
+      "branches": {
+        "supportive": "只纳入已确认资源",
+        "adverse": "换安排或缩小范围",
+        "unknown": "仍为提议，不冒充合作已定"
+      },
+      "stop_conditions": [
+        "把愿意聊当成投资或offer"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F08",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.benjaminfranklin.org/p/benjaminfranklin-autobiography-1706.html?m=0",
+          "kind": "self_report",
+          "read_scope": "已读图书馆筹资/规则、医院由Bond提出/条件配捐的完整相关段",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_franklin_hospital",
+          "original_bottleneck": "Bond提出医院，募资进展有限；乡村议员质疑城市独占利益及市民实际支持。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "Bond解释方案；富兰克林自行捐款并在报纸说明用途。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H20"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "提出私款先达到门槛、由议长核验后再拨公共配套款的条件条款。",
+              "claim_type": "retrospective_actor_account_including_statute_clause",
+              "sources": [
+                "H20"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "以公共配套承诺推动私款；自传记门槛达成、公共款拨付及医院建成。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H20"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "泛泛意向变成金额门槛、可验证状态与依法支付承诺；两边的不确定性减少。"
+          ],
+          "actual_endpoint": {
+            "reported_actual_output": "自传明确记私款超过门槛、公共款收到、机构建成。",
+            "scope": "这是筹资与机构成立成果；尚欠本次独立账本/法案原件复核，不计医疗成效。"
+          },
+          "transfer_limits": [
+            "配套资金确有预算与授权，筹资/退款规则透明，有独立核验及期限。",
+            "先检验配捐是新增资金还是挪用原有捐款；不得假设会自动扩大净筹款。"
+          ],
+          "counterexample": {
+            "observed_before_change": "前期募资转弱，显示公众支持不能只靠倡议宣传维持。",
+            "untested_boundary": "无真实预算或无新增资金时失效，是条件推断，非本案已测反例。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "条件承诺表与提案正文",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "只纳入已确认资源",
+          "adverse": "换安排或缩小范围",
+          "unknown": "仍为提议，不冒充合作已定"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-design-anchor-commitments"
+    },
+    {
+      "id": "F17",
+      "title": "用可信锚点打开新组织分工",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-anchor-commitments",
+      "trigger": "新服务缺信任/首批采用",
+      "inputs": [
+        "合作方",
+        "实际资源",
+        "冲突利益",
+        "交付条件"
+      ],
+      "preconditions": [
+        {
+          "condition": "锚点有权且自愿作具体承诺",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "识别谁能提供真实技术/资源/需求而非只背书",
+        "将不竞争/职责/交付和验收写清",
+        "小范围验证后扩展网络"
+      ],
+      "artifact": "锚定合作提案与分工证据",
+      "observations": [
+        "有具体资源/采用条件被确认"
+      ],
+      "branches": {
+        "supportive": "进入下一交付",
+        "adverse": "换分工或停止",
+        "unknown": "只保留意向状态"
+      },
+      "stop_conditions": [
+        "名人背书被当首单和收入"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F17",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.semi.org/en/Oral-History-Interview-Morris-Chang",
+          "kind": "primary",
+          "read_scope": "已读L224–258：技术基础、代工选择、客户缺失、Philips、早年亏损和信任"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-01",
+          "original_bottleneck": "ITRI已有工艺和人才，但张忠谋判断设计、销售、知识产权与研发基础薄弱；潜在设计创业者又承担不起自建晶圆厂。",
+          "original_action": [
+            "盘点本地能做与不能做的环节，选择只替客户制造、不推出自有芯片产品的经营位置。",
+            "以政府/ITRI设施与人员，加上Philips资本、工艺和订单，覆盖早期固定投入与需求风险。",
+            "先承接既有IDM订单并在真实产品生产中累积工艺与客户信任。",
+            "在无厂设计公司增加后扩大服务；不把后来市场出现改写为创办时已确定预见。"
+          ],
+          "intermediate_change": [
+            "设计客户的资本需求不再包含整座制造厂。",
+            "TSMC获得在商业订单中迭代的机会；后续客户增长反过来支撑制造学习。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "纯代工业务实际启动并形成后来无厂设计公司的制造渠道；张忠谋明确把快速增长转折放在1991年前后。",
+            "numbers": [
+              {
+                "value": "1987、1990",
+                "unit": "亏损年度",
+                "source_id": "E01",
+                "interpretation": "口述记载早期亏损，不能写成从创立即高速盈利"
+              }
+            ],
+            "causal_limit": "产业制度演化与公司成长可核；本资料不能分离政策、Philips、客户生态及管理者个人各自的因果贡献。"
+          },
+          "transfer_limits": [
+            "先核实任务确实可分工，交付接口与责任可验证。",
+            "找到可覆盖固定投入、早期订单和信誉中至少两项的具体伙伴。",
+            "用重复交付证明可靠性；观察客户新进入是否真的发生，若需求未形成则缩减资本承诺。"
+          ],
+          "counterexample": {
+            "type": "within_case",
+            "content": "如果只承接IDM临时缺产能的订单，客户自有产能恢复便撤单；此段业务不能自动构成稳定市场。",
+            "source_ids": [
+              "E01"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "锚定合作提案与分工证据",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "进入下一交付",
+          "adverse": "换分工或停止",
+          "unknown": "只保留意向状态"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-design-anchor-commitments"
+    },
+    {
+      "id": "AO08",
+      "title": "David Unaipon（大卫·乌奈庞）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-design-anchor-commitments",
+      "trigger": "有技术或有条件购买意向仍可能卡在标准化、完成资金、制造与关系桥接；破局要补齐互补环节，不能把询问或意向记成成交。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "将“对方愿意考虑”拆成每项必要条件及谁能解除；制作标准/样品/资金/制造/市场的相互依赖方案。"
+      ],
+      "artifact": "条件承诺账：对方原话与出处/未达条件/责任人/成本/确认状态；不自动发信或付款。",
+      "observations": [
+        "条件是否真实满足、承诺是否升级为合同/交付；未回应和失败同样入账。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "仅据原始信函不能确定最终商业回报；需尊重原住民族遭遇的制度及资源限制。原始转录含历史歧视语言，不作为现代价值判断。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO08",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://acms.sl.nsw.gov.au/_transcript/2017/D00020/a691.html",
+          "kind": "原始专利授权转录、当事人信函、政府资助备忘录",
+          "read_scope": "州图书馆原始信函/授权文件转录已读：专利、标准化、资金与联合支持；技术说明书扫描403，权利要求未读"
+        }
+      ],
+      "mechanism": "有技术或有条件购买意向仍可能卡在标准化、完成资金、制造与关系桥接；破局要补齐互补环节，不能把询问或意向记成成交。",
+      "limits": "仅据原始信函不能确定最终商业回报；需尊重原住民族遭遇的制度及资源限制。原始转录含历史歧视语言，不作为现代价值判断。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

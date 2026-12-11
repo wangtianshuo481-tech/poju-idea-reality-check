@@ -1,0 +1,228 @@
+{
+  "version": "2026-11-30.continuous-companion-v1",
+  "checked_date": "2026-11-30",
+  "scope": "本职责相关研究与机制改编；原始论文/产品效果不等于本系统效果。",
+  "reading_levels": "逐项如实记录；selected/abstract/notes不称全文；检索命中不等于读完或已获许可。",
+  "sources": [
+    {
+      "id": "A01",
+      "type": "product",
+      "title": "WorkBuddy 技能",
+      "url": "https://cloud.tencent.com/document/product/1831/134432",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "技能启停、任务只加载所需能力、实际授权范围",
+      "limits_and_reuse": "不复制私有执行底座",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A02",
+      "type": "product",
+      "title": "WorkBuddy 自动化",
+      "url": "https://cloud.tencent.com/document/product/1831/134399",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "定时触发、运行记录、结果与通知分离",
+      "limits_and_reuse": "不把本地客户端配置当全天云端服务",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A03",
+      "type": "product",
+      "title": "WorkBuddy 项目与运行模式",
+      "url": "https://cloud.tencent.com/document/product/1831/138797",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "共同项目资料、任务上下文、本地与云端边界",
+      "limits_and_reuse": "不推定个人记忆跨所有账号共享",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A04",
+      "type": "product",
+      "title": "WorkBuddy 记忆",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Memory",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "可纠正/删除记忆、相关性提取、时效复核",
+      "limits_and_reuse": "模型摘要不升级为本人已确认事实",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A07",
+      "type": "skill_listing",
+      "title": "WorkBuddy self-improvement",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/WorkBuddy-Zero-Cost-Skill-Top-10/self-improvement",
+      "read_level": "listing_body",
+      "adopted_mechanism": "用本人明确修正更新经验，保留版本",
+      "limits_and_reuse": "存储、删除和跨设备细节需查包，不推定已支持",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A09",
+      "type": "product",
+      "title": "Oura Advisor",
+      "url": "https://support.ouraring.com/hc/en-us/articles/39512345699219-Oura-Advisor",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "风格/记忆/打扰可调；计划停止；无数据不硬报变化",
+      "limits_and_reuse": "健康领域产品机制，不能推定职业破局效果",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A10",
+      "type": "product",
+      "title": "Oura Advisor Personalized Plans",
+      "url": "https://ouraring.com/blog/personalized-plans-with-oura-advisor/",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "已有资料优先、现实日程、选择小计划、阶段复看",
+      "limits_and_reuse": "七天是该产品安排，不设为普适习惯期限",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A16",
+      "type": "technical_doc",
+      "title": "LangGraph persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "read_level": "complete_main_body",
+      "adopted_mechanism": "会话checkpoint与跨会话store分开，磁盘存储才跨重启",
+      "limits_and_reuse": "旧durable-execution网址已重定向，按当前API核接入",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A17",
+      "type": "technical_doc",
+      "title": "LangGraph interrupts",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "read_level": "selected_sections",
+      "adopted_mechanism": "同一thread续接，恢复会重跑节点，外部副作用幂等",
+      "limits_and_reuse": "不强制用户批准每个普通可逆动作",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A18",
+      "type": "technical_doc",
+      "title": "Temporal activity idempotency",
+      "url": "https://docs.temporal.io/activity-definition",
+      "read_level": "idempotency_section",
+      "adopted_mechanism": "成功未回报会重试，逻辑动作键与回执核对",
+      "limits_and_reuse": "参考代码未引入Temporal服务",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A20",
+      "type": "github_skill",
+      "title": "LangChain langchain-build-agent",
+      "url": "https://github.com/langchain-ai/langchain-skills/blob/main/skills/langchain-build-agent/SKILL.md",
+      "read_level": "complete_skill_file",
+      "adopted_mechanism": "保持现有架构；工作流/工具授权各自负责；实际路径验证",
+      "limits_and_reuse": "MIT；机制改编，无复制其安装/反馈发送指令",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A22",
+      "type": "github_skill",
+      "title": "Proactive Agent Skill",
+      "url": "https://github.com/jiyangnan/proactive-agent-skill/blob/master/SKILL.md",
+      "read_level": "complete_rendered_skill",
+      "adopted_mechanism": "触发/检测/有用报告分层",
+      "limits_and_reuse": "MIT已核；不采用自动点赞、发帖、固定频率或发现即无限通知",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A23",
+      "type": "github_code",
+      "title": "Proactive heartbeat-helper.js",
+      "url": "https://github.com/jiyangnan/proactive-agent-skill/blob/master/scripts/heartbeat-helper.js",
+      "read_level": "complete_source_file",
+      "adopted_mechanism": "检查时点与完成回执需分开；增加持久失败/未知状态",
+      "limits_and_reuse": "MIT；原同步包装不等待Promise，原任务先记检查后执行；不照搬",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A25",
+      "type": "paper",
+      "title": "ComPeer proactive peer support (UIST 2024)",
+      "url": "https://arxiv.org/html/2407.18064v2",
+      "read_level": "abstract_architecture_schedule_sections",
+      "adopted_mechanism": "按真实事件组织关怀、记忆与频率调整",
+      "limits_and_reuse": "N=24一周研究；不推定人生突破；不采用虚构亲身经历/随机消息概率",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A26",
+      "type": "paper",
+      "title": "Nahum-Shani et al. JITAI 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27663578/",
+      "read_level": "abstract_only_fulltext_blocked",
+      "adopted_mechanism": "根据动态需要、可接受性和支持量设计介入",
+      "limits_and_reuse": "健康理论迁移为工程假设，全文后续验证码，未称通读",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A27",
+      "type": "paper",
+      "title": "Nahum-Shani & Murphy JITAI 2026 review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40939059/",
+      "read_level": "indexed_abstract_only",
+      "adopted_mechanism": "需要最大时未必有精力参与，支持要考虑接受能力",
+      "limits_and_reuse": "正文未读，不用其推定本产品效应",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A29",
+      "type": "paper",
+      "title": "Harkin et al. Progress monitoring meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26479070/",
+      "read_level": "indexed_abstract_only",
+      "adopted_mechanism": "保存真实观察并按约定目标复看",
+      "limits_and_reuse": "研究平均效应不当个体成功率；正文访问不稳定",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A37",
+      "type": "patent",
+      "title": "US20240242591A1 contextual wearable utility",
+      "url": "https://patents.google.com/patent/US20240242591A1/en",
+      "read_level": "description_selected_and_claims_1_9",
+      "adopted_mechanism": "场景、短界面、通知动作和设备接续的对照",
+      "limits_and_reuse": "仅技术对照，无实施许可或自由实施意见；已出现后续授权版本",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A38",
+      "type": "patent",
+      "title": "US10576330B2 customized notifications",
+      "url": "https://patents.google.com/patent/US10576330B2/en",
+      "read_level": "claims_1_20",
+      "adopted_mechanism": "提醒时窗、活动条件与用户配置数量的对照",
+      "limits_and_reuse": "专利阅读不等于可直接实施；未做专利族/地域完整分析",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    },
+    {
+      "id": "A39",
+      "type": "patent",
+      "title": "US20200065682A1 behavior coaching framework",
+      "url": "https://patents.google.com/patent/US20200065682A1/en",
+      "read_level": "claims_1_4_description_selected",
+      "adopted_mechanism": "信息/鼓励/成就内容与渠道分开的对照",
+      "limits_and_reuse": "不从传感器自动推断心理阶段；无实施授权",
+      "adopted": true,
+      "method": "Original project-specific procedures and stdlib reference implementation; no proprietary code copied"
+    }
+  ]
+}

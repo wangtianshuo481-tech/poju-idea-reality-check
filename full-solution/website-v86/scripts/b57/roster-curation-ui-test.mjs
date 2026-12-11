@@ -1,0 +1,49 @@
+// Actual roster components and mutation hook in a synthetic hook/storage/transport harness. Not a browser.
+import '../b34/ts-hooks.mjs';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import ts from 'typescript';
+const logic=await import('../../lib/unified/roster-curation.ts');
+let checks=0;const plain=v=>JSON.parse(JSON.stringify(v)),eq=(a,b,m)=>{assert.deepEqual(plain(a),plain(b),m);checks++;},ok=(v,m)=>{assert.ok(v,m);checks++;};
+const flush=()=>new Promise(resolve=>setImmediate(resolve));
+const text=n=>n==null?'':typeof n!=='object'?String(n):Array.isArray(n)?n.map(text).join(''):text(n.props?.children);
+const nodes=(n,p)=>!n||typeof n!=='object'?[]:Array.isArray(n)?n.flatMap(x=>nodes(x,p)):[...(p(n)?[n]:[]),...nodes(n.props?.children,p)];
+function harness({storage=new Map(),scope='teacher-a:real',caller=async()=>({teacherReview:{field:null,comment:'Returned',returnedAt:'2026-11-18T00:00:00Z'}}),dataFor=()=>null,errorFor=()=>null}={}){
+ const values=[],refs=[],slots=[],effects=[],cache=new Map(),calls=[],paths=[];let si=0,ri=0,ei=0,tree,id=0;
+ const jsx=(type,props)=>({type,props:props??{}}),Stub=function Stub(){};
+ const react={useState(initial){const i=si++;if(!(i in values))values[i]=typeof initial==='function'?initial():initial;return[values[i],v=>values[i]=typeof v==='function'?v(values[i]):v];},useRef(initial){return refs[ri++]??=({current:initial});},useId:()=>String(++id),useEffect(fn,deps){const i=ei++,old=slots[i];if(!old||deps.some((v,j)=>!Object.is(v,old.deps[j])))effects.push({i,fn,deps});}};
+ const context=vm.createContext({crypto,Map,Set,Date,JSON,Promise,TextEncoder,URLSearchParams,window:{addEventListener(){},removeEventListener(){}},localStorage:{getItem:key=>storage.get(key)??null,setItem:(key,value)=>storage.set(key,value),removeItem:key=>storage.delete(key)}});
+ const load=file=>{if(cache.has(file))return cache.get(file);const module={exports:{}};cache.set(file,module.exports);
+  const source=readFileSync(new URL('../../components/unified/'+file,import.meta.url),'utf8');const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true}}).outputText;
+  const require=name=>{if(name==='react')return react;if(name==='react/jsx-runtime')return{jsx,jsxs:jsx};if(name.endsWith('poju-i18n'))return{t:(key,vars={})=>key.replace(/\{(\w+)\}/g,(_,n)=>String(vars[n]??'{'+n+'}')),tx:s=>s,fmtNum:n=>String(n)};
+   if(name.endsWith('u-api'))return{localDraftScope:(kind,key)=>scope+':'+kind+':'+key,newKey:()=>crypto.randomUUID(),async u(method,path,body,opts){const call={method,path,body:structuredClone(body),opts};calls.push(call);return caller(call);},useU(path){paths.push(path);return{data:path===null?null:dataFor(path),error:errorFor(path),loading:false,reload:async()=>{}};}};
+   if(name.endsWith('roster-curation'))return logic;if(name.endsWith('u-shelf-write'))return load('u-shelf-write.ts');if(name.endsWith('u-studio-guide'))return{TeacherHandInList:Stub};if(name.endsWith('u-kit'))return{DemoBanner:Stub,ErrorBox:Stub,Empty:Stub,Loading:Stub,When:Stub};if(name.endsWith('.css'))return{};throw Error('Unexpected import '+name);};
+  vm.runInContext('(function(require,module,exports){'+compiled+'\n})',context)(require,module,module.exports);cache.set(file,module.exports);return module.exports;};
+ const api=load('u-roster-curation.tsx'),find=p=>{const n=nodes(tree,p)[0];assert.ok(n,'Expected control');return n;};
+ return{storage,calls,paths,render(name,props){si=ri=ei=0;effects.length=0;tree=api[name](props);for(const {i,fn,deps}of effects){slots[i]?.cleanup?.();slots[i]={deps,cleanup:fn()};}return tree;},find,all:p=>nodes(tree,p),button:label=>find(n=>n.type==='button'&&text(n)===label),get text(){return text(tree);}};
+}
+const scope={id:'synthetic-scope',schoolCode:'F115110105046',schoolName:'Original school name',unit:'Original scope',kind:'faculty',source:{title:'Original source',url:'https://www.niigata-u.ac.jp/synthetic',checkedOn:'2026-11-18'},expected:1,entries:[{name:'Original <script>name</script>',role:'教授',url:'https://www.niigata-u.ac.jp/synthetic/person',refId:'ref-original',match:'new'}]};
+const input=logic.rosterInputFromScope(scope),report={input,school:{code:scope.schoolCode,name:scope.schoolName,site:'https://www.niigata-u.ac.jp/'},hash:'a'.repeat(64),lines:[{key:'1',name:input.rows[0].name,status:'add',refId:'ref-original',reason:'new',candidates:[]}],counts:{listed:1,add:1,link:0,skip:0,resolve:0,available:1,missing:0},absent:[],priorScope:null,existingBatch:null};
+const context={scopes:[scope],batches:[]},result={batch:{id:'batch-original',state:'finished',at:'2026-11-18T10:00:00Z',schoolCode:scope.schoolCode,schoolName:scope.schoolName,unit:scope.unit,source:scope.source,added:1,linked:0,skipped:0,listed:1,kind:'faculty'}};
+function setup(options={}){const h=harness({dataFor:path=>path==='/ref/rosters'?context:null,caller:async call=>call.path.endsWith('/preview')?structuredClone(report):structuredClone(result),...options}),render=()=>h.render('RosterCuration',{});render();h.find(n=>n.type==='select'&&n.props.value==='').props.onChange({target:{value:scope.id}});render();return{h,render};}
+async function checked(h,render){await h.button('预览查重与缺项').props.onClick();await flush();render();h.find(n=>n.type==='input'&&n.props.type==='checkbox').props.onChange({target:{checked:true}});h.find(n=>n.type==='textarea'&&n.props.maxLength===1000).props.onChange({target:{value:'I checked the exact original source list.'}});render();}
+{
+ const {h,render}=setup();ok(!h.button('预览查重与缺项').props.disabled,'loaded official scope is ready for explicit preview');eq(h.calls.length,0,'loading a source list performs no write or automatic preview');await checked(h,render);ok(!h.button('确认入库这份名单').props.disabled,'checked preview and statement enable publication');const button=h.button('确认入库这份名单');button.props.onClick();button.props.onClick();await flush();render();eq(h.calls.filter(call=>call.path.endsWith('/publish')).length,1,'double-click dispatches only one operation');const request=h.calls.find(call=>call.path.endsWith('/publish'));eq(request.body.input,input,'publication binds exact preview source and identities');eq(request.body.previewHash,report.hash,'publication binds exact preview fingerprint');ok(request.opts.idem,'publication keeps operation identity');ok(h.text.includes('名单已入库'),'confirmed receipt is shown');eq(h.storage.size,0,'confirmed result clears the pending request');
+}
+{
+ const {h,render}=setup();await checked(h,render);h.find(n=>typeof n.type==='function'&&n.type.name==='RosterPreview').props.onRow('1',{decision:'skip'});render();ok(h.text.includes('名单或处理方式已修改，请重新预览。'),'per-row decision invalidates old approval');eq(h.all(n=>n.type==='button'&&text(n)==='确认入库这份名单').length,0,'stale preview cannot publish');h.button('预览查重与缺项').props.onClick();await flush();eq(h.calls.at(-1).body.rows[0].decision,'skip','next preview receives the edited decision');
+}
+{
+ const storage=new Map(),{h,render}=setup({storage,caller:async call=>{if(call.path.endsWith('/preview'))return structuredClone(report);throw Object.assign(Error('Lost acknowledgement'),{code:'NETWORK',next:''});}});await checked(h,render);h.button('确认入库这份名单').props.onClick();await flush();render();ok(h.text.includes('确认上次目录操作结果'),'uncertain publication exposes recovery');const original=structuredClone(h.calls.at(-1)),keys=[...storage.keys()];eq(keys.length,1,'only exact uncertain operation is stored');ok(h.button('预览查重与缺项').props.disabled,'unknown result freezes dependent edits');
+ const resumed=harness({storage,dataFor:()=>null,caller:async()=>structuredClone(result)});resumed.render('RosterCuration',{});resumed.button('确认上次目录操作结果').props.onClick();await flush();resumed.render('RosterCuration',{});eq(resumed.calls[0],original,'recovery with missing current source resends original key/body/path only');eq(storage.size,0,'successful recovery clears uncertainty');ok(resumed.text.includes('名单已入库'),'recovery shows exact receipt');
+ const other=harness({storage:new Map([[keys[0],JSON.stringify({method:'POST',path:'/ref/rosters/publish',body:original.body,key:original.opts.idem,at:Date.now()})]]),scope:'different-curator:real'});other.render('RosterCuration',{});eq(other.all(n=>n.type==='button'&&text(n)==='确认上次目录操作结果').length,0,'another account cannot recover this curator operation');
+}
+{
+ const {h,render}=setup();h.find(n=>n.type==='textarea'&&n.props.maxLength===512000).props.onChange({target:{value:'wrong,role\nA,Professor'}});render();h.button('读取粘贴的名单').props.onClick();render();ok(h.text.includes('名单文件无法读取'),'invalid imported table is clearly reported');eq(h.calls.length,0,'bad CSV never dispatches a preview or write');
+ h.find(n=>n.type==='textarea'&&n.props.maxLength===512000).props.onChange({target:{value:'name,role,unit,url\nNew person,Professor,Unit,https://www.niigata-u.ac.jp/person'}});render();h.button('读取粘贴的名单').props.onClick();render();h.button('预览查重与缺项').props.onClick();await flush();eq(h.calls[0].body.rows[0].name,'New person','pasted file content reaches real preview request');
+}
+{
+ const h=harness();h.render('RosterPreview',{report:{...report,lines:[{...report.lines[0],status:'resolve',reason:'ambiguous',candidates:[{id:'old',name:'Original original',unit:'Original unit',role:'Professor',rev:1,url:'https://www.niigata-u.ac.jp/p'}]}]},disabled:false,onRow(){}});ok(h.text.includes('可能是已有记录，请核对后选择关联。'),'ambiguous identity has explicit resolution text');ok(h.all(n=>n.type==='option'&&n.props.value==='link:old').length,'old candidate is selectable by exact ID');
+}
+console.log(JSON.stringify({passed:true,checks,browserAutomation:false,realProviderCalls:0,networkRequests:0,productionWrites:0}));
