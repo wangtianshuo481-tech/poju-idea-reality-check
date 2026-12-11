@@ -1,0 +1,141 @@
+{
+  "version": "2026-11-29.action-precision-v1",
+  "method": "poju-review-score-profiles",
+  "gap_ids": [
+    "EVAL"
+  ],
+  "sources": [
+    {
+      "id": "ACTION-11",
+      "title": "Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”",
+      "url": "https://doi.org/10.1177/0",
+      "reading_scope": "excerpt",
+      "source_type": "original_preregistered_randomized_replication",
+      "status": "retained_counter_evidence",
+      "doi": "10.1177/0",
+      "gap_ids": [
+        "WAIT",
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "时间规则用于协调和保护真实选择窗口：真实外部截止日优先，其次接收方已核处理周期，再由本人选择复看点。无依据时不把一周、两周或固定均匀截止日说成科学最佳。"
+    },
+    {
+      "id": "ACTION-12",
+      "title": "Retraction: Procrastination, Deadlines, and Performance: Self-Control by Precommitment",
+      "url": "https://doi.org/10.1177/0",
+      "reading_scope": "body",
+      "source_type": "publisher_retraction_notice",
+      "status": "excluded_original_2002_efficacy_claim",
+      "doi": "10.1177/0",
+      "gap_ids": [
+        "HIST",
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "exclusion_and_counterevidence",
+      "adaptation": "不得再用原2002论文证明自定截止日或外定均匀截止日的效果；若已有来源文件引用，标撤稿并停止作为效果依据，保留可独立成立的协调用途。"
+    },
+    {
+      "id": "GH01",
+      "title": "Anthropic skill-creator 的评估与基准诊断",
+      "url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/agents/analyzer.md",
+      "reading_scope": "analyzer.md 全文，重点 Analyzing Benchmark Results；补读 grader.md 第1–99行、comparator.md 全文、SKILL.md 的 baseline/held-out/iteration 流程。",
+      "type": "github_source",
+      "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "blob_sha": "14e41d6068635f4dd3fb878fd1626312395dda63",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/LICENSE.txt",
+      "limitations": [
+        "原 comparator 偏向少打平；Poju 应允许实质平手、证据不足与分歧，不强造赢家。",
+        "未证明自动分数等于真实长期成效；本来源不是心理/行为干预效果证据。"
+      ],
+      "gap_ids": [
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "把现有满分回归题与区分能力的难题分开；对每条扣分保存输出证据及根因；旧技能与新技能使用同一题和同一可见材料；先按固定规则盲评，再按源记录复核事实。"
+    },
+    {
+      "id": "GH12",
+      "title": "OpenEvals LLM judge：结构化分数和标注样例注入",
+      "url": "https://github.com/langchain-ai/openevals/blob/20e764dc5a341744c1894ae676d0dd7da03311ad/python/openevals/llm.py",
+      "reading_scope": "python/openevals/llm.py 第37–128行、第156–325行；未执行外部模型调用。",
+      "type": "github_source",
+      "sha": "20e764dc5a341744c1894ae676d0dd7da03311ad",
+      "blob_sha": "edcd99f7853af781ac6c5ed9a8c89eac1187fc9d",
+      "license": "MIT",
+      "license_url": "https://github.com/langchain-ai/openevals/blob/20e764dc5a341744c1894ae676d0dd7da03311ad/LICENSE",
+      "limitations": [
+        "结构化分数、few-shot或另一LLM评分本身不证明校准完成；需要人工锚点/留出检查。",
+        "不收集隐藏推理；仅保存简短可审计证据和评分理由。"
+      ],
+      "gap_ids": [
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "固定评分尺度和少量经人复核的锚点，记录判据、证据摘录、结论与不确定性；用独立留出题检查与人工判定的一致性，并抽查A/B交换顺序造成的变化。"
+    },
+    {
+      "id": "DOC01",
+      "title": "Anthropic: Demystifying evals for AI agents",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "reading_scope": "Definitions; grader types; capability vs regression; balanced problem sets; grader design; saturation (including lines171–175,293–325).",
+      "type": "official_technical_document",
+      "sha": null,
+      "license": "No content-reuse license verified",
+      "license_url": null,
+      "limitations": "官方工程实践参考，不是Poju干预有效性证据。",
+      "gap_ids": [
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "保留高通过率题作回归保护，新增真实失败和反例题测区分能力；对模型评分用人工锚点复核，不把过程字段齐全当成结果有效。"
+    },
+    {
+      "id": "DOC02",
+      "title": "OpenAI: Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "reading_scope": "Evaluation design, evaluator types, bias and human agreement (especially lines1190–1225), contextual complexity including long conversations and circular handoffs.",
+      "type": "official_technical_document",
+      "sha": null,
+      "license": "No content-reuse license verified",
+      "license_url": null,
+      "limitations": "本研究不照搬页面里推荐的具体模型名或把它当已完成校准。",
+      "gap_ids": [
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "随机化并盲化A/B，检查交换顺序、长短偏好和与人工标注的一致性；路线选择与真实交接另设题，不仅评价最终文风。"
+    },
+    {
+      "id": "BOUND-02",
+      "title": "NIST AI 600-1 Generative Artificial Intelligence Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "reading_scope": "selected risk/governance sections GV-1.3-004 and GV-1.3-006, not full document",
+      "type": "official_risk_framework",
+      "limits": "Voluntary framework, not evidence of coaching efficacy or a universal law.",
+      "gap_ids": [
+        "HARM",
+        "SAFE",
+        "EVAL"
+      ],
+      "implementation": "Project-authored procedure/tool; upstream mechanism reference, no upstream substantive code copied",
+      "evidence_of_poju_effect": false,
+      "adopted_as": "bounded_method_design_reference",
+      "adaptation": "Treat ongoing harmful activity as a stop-and-redirect condition, preserving legitimate non-harmful support."
+    }
+  ],
+  "notice": "Selected text/abstract/transcript scope retained. Sources do not validate Poju efficacy; no universal wait interval or automatic extra tasks."
+}

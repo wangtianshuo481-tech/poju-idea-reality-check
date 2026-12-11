@@ -1,0 +1,162 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B03",
+  "sources": [
+    {
+      "id": "E07",
+      "title": "Eby等，2008：跨领域导师关系元分析",
+      "url": "https://digitalcommons.usf.edu/psy_facpub/23/",
+      "kind": "研究",
+      "gaps": [
+        "B03"
+      ],
+      "reading_scope": "作者机构摘要的研究目的与领域范围；未读效应表",
+      "finding": "青年、学术和工作导师关系需要区分，不是一个统一干预。",
+      "proposed_use": "先定义具体支持任务与关系条件，再找合适的人；分别记录得到的反馈和实际帮助。",
+      "limits": "本轮摘要选段不足以给出准确效果量；导师选择与受助者差异也需要考虑。",
+      "retrieval_keys": [
+        "read_support_full",
+        "read_results_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E08",
+      "title": "Edmondson，1999：团队心理安全与学习行为",
+      "url": "https://journals.sagepub.com/doi/10.2307/2666999",
+      "kind": "研究",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "原刊检索摘要；未取得全文评审",
+      "finding": "团队心理安全与学习行为有关，研究基于组织团队的现场数据。",
+      "proposed_use": "把是否能安全提出问题、是否可获得支持，列为沟通路径的条件。",
+      "limits": "关联研究不保证发声安全；不能由AI判断某个雇主不会报复。",
+      "retrieval_keys": [
+        "papers_states"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E09",
+      "title": "Frazier等，2017：心理安全的元分析与扩展",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/peps.12183",
+      "kind": "研究",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "出版社摘要，正文与效应表未审读",
+      "finding": "研究聚合不同层次样本，并考察研究设计和国家文化等条件。",
+      "proposed_use": "把组织层面的气氛和某一次个人沟通的具体后果分开；保留环境与权力变量。",
+      "limits": "不能从总体相关直接推导某用户应该正面交涉。",
+      "retrieval_keys": [
+        "read_research_abstracts"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P11",
+      "title": "Focusmate：真人共同工作与可选安静模式",
+      "url": "https://www.focusmate.com/faq/",
+      "kind": "产品",
+      "gaps": [
+        "C01",
+        "B03",
+        "D04"
+      ],
+      "reading_scope": "官方FAQ关于工作方式、安静模式、隐私和规范的选段",
+      "finding": "以约定时段开始、各自做事、最后简短反馈组织支持。",
+      "proposed_use": "作为用户自愿选择的一种真人支持形式，提供退出和其他方式。",
+      "limits": "摄像头和陌生人不适合所有人；没有由本轮资料建立对破局的因果效果。页面出现服务异常提示，不据此保证即时可用。",
+      "retrieval_keys": [
+        "read_practice_actions"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P12",
+      "title": "Acas：工作问题的非正式、正式及支持渠道",
+      "url": "https://www.acas.org.uk/how-to-raise-a-problem-at-work",
+      "kind": "公共指导",
+      "gaps": [
+        "B04",
+        "B03"
+      ],
+      "reading_scope": "官方指南关于政策、严重问题、正式渠道与支持的选段",
+      "finding": "处理路径可包括非正式沟通、正式申诉和代表支持。",
+      "proposed_use": "先考虑安全、权力和现行制度，再准备事实材料与沟通方式。",
+      "limits": "英国劳动场景；其他国家程序、期限与权利必须另核。不能保证避免不利后果。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G16",
+      "title": "fatihguner/foreman · mentoring-and-coaching",
+      "url": "https://github.com/fatihguner/foreman/blob/0700130bac7f054647873f98a8ad42f6a15f8316/plugins/foreman/skills/mentoring-and-coaching/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B03",
+        "B04"
+      ],
+      "reading_scope": "职责、关系规则与导师框架前段选读；16976字符主文未全文审读；根LICENSE",
+      "finding": "明确支持范围、节奏、冲突处理和导师权力滥用。",
+      "proposed_use": "补双方可接受的支持约定、退出、替代支持者和反馈用途。",
+      "limits": "MIT；“先证明值得培养”等筛选视角不宜用于处境困难的用户；上游书文与第三方内容另有权利。",
+      "retrieval_keys": [
+        "skill_mentoring"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "3c9f35f65f7300946f0ed341e8c68fb4df63f3a1",
+      "source_characters": 16976,
+      "license_url": "https://github.com/fatihguner/foreman/blob/0700130bac7f054647873f98a8ad42f6a15f8316/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "部分核读；保留关系边界",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V06",
+      "title": "Herminia Ibarra：原作者播客与访谈目录",
+      "url": "https://herminiaibarra.com/audio/",
+      "kind": "采访目录",
+      "gaps": [
+        "C02",
+        "B03",
+        "B07"
+      ],
+      "reading_scope": "原作者目录和各节目简介；未逐集听读",
+      "finding": "汇集职业身份转变、外部体验和领导者发展的访谈。",
+      "proposed_use": "从目录选择与真实尝试、过渡关系相关的节目，原理论见BASE:N04—N06。",
+      "limits": "目录不算已读几十场采访，也不将重复讲同一研究算多项证据。",
+      "retrieval_keys": [
+        "read_media_detail"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-map-stakeholders",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F18",
+      "title": "找能连接缺口的中介而非泛泛联系人",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-map-stakeholders",
+      "trigger": "资源/知识/供给隔在不同网络",
+      "inputs": [
+        "具体缺口",
+        "双方需求",
+        "中介实际职责"
+      ],
+      "preconditions": [
+        {
+          "condition": "存在合法愿意连接的参与方",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "按缺口定位足够相关的人/组织",
+        "减少双方理解和验证成本",
+        "交短而完整的介绍/共同验证包并追实际结果"
+      ],
+      "artifact": "连接请求与核验材料",
+      "observations": [
+        "形成真实对接或明确可用条件"
+      ],
+      "branches": {
+        "supportive": "确认下一责任和标准",
+        "adverse": "换对象/渠道",
+        "unknown": "不把联系人名字算资源"
+      },
+      "stop_conditions": [
+        "模拟专家被当真人回应"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F18",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.researchgate.net/publication/26549439_Cataract_surgery_at_Aravind_Eye_Hospitals_1988-2008",
+          "kind": "primary",
+          "read_scope": "已读作者/机构、开头和L421–525；进口镜片限制、1992成立Aurolab、最初售价及合作基金会"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-11",
+          "original_bottleneck": "医院已有手术服务，但进口人工晶体昂贵，限制了免费或低价植入；拥有资金也不意味着能买到制造诀窍。",
+          "original_action": [
+            "把免费服务难以升级的问题拆到人工晶体这一具体成本瓶颈。",
+            "通过Seva、Combat Blindness等伙伴寻找愿意转移制造诀窍的小型企业，而非继续只求大厂降价。",
+            "成立独立非营利制造机构Aurolab，将技术转移、当地生产和医院采购连接。",
+            "通过批量生产与外部公益渠道扩大销售，摊薄成本；同时承认手术培训与流程仍须补齐。"
+          ],
+          "intermediate_change": [
+            "医院不再完全依赖原进口晶体定价。",
+            "制造侧有初始用户，非营利伙伴提供技术来源和对外需求通道。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "Aravind从业者原文记录1992年建立Aurolab并生产低价晶体；WHO案例对技术提供方转换作出补充。",
+            "numbers": [
+              {
+                "value": "约100美元（1980年代中期进口）与10美元（Aurolab最初售价）",
+                "unit": "每枚人工晶体",
+                "source_id": "E23",
+                "interpretation": "不同时点的原文价格，不能据此计算严格同期降价率；也不能与制造成本混算"
+              }
+            ],
+            "causal_limit": "明确核到的是供给与价格障碍变化，不把地区失明率下降或所有患者效果归为Aurolab单独造成。"
+          },
+          "transfer_limits": [
+            "量化关键输入占服务成本/供给的比例，确认它是当前约束。",
+            "为技术、质量法规、设备维护和持续需求找责任主体；先做小批合格交付。",
+            "用实际可及、质量、总成本及服务使用验证，避免以国产或低价本身作终点。"
+          ],
+          "counterexample": {
+            "type": "within_case_access_barrier",
+            "content": "有建厂资金但没有技术准入时无法生产；关键转折是公益伙伴找到愿合作的小公司，而非资金本身。",
+            "source_ids": [
+              "E24"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "连接请求与核验材料",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "确认下一责任和标准",
+          "adverse": "换对象/渠道",
+          "unknown": "不把联系人名字算资源"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-map-stakeholders"
+    },
+    {
+      "id": "M05",
+      "title": "《中国社会各阶级的分析》——从立场转向利益与资源位置",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-map-stakeholders",
+      "trigger": "联系到支持者但其无决定权时，仍要找到真实受理者或正式渠道。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "民用迁移只提取“谁承担成本、谁受益、谁有权改变条件”，不把现实人物按职业或阶层固定为敌友。"
+      ],
+      "artifact": "相关方—实际权限—利益—顾虑—可协商条件表。",
+      "observations": [
+        "联系到支持者但其无决定权时，仍要找到真实受理者或正式渠道。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "群体位置不能代替个人意愿；合作必须自愿，未确认不写入承诺。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M05",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "依据经济位置分析不同群体的态度与相互关系。[中文转录](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19251201.htm)，正文相关分析已读；版本日期差异见上。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "U02",
+      "title": "知情位置与权限分开",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-map-stakeholders",
+      "trigger": "需要外部信息/许可；当前流程、角色",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "将亲历者、专业解释者、规则发布者、批准者、真实买方分开；交有界问题和来源"
+      ],
+      "artifact": "将亲历者、专业解释者、规则发布者、批准者、真实买方分开；交有界问题和来源",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "教授赞同不等于单位批准；模拟回复不记真人答复"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U02",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "map-stakeholders、verify-evidence",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    }
+  ]
+}

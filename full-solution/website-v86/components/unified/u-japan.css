@@ -1,0 +1,127 @@
+/* 2026-11-16: 学生主入口, 准备日本升学, 用我的材料开始. Phone width first; nothing wider than the page. */
+.uj-actions h2{font-size:18px;margin:0 0 10px}
+.uj-action-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.uj-action{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px;border:1px solid var(--ug-line,#D9E0EB);border-radius:12px;background:var(--surface,#fff);cursor:pointer;min-height:44px;font:inherit;color:inherit}
+.uj-action:hover,.uj-action:focus-visible{border-color:var(--ug-accent,#5B4FE0);outline:none;box-shadow:0 0 0 2px rgba(91,79,224,.18)}
+.uj-action b{font-size:16px}
+.uj-action span{font-size:13px;color:var(--muted,#5B6578)}
+.uj-page{max-width:980px}
+.uj-page h1{margin-bottom:6px}
+.uj-coverage{margin:6px 0}
+.uj-cover{margin:6px 0 10px}
+.uj-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.uj-tabs button{min-height:40px;padding:6px 14px;border:1px solid var(--ug-line,#D9E0EB);border-radius:20px;background:var(--surface,#fff);font:inherit;cursor:pointer}
+.uj-tabs button.is-on{background:var(--ug-accent,#5B4FE0);border-color:var(--ug-accent,#5B4FE0);color:#fff}
+.uj-search{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));align-items:end;margin-bottom:8px}
+.uj-search .uj-q{grid-column:1/-1}
+.uj-search .ug-trial-actions{grid-column:1/-1;margin:0}
+.uj-search input,.uj-search select{width:100%;box-sizing:border-box}
+.uj-search .uj-school-scope{grid-column:1/-1;display:flex;align-items:center;gap:8px;min-height:44px}
+.uj-search .uj-school-scope input{width:auto}
+.uj-basket{position:sticky;top:0;z-index:3;margin:8px 0;padding:10px 12px;border:1px solid var(--ug-accent,#5B4FE0);border-radius:10px;background:#F7F6FF}
+.uj-basket p{margin:4px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.uj-results{list-style:none;padding:0;margin:8px 0;display:grid;gap:10px}
+.uj-item{border:1px solid var(--ug-line,#D9E0EB);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere}
+.uj-item p{margin:4px 0}
+.uj-name b{font-size:16px}
+.uj-index-identity,.uj-index-actions,.uj-kind-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px}
+.uj-index-kind{border-color:var(--ug-line,#D9E0EB);font-weight:650}
+.uj-index-actions button,.uj-record-detail summary{min-height:40px}
+.uj-record-detail{margin:6px 0 0;border-top:1px solid var(--ug-line,#D9E0EB)}
+.uj-record-detail summary{box-sizing:border-box;padding:9px 2px;cursor:pointer;color:var(--accent,#4338CA)}
+.uj-record-proof{padding:0 4px 8px;overflow-wrap:anywhere}
+.uj-record-sources,.uj-related>ul{padding-inline-start:20px;margin:4px 0 8px}
+.uj-record-sources a{display:inline-block;padding-block:6px}
+.uj-related{margin-top:8px}
+.uj-legacy{margin:6px 0;padding:6px 10px;border-left:3px solid #C77700;background:#FFF7E8;border-radius:0 6px 6px 0;font-size:14px}
+.uj-bring{margin:10px 0}
+.uj-grid2{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.uj-grid2 input{width:100%;box-sizing:border-box}
+.uj-preview{margin-top:10px;padding-top:10px;border-top:1px solid var(--ug-line,#D9E0EB);overflow-wrap:anywhere}
+.uj-preview h3{margin:0 0 6px;font-size:17px}
+.uj-preview h4{margin:10px 0 4px;font-size:14px}
+.uj-preview ul,.uj-preview ol{padding-left:18px;margin:4px 0}
+.uj-method span b{margin-right:4px}
+.uj-method-detail{margin:8px 0}
+@media (max-width:767px){
+ .uj-page{padding-left:16px;padding-right:16px}
+ .uj-action-grid{grid-template-columns:1fr}
+}
+/* 续五 (2026-11-16): 准备日本升学 on one page; 接着上次的作品; 老师给你的练习; 核对状态. Phone width first. */
+.uj-action small{font-size:12px;color:var(--ug-accent,#5B4FE0)}
+.uj-stages{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:8px 0 12px;counter-reset:st}
+.uj-stages li{counter-increment:st;padding:4px 10px;border:1px solid var(--ug-line,#D9E0EB);border-radius:16px;font-size:13px;color:var(--muted,#5B6578);background:var(--surface,#fff)}
+.uj-stages li::before{content:counter(st) '. '}
+.uj-stages li.is-done{border-color:#9DB8A6;color:#2F6B45;background:#F1F8F3}
+.uj-stages li.is-now{border-color:var(--ug-accent,#5B4FE0);color:#fff;background:var(--ug-accent,#5B4FE0)}
+.uj-stage{margin:10px 0;overflow-wrap:anywhere}
+.uj-stage h2{font-size:18px;margin:0 0 8px}
+.uj-chosen{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}
+.uj-chip{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;max-width:100%}
+.uj-chip small{white-space:normal;overflow-wrap:anywhere}
+#uj-plan,#uj-checks,#uj-s5,#uj-plan .ug-submit > h3,#uj-plan .ug-instr{scroll-margin-top:116px}
+.uj-chosen-detail{margin:6px 0}
+.uj-task-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.uj-task{display:flex;gap:8px;align-items:flex-start;padding:12px;border:1px solid var(--ug-line,#D9E0EB);border-radius:12px;cursor:pointer;background:var(--surface,#fff)}
+.uj-task.is-on{border-color:var(--ug-accent,#5B4FE0);box-shadow:0 0 0 2px rgba(91,79,224,.18)}
+.uj-task.is-off{opacity:.65;cursor:not-allowed}
+.uj-task span{display:flex;flex-direction:column;gap:3px;min-width:0}
+.uj-task small{font-size:12px}
+.uj-task input{margin-top:4px;flex:none}
+.uj-cont-list{list-style:none;padding:0;margin:6px 0;display:grid;gap:8px}
+.uj-cont{display:flex;flex-direction:column;gap:2px;width:100%;text-align:left;padding:10px 12px;border:1px solid var(--ug-line,#D9E0EB);border-radius:10px;background:var(--surface,#fff);font:inherit;color:inherit;cursor:pointer;min-height:44px}
+.uj-cont:hover,.uj-cont:focus-visible{border-color:var(--ug-accent,#5B4FE0);outline:none}
+.uj-continue h2,.uj-shared h2{font-size:18px;margin:0 0 8px}
+.uj-practice{border-top:1px solid var(--ug-line,#D9E0EB);padding-top:8px;margin-top:8px;overflow-wrap:anywhere}
+.uj-practice:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.uj-practice-kv dd{margin-left:0}
+.uj-skill{margin:6px 0 4px;padding:8px 10px;border-left:3px solid var(--ug-line,#D9E0EB);background:#FAFBFD;border-radius:0 8px 8px 0;overflow-wrap:anywhere}
+.uj-skill ul,.uj-skill ol{padding-left:18px;margin:4px 0}
+.uj-skill code{font-size:12px;word-break:break-all}
+.uj-pending{color:#8A5A00}
+.uj-pager{display:flex;gap:8px;flex-wrap:wrap}
+.uj-mats{margin:8px 0}
+.uj-mats select{width:100%;box-sizing:border-box}
+.uj-add{margin:6px 0}
+.uj-target p{margin:4px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ug-embedded{padding:0;margin:0;max-width:none}
+.ug-checkstat{margin:8px 0;padding:8px 10px;border:1px solid #E7D7AE;background:#FFFBEF;border-radius:8px;overflow-wrap:anywhere}
+.ug-checkstat p{margin:0 0 4px}
+.ug-checkstat ul{margin:4px 0;padding-left:18px}
+.uj-outreach-entry{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 12px;padding:12px;border:1px solid var(--ug-line,#D9E0EB);border-radius:10px}
+.uj-outreach-entry p{margin:0;flex:1 1 260px;color:var(--muted,#5B6578)}
+.uj-original textarea{width:100%;box-sizing:border-box}
+.uj-kept-original{white-space:pre-wrap;overflow-wrap:anywhere}
+.uj-linked-practice summary{cursor:pointer;font-weight:650}
+.uj-linked-practice ul{list-style:none;padding:0;margin:8px 0 0}
+.uj-linked-practice li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--ug-line,#D9E0EB)}
+.uj-linked-practice li button{flex:none}
+.uj-practice-dialog{box-sizing:border-box;width:min(1040px,calc(100% - 32px));max-width:none;max-height:calc(100% - 32px);padding:0;border:1px solid var(--ug-line,#D9E0EB);border-radius:16px;background:var(--surface,#fff);color:var(--ink,#172033);box-shadow:0 20px 80px #17203338;overflow:hidden}
+.uj-practice-dialog[open]{display:flex;flex-direction:column}
+.uj-practice-dialog::backdrop{background:#17203359}
+.uj-practice-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 20px;border-bottom:1px solid var(--ug-line,#D9E0EB)}
+.uj-work .uj-practice-header h2{margin:0;color:inherit;font-size:17px}
+.uj-practice-body{min-height:0;padding:16px 20px;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+.uj-practice-body .ul-embedded{padding:0}
+.uj-note-kv{margin:6px 0 10px}
+.uj-practice-return{padding-bottom:0!important;margin-bottom:0}
+@media (max-width:767px){
+ .uj-task-grid{grid-template-columns:1fr}
+ .uj-stages li{font-size:12px;padding:3px 8px}
+ .uj-practice-dialog{width:calc(100% - 16px);max-height:calc(100% - 16px)}
+ .uj-practice-header,.uj-practice-body{padding-left:12px;padding-right:12px}
+}
+.uj-school-context{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:12px 0;padding:12px 14px;border:1px solid var(--pj-border,#dce0ed);border-radius:10px;background:var(--pj-card,#fff)}
+.uj-school-context strong{min-width:0;overflow-wrap:anywhere;font-size:.94rem}
+.uj-school-context>*{max-width:100%}
+.uj-school-context .pj-btn,.uj-empty-actions .pj-btn{min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:start;padding-top:8px;padding-bottom:8px}
+.uj-query-school{margin:10px 0;overflow-wrap:anywhere}
+.uj-empty-actions{display:flex;flex-wrap:wrap;gap:10px;max-width:100%;margin-top:12px;align-items:center}
+.uj-empty-actions a{overflow-wrap:anywhere}
+
+.uj-origin,.uj-task-context{overflow-wrap:anywhere}
+.uj-task-context{display:grid;gap:8px;margin:12px 0;padding:12px 14px;border-inline-start:3px solid var(--ug-line,#d9e0eb)}
+.uj-task-context>div{display:grid;grid-template-columns:minmax(7em,auto) 1fr;gap:12px}
+.uj-task-context dt{font-weight:650}
+.uj-task-context dd{margin:0;min-width:0}
+@media(max-width:600px){.uj-task-context>div{grid-template-columns:1fr;gap:2px}}

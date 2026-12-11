@@ -1,0 +1,89 @@
+/* A quiet map: choose a self, then use its four everyday actions. */
+.shell-sidebar.workspace-navigation {
+  --wn-ink: #263c33;
+  --wn-muted: #68716c;
+  --wn-accent: #28543f;
+  --wn-active: #e8eeea;
+  --wn-line: #e5e8e5;
+  --wn-paper: #f7f8f7;
+  background: var(--wn-paper);
+  color: var(--wn-ink);
+  border-right-color: var(--wn-line);
+  padding: 12px 12px 10px;
+  gap: 0;
+  contain: inline-size;
+}
+.workspace-navigation button { font: inherit; touch-action: manipulation; }
+.workspace-navigation button:focus-visible { outline: 2px solid var(--wn-accent); outline-offset: 2px; z-index: 1; }
+.workspace-navigation .wn-head { flex: none; margin: 0 0 14px; min-height: 44px; }
+.workspace-navigation .shell-brand { gap: 7px; padding: 0 2px; color: var(--wn-ink); }
+.workspace-navigation .shell-brand > span { color: var(--wn-accent); }
+.workspace-navigation .shell-brand strong { font-size: 16px; font-weight: 600; }
+.workspace-navigation .shell-icon { color: var(--wn-muted); }
+.workspace-navigation .shell-icon:hover { color: var(--wn-ink); background: var(--wn-active); }
+.workspace-navigation .wn-shortcuts { display: grid; gap: 3px; flex: none; margin-bottom: 12px; }
+.workspace-navigation .shell-create { min-height: 46px; justify-content: flex-start; margin: 0; padding: 10px 12px; gap: 9px; border: 1px solid var(--wn-accent); border-radius: 8px; background: var(--wn-accent); color: #fff; font-size: 13px; font-weight: 500; }
+.workspace-navigation .shell-create:hover { background: #204732; border-color: #204732; }
+.workspace-navigation .wn-search { display: flex; align-items: center; gap: 10px; min-height: 44px; min-width: 0; padding: 9px 12px; border: 0; border-radius: 7px; background: none; color: var(--wn-muted); font-size: 13px; text-align: left; }
+.workspace-navigation .wn-search:hover { background: var(--wn-active); color: var(--wn-ink); }
+.workspace-navigation .wn-search[aria-pressed=true] { background: var(--wn-active); color: var(--wn-accent); }
+.workspace-navigation .wn-search > svg { flex: none; }
+.workspace-navigation .wn-scroll { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; scrollbar-width: thin; padding: 0 1px 14px 0; scroll-padding: 8px; }
+.workspace-navigation .wn-section { margin: 0; }
+.workspace-navigation .wn-nav { display: grid; gap: 2px; }
+.workspace-navigation .wn-item { display: flex; align-items: center; gap: 10px; position: relative; width: 100%; min-width: 0; min-height: 44px; padding: 10px 12px; border: 0; border-radius: 7px; background: none; color: #4c5851; font-size: 13px; line-height: 1.5; text-align: left; }
+.workspace-navigation .wn-item > svg { flex: none; }
+.workspace-navigation .wn-item > .shell-nav-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace-navigation .wn-item:hover { background: #edf0ed; color: var(--wn-ink); }
+.workspace-navigation .wn-item[aria-pressed=true] { background: var(--wn-active); color: var(--wn-accent); font-weight: 600; }
+.workspace-navigation .wn-item[aria-current=page]:before { content: ''; position: absolute; left: 2px; top: 14px; bottom: 14px; width: 2px; border-radius: 2px; background: var(--wn-accent); }
+.workspace-navigation .wn-tail { margin-left: auto; flex: none; color: #7a837c; }
+.workspace-navigation .wn-library-heading { display: flex; min-width: 0; }
+.workspace-navigation .wn-home { flex: 1; min-width: 0; font-weight: 600; color: var(--wn-ink); }
+.workspace-navigation .wn-list-toggle { display: grid; place-items: center; width: 44px; min-width: 44px; min-height: 44px; margin-left: 2px; padding: 0; border: 0; border-radius: 7px; background: none; color: #7a837c; }
+.workspace-navigation .wn-list-toggle:hover { background: #edf0ed; color: var(--wn-ink); }
+.workspace-navigation .wn-self-list { flex: none; min-height: auto; max-height: none; overflow: visible; padding: 3px 0 0; }
+.workspace-navigation .wn-self-list > button { position: relative; gap: 10px; min-height: 44px; padding: 4px 12px; color: #4c5851; font-size: 13px; }
+.workspace-navigation .wn-self-list > button:hover { background: #edf0ed; }
+.workspace-navigation .wn-self-list > button[aria-pressed=true] { background: var(--wn-active); color: var(--wn-accent); font-weight: 600; }
+.workspace-navigation .wn-self-copy { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace-navigation .wn-self-current { width: 5px; height: 5px; flex: none; margin-left: auto; border-radius: 50%; background: var(--wn-accent); }
+.workspace-navigation .wn-show-all { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 9px 12px; border: 0; border-radius: 7px; background: none; color: var(--wn-muted); font-size: 12px; text-align: left; }
+.workspace-navigation .wn-show-all:hover { background: #edf0ed; color: var(--wn-ink); }
+.workspace-navigation .wn-empty { margin: 6px 12px 12px; color: var(--wn-muted); font-size: 12px; line-height: 1.7; }
+.workspace-navigation .wn-context { margin-top: 12px; }
+.workspace-navigation .wn-subnav { display: grid; gap: 2px; margin: 1px 0 4px 20px; padding-left: 8px; border-left: 1px solid var(--wn-line); }
+.workspace-navigation .wn-subnav .wn-item { padding-left: 9px; font-size: 12px; }
+.workspace-navigation .wn-global { margin-top: 15px; padding-top: 12px; border-top: 1px solid var(--wn-line); }
+.workspace-navigation .wn-creator { margin-top: 2px; }
+.workspace-navigation .wn-footer { flex: none; display: grid; gap: 4px; max-height: 48dvh; overflow-y: auto; scrollbar-width: thin; padding-top: 7px; border-top: 1px solid var(--wn-line); background: var(--wn-paper); }
+.workspace-navigation .wn-account-menu { padding: 0 0 5px; }
+.workspace-navigation .wn-account-menu .wn-item { font-size: 12px; }
+.workspace-navigation .wn-modes.cp-mode-controls { display: flex; flex-wrap: nowrap; gap: 2px; margin: 0; padding: 3px; border: 1px solid var(--wn-line); border-radius: 8px; background: none; }
+.workspace-navigation .wn-modes.cp-mode-controls > button { display: flex; align-items: center; justify-content: center; gap: 6px; flex: 1; min-width: 0; min-height: 44px; padding: 7px 4px; border: 0; border-radius: 5px; background: none; color: var(--wn-muted); font-size: 12px; }
+.workspace-navigation .wn-modes.cp-mode-controls > button[aria-pressed=true] { background: #fff; color: var(--wn-accent); box-shadow: 0 1px 3px #263c3310; }
+.workspace-navigation.wn-rail .shell-nav-label { display: none; }
+.workspace-navigation.wn-rail .wn-head { margin-bottom: 9px; }
+.workspace-navigation.wn-rail .wn-shortcuts { gap: 2px; margin-bottom: 8px; }
+.workspace-navigation.wn-rail .shell-create, .workspace-navigation.wn-rail .wn-search { justify-content: center; padding: 9px; }
+.workspace-navigation.wn-rail .wn-item { justify-content: center; padding: 10px; }
+.workspace-navigation.wn-rail .wn-tail, .workspace-navigation.wn-rail .wn-list-toggle { display: none; }
+.workspace-navigation.wn-rail .wn-self-list > button { justify-content: center; padding: 4px; }
+.workspace-navigation.wn-rail .wn-self-current { position: absolute; right: 2px; margin: 0; width: 4px; height: 4px; }
+.workspace-navigation.wn-rail .wn-show-all { justify-content: center; padding: 9px; }
+.workspace-navigation.wn-rail .wn-context { margin-top: 9px; }
+.workspace-navigation.wn-rail .wn-subnav { margin-left: 0; padding-left: 0; border-left: 0; }
+.workspace-navigation.wn-rail .wn-global { margin-top: 9px; padding-top: 9px; }
+.workspace-navigation.wn-rail .wn-modes.cp-mode-controls { display: grid; grid-template-columns: 1fr; padding: 2px; }
+.workspace-navigation.wn-rail .wn-scroll { padding-right: 0; }
+@media (max-width: 700px) {
+  .workspace-navigation .shell-mobile-close { display: inline-grid; }
+  .workspace-navigation .shell-desktop-collapse { display: none; }
+  .workspace-navigation .shell-nav-label { display: initial; }
+  .workspace-navigation .wn-head { margin-bottom: 14px; }
+  .workspace-navigation .wn-item, .workspace-navigation .wn-self-list > button { font-size: 14px; }
+  .workspace-navigation .wn-subnav .wn-item, .workspace-navigation .wn-account-menu .wn-item { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workspace-navigation, .workspace-navigation * { scroll-behavior: auto; transition: none !important; }
+}

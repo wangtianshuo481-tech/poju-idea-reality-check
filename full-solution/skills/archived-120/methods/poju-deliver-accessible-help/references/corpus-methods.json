@@ -1,0 +1,117 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-deliver-accessible-help",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M14",
+      "title": "《反对党八股》（1942）——输出必须解决事，而非堆术语",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-deliver-accessible-help",
+      "trigger": "删去人物名字和术语后，读者仍知道做什么、使用什么产物、如何知道有无推进。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "用户前台呈现卡点、为什么这步有用、当前成果、下一触发；研究依据与其他路径可展开，但不隐藏关键代价。"
+      ],
+      "artifact": "一份可直接用的成果和简短说明。",
+      "observations": [
+        "删去人物名字和术语后，读者仍知道做什么、使用什么产物、如何知道有无推进。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "短不一定有用，复杂问题也不能省略必要条件；“文风好”不是破局效果。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M14",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "反对空泛罗列，要求围绕具体问题分析并提出办法，注意对象和复查。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm)，八条罪状相关段已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "W11",
+      "title": "按理解需要选择表达形式",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-deliver-accessible-help",
+      "trigger": "长报告或流程图增加用户负担",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "在短稿、对照表、依赖图、时间线、小样、语音说明中选最能帮助眼前理解与使用的形式；保证可编辑、文字替代与关键代价可见。"
+      ],
+      "artifact": "当前可拿走的成品",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不能以复杂动画或内部字段替代实际交付。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第11节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    },
+    {
+      "id": "HF10",
+      "title": "简单前台、技术不是业务扩张理由｜保留原则，限定应用",
+      "kind": "retained_earlier_foundation",
+      "enabled": true,
+      "owner": "poju-deliver-accessible-help",
+      "trigger": "简单前台、技术不是业务扩张理由",
+      "inputs": [
+        "当前用户要求、处境和适用资料版本"
+      ],
+      "steps": [
+        "本轮仅研究方法材料和用户可用成果，按具体交接需求记载；Resource/API/SSO等只能按真实需要后续考虑。"
+      ],
+      "artifact": "与该原则对应的可用产物及实际状态记录",
+      "observations": [
+        "只核当前任务适用的部分，不恢复旧业务范围"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "把旧英文字段表当当前强制架构；研究阶段就部署/开发；让用户填内部状态表才能获帮助。"
+      ],
+      "source_context": {
+        "document": "破局AI_七条主线深度补强与资料定稿_20261126.md",
+        "sha256": "20258fe631ec7cccb0b840c5457c2bda38e5900807cb079ba22db523df9bd50b",
+        "locator": "HF10",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "original_analysis": "旧文并未要求微服务或全社会图数据库，反而明确简单前台与拟议实现的边界；应保留这种克制。\n\n当前处理：本轮仅研究方法材料和用户可用成果，按具体交接需求记载；Resource/API/SSO等只能按真实需要后续考虑。\n\n避免：把旧英文字段表当当前强制架构；研究阶段就部署/开发；让用户填内部状态表才能获帮助。\n\n旧文定位：13_MatchEdu_技术平台与API白皮书_V1_20260906.txt 第9行（不用架构反过来扩张业务）；13_MatchEdu_技术平台与API白皮书_V1_20260906.txt 第51行（不需要从第一天拆成大量独立微服务）；13_MatchEdu_技术平台与API白皮书_V1_20260906.txt 第82行（字段是建议，不代表每家机构必须填完所有项目）。\n\n11月依据：破局AI_本次语音完整整理与执行顺序_20261126 (1).md 第11行；破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第66行。",
+      "causal_status": "retained_design_principle",
+      "universal_guarantee": false
+    }
+  ]
+}

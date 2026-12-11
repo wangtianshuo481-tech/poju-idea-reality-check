@@ -1,0 +1,225 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B05",
+  "sources": [
+    {
+      "id": "P13",
+      "title": "Donella Meadows：系统干预的杠杆点",
+      "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B05",
+        "B04"
+      ],
+      "reading_scope": "原文开头、干预层次及时滞选段",
+      "finding": "反馈、信息、规则、目标和系统结构都是观察角度；作者明确反对将清单当通用配方。",
+      "proposed_use": "为干预写出作用链、时滞、反弹与能否改变条件，不只列策略名。",
+      "limits": "系统图与层次表不是识别真实因果或预测未来的证明。",
+      "retrieval_keys": [
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P14",
+      "title": "Deltares：Dynamic Adaptive Policy Pathways",
+      "url": "https://www.deltares.nl/en/expertise/areas-of-expertise/sea-level-rise/dynamic-adaptive-policy-pathways",
+      "kind": "研究实践",
+      "gaps": [
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "研究机构官方介绍选段；未运行工具",
+      "finding": "面对深度不确定性，将近期动作和未来调整路径连接。",
+      "proposed_use": "写清继续、扩大、切换的信号及准备时间，保留可转换的成果。",
+      "limits": "原领域是长期适应政策；迁移到个人需要重设尺度和可观测信号。",
+      "retrieval_keys": [
+        "read_systems",
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "baseline_overlap": "BASE:N20；原论文与官方实践页分开",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E15",
+      "title": "Klasnja等，2019：HeartSteps情境化建议的微随机试验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6401341/",
+      "kind": "研究",
+      "gaps": [
+        "D04",
+        "B05",
+        "B08"
+      ],
+      "reading_scope": "摘要、主要结果、干预负担与样本选段",
+      "finding": "不同建议、时间与使用阶段的效果不同；初期有效并不保证持续有效。",
+      "proposed_use": "给是否提供支持保留真实的对照机会，测短期行为与时间变化，并记录打扰。",
+      "limits": "样本和步行场景有限；这些数值不是破局系统的效果或样本量依据。",
+      "retrieval_keys": [
+        "read_designs",
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E13",
+      "title": "Skivington等，2021：MRC复杂干预开发与评价更新框架",
+      "url": "https://www.bmj.com/content/374/bmj.n2061",
+      "kind": "研究指南",
+      "gaps": [
+        "D03",
+        "D04",
+        "B05"
+      ],
+      "reading_scope": "原刊与PubMed检索摘要；原刊403、PMC验证受限",
+      "finding": "复杂干预的理论、环境、开发与评价须共同考虑。",
+      "proposed_use": "把方法组件、递送方式、运行条件、实际行为与最终结果连接成可检验假设。",
+      "limits": "本轮未取得完整正文；不把该框架当成已经证明整套系统有效。",
+      "retrieval_keys": [
+        "papers_framework",
+        "papers_verify_extra",
+        "mrc_and_tidier"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K05",
+      "title": "ncase/loopy",
+      "url": "https://github.com/ncase/loopy",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B05"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "系统关系的交互表达",
+      "proposed_use": "帮助讨论假设链、反馈和时滞",
+      "limits": "元数据CC0-1.0；未审代码或运行；图能运转不代表真实因果已成立。",
+      "retrieval_keys": [
+        "repo_ncase/loopy"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "ncase/loopy",
+        "default_branch": "gh-pages",
+        "archived": false,
+        "pushed_at": "2024-07-08T08:50:23Z"
+      },
+      "metadata_license": "CC0-1.0",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K06",
+      "title": "quaquel/EMAworkbench",
+      "url": "https://github.com/quaquel/EMAworkbench",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "探索性建模与不确定性分析工作台",
+      "proposed_use": "在有可信模型时比较条件变化、脆弱性与稳健方案",
+      "limits": "元数据BSD-3-Clause；未审代码、未运行；不能把假设模拟当未来预测或三组真实人生。",
+      "retrieval_keys": [
+        "repo_quaquel/EMAworkbench"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "quaquel/EMAworkbench",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-20T09:22:37Z"
+      },
+      "metadata_license": "BSD-3-Clause",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q06",
+      "title": "US20240412127A1：Automated recommendation and curation of tasks for experiences",
+      "url": "https://patents.google.com/patent/US20240412127A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C02",
+        "B02",
+        "B05",
+        "D02"
+      ],
+      "reading_scope": "权利要求1—6选段",
+      "finding": "查询可用体验资源、结合偏好、选择后生成任务并反馈更新。",
+      "proposed_use": "给真实试行连接可用资源、必要材料和执行任务。",
+      "limits": "附属项涉及认知负荷估计；不能把无依据的负荷分数作为容量真值。与目标任务系列关系待完整合并。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20240412127A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V07",
+      "title": "Wendy Wood：Good Habits, Bad Habits访谈",
+      "url": "https://behavioralscientist.org/good-habits-bad-habits-a-conversation-with-wendy-wood/",
+      "kind": "采访",
+      "gaps": [
+        "B01",
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "原访谈关于情境线索、变化与习惯的选段",
+      "finding": "换环境可能同时带来新行为机会和旧习惯中断。",
+      "proposed_use": "把换工作、搬家或日程变动后的重新安排纳入B01/B07。",
+      "limits": "访谈用于解释机制与经验，效应仍需原研究支持。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V10",
+      "title": "Cal Newport：Time Blocking原作者说明",
+      "url": "https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B01",
+        "B05"
+      ],
+      "reading_scope": "原作者检索内容与页面定位；未阅读全文及评论区",
+      "finding": "用可见时段安排工作。",
+      "proposed_use": "只参考容量可见、为不同任务留位置的表示；允许重新安排。",
+      "limits": "不能强制每分钟填满、把不确定工作视为可准确预测。",
+      "retrieval_keys": [
+        "sources_media_blogs",
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

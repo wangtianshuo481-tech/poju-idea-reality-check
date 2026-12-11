@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {createUnifiedHost,reply} from '../b34/unified-host.mjs';
+const h=await createUnifiedHost({owner:'b59-source'});let checks=0,calls=0;
+const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;},ok=(v,m)=>{assert.ok(v,m);checks++;};
+const get=p=>h.ok('GET',p),post=(p,b,key=crypto.randomUUID())=>h.ok('POST',p,b,{idem:key});
+const usage={source:'own_work',allowAI:true,scope:'current_task',purpose:'合成资料核对，不用于实际决策',permissionBasis:'本人创作合成测试内容'};
+try{
+ h.state.env.pojuai='synthetic';await h.ok('PUT','/settings/budget',{version:0,config:{version:0,currency:'USD',runLimit:1000000,monthlyLimit:10000000,updatedAt:null,prices:[{model:'synthetic-test-model',currency:'USD',inputPerMillion:750000,cachedInputPerMillion:null,outputPerMillion:4500000,searchPerCall:null,source:'synthetic local fixture',checkedOn:'2026-11-20'}]}});
+ h.setDeps({caller:async request=>{calls++;const input=JSON.parse(request.input.at(-1).content),d=input.taskDocuments?.[0];return reply({mode:'explain',explanation:'按本人资料整理合成提纲。',nextAction:'核对原文',checkQuestion:'',citations:d?[{sourceId:d.id,quote:'这是准确的合成原文，用于检查版本和来源。'}]:[],action:'finish',args:{kind:null,query:'',sourceId:''},deliverables:[{kind:'document',title:'合成提纲',body:'保存的原稿内容。'}]});}});
+ const bytes=new TextEncoder().encode('这是准确的合成原文，用于检查版本和来源。\n光センサー photodetector 光传感器。');
+ const up=await post('/materials/upload-url',{filename:'synthetic.txt',size:bytes.length,license:'own_work'});await h.ok('PUT',up.uploadUrl.replace('/api/v2',''),bytes);await post('/materials/'+up.material.id+'/process',{});await h.drain();
+ let m=(await get('/materials/'+up.material.id)).material;eq(m.parse.state,'parsed');
+ const start=await post('/workspace/start',{text:'测试引用核对',materials:[{id:m.id,version:m.version,usage}]});await h.drain();const thread=start.thread;let messages=(await get('/workspace/conversations/'+thread)).messages;const message=messages.at(-1);eq(message.state,'ready');
+ let evidence=await get(`/workspace/conversations/${thread}/${message.id}/evidence`);ok(evidence.available);eq(evidence.citations[0].quote,'这是准确的合成原文，用于检查版本和来源。');ok(evidence.citations[0].matched);eq(evidence.citations[0].version,m.version);
+ // Stored-message fixture for an official document pin: impact contains metadata, never stale excerpts.
+ const document=(await get('/workspace/evidence?thread=general&school=all')).documents.find(d=>d.state==='active'),impactId='b59-impact-message',stored=JSON.parse(h.sql.prepare('SELECT data FROM u_records WHERE owner=? AND id=?').get('b59-source',message.id).data);stored.jobId=null;stored.agent={...stored.agent,evidencePins:[{documentId:document.id,releaseHash:document.releaseHash,checkVersion:document.checkVersion}]};
+ h.sql.prepare('INSERT INTO u_records(owner,kind,id,parent_id,state,created_at,updated_at,data) VALUES(?,?,?,?,?,?,?,?)').run('b59-source','student_workspace_message',impactId,thread,'ready','2000-01-01T00:00:00Z','2000-01-01T00:00:00Z',JSON.stringify(stored));
+ let impact=await get('/workspace/evidence/'+document.id+'/impact');eq(impact.items[0].messageId,impactId);ok(impact.items[0].readable);ok(!JSON.stringify(impact).includes(stored.deliverables[0].body),'impact is metadata only');
+ h.setDeps({fetch:async()=>new Response('synthetic unavailable original',{status:404})});await post('/workspace/evidence/'+document.id+'/check',{baseVersion:document.checkVersion,releaseHash:document.releaseHash});impact=await get('/workspace/evidence/'+document.id+'/impact');eq(impact.items[0].readable,false,'changed/unavailable original locates the affected old conclusion');
+ let status=await get('/workspace/conversations/'+thread+'/source-status');ok(status.items[0].readable);eq(status.items.find(i=>i.messageId===impactId).sourceChanges[0].reason,'reference_changed','actual official-source check changes locate affected work');const count=calls;
+ const foreign=await h.http('GET',`/workspace/conversations/${thread}/${message.id}/evidence`,undefined,{owner:'other'});eq(foreign.status,404,'another identity cannot read citations');eq(calls,count,'GET source checks are free');
+ let context=await get('/workspace/context/'+thread);await post(`/workspace/conversations/${thread}/materials`,{action:'detach',version:context.version,materialId:m.id});
+ evidence=await get(`/workspace/conversations/${thread}/${message.id}/evidence`);eq(evidence,{available:false,citations:[]},'withdrawn quote is absent');status=await get('/workspace/conversations/'+thread+'/source-status');eq(status.items[0].readable,false);eq(status.items[0].sourceChanges[0].reason,'withdrawn');ok(!JSON.stringify(status).includes('保存的原稿内容。'),'withdrawn artifact body stays absent');ok(!JSON.stringify(status).includes('准确的合成原文'),'status contains only safe metadata');
+ context=await get('/workspace/context/'+thread);await post(`/workspace/conversations/${thread}/materials`,{action:'attach',version:context.version,materialId:m.id,materialVersion:m.version,usage});
+ status=await get('/workspace/conversations/'+thread+'/source-status');eq(status.items[0].readable,false,'fresh grant cannot revive withdrawn old output');
+ await post('/materials/'+m.id+'/process',{text:'新的本人资料版本，原版本不会自动重写。',pages:[],truncated:false});await h.drain();m=(await get('/materials/'+m.id)).material;context=await get('/workspace/context/'+thread);
+ status=await get('/workspace/conversations/'+thread+'/source-status');eq(status.canReview,false,'stale selected versions block review handoff');eq(status.materials[0].latestVersion,m.version);
+ const r=await post(`/workspace/conversations/${thread}/materials`,{action:'replace',version:context.version,materialId:m.id,materialVersion:m.version,usage});ok(r.version>context.version,'explicit replace grants the inspected new version');
+ const selection=await get(`/workspace/conversations/${thread}/materials`);eq(selection.materials[0].version,m.version);ok(selection.materials[0].available);status=await get('/workspace/conversations/'+thread+'/source-status');eq(status.canReview,true);eq(status.items[0].sourceChanges[0].reason,'version_changed');eq(status.items[0].sourceChanges[0].currentVersion,m.version);eq(status.items[0].artifacts[0].title,undefined,'blocked old artifact title is not displayed');
+ for(const q of ['光传感器','光センサー','photodetector']){const s=await get('/ref/search?kind=jp_faculty&q='+encodeURIComponent(q));eq(s.searchMode,'direction_candidates');ok(s.expandedTerms.includes('光センサ'));}
+ const pure=await import('../../lib/unified/research-topics.ts');eq(pure.researchTopicQuery('made-up subject 42').groups,[],'unknown term is never a fabricated synonym');
+ const {recoveryPath}=await import('../../lib/unified/operations.ts');ok(recoveryPath('/materials/from-url'));ok(recoveryPath('/materials/m/process'));
+ console.log(JSON.stringify({passed:true,checks,realProviderCalls:0,syntheticProviderCalls:calls}));
+}finally{h.cleanup();}

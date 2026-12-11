@@ -1,0 +1,154 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-transfer-case-mechanisms",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M07",
+      "title": "《中国革命战争的战略问题》（1936）——一般经验必须经过情境转换",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-transfer-case-mechanisms",
+      "trigger": "旧案例依赖特许资源，而当前用户没有，必须替换该环节或判暂不可行。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "迁移前比较目标、制度、资源、协作人、风险和时代差异；允许只取局部机制。"
+      ],
+      "artifact": "同条件、异条件、不可复制资源及缩小后的试验。",
+      "observations": [
+        "旧案例依赖特许资源，而当前用户没有，必须替换该环节或判暂不可行。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "历史最后成功不能证明每步正确；不能因为两个案例都叫“创业”就复制路径。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M07",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "区分一般规律与特定情境规律，研究全局和阶段。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193612.htm)，第一章关键段已读；未精读全文全部战例。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "U11",
+      "title": "历史机制分件重组",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-transfer-case-mechanisms",
+      "trigger": "用户要借鉴人物/案例",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "拆“阻碍—动作—中介变化—资源/制度—反馈—结果”；比较差异后组合组件"
+      ],
+      "artifact": "拆“阻碍—动作—中介变化—资源/制度—反馈—结果”；比较差异后组合组件",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不套整个人生；书信、后世故事、我们的解释分层"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U11",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "transfer-case-mechanisms、link-case-mechanisms",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "H04",
+      "title": "查证案例能否迁移",
+      "kind": "earlier_human_understanding_method",
+      "enabled": true,
+      "owner": "poju-transfer-case-mechanisms",
+      "trigger": "有故事或研究推荐一项新方法",
+      "inputs": [
+        "当轮语境、用户意图、相关事实与反馈"
+      ],
+      "steps": [
+        "对齐行动和人群，给一个无效近邻，指出差异并生成条件式动作"
+      ],
+      "artifact": "对齐行动和人群，给一个无效近邻，指出差异并生成条件式动作",
+      "observations": [
+        "检查实际产物与下一信号"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "来源都是同一自述，或已知必要条件在本地不成立"
+      ],
+      "source_context": {
+        "document": "破局AI_人性理解与现实破局_深度研究报告.md",
+        "sha256": "cf776e58d20970ba73bcf4d7ec00d9563a57a8509749ed518b4412bc1578243e",
+        "locator": "第10节六张方法卡第4行",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "R08",
+      "original_case_id": "D02",
+      "title": "NASA经验库是否进入决定",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-transfer-case-mechanisms",
+      "trigger": "积累许多案例但不知实际改变了什么决定",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "先记录没看案例前准备怎么做及依据。",
+        "取少量真正可比的经历，列共同/不同条件，允许拒用。",
+        "明确改变哪个判断，再用一项可承担的验证跟进；记录无关、过时、误导和未知。"
+      ],
+      "artifact": "案例前后决策差异、一个核验及带条件的反馈",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "无可靠匹配、记录成本过高、来源失效或本人拒绝时停推荐；入库、点击、自报使用不等于实际收益。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "D02 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

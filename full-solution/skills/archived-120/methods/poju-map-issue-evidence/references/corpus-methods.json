@@ -1,0 +1,207 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-map-issue-evidence",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F29",
+      "title": "把可见反差接到流程改变与制度采用",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-map-issue-evidence",
+      "trigger": "不同流程结果差异明显",
+      "inputs": [
+        "分组",
+        "时点",
+        "过程",
+        "结局",
+        "潜在混杂"
+      ],
+      "preconditions": [
+        {
+          "condition": "有恰当的观察和行动权限",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "查结果和记录口径是否可比",
+        "提出过程解释并找适当对照或下一观测",
+        "在本职专业范围改流程并同时设计采用解释"
+      ],
+      "artifact": "过程比较与采用说明",
+      "observations": [
+        "本地结果改善且替代解释被适当检查"
+      ],
+      "branches": {
+        "supportive": "维持并检验迁移",
+        "adverse": "改解释或撤回",
+        "unknown": "未足证据保留不确定"
+      },
+      "stop_conditions": [
+        "前后差异直接推广为所有病例因果"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F29",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://academia.dk/MedHist/Biblioteket/Print/semmelweis_1861.html",
+          "kind": "self_report",
+          "read_scope": "已读所列英文节选，未读德文全书；表格影像没有完整重算。",
+          "source_limits": "原始历史叙事与统计报告；无随机化且有转院、漏记和理论错误"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN04",
+          "original_bottleneck": "原书记载两诊所持续有大死亡差异，多种环境、心理或操作解释不能解释全部观察。",
+          "original_action": [
+            "比较相近诊所、不同分娩环境与失败的流程改动，排除若干解释。",
+            "将同事因解剖伤死亡的病理相似性与产妇病变联系。",
+            "改变人员进入检查流程后的清洁规则，持续记录死亡。",
+            "遇到新病例群后修正‘只有尸体来源’的局限，调整跨患者传播假设。"
+          ],
+          "intermediate_change": [
+            "把不能解释的高死亡从笼统疾病归因，转成可改变的人员活动与接触链问题。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "原书报告第一诊所1846年459/4010死亡，1848年45/3556；第二诊所1848年43/3219。"
+            ],
+            "attribution_limits": "历史前后比较，不能按随机试验解读；本人承认转院排除死亡及某些比较数据未制表。"
+          },
+          "transfer_limits": [
+            "比较组足够相近、指标分母完整、能核执行及其他同期变化；涉及医疗行动须另由专业规程处理。"
+          ],
+          "counterexample": "原书直接承认街头分娩关键比较未及时制表；可见正确方向也可能因证据保全、解释或传播不足而停在局部。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "过程比较与采用说明",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "维持并检验迁移",
+          "adverse": "改解释或撤回",
+          "unknown": "未足证据保留不确定"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-map-issue-evidence"
+    },
+    {
+      "id": "F37",
+      "title": "把高标准接到可追踪过程而非象征动作",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-map-issue-evidence",
+      "trigger": "质量失信且解决方案只剩口号",
+      "inputs": [
+        "可核质量",
+        "过程责任",
+        "用户标准",
+        "交易记录"
+      ],
+      "preconditions": [
+        {
+          "condition": "能取得真实过程和结局，历史启发仍待补证",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "明确不可接受质量及各环节责任",
+        "追质量变化和交易反馈的时间关系",
+        "找独立同时材料，未足时只作待检验方案"
+      ],
+      "artifact": "质量过程与证据缺口表",
+      "observations": [
+        "同口径质量和交付出现可核变化"
+      ],
+      "branches": {
+        "supportive": "保留得到支持的过程",
+        "adverse": "改归因或流程",
+        "unknown": "保留假说与候选状态"
+      },
+      "stop_conditions": [
+        "象征事件被当完整因果证据"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F37",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://knowledge.wharton.upenn.edu/article/this-ceo-wants-to-hold-chinese-products-to-a-haier-standard/",
+          "kind": "primary",
+          "read_scope": "已读L80–109；张瑞敏讲述质量、上海市场及外部资金",
+          "source_limits": "报道当事人演讲，非同期审计；砸冰箱叙事与2005文章年份不完全一致"
+        },
+        {
+          "url": "https://www.researchgate.net/publication/280099002_Effective_OEC_Management_Control_System_at_China_Haier_Group_Strategic_Finance_May_2005_pp_39-45",
+          "kind": "self_report",
+          "read_scope": "已读2004访厂描述L61–149，分期L170–240，目标/台账/岗位检查L696–838",
+          "source_limits": "短期访厂且主要与管理层沟通；没有独立工人调查或控制组，不证明长期强惩罚制度的净收益"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-10",
+          "original_bottleneck": "质量差、纪律和责任不清；张瑞敏当事叙述认为资金困境需要先有可销售产品才能改变。",
+          "original_action": [
+            "把不合格品不可接受的边界公开化；保留砸冰箱为象征行动，不把它当完整因果解释。",
+            "将质量作为区别于单纯追求产量的经营重点，逐步形成质量责任和检查。",
+            "按当事叙述，进入对质量要求更高的上海市场，用销售支持外部投资。",
+            "后续访厂所见OEC以目标、责任人、检查和纠错台账保持日常执行；不倒推为1984年已全部存在。"
+          ],
+          "intermediate_change": [
+            "从合格与否可模糊处理，转向质量负责和实际检查。",
+            "产品在更高要求市场的接受，被当作融资之前的可信信号。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "2001演讲报道记述上海销售/投资路径；2004访厂研究确认后期目标、台账和岗位责任制度在运作。",
+            "numbers": [],
+            "causal_limit": "没有取得1984–1991同期缺陷率、投资到账及利润审计来独立验证整条链；此项作为机制候选，不列为已识别的因果成功。"
+          },
+          "transfer_limits": [
+            "先确认买方确实因质量拒购而非纯粹价格、渠道或需求不足。",
+            "用返修、退货、重复采购和现金回款检验质量改进，不靠仪式。",
+            "责任制必须同时赋予修复问题的资源，并监控隐瞒、惩罚偏差与员工代价。"
+          ],
+          "counterexample": {
+            "type": "unverified_sufficient_cause",
+            "content": "现有材料不足以证明象征性销毁缺陷品本身改善了产品或融资；必须补同期质量与交易记录。",
+            "source_ids": [
+              "E21",
+              "E22"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "质量过程与证据缺口表",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "保留得到支持的过程",
+          "adverse": "改归因或流程",
+          "unknown": "保留假说与候选状态"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-map-issue-evidence"
+    }
+  ]
+}

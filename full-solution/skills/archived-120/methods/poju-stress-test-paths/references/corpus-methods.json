@@ -1,0 +1,184 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-stress-test-paths",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F24",
+      "title": "前次成功不免除新场景核验",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-stress-test-paths",
+      "trigger": "同一方法跨国家/对象/阶段失效",
+      "inputs": [
+        "旧机制",
+        "新条件",
+        "反复缺口",
+        "实际反馈"
+      ],
+      "preconditions": [
+        {
+          "condition": "新旧处境差异可比较",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "逐项核原成功依赖的网络/资源/许可",
+        "把意愿、联系和真实参与分开",
+        "重复关键缺口触发重诊断、缩小或退出"
+      ],
+      "artifact": "迁移边界与改判记录",
+      "observations": [
+        "新的必要条件实际成立或及时止损"
+      ],
+      "branches": {
+        "supportive": "限度内继续",
+        "adverse": "换机制/退出",
+        "unknown": "保持未知，不以士气补证据"
+      },
+      "stop_conditions": [
+        "复制前次口号而忽视当地条件"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F24",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.thetedkarchive.com/library/ernesto-che-guevara-the-diaries-of-ernesto-che-guevara",
+          "kind": "self_report",
+          "read_scope": "已读选集指定月总结与编者年表，不声称通读307页《玻利维亚日记》；死亡终点来自编者而非本人日记；未采纳战术段落",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://history.state.gov/historicaldocuments/frus1958-60v06/d355",
+          "kind": "primary",
+          "read_scope": "已读正文，核Guevara是已执政政府代表/代表团负责人",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_guevara_context_boundary",
+          "original_bottleneck": "古巴阶段后已成为执政政府的重要代表；这与在新的地区缺少既有网络的处境不同。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "古巴阶段在现有多方组织中发挥角色，1959作为政府代表出访。",
+              "claim_type": "documented_role",
+              "sources": [
+                "H16",
+                "H19"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "1965刚果项目最终失败；本次仅核失败判断及其资料边界。",
+              "claim_type": "author_failure_account_corroborated_by_research",
+              "sources": [
+                "H17",
+                "H18"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "玻利维亚日记连续月总结记伙伴分歧、联系中断及缺少本地新增参与者。",
+              "claim_type": "actor_observation",
+              "sources": [
+                "H16"
+              ]
+            },
+            {
+              "step": 4,
+              "action": "项目没有达到目的；1967被俘并死亡。",
+              "claim_type": "documented_endpoint",
+              "sources": [
+                "H16"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "玻利维亚月总结中的联系、健康与参与问题反复出现，并未因主观士气自动消失。"
+          ],
+          "actual_endpoint": {
+            "fact": "古巴阶段任职/角色成功可核；刚果与玻利维亚的目标未实现。",
+            "scope": "“取得角色/政权变化”不等于验证其全部经济治理或价值目标；后两项目是反例而非成功节点。"
+          },
+          "transfer_limits": [
+            "只移用于合法民用项目，如海外扩张、服务试点和跨组织合作。",
+            "把本地许可、实际客户/参与者、伙伴授权、可持续资源列成启动门槛；缺口持续时缩小或停止。"
+          ],
+          "counterexample": {
+            "observed": "本人先前角色成功与后两地失败共存，是“成功者经验可直接照搬”的反证。",
+            "hypothetical_not_historical": "民用项目的停止门槛是研究者设计建议，不是宣称其当年采用了这些门槛。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "迁移边界与改判记录",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "限度内继续",
+          "adverse": "换机制/退出",
+          "unknown": "保持未知，不以士气补证据"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-stress-test-paths"
+    },
+    {
+      "id": "EU05",
+      "title": "Carl von Clausewitz（卡尔·冯·克劳塞维茨）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-stress-test-paths",
+      "trigger": "区分纸上路径和真实执行中的多点摩擦；目的与手段相互约束，不能把一种手段误认成最终目的",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "每条路径列真实依赖者、等待、手续、精力、时区及失败恢复；试走最脆弱一段，别给不可能的精确成功率"
+      ],
+      "artifact": "每条路径列真实依赖者、等待、手续、精力、时区及失败恢复；试走最脆弱一段，别给不可能的精确成功率",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "军事理论原语境不是普通人关系；不迁移暴力/强制/敌我划分；原站提示该译本陈旧，正式细读应比对德文及其他译本"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU05",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.clausewitzstudies.org/readings/OnWar1873/BK1ch07.html",
+          "kind": "原书英译转载+版本提示",
+          "read_scope": "第一卷第七章全文及第一章目的—手段关键段；用1873 J. J. Graham英译，未与德文逐词校勘"
+        }
+      ],
+      "mechanism": "区分纸上路径和真实执行中的多点摩擦；目的与手段相互约束，不能把一种手段误认成最终目的",
+      "limits": "军事理论原语境不是普通人关系；不迁移暴力/强制/敌我划分；原站提示该译本陈旧，正式细读应比对德文及其他译本",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    }
+  ]
+}

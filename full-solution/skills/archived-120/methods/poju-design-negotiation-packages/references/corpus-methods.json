@@ -1,0 +1,210 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-design-negotiation-packages",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F25",
+      "title": "把僵局拆成可互换的具体议题",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-negotiation-packages",
+      "trigger": "各方整体立场冲突",
+      "inputs": [
+        "双方利益",
+        "真实权限",
+        "议题",
+        "底线",
+        "执行安排"
+      ],
+      "preconditions": [
+        {
+          "condition": "存在自愿、合法的可谈范围",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "区分不可接受结果与可协商的程序和次序",
+        "把整体口号拆成可以组合的具体条件",
+        "形成含责任、时点、核验及失约处理的互惠提案"
+      ],
+      "artifact": "议题交换与执行核验稿",
+      "observations": [
+        "对具体程序有明确一致并实际履行"
+      ],
+      "branches": {
+        "supportive": "推进已落实议题",
+        "adverse": "缩小协议或换路径",
+        "unknown": "承认待定，保留沟通条件"
+      },
+      "stop_conditions": [
+        "签署或握手被当全部问题已解"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F25",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://omalley.nelsonmandela.org/index.php/site/q/03lv02039/04lv02046/05lv02092/06lv02096.htm",
+          "kind": "primary",
+          "read_scope": "已读重开程序、制宪机构、过渡安排、分阶段承诺及尚未解决事项；不提取安保操作细节",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://digitallibrary.un.org/record/180061/files/A_48_845--S_1994_16-EN.pdf",
+          "kind": "primary",
+          "read_scope": "已读1990–1993协商时间线、1992中断/非正式渠道、1993过渡机构与观察任务分工",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_mandela_negotiation",
+          "original_bottleneck": "CODESA未解决关键分歧，暴力事件后正式谈判中断，互信不足。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "正式中断期间仍保留非正式接触，Meyer与Ramaphosa等代表梳理重启障碍。",
+              "claim_type": "documented_event",
+              "sources": [
+                "H10",
+                "H11"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "1992理解记录确定制宪原则、期限、解僵机制和过渡连续性，同时列出未决事项。",
+              "claim_type": "signed_commitment",
+              "sources": [
+                "H10"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "谈判扩为多方程序，1993形成临时宪法、过渡机构及独立选举相关机构。",
+              "claim_type": "documented_event",
+              "sources": [
+                "H11"
+              ]
+            },
+            {
+              "step": 4,
+              "action": "1994举行选举、临时宪法生效，曼德拉5月就任。",
+              "claim_type": "documented_event",
+              "sources": [
+                "H12"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "正式渠道得以重启；未决问题被登记；过渡期规则和执行责任具体化。"
+          ],
+          "actual_endpoint": {
+            "fact": "1993制度安排落地，1994非种族选举与总统交接完成。",
+            "scope": "仅确认协商过渡这一阶段；不宣称暴力完全停止或社会问题全部解决。"
+          },
+          "transfer_limits": [
+            "用于民用合作争议时，双方须有合法授权、退出与申诉权，承诺可验证。",
+            "能区分立刻必需、可延后及根本无交集的事项；不可强迫不代表的第三方接受安排。"
+          ],
+          "counterexample": {
+            "observed": "此前CODESA启动并未避免1992中断；单有会议和宣言不是成功。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "议题交换与执行核验稿",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "推进已落实议题",
+          "adverse": "缩小协议或换路径",
+          "unknown": "承认待定，保留沟通条件"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-design-negotiation-packages"
+    },
+    {
+      "id": "M13",
+      "title": "《论政策》（1940）——不同条件采用不同安排",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-design-negotiation-packages",
+      "trigger": "对方拒绝开放全部数据时，检查是否接受自愿、合法的有限样本或公开资料试点，未确认前不称可用。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "为求证、试点、付款、交付、扩展设计不同承诺水平；建立双方可接受的小范围安排。"
+      ],
+      "artifact": "有条件的交换方案、适用对象、前置核验与终止条款。",
+      "observations": [
+        "对方拒绝开放全部数据时，检查是否接受自愿、合法的有限样本或公开资料试点，未确认前不称可用。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "历史政治口号不直接做现代人群标签；谈判不能隐瞒代价或代替对方同意。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M13",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "政策须结合不同对象和现实条件。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19401225.htm)，策略与经济政策相关段落已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "U07",
+      "title": "改善互利安排",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-design-negotiation-packages",
+      "trigger": "对方承担成本、收益/责任不清",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "准备范围小、条件明确、可拒绝的合作包；写双方投入与验收"
+      ],
+      "artifact": "准备范围小、条件明确、可拒绝的合作包；写双方投入与验收",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不隐瞒代价、不代替对方同意、不因说服更强就算条件已改"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U07",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "design-negotiation-packages、negotiate-interests",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    }
+  ]
+}

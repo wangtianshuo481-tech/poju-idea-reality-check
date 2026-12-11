@@ -1,0 +1,211 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "D01",
+  "sources": [
+    {
+      "id": "E14",
+      "title": "Hoffmann等，2014：TIDieR干预描述与复制清单",
+      "url": "https://equator-network.org/reporting-guidelines/tidier/",
+      "kind": "报告规范",
+      "gaps": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "官方说明页；两页清单全文及截图核读",
+      "finding": "报告应交代材料、步骤、提供者、方式、地点、剂量、适配、修改及计划和实际执行。",
+      "proposed_use": "用同样口径描述普通支持、GPT支持和整套系统；记录用户实际收到的版本与支持。",
+      "limits": "这是描述与报告规范，不是实验设计工具，也不是质量评分表。",
+      "retrieval_keys": [
+        "mrc_and_tidier",
+        "read_trial_framework",
+        "tidier_visual"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G10",
+      "title": "temporalio/skill-temporal-developer · temporal-developer",
+      "url": "https://github.com/temporalio/skill-temporal-developer/blob/main/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D02",
+        "D01"
+      ],
+      "reading_scope": "主文全文；gotchas第1—120行选读；根LICENSE",
+      "finding": "确定性重放与外部Activity分离，重试需业务幂等，版本不同会影响恢复。",
+      "proposed_use": "补执行恢复、重复提交防护与运行版本匹配的开发依据。",
+      "limits": "MIT；是开发技术，不是用户破局策略；必须具备相应宿主和真实回执。",
+      "retrieval_keys": [
+        "skill_temporal"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "e73f2ea700bad115866d5289443100b1fad3b48f",
+      "source_characters": 13107,
+      "license_url": "https://github.com/temporalio/skill-temporal-developer/blob/main/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "工程候选；未安装或试运行",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G14",
+      "title": "langfuse/skills · langfuse",
+      "url": "https://github.com/langfuse/skills/blob/d3b712390e7ac647575c5c898bd24c3bdb82c227/skills/langfuse/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "主文全文；judge-calibration前110行选读；根LICENSE",
+      "finding": "围绕追踪、数据集、版本和评审校准提供工程操作入口。",
+      "proposed_use": "将方法版本与产物关联，并用已标注样例校准模型评委。",
+      "limits": "MIT；依赖宿主、接口与数据权限。过宽的“所有AI任务都触发”不采用；本轮没有访问任何项目数据。",
+      "retrieval_keys": [
+        "skill_langfuse"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ba5b00b26d6fe02bb6605d4e4c43bf67d781ca08",
+      "source_characters": 9532,
+      "license_url": "https://github.com/langfuse/skills/blob/d3b712390e7ac647575c5c898bd24c3bdb82c227/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "工程候选；重点补测量与溯源",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T02",
+      "title": "Langfuse：提示版本与运行轨迹关联",
+      "url": "https://langfuse.com/docs/prompt-management/features/link-to-traces",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "B08"
+      ],
+      "reading_scope": "官方说明及关联字段示例选段",
+      "finding": "可将生成记录对应到具体提示版本及运行指标。",
+      "proposed_use": "把方法正文哈希、路由版本、工具请求和实际交付物关联到同一运行记录。",
+      "limits": "版本记录是追溯基础，不是破局效果证明；不要无差别保存用户隐私。",
+      "retrieval_keys": [
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T03",
+      "title": "Langfuse：数据集与评价",
+      "url": "https://langfuse.com/docs/evaluation/overview",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方评价概述；数据集检索说明",
+      "finding": "支持人工标注、自定测量、模型辅助评估和实验对照。",
+      "proposed_use": "先登记具体失败例与判断条件，再比较变化；保留人工与模型分歧。",
+      "limits": "模型打分须校准；文本好坏不能代替用户真实结果。",
+      "retrieval_keys": [
+        "read_docs_b",
+        "products_operations"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T06",
+      "title": "Promptfoo：断言、人工条件与模型辅助评价",
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方定义、断言类别、分组和模型辅助评价选段",
+      "finding": "可以复跑结构、内容、成本和自定判断，但测量含义由配置决定。",
+      "proposed_use": "用真实失败例测是否漏材料、误报已提交、改写事实或跳过用户底线。",
+      "limits": "测试百分比不是人生成功率；自定权重不能制造科学有效性。",
+      "retrieval_keys": [
+        "mrc_and_tidier"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K04",
+      "title": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D01",
+        "D02"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "持久化的智能体图运行框架",
+      "proposed_use": "以真实状态、恢复和副作用处理为评估点",
+      "limits": "元数据MIT；官方重试文档已选读，仓库代码未审读。不要因此另建不必要的多智能体结构。",
+      "retrieval_keys": [
+        "repo_langchain-ai/langgraph"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "langchain-ai/langgraph",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-26T01:12:20Z"
+      },
+      "metadata_license": "MIT",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "K08",
+      "title": "promptfoo/promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "kind": "GitHub技术仓库",
+      "gaps": [
+        "D01",
+        "D03"
+      ],
+      "reading_scope": "仓库API元数据；无代码审计；另有文档或LICENSE处单列",
+      "finding": "可配置的AI行为回归评价",
+      "proposed_use": "复跑漏项、虚报完成、来源不符等测试",
+      "limits": "元数据MIT；文档已选读、代码未审读；模型评委分数须人工校准。",
+      "retrieval_keys": [
+        "repo_promptfoo/promptfoo"
+      ],
+      "checked_date": "2026-11-28",
+      "repo_meta": {
+        "full_name": "promptfoo/promptfoo",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-28T00:15:28Z"
+      },
+      "metadata_license": "MIT",
+      "executed": false,
+      "permitted_role_in_this_skill": "engineering_lead_not_code_audit",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

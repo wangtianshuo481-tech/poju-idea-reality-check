@@ -1,0 +1,98 @@
+/* Task-list geometry adapted from assistant-ui, MIT. Pinned source and attribution:
+   docs/vendor/assistant-ui-workspace.md. Existing product colors/type remain local. */
+.pj-page.wsh-guided{max-width:1500px;padding:28px 24px}
+.wsh-guided>.wsh-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+.wsh-heading h1{font-size:28px;line-height:1.25;letter-spacing:-.025em;margin:0}
+.wsh-heading p{margin:8px 0 0;color:var(--muted);line-height:1.5}
+.wsh-heading>.pj-btn{display:inline-flex;gap:8px;align-items:center;white-space:nowrap;min-height:44px}
+.wsh-learning-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;align-items:start}
+.wsh-skill-rail{position:sticky;top:86px;max-height:calc(100dvh - 110px);overflow:auto;padding:8px 0 16px;scrollbar-gutter:stable;min-width:0}
+.wsh-skill-rail h2{font-size:12px;font-weight:600;color:var(--muted);margin:0 0 10px;padding:0 12px}
+.wsh-skill-rail .wsh-task-list{display:flex;width:100%;max-width:240px;flex-direction:column;gap:2px;margin-bottom:16px}
+.wsh-task-row{position:relative;width:100%;border-radius:12px;transition:background-color .15s ease}
+.wsh-task-row:hover{background:color-mix(in srgb,var(--ink) 3%,transparent)}
+.wsh-task-row.is-active{background:var(--soft)}
+.wsh-task-row button{display:flex;flex-direction:column;gap:4px;width:100%;min-width:0;min-height:60px;padding:8px 12px;border:0;border-radius:12px;background:transparent;font:inherit;font-size:13.5px;line-height:1.5;text-align:start;color:var(--ink);cursor:pointer}
+.wsh-task-row button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wsh-task-title{font-weight:500;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wsh-task-action{font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.wsh-skill-rail>.pj-btn{display:flex;align-items:center;gap:8px;min-height:44px;margin:0 8px}
+.wsh-skill-rail>p{font-size:13px;line-height:1.6;padding:0 12px;overflow-wrap:anywhere}
+.wsh-skill-rail>details{margin-top:20px;padding:12px;border-top:1px solid var(--line);font-size:13px}
+.wsh-skill-rail>details summary{cursor:pointer;min-height:32px}
+.wsh-skill-rail>details a{display:block;padding:10px 0;min-height:44px;box-sizing:border-box}
+.wsh-current{min-width:0}
+.wsh-current .ug-embedded{max-width:none;padding:0}
+.wsh-current .ug-embedded .ug-head{margin-top:0}
+.wsh-current .ug-embedded .ug-head h1{font-size:22px;line-height:1.4;margin-top:0}
+.wsh-current .ug-embedded .ug-grid{grid-template-columns:minmax(0,1fr)}
+.wsh-current .ug-workspace-focus .ug-side{position:static;max-height:none;overflow:visible;padding:0}
+.wsh-current .ug-workspace-focus .ug-side>.u-sec{margin:0;padding:16px 0;border-bottom:0}
+.wsh-current .ug-workspace-focus .ug-side>.u-sec:first-child{border-top:1px solid var(--line)}
+.wsh-current .ug-workspace-focus .ug-workspace-tools{border-top:1px solid var(--line);margin-top:8px}
+.wsh-current .ug-workspace-focus .ug-workspace-tools>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;cursor:pointer;font-size:13px;font-weight:500;color:var(--muted);list-style:none}
+.wsh-current .ug-workspace-focus .ug-workspace-tools>summary::-webkit-details-marker{display:none}
+.wsh-current .ug-workspace-focus .ug-workspace-tools>summary::after{content:'+';font-size:20px;font-weight:400}
+.wsh-current .ug-workspace-focus .ug-workspace-tools[open]>summary::after{content:'−'}
+.wsh-current .ug-workspace-focus .ug-workspace-tools>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wsh-current .ug-workspace-focus .ug-workspace-tools .u-sec{margin:8px 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.wsh-current .ug-workspace-focus .ug-plan-meta{margin-top:6px;font-size:13px}
+.wsh-current .ug-workspace-focus .ug-plan-meta>summary{cursor:pointer;min-height:32px;display:flex;gap:8px;align-items:center;color:var(--muted)}
+.wsh-current .ug-workspace-focus .ug-plan-meta>div{padding:8px 0;border-bottom:1px solid var(--line)}
+.wsh-current .ug-workspace-focus>.ug-note{font-size:13px;line-height:1.6;padding:8px 12px;margin:0 0 16px}
+.wsh-empty{display:grid;justify-items:start;gap:18px;padding:32px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.wsh-empty h2{font-size:22px;margin:0}
+.wsh-empty .pj-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.uw-add{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}
+.uw-add .pj-btn{gap:6px;display:inline-flex;align-items:center}
+.uj-finder .uj-pager>select{width:auto;max-width:10rem}
+.uj-finder .uj-pager label{display:flex;align-items:center;gap:6px}
+.uj-finder .uj-pager label select{width:5rem}
+@media(min-width:1400px){
+ .wsh-current .ug-workspace-focus .ug-grid{grid-template-columns:minmax(0,1fr) 260px;gap:28px}
+ .wsh-current .ug-workspace-focus .ug-side{position:sticky;top:86px}
+ .wsh-current .ug-workspace-focus .ug-side>.u-sec:first-child{border-top:0;padding-top:0}
+}
+@media(max-width:900px){
+ .pj-page.wsh-guided{padding:20px 14px}
+ .wsh-learning-layout{grid-template-columns:minmax(0,1fr);gap:20px}
+ .wsh-skill-rail{position:static;max-height:none;padding:0;border-bottom:1px solid var(--line)}
+ .wsh-skill-rail .wsh-task-list{max-width:none;flex-direction:row;overflow:auto;padding:3px 2px 8px;margin-bottom:4px;scroll-snap-type:x proximity}
+ .wsh-task-row{flex:0 0 220px;max-width:280px;scroll-snap-align:start}
+ .wsh-skill-rail>h2{margin-bottom:6px}
+ .wsh-skill-rail>.pj-btn{display:inline-flex}
+ .wsh-skill-rail>details{margin-top:8px;padding-top:8px}
+ .wsh-guided>.wsh-heading{align-items:flex-start;gap:12px}
+ .wsh-heading h1{font-size:24px}
+ .wsh-heading p{font-size:13px}
+ .wsh-current .ug-embedded .ug-head h1{font-size:20px}
+ .wsh-current .ug-workspace-focus .ug-side{min-width:0}
+ .wsh-empty{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){.wsh-task-row{transition:none}.wsh-skill-rail .wsh-task-list{scroll-snap-type:none}}
+
+/* Focused workbench: the editable work precedes optional explanations; the completion standard stays visible. */
+.wsh-current .ug-workspace-focus .ug-focused-standard{margin:10px 0 12px;font-size:14px;line-height:1.6}
+.wsh-current .ug-workspace-focus .ug-focused-standard>b{font-weight:600;color:var(--ink)}
+.wsh-current .ug-workspace-focus .ug-focused-standard p{margin:2px 0 0;color:var(--ink)}
+.wsh-current .ug-workspace-focus .ug-submit{margin-top:10px;padding-top:10px}
+.wsh-current .ug-workspace-focus .ug-submit>h3{font-size:16px}
+.wsh-current .ug-workspace-focus .ug-submit label{font-size:15px}
+.wsh-current .ug-workspace-focus .ug-step-guidance{margin:16px 0 0;border-top:1px solid var(--line);font-size:14px}
+.wsh-current .ug-workspace-focus .ug-step-guidance>summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:15px;font-weight:600;color:var(--ink)}
+.wsh-current .ug-workspace-focus .ug-step-guidance>summary::after{content:'+';margin-inline-start:auto;font-size:20px;font-weight:400}
+.wsh-current .ug-workspace-focus .ug-step-guidance[open]>summary::after{content:'−'}
+.wsh-current .ug-workspace-focus .ug-step-guidance>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:900px){
+ .wsh-skill-rail .wsh-task-action{display:none}
+ .wsh-task-row button{min-height:44px;justify-content:center;font-size:14px}
+ .wsh-skill-rail>.pj-btn{display:none}
+ .wsh-skill-rail .wsh-task-list{padding-bottom:4px;margin-bottom:0}
+ .wsh-skill-rail>details{margin-top:0;padding:0 12px;border-top:0}
+ .wsh-skill-rail>details>summary{min-height:44px;display:flex;align-items:center}
+ .wsh-skill-rail>h2{font-size:12px;margin-bottom:2px}
+ .wsh-learning-layout{gap:16px}
+ .wsh-current .ug-workspace-focus .ug-instr{font-size:18px;line-height:1.5}
+}
+
+.wsh-current .ug-workspace-focus .ug-submit input[type=text]{min-height:44px;font-size:16px}

@@ -1,0 +1,217 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "D04",
+  "sources": [
+    {
+      "id": "E01",
+      "title": "Klimczak等，2023：自助在线ACT系统综述与元分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36847182/",
+      "kind": "研究",
+      "gaps": [
+        "C01",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "原摘要；期刊页面检索选段；未逐篇评审纳入试验",
+      "finding": "对照组不同会改变结论；对等待名单的优势不能替代对其他有效支持的比较。",
+      "proposed_use": "支持方式可以短小、可选择；同时记录本人负担、是否恢复活动，设置有效比较条件。",
+      "limits": "这些研究评估结构化在线干预；不能移植成任意AI对话的治疗效果。",
+      "retrieval_keys": [
+        "papers_states",
+        "read_act"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E15",
+      "title": "Klasnja等，2019：HeartSteps情境化建议的微随机试验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6401341/",
+      "kind": "研究",
+      "gaps": [
+        "D04",
+        "B05",
+        "B08"
+      ],
+      "reading_scope": "摘要、主要结果、干预负担与样本选段",
+      "finding": "不同建议、时间与使用阶段的效果不同；初期有效并不保证持续有效。",
+      "proposed_use": "给是否提供支持保留真实的对照机会，测短期行为与时间变化，并记录打扰。",
+      "limits": "样本和步行场景有限；这些数值不是破局系统的效果或样本量依据。",
+      "retrieval_keys": [
+        "read_designs",
+        "read_docs_b"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E16",
+      "title": "SMART纵向分析教程，2019在线／2020卷期",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480232/",
+      "kind": "研究方法",
+      "gaps": [
+        "D04",
+        "D03"
+      ],
+      "reading_scope": "序贯随机、重复测量及分析选段",
+      "finding": "多阶段适应性方案应在决策点前后测量，识别哪些后续安排适合未响应者。",
+      "proposed_use": "先预定义响应、不响应、切换时间和可选支持，再讨论序贯试验。",
+      "limits": "不是见到未完成就自动加任务；也不能把教程示例直接当本产品样本量。",
+      "retrieval_keys": [
+        "read_designs"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_note": "2019在线发表，2020卷期；PMC作者稿公开时间另为2020-09-09。",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E17",
+      "title": "Collins等，2013在线／2014卷期：从析因筛选实验选择干预组件",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4167900/",
+      "kind": "研究方法",
+      "gaps": [
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "组件定义、资源约束与组合筛选选段",
+      "finding": "MOST把干预优化与整包评价区分，并关注组件和组合的资源代价。",
+      "proposed_use": "将组件表示为具体支持功能，保留交互、成本与不提供某组件的条件。",
+      "limits": "不能对100项方法直接暴力展开所有组合；优先研究少数可辨识组件。",
+      "retrieval_keys": [
+        "read_designs"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_note": "2013在线发表，2014卷期。",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T09",
+      "title": "Michigan d3center：干预优化统计代码目录",
+      "url": "https://d3c.isr.umich.edu/code-library/",
+      "kind": "研究软件目录",
+      "gaps": [
+        "D04",
+        "D03"
+      ],
+      "reading_scope": "研究中心官方目录与软件说明",
+      "finding": "目录包含SMART及微随机试验的设计、样本量和分析工具。",
+      "proposed_use": "在选择研究设计后，再挑匹配结果类型和分配结构的软件。",
+      "limits": "本轮未下载或运行；不能用软件名称代替统计假设检查。",
+      "retrieval_keys": [
+        "evaluation_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T10",
+      "title": "d3center：二元近端结果MRT样本量计算",
+      "url": "https://d3c.isr.umich.edu/software/calculate-the-sample-size-or-power-for-a-micro-randomized-trial-mrt-with-a-binary-proximal-outcome/",
+      "kind": "研究软件",
+      "gaps": [
+        "D04"
+      ],
+      "reading_scope": "原研究团队软件说明页",
+      "finding": "计算依赖可用率、干预效应、决策点与结果假设。",
+      "proposed_use": "为真实可记录的近端结果规划试点，明确假设变化的敏感性。",
+      "limits": "没有本项目先导数据，不在这里报精确人数或把默认参数当事实。",
+      "retrieval_keys": [
+        "evaluation_sources"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G14",
+      "title": "langfuse/skills · langfuse",
+      "url": "https://github.com/langfuse/skills/blob/d3b712390e7ac647575c5c898bd24c3bdb82c227/skills/langfuse/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "主文全文；judge-calibration前110行选读；根LICENSE",
+      "finding": "围绕追踪、数据集、版本和评审校准提供工程操作入口。",
+      "proposed_use": "将方法版本与产物关联，并用已标注样例校准模型评委。",
+      "limits": "MIT；依赖宿主、接口与数据权限。过宽的“所有AI任务都触发”不采用；本轮没有访问任何项目数据。",
+      "retrieval_keys": [
+        "skill_langfuse"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ba5b00b26d6fe02bb6605d4e4c43bf67d781ca08",
+      "source_characters": 9532,
+      "license_url": "https://github.com/langfuse/skills/blob/d3b712390e7ac647575c5c898bd24c3bdb82c227/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "工程候选；重点补测量与溯源",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q03",
+      "title": "US20250022050A1：System and method for providing virtual coaching",
+      "url": "https://patents.google.com/patent/US20250022050A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "C01",
+        "D04"
+      ],
+      "reading_scope": "权利要求1—10选段",
+      "finding": "根据目标和反馈调整虚拟教练的表达或功能。",
+      "proposed_use": "可研究支持形式、频率和有效性反馈的分离。",
+      "limits": "权利要求1以虚拟财务教练为场景；强化或语气个性化不等于真实破局，不采纳默认惩罚。",
+      "retrieval_keys": [
+        "patent_claims_a"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20250022050A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q04",
+      "title": "US20260100136A1：Generating personalized coaching advice using guided and constrained AI",
+      "url": "https://patents.google.com/patent/US20260100136A1/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "D01",
+        "D04",
+        "C01"
+      ],
+      "reading_scope": "权利要求1—8选段；非完整法律分析",
+      "finding": "将交互数据、模式识别、结构化提示和建议生成连接。",
+      "proposed_use": "研究可解释的观察字段与建议依据，不把所有行为都归成投入不足。",
+      "limits": "包含摄像、音频、键盘、窗口等密集采集；破局系统不默认采用这些采集。检测标签与效果均需独立验证。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "US20260100136A1",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

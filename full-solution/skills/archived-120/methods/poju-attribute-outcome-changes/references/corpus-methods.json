@@ -1,0 +1,126 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-attribute-outcome-changes",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "U17",
+      "title": "复盘允许改诊断与规则",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-attribute-outcome-changes",
+      "trigger": "连续受阻或偏好改变",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "检查目标是否仍由用户认可；比较机制错/条件变/执行不同/测量错，再局部改道"
+      ],
+      "artifact": "检查目标是否仍由用户认可；比较机制错/条件变/执行不同/测量错，再局部改道",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不能为了证明系统成功擅改目标，也不能无限催用户坚持"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U17",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "attribute-outcome-changes、revalidate-dependent-results",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AO07",
+      "title": "Mario J. Molina（马里奥·莫利纳）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-attribute-outcome-changes",
+      "trigger": "原先模型不能完全解释新观测时，保留可支持的部分，提出竞争机制，以实验与现场数据修订，而非否定整条研究方向或硬把数据塞回旧框架。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "产品建议偏离反馈后，区分“机制错/条件变/执行不同/测量错”，挑能区分的证据，局部重建路径。"
+      ],
+      "artifact": "预测—观测—差异—竞争解释—下一次判别记录。",
+      "observations": [
+        "新证据下的修订质量、校准与现实结果；不能用原结论熟悉度当预测能力。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "大气化学有可测的物理机制；迁移到社会问题不能沿用实验控制强度，也不能把诺贝尔认可当所有个人建议的权威。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO07",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/molina-lecture.pdf",
+          "kind": "原作者科学研究回顾，含对原假设不足的说明",
+          "read_scope": "原文预测、异常、竞争解释和修订机制段落已读；参考文献核对"
+        }
+      ],
+      "mechanism": "原先模型不能完全解释新观测时，保留可支持的部分，提出竞争机制，以实验与现场数据修订，而非否定整条研究方向或硬把数据塞回旧框架。",
+      "limits": "大气化学有可测的物理机制；迁移到社会问题不能沿用实验控制强度，也不能把诺贝尔认可当所有个人建议的权威。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "HF09",
+      "title": "比较、分母与因果/选择偏差边界｜保留原则，限定应用",
+      "kind": "retained_earlier_foundation",
+      "enabled": true,
+      "owner": "poju-attribute-outcome-changes",
+      "trigger": "比较、分母与因果/选择偏差边界",
+      "inputs": [
+        "当前用户要求、处境和适用资料版本"
+      ],
+      "steps": [
+        "说明本轮观测到什么、未观察什么、比较单位/时间窗与外界变化；无基线先报告产物事实，不凑节省百分比。"
+      ],
+      "artifact": "与该原则对应的可用产物及实际状态记录",
+      "observations": [
+        "只核当前任务适用的部分，不恢复旧业务范围"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "只见成功者便归因；无回复自动失败；材料生成量/章节数当方法有效。"
+      ],
+      "source_context": {
+        "document": "破局AI_七条主线深度补强与资料定稿_20261126.md",
+        "sha256": "20258fe631ec7cccb0b840c5457c2bda38e5900807cb079ba22db523df9bd50b",
+        "locator": "HF09",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "original_analysis": "旧文已提醒选择偏差、未满观察窗、失败样本和因果限制；可延续到个人破局、预测和方法效果评价。\n\n当前处理：说明本轮观测到什么、未观察什么、比较单位/时间窗与外界变化；无基线先报告产物事实，不凑节省百分比。\n\n避免：只见成功者便归因；无回复自动失败；材料生成量/章节数当方法有效。\n\n旧文定位：11_MatchEdu_AI能力白皮书_V1_20260906.txt 第86行（不把相关关系包装为稳定因果）；19_MatchEdu_产品验证与证据白皮书_V1_20260906.txt 第13行（所有比例先写清分母与时间窗）；19_MatchEdu_产品验证与证据白皮书_V1_20260906.txt 第123行（保留未推进、失联、转向其他渠道的样本）。\n\n11月依据：破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第16行；破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第49行。",
+      "causal_status": "retained_design_principle",
+      "universal_guarantee": false
+    }
+  ]
+}

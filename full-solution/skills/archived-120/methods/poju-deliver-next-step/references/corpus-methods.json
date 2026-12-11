@@ -1,0 +1,173 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-deliver-next-step",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F11",
+      "title": "把即时协助接到最后一公里",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-deliver-next-step",
+      "trigger": "知道该做却卡在复杂手续",
+      "inputs": [
+        "现有资料",
+        "表格",
+        "提交要求",
+        "授权"
+      ],
+      "preconditions": [
+        {
+          "condition": "本人愿意且有正确官方入口",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "复用已有资料预填可确认部分",
+        "把剩余缺口缩成明确少量事项",
+        "交完整可检查草稿并在获准时完成实际提交/回执核对"
+      ],
+      "artifact": "申请成品与剩余缺口",
+      "observations": [
+        "手续完成及受理，后续效果另记"
+      ],
+      "branches": {
+        "supportive": "跟进实际阶段",
+        "adverse": "修正错误或停止提交",
+        "unknown": "保留提交未知，避免重试重复"
+      },
+      "stop_conditions": [
+        "代填被算本人掌握或录取保证"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F11",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://btl.scholars.harvard.edu/sites/g/files/omnuum11226/files/btl/files/bettinger_et_al_2012_role_of_application_assistance_and_info.pdf",
+          "kind": "empirical_study",
+          "read_scope": "已读摘要、导言pp.1–3、设计/对象/招募pp.9–15及申请/入学结果pp.17–21；未重算原始数据。",
+          "source_limits": "样本选择与同意书缺失有专门处理；电子自愿提交者与邮寄者比较非随机。"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "EDN02",
+          "original_bottleneck": "FAFSA复杂，知道有资助仍可能拖延、缺资料或怕填错；单纯宣传不能替代完成手续。",
+          "original_action": [
+            "在现有报税流程里复用助学金表所需数据",
+            "员工即时协助剩余项目并提供附近高校资助净成本信息",
+            "按许可电子提交或送回本人签署，缺项由呼叫中心跟进",
+            "与只给信息及对照分开比较，追踪正式申请和入学记录"
+          ],
+          "intermediate_change": [
+            "表格实际完成和提交",
+            "本人承担时间/理解负担减少"
+          ],
+          "actual_endpoint": "作者报告依赖父母组连续至少两年就读比例约28%→36%，为干预后三年内的阶段指标；只给信息未见相应改善。",
+          "transfer_limits": [
+            "真实可简化的手续",
+            "可靠可复用数据",
+            "有权限的协助与提交",
+            "本人仍可选择退出",
+            "后续实际记录"
+          ],
+          "counterexample": "本人不想申请、关键资格不满足或入口本身错误时，快填表不会使目标可行。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "申请成品与剩余缺口",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "跟进实际阶段",
+          "adverse": "修正错误或停止提交",
+          "unknown": "保留提交未知，避免重试重复"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-deliver-next-step"
+    },
+    {
+      "id": "M09",
+      "title": "《关心群众生活，注意工作方法》（1934）——目标必须有桥、有船",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-deliver-next-step",
+      "trigger": "用户只剩15分钟，应交能复制使用的一份文本；不能追加一套必修课程。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "每条“你去做某事”必须有能用的产物、实际入口及必要资源；同时核照护、健康、生活和时间负担。"
+      ],
+      "artifact": "草稿/小样/申请包，加上渠道、执行条件和不增加负担的安排。",
+      "observations": [
+        "用户只剩15分钟，应交能复制使用的一份文本；不能追加一套必修课程。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "系统做出草稿，不等于对方接受；不能为完成平台目标忽略用户生活。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M09",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "生活条件、具体帮助和完成任务的方法要一并处理。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19340127.htm)，两部分已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "U19",
+      "title": "让用户看懂推进的原因",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-deliver-next-step",
+      "trigger": "一轮成果需要交付",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "用几句话说明卡点、这步改变什么、当前成品、尚待条件和下一触发；详情按需"
+      ],
+      "artifact": "用几句话说明卡点、这步改变什么、当前成品、尚待条件和下一触发；详情按需",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不展示假执行动画、不制造假成长曲线；关键代价不可藏起"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U19",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "deliver-next-step、deliver-accessible-help",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    }
+  ]
+}

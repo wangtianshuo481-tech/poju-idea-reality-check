@@ -1,0 +1,197 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "B07",
+  "sources": [
+    {
+      "id": "E11",
+      "title": "Wrosch等，2003：不可达目标的脱离、再投入与主观福祉",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15018681/",
+      "kind": "研究",
+      "gaps": [
+        "B07"
+      ],
+      "reading_scope": "原摘要开头与研究设计选段；未阅读全文",
+      "finding": "研究分别考察放下不可达目标和投入其他目标，并非将所有放弃视为失败。",
+      "proposed_use": "设置保留价值、调整目标、转换路径及处理旧义务的不同分支。",
+      "limits": "本轮选段只支持研究主题与设计；不据此给切换时机或效应量。",
+      "retrieval_keys": [
+        "read_goals",
+        "read_results_a"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P14",
+      "title": "Deltares：Dynamic Adaptive Policy Pathways",
+      "url": "https://www.deltares.nl/en/expertise/areas-of-expertise/sea-level-rise/dynamic-adaptive-policy-pathways",
+      "kind": "研究实践",
+      "gaps": [
+        "B05",
+        "B07"
+      ],
+      "reading_scope": "研究机构官方介绍选段；未运行工具",
+      "finding": "面对深度不确定性，将近期动作和未来调整路径连接。",
+      "proposed_use": "写清继续、扩大、切换的信号及准备时间，保留可转换的成果。",
+      "limits": "原领域是长期适应政策；迁移到个人需要重设尺度和可观测信号。",
+      "retrieval_keys": [
+        "read_systems",
+        "read_systems_delays"
+      ],
+      "checked_date": "2026-11-28",
+      "baseline_overlap": "BASE:N20；原论文与官方实践页分开",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P16",
+      "title": "Strategyzer：Learning Card",
+      "url": "https://www.strategyzer.com/library/capture-customer-insights-and-actions-with-the-learning-card",
+      "kind": "原作者工具",
+      "gaps": [
+        "B06",
+        "B07",
+        "B08"
+      ],
+      "reading_scope": "作者说明页关于四个记录部分的选段；视频未完整观看",
+      "finding": "观察、推断与下一步动作需要分开记录。",
+      "proposed_use": "产物字段分为实际发生、解释、信心变化和后续动作，并链接原证据。",
+      "limits": "学习卡写满不代表假设得到验证；模板及视频权利须另看原方条款。",
+      "retrieval_keys": [
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G01",
+      "title": "ClarvAI/job-search-hq · explore",
+      "url": "https://github.com/ClarvAI/job-search-hq/blob/1244091aa8bc65a3648131c46884f1b8c6acbb3d/.claude/skills/explore/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "C02",
+        "B07"
+      ],
+      "reading_scope": "主文全文；另核Codex适配入口及LICENSE非商业段",
+      "finding": "先处理现实约束，再记录多个生活方向、真实尝试、反馈与改判。",
+      "proposed_use": "补C02的方向试行、日期、完成/放弃状态与本人反思。",
+      "limits": "PolyForm Noncommercial 1.0.0；不直接纳入商业产品。可回到公开原研究独立设计；学校课程不为该仓库背书。",
+      "retrieval_keys": [
+        "file_explore_canonical"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "e18dd78cd60368a26a5726d17244a3c787a08d9f",
+      "source_characters": 9219,
+      "license_url": "https://github.com/ClarvAI/job-search-hq/blob/1244091aa8bc65a3648131c46884f1b8c6acbb3d/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "择要研究；商业复用受限",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "comparison_only_not_copied",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "G07",
+      "title": "mohitagw15856/pm-claude-skills · life-premortem",
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/678d3ee45b74076c64c7dcd1ff5ce59e3fc8d461/skills/life-premortem/SKILL.md",
+      "kind": "GitHub Skill",
+      "gaps": [
+        "B07",
+        "B05"
+      ],
+      "reading_scope": "主文全文；根LICENSE",
+      "finding": "事前写可能失败的情节、预防措施与预警信号。",
+      "proposed_use": "补现实场景的退出与预防示例，接现有premortem。",
+      "limits": "MIT；大多数失败都有廉价解法等概括不能当事实，风险概率不能靠叙事精确估计。",
+      "retrieval_keys": [
+        "skill_premortem"
+      ],
+      "checked_date": "2026-11-28",
+      "blob_sha": "ef05f546ca8cc8c6747359c35d7eabcf57758aa4",
+      "source_characters": 6186,
+      "license_url": "https://github.com/mohitagw15856/pm-claude-skills/blob/678d3ee45b74076c64c7dcd1ff5ce59e3fc8d461/LICENSE",
+      "license_read_scope": "根LICENSE声明；非商业许可仅核相关段",
+      "adoption_decision": "现有职责扩例；不算新增机制",
+      "installed": false,
+      "executed": false,
+      "permitted_role_in_this_skill": "adapt_reviewed_structure_with_notice",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V05",
+      "title": "Annie Duke：Mental Models to Help You Cut Your Losses",
+      "url": "https://behavioralscientist.org/annie-duke-quit-mental-models-to-help-you-cut-your-losses/",
+      "kind": "原作者文章",
+      "gaps": [
+        "B07",
+        "B05"
+      ],
+      "reading_scope": "原作者授权书摘选段",
+      "finding": "预先定义退出状态和检查时间，以减轻沉没成本下的拖延。",
+      "proposed_use": "把退出信号、改判条件和过渡义务事前写下。",
+      "limits": "原作者经验与模型不是退出正确性的保证；不复制整篇书摘。",
+      "retrieval_keys": [
+        "read_media_detail",
+        "read_closing_articles"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "context_or_wording_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "V15",
+      "title": "Annie Duke Thinks You Should Quit：Freakonomics采访",
+      "url": "https://freakonomics.com/podcast/annie-duke-thinks-you-should-quit-update/",
+      "kind": "采访候选",
+      "gaps": [
+        "B07"
+      ],
+      "reading_scope": "官方节目检索选段；正文403，未完整听读",
+      "finding": "围绕退出与重大选择。",
+      "proposed_use": "作为V05的后续采访入口。",
+      "limits": "使用V05已核选段支持具体步骤，不从受限采访编造引文或时间戳。",
+      "retrieval_keys": [
+        "media_more",
+        "read_media_1"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "discovery_only",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "Q05",
+      "title": "JP2024524115A：Automatic Generation and Recommendation of Goal-Directed Tasks",
+      "url": "https://patents.google.com/patent/JP2024524115A/en",
+      "kind": "专利公开文本",
+      "gaps": [
+        "B02",
+        "B07",
+        "D02"
+      ],
+      "reading_scope": "权利要求1及相关从属项选段",
+      "finding": "从对话识别目标和时间框架，生成可选任务组并跟踪实施、更新资料。",
+      "proposed_use": "把建议、本人选择、真实执行和后续改判分开存储。",
+      "limits": "机器翻译与日文权利要求选段；自动识别目标须本人核对。当前权利状态及同族未完整核查。",
+      "retrieval_keys": [
+        "patent_claims_b"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_number": "JP2024524115A",
+      "legal_status_assessed": false,
+      "family_fully_resolved": false,
+      "note": "技术思路来源；不是有效性证据、授权许可或自由实施结论。",
+      "permitted_role_in_this_skill": "technical_hypothesis_not_effect_or_license",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-recombine-breakthrough-mechanisms",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "M16",
+      "title": "《论十大关系》（1956）＋《关于正确处理人民内部矛盾的问题》（1957）——统筹关系，区分处理方式",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-recombine-breakthrough-mechanisms",
+      "trigger": "一个方案提高收入却突破本人健康或照护底线，不能标为全维进步。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "画出关键互补条件及副作用；技能、资源、机会、信任或规则需要组合时，不能单独优化一个数字。普通分歧优先澄清、协商和合法渠道。"
+      ],
+      "artifact": "依赖/冲突图、可接受的组合及代价比较。",
+      "observations": [
+        "一个方案提高收入却突破本人健康或照护底线，不能标为全维进步。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不沿用历史敌我分类；不把政治主张当自然科学定律。国家宏观安排对个体处境的迁移需要额外证据。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M16",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "多个领域之间相互制约、不同性质问题需要不同处理。[前者](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19560425.htm)第一部分等；[后者](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19570227.htm)开头、不同方法等关键段已读。并非1991年四卷本内容。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AO05",
+      "title": "Albert O. Hirschman（阿尔伯特·赫希曼）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-recombine-breakthrough-mechanisms",
+      "trigger": "拆分历史项目的局部结构与行为机制，再拼接进新项目；根据组织、技术与社会条件选择使用，不机械套用整套名人路线。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "每条历史经验拆成“障碍—行动—中介变化—所需条件—失败点”，只把可匹配的组件带入用户处境。"
+      ],
+      "artifact": "机制拼接表与成本/收益不确定区间；退出、发声及有限维持的候选路径。",
+      "observations": [
+        "以保留案例整人模仿为对照，测试局部机制迁移的适用率及机会成本；保留无法迁移的失败案例。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "原研究11个项目、样本受限；“未知困难会激发足够创造力”不能作为成功保证。Flyvbjerg以2062项目检验对其Hiding Hand提出强反证，仍存在后续学术争论。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO05",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.brookings.edu/wp-content/uploads/2016/07/Chapter-One-4.pdf",
+          "kind": "原作者研究设计与理论导言；配对原研究论文批评",
+          "read_scope": "原作者导言7页已读；Exit, Voice, and Loyalty仅书目/第7章检索片段，未通读"
+        }
+      ],
+      "mechanism": "拆分历史项目的局部结构与行为机制，再拼接进新项目；根据组织、技术与社会条件选择使用，不机械套用整套名人路线。",
+      "limits": "原研究11个项目、样本受限；“未知困难会激发足够创造力”不能作为成功保证。Flyvbjerg以2062项目检验对其Hiding Hand提出强反证，仍存在后续学术争论。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "P04",
+      "title": "US2682235A：连接结构的设计启发",
+      "kind": "patent_design_question",
+      "enabled": true,
+      "owner": "poju-recombine-breakthrough-mechanisms",
+      "trigger": "组件很多但整体功能未形成",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "核组件连接、依赖、共享状态与实际协作，不以更多组件证明整体能力更强。"
+      ],
+      "artifact": "连接条件与协作核验稿",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "工程自报性能不直接转成人生或Skill效果。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "四件已打开的技术专利第4行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false,
+      "source_note": "原报告只读相关说明/权利要求片段；未核当前权利状态与全部家族，不作自由实施判断。"
+    }
+  ]
+}

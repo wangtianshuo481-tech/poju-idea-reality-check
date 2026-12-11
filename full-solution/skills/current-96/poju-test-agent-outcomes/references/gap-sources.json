@@ -1,0 +1,187 @@
+{
+  "release": "2026-11-28.gap14-v1",
+  "gap_id": "D03",
+  "sources": [
+    {
+      "id": "E05",
+      "title": "Bettinger等，2012：FAFSA申请协助与信息的随机现场实验",
+      "url": "https://gsbpreserve.stanford.edu/view/43896",
+      "kind": "研究",
+      "gaps": [
+        "B02",
+        "B06",
+        "D03"
+      ],
+      "reading_scope": "作者所属大学保存的原摘要；未阅读全文",
+      "finding": "结合实际申请协助的信息干预，与只给信息有不同结果。",
+      "proposed_use": "把资源介绍延伸为材料取得、草稿、正式提交、补件、决定、真实受益；分别记录。",
+      "limits": "特定美国助学金场景的结果不等于所有国家、所有申请或AI代办的效果。",
+      "retrieval_keys": [
+        "read_access",
+        "papers_access"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E13",
+      "title": "Skivington等，2021：MRC复杂干预开发与评价更新框架",
+      "url": "https://www.bmj.com/content/374/bmj.n2061",
+      "kind": "研究指南",
+      "gaps": [
+        "D03",
+        "D04",
+        "B05"
+      ],
+      "reading_scope": "原刊与PubMed检索摘要；原刊403、PMC验证受限",
+      "finding": "复杂干预的理论、环境、开发与评价须共同考虑。",
+      "proposed_use": "把方法组件、递送方式、运行条件、实际行为与最终结果连接成可检验假设。",
+      "limits": "本轮未取得完整正文；不把该框架当成已经证明整套系统有效。",
+      "retrieval_keys": [
+        "papers_framework",
+        "papers_verify_extra",
+        "mrc_and_tidier"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E14",
+      "title": "Hoffmann等，2014：TIDieR干预描述与复制清单",
+      "url": "https://equator-network.org/reporting-guidelines/tidier/",
+      "kind": "报告规范",
+      "gaps": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "官方说明页；两页清单全文及截图核读",
+      "finding": "报告应交代材料、步骤、提供者、方式、地点、剂量、适配、修改及计划和实际执行。",
+      "proposed_use": "用同样口径描述普通支持、GPT支持和整套系统；记录用户实际收到的版本与支持。",
+      "limits": "这是描述与报告规范，不是实验设计工具，也不是质量评分表。",
+      "retrieval_keys": [
+        "mrc_and_tidier",
+        "read_trial_framework",
+        "tidier_visual"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E17",
+      "title": "Collins等，2013在线／2014卷期：从析因筛选实验选择干预组件",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4167900/",
+      "kind": "研究方法",
+      "gaps": [
+        "D03",
+        "D04"
+      ],
+      "reading_scope": "组件定义、资源约束与组合筛选选段",
+      "finding": "MOST把干预优化与整包评价区分，并关注组件和组合的资源代价。",
+      "proposed_use": "将组件表示为具体支持功能，保留交互、成本与不提供某组件的条件。",
+      "limits": "不能对100项方法直接暴力展开所有组合；优先研究少数可辨识组件。",
+      "retrieval_keys": [
+        "read_designs"
+      ],
+      "checked_date": "2026-11-28",
+      "publication_note": "2013在线发表，2014卷期。",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "E20",
+      "title": "METR，2025：有经验开源开发者AI生产率研究与匿名数据",
+      "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs",
+      "kind": "研究数据",
+      "gaps": [
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "研究仓库README与变量说明；未运行回归、未阅读全文",
+      "finding": "公开区分随机分配前的时间预期、AI使用条件及实际完成时间。",
+      "proposed_use": "借鉴事前预期与事后实测分离、任务级分配、匿名数据和可复现分析。",
+      "limits": "特定工具、时段和开发任务，不能外推今天所有AI或人生长期结果。",
+      "retrieval_keys": [
+        "readme_metr"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T03",
+      "title": "Langfuse：数据集与评价",
+      "url": "https://langfuse.com/docs/evaluation/overview",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方评价概述；数据集检索说明",
+      "finding": "支持人工标注、自定测量、模型辅助评估和实验对照。",
+      "proposed_use": "先登记具体失败例与判断条件，再比较变化；保留人工与模型分歧。",
+      "limits": "模型打分须校准；文本好坏不能代替用户真实结果。",
+      "retrieval_keys": [
+        "read_docs_b",
+        "products_operations"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "T06",
+      "title": "Promptfoo：断言、人工条件与模型辅助评价",
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+      "kind": "技术文档",
+      "gaps": [
+        "D01",
+        "D03",
+        "B08"
+      ],
+      "reading_scope": "官方定义、断言类别、分组和模型辅助评价选段",
+      "finding": "可以复跑结构、内容、成本和自定判断，但测量含义由配置决定。",
+      "proposed_use": "用真实失败例测是否漏材料、误报已提交、改写事实或跳过用户底线。",
+      "limits": "测试百分比不是人生成功率；自定权重不能制造科学有效性。",
+      "retrieval_keys": [
+        "mrc_and_tidier"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    },
+    {
+      "id": "P20",
+      "title": "RE-AIM：实施、覆盖、结果与维持",
+      "url": "https://re-aim.org/learn/what-is-re-aim/",
+      "kind": "评价框架",
+      "gaps": [
+        "B06",
+        "B08",
+        "D03"
+      ],
+      "reading_scope": "官方框架说明主体",
+      "finding": "覆盖人群、效果、采用、实施和维持需要分别看。",
+      "proposed_use": "统计谁能进入、谁流失、实际使用和长期结果；查看未受益者。",
+      "limits": "实施采用率与用户的人生结果是不同层级，不能相乘成破局分数。",
+      "retrieval_keys": [
+        "read_systems"
+      ],
+      "checked_date": "2026-11-28",
+      "permitted_role_in_this_skill": "mechanism_or_practice_at_recorded_scope",
+      "not_product_effect_evidence": true,
+      "recheck_current_rules_and_tools": true
+    }
+  ]
+}

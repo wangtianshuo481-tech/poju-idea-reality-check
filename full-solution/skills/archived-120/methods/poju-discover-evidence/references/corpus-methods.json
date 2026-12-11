@@ -1,0 +1,208 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-discover-evidence",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F01",
+      "title": "先改调查对象，再改判断",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-discover-evidence",
+      "trigger": "同一个困难存在不同解释",
+      "inputs": [
+        "实际目标",
+        "已尝试动作",
+        "原始反馈"
+      ],
+      "preconditions": [
+        {
+          "condition": "要回答的一个决策问题",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "把事实与解释分开，列出会改变行动的竞争解释",
+        "找到真正经手、知情和有权回答的人或原始材料",
+        "写不同答案对应的行动分支，再实际核查"
+      ],
+      "artifact": "判别问题与完整询问稿",
+      "observations": [
+        "关键未知得到有出处的澄清"
+      ],
+      "branches": {
+        "supportive": "继续适用的路线",
+        "adverse": "按新事实重诊断",
+        "unknown": "保留未知，先做不依赖它的准备"
+      },
+      "stop_conditions": [
+        "调查只增加链接而不改变任何决定"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F01",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_4.htm",
+          "kind": "self_report",
+          "read_scope": "已打开正文，重点读网页L13–24与L238、L267–271；未校勘1928手稿",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-6/mswv6_11.htm",
+          "kind": "self_report",
+          "read_scope": "已读调查目的、提纲、参与者、亲自参与与记录段落",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_mao_1927_1929",
+          "original_bottleneck": "城市组织遭重创；秋收起义受挫，现有力量与原先城市目标不匹配。地方社会并非空白，已有组织与冲突网络。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "将近期任务转成在地方重新建立组织与资源基础。",
+              "claim_type": "documented_event",
+              "sources": [
+                "H04",
+                "H05"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "与已有地方组织互动，朱德、陈毅等力量加入后重组协作。",
+              "claim_type": "documented_event",
+              "sources": [
+                "H05"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "1928报告把地方支持、组织、资源与环境列为必要条件，并检讨扩张节奏。",
+              "claim_type": "actor_analysis",
+              "sources": [
+                "H01"
+              ]
+            },
+            {
+              "step": 4,
+              "action": "危机后重新评估地点与供给条件，1929离开原区域另寻基地。",
+              "claim_type": "documented_event",
+              "sources": [
+                "H05"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "形成有实际组织和资源基础的农村活动区域，而非只有战略主张。"
+          ],
+          "actual_endpoint": {
+            "fact": "1927末—1928初确实建立井冈山根据地并一度扩展。",
+            "scope": "仅确认这一阶段的组织重建与地域调整；并非持久稳态。"
+          },
+          "transfer_limits": [
+            "仅迁移到合法民用组织：创业试点、服务网点或项目团队。",
+            "须列出当地资源、利益、许可与伙伴；缺任一基础条件时缩小目标或换方案。"
+          ],
+          "counterexample": {
+            "observed": "同一基地1928危机说明初期建立不等于条件长期成立；扩张或暂时成功不能消除供给与地方关系约束。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "判别问题与完整询问稿",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "继续适用的路线",
+          "adverse": "按新事实重诊断",
+          "unknown": "保留未知，先做不依赖它的准备"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-discover-evidence"
+    },
+    {
+      "id": "M01",
+      "title": "《反对本本主义》（1930）——调查应改变判断",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-discover-evidence",
+      "trigger": "输入同一“求职没回应”，若材料显示是资格不适用，须停止只改简历；若是送达问题，则先修渠道。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "先列会影响路径的未知；每个待查问题写明不同答案将改变什么动作。已有可靠材料可复用，无须为“调查过”而多抓网页。"
+      ],
+      "artifact": "问题—已有证据—仍缺证据—获取方式—判断分支表。",
+      "observations": [
+        "输入同一“求职没回应”，若材料显示是资格不适用，须停止只改简历；若是送达问题，则先修渠道。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "访问对象可能迎合、记错或互相受影响；独立资料、匿名意见与行为记录可补充。不能把开过讨论会等同调查正确。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M01",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "实际调查、调查纲目、不同经验者讨论、亲自记录。[原文](https://www.12371.cn/2012/08/10/ARTI0.shtml)，第1、2、3、7节已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "U01",
+      "title": "调查围绕决策变化",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-discover-evidence",
+      "trigger": "材料很多仍无法选择；目标、现有证据、候选解释",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "写3—5个会改变路线的问题；给各问题的不同答案和行动分支；按信息价值查证"
+      ],
+      "artifact": "写3—5个会改变路线的问题；给各问题的不同答案和行动分支；按信息价值查证",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "只增加链接但不改变判断，不算完成"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U01",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "discover-evidence、hypothesis-discrimination",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    }
+  ]
+}

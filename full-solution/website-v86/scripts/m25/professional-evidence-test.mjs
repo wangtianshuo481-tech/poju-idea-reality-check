@@ -1,0 +1,42 @@
+// Actual API + SQLite + PDF.js; synthetic public fetches and model replies, never production writes.
+import assert from 'node:assert/strict';
+import {createUnifiedHost,reply} from '../b34/unified-host.mjs';
+import {PDFDocument,StandardFonts} from 'pdf-lib';
+const {evidenceDocuments:docs,evidenceFacts:facts,evidenceSources,professionalEvidencePinsCurrent,targetFromPlan}=await import('../../lib/server/unified/professional-evidence.ts');
+const {compareEvidenceScope,quoteMatches,evidenceConflicts}=await import('../../lib/unified/professional-evidence.ts');
+const {pdfDocument,pdfText}=await import('../../lib/server/unified/providers.ts');
+const {commit,get}=await import('../../lib/server/unified/db.ts'),{KIND}=await import('../../lib/unified/domain.ts');
+const h=await createUnifiedHost({owner:'m25-owner'}),c=()=>({db:h.db,owner:h.state.owner,account:h.state.owner,demo:false,lang:'zh',env:h.state.env,requestId:'evidence-test',deps:h.state.deps,now:()=>Date.parse('2026-11-19T10:00:00Z')});
+let checks=0,fetches=0;const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;},ok=(v,m)=>{assert.ok(v,m);checks++;};
+try{
+ eq(targetFromPlan({data:{japan:{degree:'博士前期課程',targetYear:'2027年度（令和9年）4月入学'}}}).degree,'master','doctoral first stage means master');eq(targetFromPlan({data:{japan:{degree:'博士後期課程',targetYear:'2027年度（令和9年）4月入学'}}}).intake,'2027-04','era annotation cannot be mistaken for entry month');
+ const before=h.sql.prepare('SELECT COUNT(*) n FROM u_records').get().n;let view=await h.ok('GET','/workspace/evidence?school=all');eq(view.coverage,{schools:2,documents:5,facts:12});eq(fetches,0);eq(h.sql.prepare('SELECT COUNT(*) n FROM u_records').get().n,before,'GET is side-effect free');
+ ok(view.documents.every(d=>d.facts.every(f=>f.applicability.state==='scope_pending'&&!f.usable)),'unknown target is never filled from the source');
+ eq(targetFromPlan({data:{japan:{targetYear:'2027年度（令和9年）4月入学',degree:'博士前期課程'}}}).intake,'2027-04');eq(targetFromPlan({data:{japan:{degree:'博士前期課程'}}}).degree,'master');
+ const mf=facts.find(f=>f.id==='niigata-master-unit-2027'),df=facts.find(f=>f.id==='niigata-doctor-unit-2027');ok(mf.scope.unit!==df.scope.unit,'same institution has different degree units');
+ eq(compareEvidenceScope({...mf.scope,programme:'Materials'}, {...mf.scope,programme:'Materials'}).state,'applicable');
+ for(const key of ['schoolCode','unit','programme','degree','intake','selection','round'])eq(compareEvidenceScope({...mf.scope,programme:'Materials',[key]:'DIFFERENT'},{...mf.scope,programme:'Materials'}).state,'scope_mismatch','different '+key+' cannot be silently shared');
+ eq(compareEvidenceScope({...mf.scope,programme:null},mf.scope).state,'scope_pending','missing programme stays pending');
+ ok(quoteMatches('令和８年 11 月\n13 日','令和8年11月13日'),'normalization only removes whitespace/compatibility');ok(!quoteMatches('Required documents','A made-up requirement'),'no fuzzy first-16-character fallback');
+ eq(evidenceConflicts([mf,{...mf,id:'different',value:'Contradictory rule'}]).length,1,'same-scope conflicting values stay visible');eq(evidenceConflicts([mf,{...mf,id:'different',scope:{...mf.scope,round:'OTHER'},value:'Different round'}]).length,0,'different scope is not a contradiction');eq(evidenceConflicts([mf,{...mf,id:'supplement',relation:'supplements',relatedIds:[mf.id],value:'Additional detail'}]).length,0,'explicit supplement is retained separately');
+ const doc=docs.find(d=>d.role==='supplement'),fact=facts.find(f=>f.documentId===doc.id),initial=view.documents.find(d=>d.id===doc.id);const html='<html><main><p>'+fact.quote+'</p></main></html>';h.setDeps({fetch:async()=>{fetches++;return new Response(html,{headers:{'content-type':'text/html'}});}});
+ const body={baseVersion:0,releaseHash:initial.releaseHash};const receipt=await h.ok('POST','/workspace/evidence/'+doc.id+'/check',body,{idem:'m25-first-check'});eq(receipt.version,1);eq(fetches,1);
+ eq(await h.ok('POST','/workspace/evidence/'+doc.id+'/check',body,{idem:'m25-first-check'}),receipt,'same original key replays once');eq(fetches,1,'confirmed replay never refetches');
+ eq((await h.http('POST','/workspace/evidence/'+doc.id+'/check',{...body,baseVersion:1},{idem:'m25-first-check'})).status,409,'same key changed payload rejected');
+ eq((await h.http('POST','/workspace/evidence/'+doc.id+'/check',body,{idem:'m25-stale'})).status,409,'stale client rejected before fetching');eq(fetches,1);
+ let current=(await h.ok('GET','/workspace/evidence?school=all')).documents.find(d=>d.id===doc.id);eq(current.check.state,'matched');ok(current.facts.every(f=>!f.usable),'excerpt match cannot certify current rule value/scope');
+ const pins=(await evidenceSources(c(),doc.schoolCode)).pins;ok(await professionalEvidencePinsCurrent(c(),pins),'exact reviewed bundle/check pins readable');
+ await h.ok('POST','/workspace/evidence/'+doc.id+'/check',{...body,baseVersion:1},{idem:'m25-unchanged'});ok(await professionalEvidencePinsCurrent(c(),pins),'unchanged repeat check preserves old evidence authority');
+ h.setDeps({fetch:async()=>{fetches++;return new Response(html+'<p>New official amendment</p>',{headers:{'content-type':'text/html'}});}});
+ await h.ok('POST','/workspace/evidence/'+doc.id+'/check',{...body,baseVersion:2},{idem:'m25-update'});current=(await h.ok('GET','/workspace/evidence?school=all')).documents.find(d=>d.id===doc.id);eq(current.check.state,'changed','hash change stays visible even if old quote still exists');ok(!await professionalEvidencePinsCurrent(c(),pins),'old Agent evidence invalidated');
+ await h.ok('POST','/workspace/evidence/'+doc.id+'/check',{...body,baseVersion:3},{idem:'m25-repeat-new'});eq((await h.ok('GET','/workspace/evidence?school=all')).documents.find(d=>d.id===doc.id).check.state,'changed','repeat fetch cannot silently approve a changed original');
+ const other=(await h.ok('GET','/workspace/evidence?school=all',undefined,{owner:'other-owner'})).documents.find(d=>d.id===doc.id);eq(other.checkVersion,0,'public corpus shared but private check records isolated');
+ eq((await h.http('POST','/workspace/evidence/forged-document/check',body,{idem:'m25-forged'})).status,404);eq((await h.http('POST','/workspace/evidence/'+doc.id+'/check',{...body,url:'https://evil.example'},{idem:'m25-inject'})).status,400,'arbitrary fetch URL cannot be injected');
+ eq((await h.http('POST','/workspace/evidence/'+doc.id+'/check',{...body,baseVersion:4},{idem:'m25-demo',demo:true})).status,400,'demo never contacts real websites');
+ eq((await h.http('GET','/workspace/evidence?thread=foreign-project')).status,404,'private target cannot be guessed');
+ h.setDeps({fetch:async()=>new Response('Refused',{status:403})});await h.ok('POST','/workspace/evidence/'+doc.id+'/check',{...body,baseVersion:4},{idem:'m25-refused-403'});eq((await h.ok('GET','/workspace/evidence?school=all')).documents.find(d=>d.id===doc.id).check.state,'unavailable','403 remains a failed read, not a verified source');
+ const pdf=await PDFDocument.create();pdf.addPage();const page=pdf.addPage(),font=await pdf.embedFont(StandardFonts.Helvetica);page.drawText('Synthetic verified requirement on physical page two.',{x:20,y:700,size:11,font});pdf.addPage();const bytes=await pdf.save();const parsed=await pdfDocument(bytes);eq(parsed.totalPages,3);eq(parsed.readPages,[2]);eq(parsed.unreadablePages,[1,3]);eq(parsed.pageMap,[{page:2,start:0}]);ok(parsed.partial,'blank/scanned pages never count as full reading');eq(await pdfText(bytes),null,'legacy consumers cannot accidentally lose the partial-reading warning');
+ const exportData=await h.ok('GET','/account/export');const imported=await createUnifiedHost({owner:'m25-import'});const preview=await imported.ok('POST','/account/import-preview',exportData);eq(preview.problems.length,0);await imported.ok('POST','/account/import',{confirm:true,export:exportData});const restored=(await imported.ok('GET','/workspace/evidence?school=all')).documents.find(d=>d.id===doc.id);eq(restored.check.state,'unverified');eq(restored.check.baselineHash,null,'backup cannot recreate source approval');eq(restored.check.matchedIds,[]);imported.cleanup();
+ eq(h.sql.prepare('SELECT COUNT(*) n FROM u_ledger').get().n,0,'source inspection never calls a paid model');eq(h.sql.prepare('SELECT COUNT(*) n FROM u_jobs').get().n,0,'source inspection never queues learner work');
+ console.log(JSON.stringify({checks,syntheticFetches:fetches,realNetworkRequests:0,realModelCalls:0,productionWrites:0}));
+}finally{h.cleanup();}

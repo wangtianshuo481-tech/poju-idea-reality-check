@@ -1,0 +1,179 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-resolve-contradictions",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F28",
+      "title": "改变被系统拒绝的接口而保留核心功能",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-resolve-contradictions",
+      "trigger": "核心想法有效但接口触发阻碍",
+      "inputs": [
+        "目标功能",
+        "拒绝信号",
+        "接口",
+        "比较证据"
+      ],
+      "preconditions": [
+        {
+          "condition": "可区分功能与触发问题的接口因素",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "定位阻碍发生在内容、载体、时机或接触方式",
+        "提出能保留目标功能的接口变化",
+        "比较目标功能与副作用，分开记局部和产品结局"
+      ],
+      "artifact": "功能—接口比较方案",
+      "observations": [
+        "目标功能保留且具体阻碍减少"
+      ],
+      "branches": {
+        "supportive": "推进后续采用门槛",
+        "adverse": "回到设计或停止",
+        "unknown": "补测功能和不利结果"
+      },
+      "stop_conditions": [
+        "局部指标改善被说成整套产品成功"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F28",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://phmpt.org/wp-content/uploads/2024/08/125752_S3_M5_54_kariko-2005.pdf",
+          "kind": "empirical_study",
+          "read_scope": "已读摘要、引言、结果起段、讨论和图5解释；未审计全部原始数据与实验方法。出版社正文403，以DOI/作者/页码核对重印。",
+          "source_limits": "原研究，非独立复现"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7745181/",
+          "kind": "empirical_study",
+          "read_scope": "已读摘要、主要终点、疗效表和讨论限制；未全读补充方案。",
+          "source_limits": "产品开发者参与并资助的试验，不是独立无利益关系研究；随机化可支持产品包当时的效果"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN02",
+          "original_bottleneck": "2005论文说明：体外RNA与天然RNA的免疫刺激并不相同，分子原因尚不清楚。",
+          "original_action": [
+            "把不同天然RNA的反应差异列为问题。",
+            "借DNA修饰的已有知识提出RNA修饰假设。",
+            "比较未修饰与不同修饰RNA及受体/细胞反应，检查修饰数量与反应关系。",
+            "后续开发团队把机制与产品设计、递送等组合，再做随机临床试验。"
+          ],
+          "intermediate_change": [
+            "从RNA来源与反应的关联，推进到修饰可改变免疫刺激的实验依据。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "原研究在指定细胞/受体系统中测到免疫刺激下降。",
+              "BNT162b2原始试验随机分组43548人；主要分析记录8例对162例症状性Covid-19，报告95%效力。"
+            ],
+            "attribution_limits": "该数字仅适用于当时产品、终点和观察期；试验无法隔离核苷修饰单独贡献。"
+          },
+          "transfer_limits": [
+            "有相近系统的差异、可操纵因素和多层对照；每解除一处限制后重新检查剩余瓶颈。"
+          ],
+          "counterexample": "天然/外源RNA并非二分，低刺激不自动成为可交付且有效的产品。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "功能—接口比较方案",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "推进后续采用门槛",
+          "adverse": "回到设计或停止",
+          "unknown": "补测功能和不利结果"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-resolve-contradictions"
+    },
+    {
+      "id": "B07",
+      "title": "Genrich Altshuller，TRIZ原作者基金会所载发明原理英译",
+      "kind": "additional_thought_line",
+      "enabled": true,
+      "owner": "poju-resolve-contradictions",
+      "trigger": "对改进一项就损害另一项的设计冲突，寻找改变结构、时空安排或功能组合的方案",
+      "inputs": [
+        "本人当前目标与条件",
+        "相关的现实证据与可用资源"
+      ],
+      "steps": [
+        "不只在A/B间折中；先具体写冲突，再生成不同机制的候选，检查是否真的解除同一限制"
+      ],
+      "artifact": "不只在A/B间折中；先具体写冲突，再生成不同机制的候选，检查是否真的解除同一限制",
+      "observations": [
+        "核实际产物与信号；不从理论或专利推断现实效果"
+      ],
+      "branches": {
+        "supportive": "保留适用部分，再观察本案实际结果。",
+        "adverse": "核差异、权利与代价，修订或停止有关动作。",
+        "unknown": "保留未知，交可做核验，不补造条件或结果。"
+      },
+      "stop_conditions": [
+        "只读原理页面若干条及书目信息，未读全部TRIZ/ARIZ。工程启发式不保证解决个人/组织利益冲突"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/02_Additional_Traditions_and_Patents.md",
+        "sha256": "b325632a4634d303c08ccd1a7902e62b841b43a710cb11e8cde788d75afea9a3",
+        "locator": "七条思想线索第7行",
+        "reading_scope": "inherited authored limited-scope research reread; not full original books/patent-family review"
+      },
+      "causal_status": "design_inspiration",
+      "universal_guarantee": false
+    },
+    {
+      "id": "R03",
+      "original_case_id": "B02",
+      "title": "安藤百福的约束与原型",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-resolve-contradictions",
+      "trigger": "保存、便利、价格等要求相互牵制",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "将底线和偏好写成能观察的约束；按本人容量准备，不照搬旧草案固定30分钟。",
+        "在原结构之外设计不同可逆改动，以同口径比较且注明不可比因素。",
+        "由有权限者有限尝试，分原型、真实使用和市场采用，保留失败与下一步。"
+      ],
+      "artifact": "一页约束表、结构比较、待填观察表",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "触底线、无权限、不可承担代价或试验不再产生信息时停止相关投入；不复制食品工艺或熬夜要求。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "B02 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

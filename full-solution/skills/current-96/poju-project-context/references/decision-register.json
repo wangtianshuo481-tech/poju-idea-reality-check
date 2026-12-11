@@ -1,0 +1,190 @@
+{
+  "snapshot_date": "2026-11-26",
+  "classification": "internal_project",
+  "authority": "当前用户明确指示优先；引用为本会话用户原文短摘，解释是整理者归纳；整理日不是所有发言发生日期。",
+  "records": [
+    {
+      "id": "U01",
+      "topic": "当前名称",
+      "status": "historical_superseded_in_part",
+      "user_excerpt": "我们以后叫破局AI。破局AI。",
+      "interpretation": "所有当前产品说明使用破局AI，旧名仅作历史定位。",
+      "superseded_by": "U20261125"
+    },
+    {
+      "id": "U02",
+      "topic": "统一多个领域",
+      "status": "confirmed",
+      "user_excerpt": "我们可以结合几个分身，让几个分身统一起来，给出每日的要做的事情和每日要决定的事情的方案，按优先级。",
+      "interpretation": "整体方案不是每个角色各发一张清单。"
+    },
+    {
+      "id": "U03",
+      "topic": "学习与提升",
+      "status": "confirmed",
+      "user_excerpt": "之后梳理出来用户需要去学习的内容，或者是阅读的内容，提升的内容，给用户逐步列出清单",
+      "interpretation": "学习阅读服务当前方向，如何设计练习属于进一步实现建议。"
+    },
+    {
+      "id": "U04",
+      "topic": "用户主导优先级",
+      "status": "confirmed",
+      "user_excerpt": "为用户的自身的想法做基础，做服务。",
+      "interpretation": "不由系统单方面确立人生价值或固定权重。"
+    },
+    {
+      "id": "U05",
+      "topic": "多维拆分",
+      "status": "confirmed",
+      "user_excerpt": "拆到用户达成和用户满意为止。",
+      "interpretation": "面试维度示例是任务结构，不是五六叉无限复制规则。"
+    },
+    {
+      "id": "U06",
+      "topic": "现实交付",
+      "status": "confirmed",
+      "user_excerpt": "用户最终需要，比如说",
+      "interpretation": "本段上下文要求PPT、模板、准备结果等实际产物；推演图本身不自动算任务完成。"
+    },
+    {
+      "id": "U07",
+      "topic": "局部更新",
+      "status": "confirmed",
+      "user_excerpt": "然后把需要改的内容给用户重新做疏理调整就可以了。",
+      "interpretation": "条件变化检查影响，保留不必改变及已确认部分。"
+    },
+    {
+      "id": "U08",
+      "topic": "按需探索",
+      "status": "confirmed",
+      "user_excerpt": "我们所谓的探索，是用户点击之后才会去产生，而不是连续不断地意识探索。",
+      "interpretation": "按需为默认；周期任务是另行交付的持续协作。"
+    },
+    {
+      "id": "U09",
+      "topic": "探索成本",
+      "status": "historical_superseded_in_part",
+      "user_excerpt": "选它需要疯狂的烧token",
+      "interpretation": "需要研究预算和停止条件，不能许诺无成本持续推演。",
+      "superseded_by": "U20261125"
+    },
+    {
+      "id": "U10",
+      "topic": "每日任务与反馈",
+      "status": "confirmed",
+      "user_excerpt": "给这个已经做好的这个分身一个任务，就是每天去对我提问，或者每天监督给我列出来一个清单",
+      "interpretation": "用户希望持续任务；具体频率和触发不全部预设。"
+    },
+    {
+      "id": "U11",
+      "topic": "目标改变",
+      "status": "confirmed",
+      "user_excerpt": "展示发现，等本人确认后调整目标",
+      "interpretation": "发现目标与交流变化冲突，呈现后由用户确认。"
+    },
+    {
+      "id": "U12",
+      "topic": "复用资料自然沟通",
+      "status": "confirmed",
+      "user_excerpt": "你GPT怎么操作啊？你就该怎么操作",
+      "interpretation": "按实际产物补资料，复用已知信息，不人为制造缺资料的荒谬前提。"
+    },
+    {
+      "id": "U13",
+      "topic": "不只避免损失",
+      "status": "confirmed",
+      "user_excerpt": "它并非是帮用户去决策损失。",
+      "interpretation": "价值包括认知更全面、判断有据、推进和合理调整，不强制损失框架。"
+    },
+    {
+      "id": "U14",
+      "topic": "角色暂停",
+      "status": "confirmed",
+      "user_excerpt": "我会把它停止掉",
+      "interpretation": "问题已解决可暂停更新和提醒，保留记录不等于强迫互动。"
+    },
+    {
+      "id": "U15",
+      "topic": "技能按需要加入",
+      "status": "confirmed",
+      "user_excerpt": "需要什么就加什么。",
+      "interpretation": "材料和技能不是所有节点强制加入。"
+    },
+    {
+      "id": "U16",
+      "topic": "技能与交流商业方向",
+      "status": "exploratory",
+      "user_excerpt": "收费的最重要的收益来源在于这个 skill 的成交，和后续用户把这里打造成一个社交网络去赚钱。",
+      "interpretation": "用户商业设想；价格、规模、抽佣、阶段及付费效果未定。"
+    },
+    {
+      "id": "U17",
+      "topic": "标准规则不重复问",
+      "status": "confirmed",
+      "user_excerpt": "这些参考大家喜欢用的产品，还有能够理解的规则来就可以。",
+      "interpretation": "标准权限和普通交互可参考产品；必要的产品独特问题仍可用证据分析。"
+    },
+    {
+      "id": "U18",
+      "topic": "私有技能和专利相关资料",
+      "status": "confirmed",
+      "user_excerpt": "记住这些不要影响专利的内容，去深度地剖析这些内容。",
+      "interpretation": "授权内部技能建设和深入分析，未授权对外公开技术与完整资料。"
+    },
+    {
+      "id": "A01",
+      "topic": "卡点到方法选择",
+      "status": "analysis_proposal",
+      "user_excerpt": null,
+      "interpretation": "由研究综合提出的路由方式，不能冒称用户逐项确认了算法、类别和schema。"
+    },
+    {
+      "id": "A02",
+      "topic": "规则或求解器校验",
+      "status": "analysis_proposal",
+      "user_excerpt": null,
+      "interpretation": "可研究时间、依赖等硬约束验证；没有确认具体供应商或已经部署。"
+    },
+    {
+      "id": "A03",
+      "topic": "优势和验证",
+      "status": "analysis_proposal",
+      "user_excerpt": null,
+      "interpretation": "整体协调、方法匹配、产物推进和反馈收益是待验证主张，不是已有独占与业绩。"
+    },
+    {
+      "id": "U20261125",
+      "topic": "最新完整产品与本轮技能范围",
+      "status": "historical_scope_superseded",
+      "user_excerpt": null,
+      "source": "当前对话的最新明确用户要求",
+      "interpretation": "破局AI助手长期陪伴；阶段需要与达成分开；探索给不同候选由本人选择；质量优先；本轮仅制作和完善技能及其组合，不部署应用。具体技能数、协议和算法为实施设计，不冒称用户逐项指定。",
+      "superseded_by": "U20261126"
+    },
+    {
+      "id": "U20261126",
+      "topic": "三Agent互相辅助与实际优化",
+      "status": "confirmed_direction",
+      "user_excerpt": "三个agent，一个破局，一个是给用户自己去学习的，另外一个是这个让用户自己去制作这个学习skill",
+      "source": "2026-11-26当前对话用户最新明确指示",
+      "interpretation": "破局、学习、制作学习Skill三个Agent互相迭代与辅助；本轮先破局主链，参考图片的未来预测产品，实际优化上一轮发现的问题后重新评分。当前授权已包含合理修改技能和代码；不再套用上一轮仅研究/仅准备的范围。产品已上线、真实效果与专利可实施仍需各自证据。"
+    },
+    {
+      "id": "U20261203-method-packs",
+      "topic": "目标驱动的私有Skill包与跨次复用",
+      "status": "confirmed_direction",
+      "user_excerpt": "不需要用户自己去说这个事情",
+      "source": "本会话2026-12-03用户最新明确指示",
+      "interpretation": "用户希望个人或企业提出目标后，系统主动按能力缺口寻找多源方法，借鉴并结合本人方向形成可复用Skill包，在私有空间保存，后续相关任务检索调用并更新。目标、方法数量与具体协议不是用户逐项确认的算法；本轮技能与参考存储增强不等于生产应用已实现。"
+    },
+    {
+      "id": "U20261203-companion-exploration",
+      "topic": "专属情绪陪伴入口与自动化",
+      "status": "user_exploration",
+      "user_excerpt": "不知道应不应该加一个功能",
+      "source": "本会话2026-12-03用户关于情绪支持和已发布AI陪伴产品的提问",
+      "interpretation": "用户希望调研和判断；尚未确认独立产品、角色社区、恋爱功能或具体自动联系规则。现有方法能力不等于主应用已接入。"
+    }
+  ],
+  "last_updated": "2026-12-03"
+}

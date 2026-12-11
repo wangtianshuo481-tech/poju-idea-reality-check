@@ -1,0 +1,164 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-stage-commitments",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F20",
+      "title": "让试点、许可和适用性衔接",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-stage-commitments",
+      "trigger": "局部做法可能有效但扩展受阻",
+      "inputs": [
+        "局部过程",
+        "结果",
+        "制度",
+        "差异",
+        "支持"
+      ],
+      "preconditions": [
+        {
+          "condition": "试点实际结果与作用条件可定位",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "先把实际做法与结果完整写出",
+        "取得有权者对试点/推广边界的明确条件",
+        "跨场景验证后再推广，分解共同因素"
+      ],
+      "artifact": "试点机制与推广条件",
+      "observations": [
+        "新场景仍有可观察有价值结果"
+      ],
+      "branches": {
+        "supportive": "扩大经过支持的部分",
+        "adverse": "回到条件差异修订",
+        "unknown": "不凭单例定普遍政策"
+      },
+      "stop_conditions": [
+        "政治支持独占基层创新功劳"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F20",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.marxists.org/reference/archive/deng-xiaoping/1980/119.htm",
+          "kind": "self_report",
+          "read_scope": "已读全文，包括肥西/凤阳、四条件、冒进反省与不可机械复制段",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://www.researchgate.net/profile/Justin-Lin/publication/4980541_Rural_Reforms_and_Agricultural_Growth_in_China/links/0deec53c97466638b8000000/Rural-Reforms-and-Agricultural-Growth-in-China.pdf",
+          "kind": "empirical_study",
+          "read_scope": "已读改革起源/数据说明与固定效应估计讨论，核对表6/7贡献；未重算原始数据",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_deng_rural_reform",
+          "original_bottleneck": "生产队制度下努力和个人收益联系弱；1978改革原意并不包含普遍包产到户。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "一些生产队在1978末先行尝试按户承包。",
+              "claim_type": "historical_reconstruction",
+              "sources": [
+                "H09"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "邓1980谈话用肥西、凤阳经验回应担忧，要求说明成功条件而非机械照搬。",
+              "claim_type": "actor_statement",
+              "sources": [
+                "H08"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "正式容许范围逐步扩大，1983末约98%生产队采用家庭责任制。",
+              "claim_type": "record_based_observation",
+              "sources": [
+                "H09"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "制度采用扩散；农户决策与收益联系改变；多项投入和价格也变化。"
+          ],
+          "actual_endpoint": {
+            "observed": "Lin所用统计显示1978—1984农作物产出增加约42.23%。",
+            "research_estimate": "论文两种分解估计家庭责任制对应增量的约42.20%—46.89%，不是产出直接增加42—47个百分点。",
+            "scope": "这是观察面板的模型估计，不能当随机因果证明或邓个人效果。"
+          },
+          "transfer_limits": [
+            "存在可观察试点差异，参与者有真实选择/反馈，授权者能给稳定试行空间。",
+            "推广前记录资源、人口、市场与执行条件；把价格/投入变化单列。"
+          ],
+          "counterexample": {
+            "observed": "同一论文显示1984后增速下降，不能把一次性激励改革当持续增长发动机。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "试点机制与推广条件",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "扩大经过支持的部分",
+          "adverse": "回到条件差异修订",
+          "unknown": "不凭单例定普遍政策"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-stage-commitments"
+    },
+    {
+      "id": "W02",
+      "title": "区分可恢复、不可撤回与可继承",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-stage-commitments",
+      "trigger": "用户想多试几次或回到从前",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "列哪些草稿能重做，哪些外发、隐私、时间、费用或关系后果不能收回；保留已核知识与可复用产物，设计承诺前小试探。"
+      ],
+      "artifact": "试探与不可逆后果表",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "游戏重开不能作为现实有无限试错机会的证据。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第2节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    }
+  ]
+}
