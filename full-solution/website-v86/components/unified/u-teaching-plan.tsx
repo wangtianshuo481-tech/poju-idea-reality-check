@@ -1,0 +1,101 @@
+'use client';
+import {useEffect,useRef,useState} from 'react';
+import {t,tx,fmtNum} from '../poju/poju-i18n';
+import {u,useU,localDraftScope,type UError} from './u-api';
+import {useShelfWrite} from './u-shelf-write';
+import {DemoBanner,ErrorBox,Loading,When} from './u-kit';
+import {teachingPlanSchema,teachingPlanLocalSchema,type TeachingPlanInput} from '../../lib/unified/teaching-plan';
+import {ENTRY_KINDS,ENTRY_LABEL,type EntryKind} from '../../lib/unified/skill-schema';
+import type {Draft} from '../../lib/unified/skill-draft';
+import './u-teaching-plan.css';
+type Context={skill:{id:string;title:string;version:number;draftHash:string};draft:Draft;empty:boolean;materials:any[];libraryLimited:boolean;receipts:any[]};
+type Item=TeachingPlanInput['items'][number];
+const newItem=(role:Item['role']='guided'):Item=>({key:crypto.randomUUID(),role,instruction:'',why:'',field:'result',artifactType:'text',standard:'',requiredInputs:[],help:'',hints:[],example:'',quotes:[]});
+export function TeachingPlanValidation({paths}:{paths:(string|number)[][]}){
+ const labels:Record<string,string>={audience:'适用的学生',goal:'本单元学习目标',transferNote:'独立任务换了什么情境或材料',insertion:'把新单元接到哪一步之后',instruction:'学生要完成的动作',why:'为什么安排这一步',field:'作品字段名',artifactType:'交付类型',standard:'合格标准（交给人工评阅）',requiredInputs:'本步需要的已有输入',help:'学生卡住时的帮助',hints:'分级提示（每行一条，最多三条）',quotes:'本步依据',role:'这一步的用途'};
+ const label=(path:(string|number)[])=>path[0]==='items'&&typeof path[1]==='number'?t('第 {n} 步',{n:path[1]+1})+' · '+t(labels[String(path[2])]??'本步依据'):path[0]==='entries'?t(ENTRY_LABEL[path[1] as EntryKind]??'本次设置的学习起点')+' · '+t('这个起点的指导说明'):t(labels[String(path[0])]??'添加教学步骤');
+ return paths.length?<div className="utp-note" role="alert"><p>{t('请补全学习目标、教学步骤、标准和原文出处。')}</p><ul>{[...new Set(paths.map(label))].map(text=><li key={text}>{text}</li>)}</ul></div>:null;
+}
+export function initialTeachingPlan(context:Context):TeachingPlanInput{
+ const first=newItem(),last=newItem('independent');return {version:context.skill.version,draftHash:context.skill.draftHash,audience:context.draft.intended_users[0]??'',goal:context.draft.goals[0]??'',transferNote:'',
+  insertion:context.empty?{kind:'empty'}:{kind:'after',stepId:'',transition:0},items:[first,last],entries:context.empty?{blank:{key:first.key,advice:''},has_work:{key:first.key,advice:''},advanced:{key:last.key,advice:''},mobile_preview:{key:first.key,advice:''}}:{}};
+}
+export function SourcePicker({materials,item,onQuote,disabled}:{materials:any[];item:Item|undefined;onQuote:(quote:Item['quotes'][number])=>void;disabled:boolean}){
+ const [materialId,setMaterialId]=useState(''),[selection,setSelection]=useState<{text:string;start:number}|null>(null);
+ const read=useU<any>(materialId?`/materials/${materialId}?full=1`:null),source=!read.error&&read.data?.material?.id===materialId?read.data:null;
+ useEffect(()=>{setSelection(null);},[materialId]);
+ const text=String(source?.text??''),valid=!!selection&&selection.text.length>=4&&selection.text.length<=400;
+ return <aside className="utp-source"><h2>{t('从原文选取依据')}</h2><label>{t('选择已读取的资料')}<select disabled={disabled} value={materialId} onChange={e=>setMaterialId(e.target.value)}><option value="">{t('请选择资料')}</option>{materials.map(material=><option key={material.id} value={material.id} disabled={material.parse.state!=='parsed'}>{material.title}{material.parse.state!=='parsed'?' · '+t('尚未读取完成'):''}</option>)}</select></label>
+  <ErrorBox error={read.error} onRetry={read.reload}/>{materialId&&!source&&!read.error?<Loading/>:null}
+  {source?<><p className="pj-muted us-small">{source.material.title} · {t('第 {v} 版',{v:source.material.version})}</p><label>{t('资料原文（选中一段文字）')}<textarea className="utp-original" dir="auto" rows={12} readOnly value={text} onSelect={e=>{const field=e.currentTarget,raw=field.value.slice(field.selectionStart,field.selectionEnd),clean=raw.trim();setSelection(clean?{text:clean,start:field.selectionStart+raw.length-raw.trimStart().length}:null);}}/></label>
+   {selection?<blockquote>{selection.text}</blockquote>:null}<p className="pj-muted us-small">{t('每条引用选择4至400字；原文依据与下方的作者教学设计分别保存。')}</p>
+   <button type="button" className="pj-btn" disabled={disabled||!item||!valid||item.quotes.length>=4} onClick={()=>{onQuote({materialId,revision:source.material.version,quote:selection!.text,start:selection!.start});setSelection(null);}}>{t('加入当前步骤的出处')}</button>
+   <p className="pj-muted us-small">{t('当前步骤：{name}',{name:item?.instruction.slice(0,40)||t('尚未填写动作')})}</p>
+  </>:null}
+ </aside>;
+}
+export function PlanItem({item,index,total,selected,inputs,previous,onChange,onSelect,onMove,onRemove,disabled}:{item:Item;index:number;total:number;selected:boolean;inputs:string[];previous:boolean;onChange:(value:Item)=>void;onSelect:()=>void;onMove:(direction:number)=>void;onRemove:()=>void;disabled:boolean}){
+ const change=(value:Partial<Item>)=>onChange({...item,...value});
+ return <section className={'utp-card'+(selected?' selected':'')} aria-label={t('教学步骤 {n}',{n:index+1})}>
+  <div className="utp-card-head"><h3>{t('第 {n} 步',{n:index+1})}</h3><div className="u-actions"><button type="button" className="pj-btn quiet" disabled={disabled} aria-pressed={selected} onClick={onSelect}>{t(selected?'正在选取出处':'为这步选出处')}</button><button type="button" className="pj-btn quiet" disabled={disabled||index===0} onClick={()=>onMove(-1)}>{t('上移')}</button><button type="button" className="pj-btn quiet" disabled={disabled||index===total-1} onClick={()=>onMove(1)}>{t('下移')}</button><button type="button" className="pj-btn quiet" disabled={disabled||total<=2} onClick={onRemove}>{t('删除')}</button></div></div>
+  <label>{t('这一步的用途')}<select disabled={disabled} value={item.role} onChange={e=>change({role:e.target.value as Item['role'],...(e.target.value==='independent'?{hints:[],example:''}:{})})}><option value="guided">{t('指导练习')}</option><option value="independent">{t('独立任务')}</option></select></label>
+  <label>{t('学生要完成的动作')}<textarea rows={3} value={item.instruction} maxLength={1200} disabled={disabled} onChange={e=>change({instruction:e.target.value})}/></label><label>{t('为什么安排这一步')}<textarea rows={2} value={item.why} maxLength={600} disabled={disabled} onChange={e=>change({why:e.target.value})}/></label>
+  <div className="utp-fields"><label>{t('交付类型')}<select value={item.artifactType} disabled={disabled} onChange={e=>change({artifactType:e.target.value as Item['artifactType']})}><option value="text">{t('文字')}</option><option value="number">{t('数字')}</option><option value="checklist">{t('清单')}</option><option value="file">{t('文件')}</option></select></label><label>{t('作品字段名')}<input value={item.field} maxLength={41} pattern="[a-z][a-z0-9_]{0,40}" disabled={disabled} onChange={e=>change({field:e.target.value})}/></label></div>
+  <p className="pj-muted us-small">{t('字段名使用英文字母、数字和下划线，用于学生提交作品。')}</p><label>{t('合格标准（交给人工评阅）')}<textarea rows={3} value={item.standard} maxLength={600} disabled={disabled} onChange={e=>change({standard:e.target.value})}/></label>
+  {inputs.length||previous?<fieldset><legend>{t('本步需要的已有输入')}</legend>{[...inputs,...(previous?['previous_artifact']:[])].map(name=><label className="u-check" key={name}><input type="checkbox" checked={item.requiredInputs.includes(name)} disabled={disabled} onChange={e=>change({requiredInputs:e.target.checked?[...item.requiredInputs,name]:item.requiredInputs.filter(value=>value!==name)})}/>{name==='previous_artifact'?t('上一步的产物'):name}</label>)}</fieldset>:null}
+  <label>{t('学生卡住时的帮助')}<textarea rows={2} value={item.help} maxLength={800} disabled={disabled} onChange={e=>change({help:e.target.value})}/></label>
+  {item.role==='guided'?<details><summary>{t('补充指导练习的提示与示范')}</summary><label>{t('分级提示（每行一条，最多三条）')}<textarea rows={3} value={item.hints.join('\n')} maxLength={1802} disabled={disabled} onChange={e=>change({hints:e.target.value.split('\n').slice(0,3)})}/></label><label>{t('作者示范')}<textarea rows={3} value={item.example} maxLength={1600} disabled={disabled} onChange={e=>change({example:e.target.value})}/></label></details>:<p className="utp-note">{t('独立任务保留新的情境与完成标准，不附示范答案。')}</p>}
+  <div className="utp-quotes"><h4>{t('本步依据')}</h4>{item.quotes.length?<ul>{item.quotes.map((quote,i)=><li key={quote.materialId+':'+i}><q>{quote.quote}</q><p className="pj-muted us-small">{t('资料第 {v} 版',{v:quote.revision})} <button type="button" className="pj-link" disabled={disabled} onClick={()=>change({quotes:item.quotes.filter((_,index)=>index!==i)})}>{t('移除这条引用')}</button></p></li>)}</ul>:<p className="pj-muted us-small">{t('选中此步骤，再从左侧资料中选取原文。')}</p>}</div>
+ </section>;
+}
+export function TeachingPlanPreview({report}:{report:any}){
+ const ids=new Set(report.input.items.map((item:Item)=>'lesson-'+item.key));
+ return <section className="utp-preview"><h2>{t('教学流程预览')}</h2><p>{t('新增 {steps} 步，引用 {sources} 份资料，保留 {kept} 个原步骤。',{steps:fmtNum(report.addedSteps),sources:fmtNum(report.sources.length),kept:fmtNum(report.preservedSteps)})}</p>
+  {report.input.insertion.kind==='after'?<p>{t('接在现有步骤 {step} 的完成出口之后。',{step:report.input.insertion.stepId})}</p>:null}
+  <ol className="utp-flow">{report.draft.steps.filter((step:any)=>ids.has(step.id)).map((step:any)=><li key={step.id}><strong>{step.instruction}</strong><p>{step.why}</p><dl><div><dt>{t('学生交付')}</dt><dd>{step.expected_artifact.fields.join(', ')}</dd></div><div><dt>{t('人工评阅标准')}</dt><dd>{step.completion_rule.message}</dd></div><div><dt>{t('通过后去向')}</dt><dd>{step.transitions[0].next==='END'?t('完成本单元'):report.draft.steps.find((next:any)=>next.id===step.transitions[0].next)?.instruction??step.transitions[0].next}</dd></div></dl>
+   <p className="pj-muted">{t(report.draft.teaching.independent_steps.includes(step.id)?'独立任务':'指导练习')}</p>{step.sources?.map((source:any,i:number)=><blockquote key={source.material+':'+i} dir="auto"><q>{source.quote}</q><footer>{source.title} · {t('第 {v} 版',{v:source.revision})} · {tx(source.anchor?.label??'')}</footer></blockquote>)}</li>)}</ol>
+  <h3>{t('本次设置的学习起点')}</h3><ul>{Object.entries(report.input.entries).map(([entry,target]:[string,any])=><li key={entry}><b>{t(ENTRY_LABEL[entry as EntryKind])}</b> · {target.advice}</li>)}</ul>
+  <p className="utp-note">{t('每步由人工按标准评阅。现有测试、作者确认和资料许可仍需按新草稿重新核对。')}</p>
+  {report.excludedSourceIds.length?<p className="utp-note">{t('其中 {n} 份资料尚未标记可随版本分享，请在发布前核对资料设置。',{n:fmtNum(report.excludedSourceIds.length)})}</p>:null}
+  <p className="pj-muted">{t('引用定位只核对原文；动作、标准和帮助来自作者编排。')}</p>
+ </section>;
+}
+function readDraft(key:string):TeachingPlanInput|null{try{const value=JSON.parse(localStorage.getItem(key)||'null'),parsed=teachingPlanLocalSchema.safeParse(value?.input);if(value&&Date.now()-value.at<7*86400000&&parsed.success)return parsed.data as TeachingPlanInput;}catch{}return null;}
+function saveDraft(key:string,input:TeachingPlanInput|null){try{if(input)localStorage.setItem(key,JSON.stringify({input,at:Date.now()}));else localStorage.removeItem(key);}catch{}}
+export function TeachingPlanPage({id}:{id:string}){
+ const request=useU<Context>('/skills/'+id+'/teaching-plan'),context=request.error?null:request.data;
+ const local=localDraftScope('teaching-plan',id),write=useShelfWrite('teaching-plan:'+id);
+ const [input,setInput]=useState<TeachingPlanInput|null>(()=>readDraft(local)),[active,setActive]=useState(''),[report,setReport]=useState<any>(null),[confirmed,setConfirmed]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState<UError|null>(null),[done,setDone]=useState<any>(null);
+ const [invalidPaths,setInvalidPaths]=useState<(string|number)[][]>([]);
+ const lock=useRef(false),initialized=useRef(!!input),lastContext=useRef<string|null>(null);
+ useEffect(()=>{if(!input&&context&&!initialized.current){initialized.current=true;setInput(initialTeachingPlan(context));}},[context,input]);
+ useEffect(()=>{if(input&&!write.uncertain)saveDraft(local,input);},[local,input,write.uncertain]);
+ const contextKey=context?context.skill.version+':'+context.skill.draftHash+':'+context.materials.map(material=>material.id+':'+material.version+':'+material.hash+':'+material.parse.state).join('|'):null;
+ useEffect(()=>{if(lastContext.current&&contextKey&&lastContext.current!==contextKey){setReport(null);setConfirmed(false);}lastContext.current=contextKey;},[contextKey]);
+ const frozen=busy||write.busy||write.uncertain,stale=!!input&&!!context&&(input.version!==context.skill.version||input.draftHash!==context.skill.draftHash);
+ const change=(next:TeachingPlanInput)=>{setInput(next);setReport(null);setConfirmed(false);setDone(null);setError(null);setInvalidPaths([]);};
+ const updateItems=(items:Item[])=>{if(!input)return;const entries={...input.entries};if(input.insertion.kind==='empty'&&entries.blank&&items.length)entries.blank={...entries.blank,key:items[0].key};change({...input,items,entries});};
+ const selectKey=input?.items.some(item=>item.key===active)?active:input?.items[0]?.key;
+ const selected=input?.items.find(item=>item.key===selectKey);
+ const preview=async()=>{if(lock.current||!input||frozen)return;const checked=teachingPlanSchema.safeParse(input);if(!checked.success){setInvalidPaths(checked.error.issues.map(issue=>issue.path));return;}setInvalidPaths([]);lock.current=true;setBusy(true);setError(null);setReport(null);setConfirmed(false);try{setReport(await u('POST','/skills/'+id+'/teaching-plan/preview',input));}catch(e){setError(e as UError);}finally{lock.current=false;setBusy(false);}};
+ const apply=async()=>{const result=await write.run(write.uncertain?undefined:{method:'POST',path:'/skills/'+id+'/teaching-plan/apply',body:{input:report.input,previewHash:report.previewHash,confirm:true}});if(result!==undefined){setDone(result);setReport(null);setConfirmed(false);setInput(null);initialized.current=true;saveDraft(local,null);await request.reload();}};
+ return <div className="pj-page us-page utp-page"><DemoBanner/><nav><a href="#/studio">{t('创作台')}</a> / <a href={'#/studio/'+id}>{t('返回 Skill 编辑器')}</a></nav><header><h1>{t('从资料编排教学流程')}</h1><p>{t('选取资料依据，编排学生动作、作品和完成标准，预览后写入当前草稿。')}</p>{context?<p className="pj-muted">{context.skill.title} · {t('草稿第 {v} 版',{v:context.skill.version})}</p>:null}</header>
+  <ErrorBox error={request.error} onRetry={request.reload}/>{!context&&!request.error?<Loading/>:null}
+  {write.uncertain?<section className="utp-note"><p>{t('上次写入结果尚未确认，按原始编排确认后再继续。')}</p><button type="button" className="pj-btn" disabled={write.busy} onClick={()=>void apply()}>{t('确认上次编排写入结果')}</button></section>:null}
+  {input&&context?<><section className="utp-brief"><h2>{t('这个学习单元要达成什么')}</h2><div className="utp-fields"><label>{t('适用的学生')}<textarea rows={2} value={input.audience} maxLength={200} disabled={frozen} onChange={e=>change({...input,audience:e.target.value})}/></label><label>{t('本单元学习目标')}<textarea rows={2} value={input.goal} maxLength={300} disabled={frozen} onChange={e=>change({...input,goal:e.target.value})}/></label></div>
+   {input.insertion.kind==='after'?<label>{t('把新单元接到哪一步之后')}<select disabled={frozen} value={input.insertion.stepId+':'+input.insertion.transition} onChange={e=>{const split=e.target.value.lastIndexOf(':');change({...input,insertion:{kind:'after',stepId:e.target.value.slice(0,split),transition:Number(e.target.value.slice(split+1))}});}}><option value=":0">{t('请选择一个完成出口')}</option>{context.draft.steps.flatMap(step=>step.transitions.map((transition,index)=>transition.next==='END'&&['valid','approved','always'].includes(transition.condition)?<option key={step.id+':'+index} value={step.id+':'+index}>{step.instruction||step.id}</option>:null))}</select></label>:<p className="pj-muted">{t('空白步骤将替换为这套教学流程；已有标题、作者、权限和资料保留。')}</p>}
+   {stale?<div className="utp-note"><p>{t('草稿已变化，先刷新目标版本再重新预览。编排内容会保留。')}</p><button type="button" className="pj-btn" disabled={frozen} onClick={()=>{const insertion=context.empty?{kind:'empty' as const}:input.insertion.kind==='after'?input.insertion:{kind:'after' as const,stepId:'',transition:0};change({...input,version:context.skill.version,draftHash:context.skill.draftHash,insertion,entries:insertion.kind==='after'?Object.fromEntries(Object.entries(input.entries).filter(([key])=>key!=='blank')):input.entries});}}>{t('使用当前草稿版本重新核对')}</button></div>:null}
+  </section><div className="utp-work"><SourcePicker materials={context.materials} item={selected} disabled={frozen||stale} onQuote={quote=>{if(input&&selected&&selected.quotes.length<4)updateItems(input.items.map(item=>item.key===selected.key?{...item,quotes:[...item.quotes,quote]}:item));}}/>
+   <div className="utp-steps">{input.items.map((item,index)=><PlanItem key={item.key} item={item} index={index} total={input.items.length} selected={item.key===selectKey} previous={index>0||input.insertion.kind==='after'} inputs={Object.keys(context.draft.input_schema.properties)} disabled={frozen} onSelect={()=>setActive(item.key)} onChange={next=>updateItems(input.items.map(row=>row.key===item.key?next:row))} onRemove={()=>updateItems(input.items.filter(row=>row.key!==item.key))} onMove={direction=>{const rows=[...input.items],[moved]=rows.splice(index,1);rows.splice(index+direction,0,moved);updateItems(rows);}}/>)}
+    <button type="button" className="pj-btn" disabled={frozen||input.items.length>=12} onClick={()=>{const rows=[...input.items],last=rows.at(-1);rows.splice(last?.role==='independent'?rows.length-1:rows.length,0,newItem());updateItems(rows);}}>{t('添加教学步骤')}</button>
+   </div></div>
+   {context.libraryLimited?<p className="pj-muted">{t('显示最近二百份资料及本 Skill 已关联的资料。')}</p>:null}<p><a href={'#/studio/'+id}>{t('回编辑器添加或更新资料')}</a></p>
+   <section className="utp-brief"><h2>{t('学习起点与独立任务')}</h2><label>{t('独立任务换了什么情境或材料')}<textarea rows={3} maxLength={400} disabled={frozen} value={input.transferNote} onChange={e=>change({...input,transferNote:e.target.value})}/></label>
+    {ENTRY_KINDS.filter(entry=>entry!=='blank'||input.insertion.kind==='empty').map(entry=>{const target=input.entries[entry];return <div className="utp-entry" key={entry}><label>{t(ENTRY_LABEL[entry])}<select value={target?.key??''} disabled={frozen||entry==='blank'} onChange={e=>{const entries={...input.entries};if(e.target.value)entries[entry]={key:e.target.value,advice:target?.advice??''};else delete entries[entry];change({...input,entries});}}><option value="">{t('保留原设置')}</option>{input.items.map((item,i)=><option key={item.key} value={item.key}>{t('第 {n} 步',{n:i+1})} · {item.instruction.slice(0,50)}</option>)}</select></label>{target?<label>{t('这个起点的指导说明')}<textarea rows={2} maxLength={600} disabled={frozen} value={target.advice} onChange={e=>change({...input,entries:{...input.entries,[entry]:{...target,advice:e.target.value}}})}/></label>:null}</div>;})}
+   </section><div className="u-actions"><button type="button" className="pj-btn primary" disabled={frozen||stale} onClick={()=>void preview()}>{t('预览教学编排')}</button><button type="button" className="pj-btn" disabled={frozen} onClick={()=>void request.reload()}>{t('核对最新草稿与资料')}</button></div><TeachingPlanValidation paths={invalidPaths}/><ErrorBox error={error}/>
+   {report?<><TeachingPlanPreview report={report}/><section className="utp-confirm"><label className="u-check"><input type="checkbox" disabled={frozen} checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/>{t('我已核对出处、任务顺序、人工标准和独立任务，确认写入这份草稿。')}</label><button type="button" className="pj-btn primary" disabled={frozen||!confirmed} onClick={()=>void apply()}>{t('写入 Skill 草稿')}</button><p className="pj-muted">{t('写入后继续检查与试学，发布仍使用原来的版本审阅流程。')}</p></section></>:null}
+  </>:null}<ErrorBox error={write.error} onRetry={write.error?.code==='VERSION_CONFLICT'?()=>{setReport(null);setConfirmed(false);void request.reload();}:undefined}/>
+  {done?<section className="utp-done" role="status"><h2>{t('教学流程已写入草稿')}</h2><p>{t('已加入 {n} 个教学步骤。',{n:fmtNum(done.addedSteps)})}</p><div className="u-actions"><a className="pj-btn primary" href={'#/studio/'+id}>{t('继续编辑与试学')}</a><a className="pj-btn" href={'#/studio/'+id+'/quality'}>{t('查看教学质量检查')}</a></div></section>:null}
+  {context?.receipts.length?<details className="utp-history"><summary>{t('最近的教学编排记录')}</summary><ul>{context.receipts.map((receipt,i)=><li key={receipt.hash+':'+i}>{receipt.goal} · {t('新增 {n} 步',{n:fmtNum(receipt.addedSteps)})} · <When at={receipt.at}/></li>)}</ul></details>:null}
+ </div>;
+}

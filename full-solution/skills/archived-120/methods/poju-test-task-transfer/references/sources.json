@@ -1,0 +1,474 @@
+{
+  "date": "2026-11-26",
+  "scope": "public sources and bounded reading records, not product effect certification",
+  "sources": [
+    {
+      "id": "F01",
+      "title": "How the Instant Works",
+      "url": "https://docs.epochal.com/docs/time-portal/how-the-instant-works",
+      "type": "official API documentation",
+      "date": "current retrieved snapshot; publication date not supplied",
+      "read_scope": "complete official cached search text incl table/formats/caveats; direct open failed",
+      "refs": [
+        "turn186029666search1",
+        "turn699232260search5"
+      ],
+      "license": "Documentation reuse rights not established; mechanism paraphrase only",
+      "adoption": "Validate response as_of echo, one cutoff per run, explicit timezone and missing snapshot behavior",
+      "limits": "Provider claims not independently reproduced; no API call; strict local full timestamps differ from accepted bare date."
+    },
+    {
+      "id": "F02",
+      "title": "Search",
+      "url": "https://docs.epochal.com/docs/time-portal/search",
+      "type": "official API documentation",
+      "date": "current retrieved snapshot",
+      "read_scope": "complete official cached search text, request/response/error fields",
+      "refs": [
+        "turn699232260search6",
+        "turn432709897search7"
+      ],
+      "license": "Not established; no SDK copied in this subtask",
+      "adoption": "Null published_at stays unknown; results empty not failure; validate provider chronology and preserve request id",
+      "limits": "Retry guidance includes 500/503/504 while fixed SDK strategy is conservative; do not equate error wording with audited billing behavior."
+    },
+    {
+      "id": "F03",
+      "title": "Epochal public repository",
+      "url": "https://github.com/epochal-org/epochal",
+      "type": "official code repository",
+      "date": "current default branch inspected",
+      "read_scope": "README and visible root folders; prior pinned version already inspected by main task",
+      "refs": [
+        "turn385477070view3"
+      ],
+      "license": "Apache-2.0 visible; retain original license for copied code",
+      "adoption": "Reuse client contracts and read-only request invariants",
+      "limits": "No model weights or full archive engine acquired; not a new full-source audit; no service run."
+    },
+    {
+      "id": "F04",
+      "title": "Building the Time Portal Engine",
+      "url": "https://epochal.com/blog/building-the-time-portal-engine",
+      "type": "official engineering post listed by blog index",
+      "date": "2026-11-24 per official index",
+      "read_scope": "title/index only; article direct open and targeted searches failed to retrieve official full text",
+      "refs": [
+        "turn186029666search0",
+        "turn385477070view0",
+        "turn699232260search0",
+        "turn432709897search0"
+      ],
+      "license": "Not established",
+      "adoption": "None from unverified body; access gap retained",
+      "limits": "Secondary Lance/MinHash/AVX2/crawler claims intentionally excluded from adopted facts."
+    },
+    {
+      "id": "F05",
+      "title": "Epochal-owned patent/paper search update",
+      "url": "https://patents.google.com/",
+      "type": "bounded negative retrieval result",
+      "date": "2026-11-26 Japan time",
+      "read_scope": "5 batches include exact company/name/forecasting queries; no verified Epochal AI assignee document",
+      "refs": [
+        "turn432709897search2",
+        "turn432709897search3"
+      ],
+      "license": "Patent disclosure is not permission to practice",
+      "adoption": "Entity/family separation; exclude Oracle false positive US12561407 and ordinary term epochal",
+      "limits": "Not exhaustive global clearance; unpublished filings/legal aliases unknown; old-employer patents not reattributed."
+    },
+    {
+      "id": "F06",
+      "title": "ForecastBench About",
+      "url": "https://www.forecastbench.org/about/",
+      "type": "official benchmark methodology",
+      "date": "current page retrieved; includes 2026 updates",
+      "read_scope": "opened full page",
+      "refs": [
+        "turn660838677view2"
+      ],
+      "license": "Website CC BY-SA 4.0; code/data separately licensed",
+      "adoption": "Future unresolved event sets, fixed horizons, ongoing resolution",
+      "limits": "Not ours; does not validate personal goal probabilities; current cadence differs from original paper."
+    },
+    {
+      "id": "F07",
+      "title": "ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities",
+      "url": "https://arxiv.org/abs/2409.19839v5",
+      "type": "primary research paper",
+      "date": "v5 2025-02-28",
+      "read_scope": "abstract/version history only; current operational docs separately read",
+      "refs": [
+        "turn758648413view1"
+      ],
+      "license": "Paper license not verified for reuse; no code copied",
+      "adoption": "Use post-submission future events; separate version-specific findings from current benchmark",
+      "limits": "Abstract result not current leaderboard and not personal-agent efficacy."
+    },
+    {
+      "id": "F08",
+      "title": "ForecastBench Updated Ranking Methodology",
+      "url": "https://www.forecastbench.org/assets/pdfs/forecastbench_updated_methodology.pdf",
+      "type": "primary technical report",
+      "date": "2025-10-03 per official docs",
+      "read_scope": "opened 13-page PDF; read pp1-5 formulation and simulation framework, practical section cached text",
+      "refs": [
+        "turn660838677view3",
+        "turn391093870search7",
+        "turn391093870search8"
+      ],
+      "license": "Paper reuse rights not established; no text/code copied",
+      "adoption": "Paired same-question comparisons now; difficulty-adjusted methodology only later with adequate overlap/data",
+      "limits": "Did not reproduce report simulations; do not treat difficulty adjustment as universal causal correction or code acceptance."
+    },
+    {
+      "id": "F09",
+      "title": "ForecastBench documentation, repository and LICENSE",
+      "url": "https://github.com/forecastingresearch/forecastbench/blob/main/LICENSE",
+      "type": "official open-source license and implementation docs",
+      "date": "Copyright 2024–2025",
+      "read_scope": "opened complete LICENSE; repository README and official architecture description",
+      "refs": [
+        "turn758648413view2",
+        "turn758648413view3",
+        "turn660838677view4"
+      ],
+      "license": "MIT code; data licenses separate",
+      "adoption": "Potential reusable evaluation pipeline; no installation or execution this subtask",
+      "limits": "GCP/pipeline dependencies not tested; no benchmark data imported or redistributed."
+    },
+    {
+      "id": "F10",
+      "title": "Logically Consistent Accurate Forecasts",
+      "url": "https://arxiv.org/abs/2611.17735",
+      "type": "primary paper lead, abstract-only",
+      "date": "2026-11-13 v1 per search metadata",
+      "read_scope": "official indexed abstract and author publication list; arXiv direct HTML/PDF disabled",
+      "refs": [
+        "turn479660390academia6",
+        "turn289884995view0"
+      ],
+      "author_url": "https://mraghavan.github.io/publications/",
+      "license": "Code/license not established",
+      "adoption": "Lead for full-text follow-up; mathematical consistency checks independently justified",
+      "limits": "Non-Epochal team; no efficacy numbers adopted; no supervisor training or code reproduction."
+    },
+    {
+      "id": "F11",
+      "title": "Epochal Quickstart search and fetch response examples",
+      "url": "https://docs.epochal.com/docs/time-portal/quickstart",
+      "type": "official API documentation",
+      "date": "current retrieved snapshot",
+      "read_scope": "official cached full examples; top-level as_of in both search/fetch; fetch top-level published_at",
+      "refs": [
+        "turn699232260search4"
+      ],
+      "license": "Documentation rights not established; no copy",
+      "adoption": "Validate top-level echo; do not treat echo as capture time",
+      "limits": "Examples not independently observed live API responses."
+    },
+    {
+      "id": "T01",
+      "title": "Google Interview Warmup historical launch",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/interview-warmup/",
+      "version_or_date": "2022 historical release; retrieved 2026-11-26 JST",
+      "reading_scope": "Official launch article; responses/transcription/insight design",
+      "mechanism_and_limits": "Historical feature pattern; not currently available service claim",
+      "web_refs": [
+        "turn740707656search0"
+      ],
+      "reuse_license": "No code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T02",
+      "title": "Current Google interview preparation entry",
+      "url": "https://grow.google/interview-warmup/",
+      "version_or_date": "Official URL currently redirects to guide dated 2025-12-11",
+      "reading_scope": "Opened redirect and guide practice section incl Gemini Live",
+      "mechanism_and_limits": "Correct old-tool status; role-specific preparation and direct artifacts",
+      "web_refs": [
+        "turn302739358view0",
+        "turn576342554view4"
+      ],
+      "reuse_license": "Product guidance; no code reuse license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T03",
+      "title": "Google job application AI flow",
+      "url": "https://blog.google/products-and-platforms/products/gemini/find-job-with-google-ai-tools/",
+      "version_or_date": "2026-06-25",
+      "reading_scope": "Full short official post",
+      "mechanism_and_limits": "Explore roles, application materials, interview rehearsal as connected stages; no causal effects reported",
+      "web_refs": [
+        "turn905485585view3"
+      ],
+      "reuse_license": "No code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T04",
+      "title": "Yoodli interview preparation",
+      "url": "https://yoodli.ai/use-cases/interview-preparation",
+      "version_or_date": "Current official page retrieved 2026-11-26 JST",
+      "reading_scope": "Roleplay/feedback/coach sections and FAQ",
+      "mechanism_and_limits": "Dynamic follow-ups, observable feedback, continuity; marketing page not independent efficacy",
+      "web_refs": [
+        "turn302739358view1"
+      ],
+      "reuse_license": "Proprietary service; no open code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T05",
+      "title": "Yoodli Roleplay Agent creation",
+      "url": "https://support.yoodli.ai/en/articles/15960287-create-roleplays-with-roleplay-agent",
+      "version_or_date": "2026-08-18",
+      "reading_scope": "Official setup, draft, input processing, limits, FAQs",
+      "mechanism_and_limits": "Chat-guided draft and persona/rubric preview; creates only, cannot edit existing via chat or create new custom goals",
+      "web_refs": [
+        "turn905485585view1"
+      ],
+      "reuse_license": "No code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T06",
+      "title": "Yoodli persona creation and review",
+      "url": "https://support.yoodli.ai/en/articles/18419351-personas-create-with-ai",
+      "version_or_date": "Current official article retrieved 2026-11-26 JST; exact publication date not displayed in retrieved extract",
+      "reading_scope": "Review/save, generated details, privacy/scope/troubleshooting",
+      "mechanism_and_limits": "Review before save; generated missing details are fictional; failed saves not presumed successful",
+      "web_refs": [
+        "turn905485585view2"
+      ],
+      "reuse_license": "No code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T07",
+      "title": "Duolingo Video Call engineering",
+      "url": "https://blog.duolingo.com/ai-and-video-call/",
+      "version_or_date": "Official engineering article; exact publication date not displayed in retrieved extract",
+      "reading_scope": "Conversation design, memory, separate first question and mid-call checks",
+      "mechanism_and_limits": "Bounded flow, level fitting, user topic control and memory summaries; not long-term causal outcome evidence",
+      "web_refs": [
+        "turn302739358view2",
+        "turn626541142view2"
+      ],
+      "reuse_license": "No public implementation license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T08",
+      "title": "Duolingo 2025 product highlights",
+      "url": "https://blog.duolingo.com/product-highlights/",
+      "version_or_date": "2025 year-in-review; retrieved 2026-11-26 JST",
+      "reading_scope": "Video Call section 57-65",
+      "mechanism_and_limits": "Post-call actionable feedback, cannot-speak-now/finish controls, push-to-talk; XP not target benefit metric",
+      "web_refs": [
+        "turn642276983view0"
+      ],
+      "reuse_license": "No public implementation license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T09",
+      "title": "LinkedIn AI interviews",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a10376002",
+      "version_or_date": "Current official help retrieved 2026-11-26 JST",
+      "reading_scope": "Practice vs screening, ratings, data sharing and human review",
+      "mechanism_and_limits": "Practice/private vs real screening separate; ratings do not equal job outcome",
+      "web_refs": [
+        "turn243780889view2"
+      ],
+      "reuse_license": "No public code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T10",
+      "title": "Reclaim 2.0 Agents overview",
+      "url": "https://help.reclaim.ai/en/articles/16995155-agents-overview-automate-smart-calendar-events",
+      "version_or_date": "2026-10-07",
+      "reading_scope": "Agent types/settings/rules and preview",
+      "mechanism_and_limits": "User-chosen constraints, flexible schedule, preview, edit/disable/remove",
+      "web_refs": [
+        "turn243780889view3"
+      ],
+      "reuse_license": "No public scheduling algorithm/code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T11",
+      "title": "Reclaim 2.0 getting started",
+      "url": "https://help.reclaim.ai/en/articles/14846468-how-to-get-started-with-reclaim",
+      "version_or_date": "2026-10-19",
+      "reading_scope": "Task suggestions, timers/insights, workflow and preview",
+      "mechanism_and_limits": "Deadlines/priorities/capacity; inspect changes before applying; vendor functional documentation",
+      "web_refs": [
+        "turn181316359view1",
+        "turn626541142view3"
+      ],
+      "reuse_license": "No public implementation license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T12",
+      "title": "ACE: A LLM-based Negotiation Coaching System",
+      "url": "https://aclanthology.org/2024.emnlp-main.709/",
+      "version_or_date": "EMNLP 2024; PDF read 2026-11-26 JST",
+      "reading_scope": "30-page primary PDF; focused sections 3-7, Table5, limits, software/data links",
+      "mechanism_and_limits": "Counterpart + tactic detector + grounded feedback; changed-scenario no-feedback transfer; sample number inconsistency 374 vs 371 preserved; bot/single-issue scope",
+      "web_refs": [
+        "turn181316359view0",
+        "turn905485585view0",
+        "turn576342554view1",
+        "turn576342554view2"
+      ],
+      "reuse_license": "Paper ACL post-2016 CC BY 4.0; software/data license NOT inspected; do not infer from paper license",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T13",
+      "title": "AI-Assisted Negotiation Training: A Quasi-Experimental Examination",
+      "url": "https://so05.tci-thaijo.org/index.php/sjss/article/view/286187",
+      "version_or_date": "2026-11-11",
+      "reading_scope": "Primary abstract/methods/results/conclusions; PDF not opened",
+      "mechanism_and_limits": "74 students, same scenario fixed order; self-reported perceived benefit not objective/causal economic gain",
+      "web_refs": [
+        "turn243780889view1"
+      ],
+      "reuse_license": "No reusable code/data license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "T14",
+      "title": "LinkedIn 2020 interview feedback launch",
+      "url": "https://news.linkedin.com/2020/april/linkedin-announces-video-intro-and-ai-powered-interview-feedback",
+      "version_or_date": "2020-04-29 historical",
+      "reading_scope": "Full short press release",
+      "mechanism_and_limits": "Historical pacing/filler-word feedback, not proof of current product availability",
+      "web_refs": [
+        "turn642276983view1"
+      ],
+      "reuse_license": "No public code license established",
+      "actual_product_use": false,
+      "upstream_execution": false
+    },
+    {
+      "id": "M1",
+      "title": "Standards for Educational and Psychological Testing",
+      "url": "https://www.testingstandards.net/uploads/7/6/6/4/76643089/standards_2014edition.pdf",
+      "version": "2014 official edition",
+      "reading_scope": "chapter 1 targeted passages on content, response processes, internal structure, external-variable relations, standard 1.0; not full 240-page reading",
+      "license": "Copyright AERA/APA/NCME, open access is not permissive code/data license",
+      "refs": [
+        "turn248150814view0",
+        "turn369116482view0",
+        "turn374377734view2",
+        "turn374377734view3",
+        "turn374377734view4"
+      ],
+      "adoption": "Score-use validity argument; do not treat all automated checks as certified measurement validity"
+    },
+    {
+      "id": "M2",
+      "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+      "url": "https://aclanthology.org/2020.acl-main.442.pdf",
+      "version": "ACL2020",
+      "reading_scope": "primary PDF sections introducing MFT, INV, DIR; author repository and LICENSE opened",
+      "license": "Author code MIT, copyright 2020 Marco Tulio Correia Ribeiro; no code copied/executed in this research",
+      "refs": [
+        "turn232883138view2",
+        "turn374377734view1",
+        "turn374377734view5"
+      ],
+      "adoption": "Capability by perturbation-type test matrix; method migration only, original reported outcomes do not transfer"
+    },
+    {
+      "id": "M3",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "url": "https://arxiv.org/html/2410.10813v2",
+      "version": "v2 2025-03-04; ICLR2025",
+      "reading_scope": "sections 3.1–3.3 and memory capability taxonomy, original repo README and LICENSE; not full benchmark run",
+      "license": "MIT copyright 2024 Di Wu, official LICENSE checked; data not copied",
+      "refs": [
+        "turn232883138view1",
+        "turn369116482view1",
+        "turn503653440view6"
+      ],
+      "adoption": "Knowledge update, temporal reasoning, multi-session recall, abstention; synthetic clock stress is not real long-term benefit"
+    },
+    {
+      "id": "M4",
+      "title": "The behaviour change wheel: a new method for characterising and designing behaviour change interventions",
+      "url": "https://link.springer.com/article/10.1186/1748-5908-6-42",
+      "version": "2011-04-23 DOI10.1186/1748-5908-6-42",
+      "reading_scope": "primary abstract, methods and COM-B definitions",
+      "license": "CC BY2.0 per publisher page; conceptual framework not application code",
+      "refs": [
+        "turn503653440view0",
+        "turn369116482view3",
+        "turn374377734view7"
+      ],
+      "adoption": "Separate capability from external opportunity/permissions; not a validated automatic personal diagnostic"
+    },
+    {
+      "id": "M5",
+      "title": "Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification",
+      "url": "https://aclanthology.org/2026.acl-long.498.pdf",
+      "version": "ACL2026 July; pages10887–10906",
+      "reading_scope": "primary PDF abstract, intro, evaluation-setup figure text and allocation/correction discussion; author repo and LICENSE",
+      "license": "Code MIT copyright2025 Stefan Krsteski; no code executed/copied, source survey data permissions separate",
+      "refs": [
+        "turn232883138view0",
+        "turn369116482view2",
+        "turn503653440view2",
+        "turn372856608view0"
+      ],
+      "adoption": "Separate synthesis and corrected estimates; preserve calibration labels; statistical correction does not make individual simulated people true"
+    },
+    {
+      "id": "M6",
+      "title": "Prediction-Powered Inference",
+      "url": "https://arxiv.org/abs/2301.09633",
+      "version": "v4 2023-11-09",
+      "reading_scope": "abstract and metadata only, not full paper/code",
+      "license": "No code license evaluated in this bounded read",
+      "refs": [
+        "turn369116482view5"
+      ],
+      "adoption": "Potential later small-label correction module; no zero-label human guarantees"
+    },
+    {
+      "id": "M7",
+      "title": "CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials",
+      "url": "https://www.bmj.com/content/389/bmj-2024-081124.full",
+      "version": "2025",
+      "reading_scope": "search-cache excerpts item22a/22b and missing-outcome discussion; BMJ403, PMC browser-check wall",
+      "license": "No full document redistribution or code adoption; reporting guidance only",
+      "refs": [
+        "turn685695906search2",
+        "turn685695906search3",
+        "turn503653440view1",
+        "turn369116482view4"
+      ],
+      "adoption": "Keep flow denominators and missingness; not clinical evidence for product and not a quality scoring instrument"
+    }
+  ]
+}

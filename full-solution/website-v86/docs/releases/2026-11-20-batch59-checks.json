@@ -1,0 +1,720 @@
+{
+  "kind": "development_release_candidate",
+  "baseline": "875a8d09a4bd4bc8979c5cb7e3fb6302703081e0",
+  "generatedAt": "2026-11-20T13:58:37.754Z",
+  "passed": true,
+  "results": [
+    {
+      "script": "batch59/source-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4530,
+      "log": "batch59_source-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 29,
+        "realProviderCalls": 0,
+        "syntheticProviderCalls": 1
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "batch59/exploration-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4623,
+      "validatedAt": "2026-11-20T13:43:36.818Z",
+      "log": "batch59_exploration-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 31,
+        "syntheticProviderCalls": 1,
+        "realProviderCalls": 0
+      }
+    },
+    {
+      "script": "batch59/source-exploration-backup-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3685,
+      "validatedAt": "2026-11-20T13:43:40.505Z",
+      "log": "batch59_source-exploration-backup-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 19,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch59/component-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 932,
+      "validatedAt": "2026-11-20T13:43:41.438Z",
+      "log": "batch59_component-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 32,
+        "actualCallbacks": true,
+        "browser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch59/i18n-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4665,
+      "validatedAt": "2026-11-20T13:58:29.759Z",
+      "log": "batch59_i18n-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 2279,
+        "languages": 24,
+        "newMessages": 47
+      }
+    },
+    {
+      "script": "batch59/interrupted-cost-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4745,
+      "validatedAt": "2026-11-20T13:43:51.257Z",
+      "log": "batch59_interrupted-cost-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 8,
+        "syntheticProviderCalls": 1,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch2/start-draft-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1438,
+      "validatedAt": "2026-11-20T13:43:52.696Z",
+      "log": "batch2_start-draft-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 115,
+        "actualReactHandlers": true,
+        "actualShelfWriteAndJournal": true,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "humanAcceptance": "deferred-by-user"
+      }
+    },
+    {
+      "script": "batch1/task-materials-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3073,
+      "log": "batch1_task-materials-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 117,
+        "syntheticModelCalls": 6,
+        "realModelCalls": 0,
+        "productionWrites": 0,
+        "scope": "Actual v2 upload/parse/start/attach/generation/citation/artifact APIs; scoped permission, owner, CAS, idempotency, withdrawal and race."
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "batch1/task-materials-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 758,
+      "log": "batch1_task-materials-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 110,
+        "actualReactHandlers": true,
+        "realFilesAndHashes": true,
+        "transport": "controlled upload and library stubs",
+        "nativeBrowser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "batch1/backup-continuity-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3812,
+      "log": "batch1_backup-continuity-test.mjs.log",
+      "detail": {
+        "checks": 132,
+        "failures": [],
+        "stages": [
+          {
+            "label": "legal historical graph enters export after A→B→A",
+            "completed": true
+          },
+          {
+            "label": "same owner clears and restores IDs, versions, relations, then continues",
+            "completed": true
+          },
+          {
+            "label": "cross owner cannot carry historical method authority",
+            "completed": true
+          },
+          {
+            "label": "removing a platform method is only a future configuration change",
+            "completed": true
+          },
+          {
+            "label": "personal background permission cannot be restored as historical authority",
+            "completed": true
+          },
+          {
+            "label": "shared background permission cannot be restored as historical authority",
+            "completed": true
+          },
+          {
+            "label": "pure saved work without a method has the same restore continuity",
+            "completed": true
+          },
+          {
+            "label": "owned method withdrawal cannot acquire authority from an older backup",
+            "completed": true
+          },
+          {
+            "label": "restored proof fails permanently after later background withdrawal",
+            "completed": true
+          },
+          {
+            "label": "old pure backup cannot reset later local background withdrawal",
+            "completed": true
+          },
+          {
+            "label": "old pure backup cannot reset later shared background withdrawal",
+            "completed": true
+          },
+          {
+            "label": "a failed context CAS cannot invalidate a valid backup fingerprint",
+            "completed": true
+          },
+          {
+            "label": "a concurrent privacy commit cannot re-create a prepared restore proof",
+            "completed": true
+          },
+          {
+            "label": "forged grant identity cannot recover authority",
+            "completed": true
+          },
+          {
+            "label": "unavailable guide revision cannot recover authority",
+            "completed": true
+          },
+          {
+            "label": "structurally valid modified artifact graph cannot recover authority",
+            "completed": true
+          }
+        ],
+        "usedPreSwitchArchiveToIsolateA03": false,
+        "syntheticProviderCalls": 28,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "realSQLiteTransactions": true,
+        "productionWrites": 0,
+        "notCovered": [
+          "real sign-in/browser/multiple physical devices",
+          "real provider output quality",
+          "shared method withdrawal and source-material revocation",
+          "server-state loss / backup portability across server replacement"
+        ]
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "batch1/chat-recovery-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 7431,
+      "validatedAt": "2026-11-20T13:44:00.127Z",
+      "log": "batch1_chat-recovery-test.mjs.log",
+      "detail": {
+        "checks": 103,
+        "actualReactHandlers": true,
+        "realReceiptAPI": true,
+        "realProviderCalls": 0,
+        "productionWrites": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "batch34/continuity-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4974,
+      "log": "batch34_continuity-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 541,
+        "materials": 506,
+        "historyTurns": 55,
+        "realApi": true,
+        "syntheticModelCalls": 8,
+        "realModelCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "batch34/ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 541,
+      "log": "batch34_ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 18,
+        "actualComponentCallbacks": true,
+        "realModelCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "browserAcceptance": false
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b50/creator-intake-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3040,
+      "log": "b50_creator-intake-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 59,
+        "productionWrites": 0,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b51/quality-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3033,
+      "log": "b51_quality-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 75,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "observedLearningEffect": false
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b37/d3-share-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3477,
+      "log": "b37_d3-share-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 58,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b43/teach-accept-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3624,
+      "log": "b43_teach-accept-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 89,
+        "modelCalls": 1,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b55/teaching-inbox-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3319,
+      "log": "b55_teaching-inbox-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 66,
+        "browserAutomation": false,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "measuredLearningOutcomes": false
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b34/explore-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 9578,
+      "validatedAt": "2026-11-20T13:44:09.706Z",
+      "log": "b34_explore-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 282,
+        "main": {
+          "generated": 30,
+          "duplicates": 6,
+          "calls": 12,
+          "searches": 8,
+          "recommended": 5
+        },
+        "capacity": [
+          {
+            "n": 100,
+            "state": "completed",
+            "generated": 100,
+            "duplicates": 20,
+            "evaluated": 80,
+            "rejected": 11,
+            "candidates": 10,
+            "recommended": 5,
+            "calls": 16,
+            "searches": 10,
+            "verified": 0,
+            "ms": 188
+          },
+          {
+            "n": 500,
+            "state": "completed",
+            "generated": 500,
+            "duplicates": 100,
+            "evaluated": 400,
+            "rejected": 57,
+            "candidates": 12,
+            "recommended": 5,
+            "calls": 39,
+            "searches": 12,
+            "verified": 0,
+            "ms": 1739
+          }
+        ],
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "b34/explore-selves-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3907,
+      "validatedAt": "2026-11-20T13:44:13.614Z",
+      "log": "b34_explore-selves-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 124,
+        "modelCalls": {
+          "explore_understand": 2,
+          "explore_dimensions": 1,
+          "explore_branches": 1,
+          "explore_screen": 1,
+          "explore_queries": 1,
+          "explore_verify": 2,
+          "explore_diagnose": 1,
+          "explore_plans": 2,
+          "explore_review": 1,
+          "explore_talk": 12,
+          "explore_table_open": 17,
+          "explore_table_reply": 2
+        },
+        "sampleSeats": 6,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "m25/professional-evidence-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4806,
+      "log": "m25_professional-evidence-test.mjs.log",
+      "detail": {
+        "checks": 55,
+        "syntheticFetches": 4,
+        "realNetworkRequests": 0,
+        "realModelCalls": 0,
+        "productionWrites": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "m25/professional-evidence-agent-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3199,
+      "log": "m25_professional-evidence-agent-test.mjs.log",
+      "detail": {
+        "checks": 8,
+        "syntheticModelReplies": 3,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "m26/file-export-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3709,
+      "log": "m26_file-export-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "tests": 15,
+        "passedCount": 15,
+        "failedCount": 0,
+        "networkAttempts": 0,
+        "providerCalls": 0,
+        "productionWrites": 0,
+        "repoEdits": 0,
+        "tempCleaned": true,
+        "results": [
+          {
+            "name": "Markdown bytes preserve exact CRLF, fences, escaped pipes, Chinese/Japanese, and trailing newline",
+            "status": "passed"
+          },
+          {
+            "name": "Workspace revision 65, revision 0 and title160 are exportable; legacy bounds stay scoped",
+            "status": "passed"
+          },
+          {
+            "name": "DOCX opens as an actual ZIP with document table and XML-escaped text",
+            "status": "passed"
+          },
+          {
+            "name": "XLSX worksheet encodes every value as a string and contains no formula cells",
+            "status": "passed"
+          },
+          {
+            "name": "Python openpyxl independently reads complete XLSX cell text, type, dimensions, freeze and filter",
+            "status": "passed",
+            "detail": {
+              "reader": "openpyxl",
+              "warnings": []
+            }
+          },
+          {
+            "name": "CSV independently parses quotes, commas and escaped table pipes, and neutralizes all formula prefixes",
+            "status": "passed"
+          },
+          {
+            "name": "Backtick fenced sample table is not exported as an actual spreadsheet",
+            "status": "passed"
+          },
+          {
+            "name": "GFM tilde fenced sample table must not become a real exported spreadsheet",
+            "status": "passed"
+          },
+          {
+            "name": "Four-backtick fence remains open when its code contains a three-backtick line",
+            "status": "passed"
+          },
+          {
+            "name": "No-table CSV/XLSX fail clearly without changing Markdown text",
+            "status": "passed"
+          },
+          {
+            "name": "Bad hash is rejected before any file or font work across all supported formats",
+            "status": "passed"
+          },
+          {
+            "name": "Workspace filename survives UTF-8 encoding when title truncation crosses an emoji pair",
+            "status": "passed"
+          },
+          {
+            "name": "PDF.js recovers complete long Chinese/Japanese content and a multi-page table from actual PDF bytes",
+            "status": "passed",
+            "detail": {
+              "pages": 3,
+              "bytes": 6457383,
+              "markers": 180
+            }
+          },
+          {
+            "name": "PDF unsupported glyph fails explicitly without silently dropping text",
+            "status": "passed"
+          },
+          {
+            "name": "Invalid unpaired surrogate is rejected rather than leaking replacement text into output",
+            "status": "passed"
+          }
+        ]
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "batch59/export-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 5870,
+      "log": "batch59_export-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 55,
+        "cases": [
+          {
+            "lang": "en",
+            "bytes": 277888,
+            "fonts": 1,
+            "extractedCharacters": 85,
+            "pages": 1
+          },
+          {
+            "lang": "zh",
+            "bytes": 1040334,
+            "fonts": 15,
+            "extractedCharacters": 32,
+            "pages": 1
+          },
+          {
+            "lang": "ja",
+            "bytes": 907964,
+            "fonts": 12,
+            "extractedCharacters": 47,
+            "pages": 1
+          },
+          {
+            "lang": "ar",
+            "bytes": 393540,
+            "fonts": 2,
+            "extractedCharacters": 126,
+            "pages": 1
+          },
+          {
+            "lang": "hi",
+            "bytes": 375154,
+            "fonts": 2,
+            "extractedCharacters": 95,
+            "pages": 1
+          },
+          {
+            "lang": "th",
+            "bytes": 298378,
+            "fonts": 2,
+            "extractedCharacters": 81,
+            "pages": 1
+          },
+          {
+            "lang": "my",
+            "bytes": 371175,
+            "fonts": 2,
+            "extractedCharacters": 104,
+            "pages": 1
+          },
+          {
+            "lang": "ne",
+            "bytes": 375186,
+            "fonts": 2,
+            "extractedCharacters": 94,
+            "pages": 1
+          },
+          {
+            "lang": "ko",
+            "bytes": 1311842,
+            "fonts": 2,
+            "extractedCharacters": 55,
+            "pages": 1
+          }
+        ]
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "b18/access-policy-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 441,
+      "log": "b18_access-policy-test.mjs.log",
+      "detail": {
+        "checks": 1037
+      },
+      "validatedAt": "2026-11-20T13:34:09.982Z"
+    },
+    {
+      "script": "m25/release-assets-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 8829,
+      "validatedAt": "2026-11-20T13:56:29.318Z",
+      "log": "m25_release-assets-test.mjs.log",
+      "detail": {
+        "checks": 6897,
+        "retainedAssets": 3437,
+        "temporaryFixture": true
+      }
+    },
+    {
+      "script": "batch59/asset-encoding-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 7983,
+      "validatedAt": "2026-11-20T13:58:37.745Z",
+      "log": "batch59_asset-encoding-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 3490,
+        "retainedAssets": 3437,
+        "encodedAssets": 22,
+        "savedBytes": 26535676,
+        "cloudflareStaticAssetParser": true,
+        "cloudflareStaticAssetHTTP": "not_run_in_this_environment",
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    }
+  ],
+  "sourceHashes": {
+    "lib/server/unified/workspace-exploration.ts": "4bbd338954de5c743e5dd0f094311faada3b69879fdbdc79a3867bad6772ffd8",
+    "lib/server/unified/workspace-source-status.ts": "880b8311d7de1b8a44548a5e74d3b76482a99c433bad4c393e0d30eacf908624",
+    "lib/server/unified/explore.ts": "7cc29c3258b33ffa50ae673da166d5717e3a9c42057e129e8328dfc546b85ee2",
+    "lib/server/unified/explore-selves.ts": "c65b7f7c88285d5d992d7b1fc7dd79b8f00f42ff0308b7bdd41a34dd73ecc905",
+    "lib/server/unified/account.ts": "588ee76ab2cd452c0e19ee2df320d8cdcc2f5accca282b01d6090ad27def57d4",
+    "lib/unified/operations.ts": "8d97b81835b4d2cf36f3e66cff2abe2a260b49e9dc09424f6e9e3159a771e94d",
+    "lib/pdf-export.ts": "0c2eef35e4d5c5c57c68a19ab1f400c9b5f27eb52c2669e1c38f3cb5717ca719",
+    "lib/file-export.ts": "f5713b70a21a407a77f70085acabee34083812dbec3aed70e1c5414f9d7a8500",
+    "lib/export-font-manifest.json": "3ea4d094b2485a87803a6a78ff6c06b6304c4fb5d7b6ffa637dd7a33d58c2758",
+    "lib/unified/table-grid.ts": "b73e5b70612bb7ea99bb457429f1890a3289028645e073dc4f64b7836aa9ed07",
+    "lib/unified/learning-evidence.ts": "e841ec63cf75a4468aa9086ad0bae875847cb9b145c433cb459edf51e0241c23",
+    "lib/i18n/cat-batch59.ts": "3d756c63e1c732b7ce62d78a839c2faa04d2cb408ac43c75e178e9bc2d3a7301",
+    "components/unified/u-shell.tsx": "507f2abf792352b5c7f0b16a114b6453c895049da7f52b375cc48e1f08cea411",
+    "components/unified/u-table-editor.tsx": "214e3ed65e871044fa90b8b6d2fdc58cea3a48b664204b434116a565fec1ca8e",
+    "components/unified/u-workspace-exploration.tsx": "454e5eabc22a44ff4ad872a89954352b917fa3e9726e671d2c5a128fe10182fd",
+    "components/unified/u-student-chat.tsx": "3bf3a1bba5455a7d16bcd6ff0645e1ed424cf2e2c9514a2f030577d5abde1b75",
+    "components/unified/u-guide.tsx": "3b4eccd5dbcb16657b5de1bf1d35ddc6587b00d1200035a9bbab877481dbd708",
+    "components/products/workspace-start.tsx": "49f3623e364d1047cc50d0ac85f32f871ae1e817ea5338bd978aa15266564e11",
+    "components/products/workspace-shell.css": "78116954995cd7288384bce442c9b36a40f6342a08a30ff08bff727fbf154ce1",
+    "scripts/compact-release-assets.mjs": "7ab8800b167dcb95d4cb05dde69e03d10407e0a7927ec82486f00c4fc519a9e5",
+    "scripts/retain-release-assets.mjs": "cb1e240ec806a65acb43733cfa6d552c28b310135c104604ff7d5e5dc0e4724e",
+    "scripts/capture-release-assets.py": "1b6ce8f450f8406ee5358dbca980c7bbd4ac5f55cd99faa05104ca542f64e950",
+    "scripts/run-framework.mjs": "7386d0bcf864bf101065c234cb0758a2144113cb56b1ac5f810a3a22f2040cb1",
+    "package.json": "8dcd6c2d505b045f3cacbbbcc96cdfeb2b0c1092476ef7e425fa2facbc60f387",
+    "pnpm-lock.yaml": "7023fd8cc5d7c68c99eca26c7ff5f31e32734781d1221802a023d2bf5b191ba6"
+  },
+  "limitations": {
+    "realHumanAcceptance": "pending_per_user",
+    "realModelQualityAndStrongSubstituteBlindComparison": "not_run",
+    "nativeSpeakerAcceptance": "not_run",
+    "physicalPhoneAndScreenReader": "not_run"
+  },
+  "realProviderCalls": 0,
+  "productionTestWrites": 0
+}

@@ -1,0 +1,468 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-build-adoption-path",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F12",
+      "title": "将发现接到可用、可交付和采用",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-build-adoption-path",
+      "trigger": "有发现/作品但未产生受益",
+      "inputs": [
+        "成果",
+        "重复性",
+        "标准",
+        "供给",
+        "受众"
+      ],
+      "preconditions": [
+        {
+          "condition": "目标使用场景已明确",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "拆出从发现到实际采用的相关门槛",
+        "给当前断点找责任人和判别证据",
+        "制作小样/试点/交付/受理方案，实测后再推进"
+      ],
+      "artifact": "采用链和一份断点成果",
+      "observations": [
+        "实际可用或被接受的一段条件改变"
+      ],
+      "branches": {
+        "supportive": "推进下一门槛",
+        "adverse": "退回相应环节",
+        "unknown": "准备不依赖未知的产物"
+      },
+      "stop_conditions": [
+        "专利或演示等同真实使用效果"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F12",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+          "kind": "self_report",
+          "read_scope": "已读保存菌株、1929发表、Oxford接续、工厂与耐药警示段；未逐段读整篇。",
+          "source_limits": "事后本人叙事"
+        },
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/florey-lecture.pdf",
+          "kind": "self_report",
+          "read_scope": "已读抗菌观察与生化技术的历史比较、快速测定、化学/生物协作以及有活性但有毒的反例。",
+          "source_limits": "事后本人解释，不能单独证明协作为唯一原因"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN03",
+          "original_bottleneck": "Florey讲演强调：微生物拮抗观察很多，化学处理、测定和联合研究不足，常未成为临床工具。",
+          "original_action": [
+            "Fleming保存材料并于1929发表观察。",
+            "Chain从既有论文接续；Oxford团队把化学、生物测定和临床目标联在一起。",
+            "早期试用暴露数量不足，转向美国公共实验室、政府与药企网络。",
+            "改进产量与工业过程，形成战时可供给能力。"
+          ],
+          "intermediate_change": [
+            "从可观察抑菌信号转成较浓缩材料，再从稀缺试用品转成可组织供给的产品。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "两篇1945讲演明确承认从保存材料到浓缩与大工厂的接续。",
+              "后人历史研究记载首位早期患者一度好转，但供给耗尽后死亡。"
+            ],
+            "attribution_limits": "本轮未重算总体死亡下降；‘发现了’与‘供给足够’分开计成功。"
+          },
+          "transfer_limits": [
+            "原材料和记录可保存、测定能跟随迭代、阶段交接明确，并有后续生产/交付能力。"
+          ],
+          "counterexample": "Florey列出已分离但毒性过高的抗菌物；有抑制现象或纯化结果并不保证药用成功。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "采用链和一份断点成果",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "推进下一门槛",
+          "adverse": "退回相应环节",
+          "unknown": "准备不依赖未知的产物"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-adoption-path"
+    },
+    {
+      "id": "F16",
+      "title": "解除供需时序与渠道束缚",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-build-adoption-path",
+      "trigger": "产出、需求和收入时序冲突",
+      "inputs": [
+        "供需时间",
+        "保管",
+        "加工",
+        "议价",
+        "成本"
+      ],
+      "preconditions": [
+        {
+          "condition": "实际可用的加工/渠道与参与安排",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "定位限制是数量、时间、保存还是交易条件",
+        "比较加工、储运、共同渠道和分阶段供给",
+        "核全成本与真实承诺后作小范围安排"
+      ],
+      "artifact": "供需解耦与渠道方案",
+      "observations": [
+        "可售/可用时间和实际议价条件改变"
+      ],
+      "branches": {
+        "supportive": "按真实需求扩展",
+        "adverse": "撤回不经济组合",
+        "unknown": "不假定渠道或设备已到位"
+      },
+      "stop_conditions": [
+        "把库存转移写成需求已增加"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F16",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.amuldairy.com/history.php",
+          "kind": "primary",
+          "read_scope": "已读L48–65；中间商、集体停供、联合社、冬季积压与1955新厂"
+        },
+        {
+          "url": "https://www.amuldairy.com/history.php",
+          "kind": "primary",
+          "read_scope": "已读L48–65；中间商、集体停供、联合社、冬季积压与1955新厂"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-04",
+          "original_bottleneck": "乳品易腐，单个乳农难自行运输和巴氏杀菌；承包商控制到孟买的通路，生产者难议价。",
+          "original_action": [
+            "在村级建立由生产者组成的奶业合作社，再组成拥有加工设施的联合社。",
+            "向孟买采购体系提出从联合社购买的要求，并在被拒后集体停供。",
+            "借政治组织者协调与谈判，把抗议转为获准供货的合同地位。",
+            "逐步取得加工设备，以检测脂肪含量计价并及时付款，强化成员持续交售的信任。"
+          ],
+          "intermediate_change": [
+            "单个农户变为有集中供应能力的交易方。",
+            "质量计价和支付兑现将共同组织变为可重复的日常交易。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "联合社注册并实际向孟买供奶；FAO材料记载1952年原Polson采购合同被取消，Kaira供货转给Amul。",
+            "numbers": [
+              {
+                "value": 5000,
+                "unit": "升/日，1948年底联合社处理量",
+                "source_id": "E08",
+                "interpretation": "组织发展指标；不是农户收入因果效应"
+              }
+            ],
+            "causal_limit": "渠道和采购组织改变有交叉记录；未取得成员收入与非成员的同期对照估计。"
+          },
+          "transfer_limits": [
+            "可集中供给且成员有真实交售/退出规则。",
+            "先核实短期损失承受能力、法律/采购环境和潜在替代买家。",
+            "集体议价后必须落实称量、质量、分配和付款制度，否则内部信任崩溃。"
+          ],
+          "counterexample": {
+            "type": "next_binding_constraint",
+            "content": "取得城市市场后仍因冬季过剩轮流拒收成员鲜奶；所有权改变不自动创造全年需求。",
+            "source_ids": [
+              "E07",
+              "E09"
+            ]
+          }
+        },
+        {
+          "case_id": "ENT-05",
+          "original_bottleneck": "合作社已经能集中供奶，但冬季城市采购与本社处理能力形成新瓶颈，成员被轮流拒收，又回到低价出售。",
+          "original_action": [
+            "把问题从扩大鲜奶销路转为改变产品形态，提出奶油、酥油和奶粉加工。",
+            "由本地工程团队推进水牛奶加工，同时请外部技术方审核可行性。",
+            "把合作社、政府、新西兰、UNICEF与FAO的工程/资金/设备职责组合成建厂安排。",
+            "建成加工设施并使用Amul品牌销售可储存乳品，逐步减少对单一城市鲜奶采购窗口的依赖。"
+          ],
+          "intermediate_change": [
+            "部分鲜奶可转为库存商品，跨季节和跨市场销售。",
+            "建设方案把外部援助目标与本地生产者利益对接，但也留下具体履约义务。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "新厂于1955年10月31日揭幕；FAO研究将设备运行写在1956–1957年，两者分别保留为揭幕与运营口径。",
+            "numbers": [],
+            "causal_limit": "设施与产品路径实际存在；未对工厂单独估计农民收入净效应或季节拒收下降幅度。"
+          },
+          "transfer_limits": [
+            "确认瓶颈是时间/形态错配，而不是完全不存在的终端需求。",
+            "验证转化收率、能耗、保质、质量、销售价格和资本成本。",
+            "明确援助/投资者交付条件；加工若亏损扩大或新产品卖不动，停止扩产。"
+          ],
+          "counterexample": {
+            "type": "within_case_recurrent_surplus",
+            "content": "UNICEF历史记录，新厂后供应增长很快再次形成余量；一次储存技术改进不是永久消除过剩。",
+            "source_ids": [
+              "E10"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "供需解耦与渠道方案",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "按真实需求扩展",
+          "adverse": "撤回不经济组合",
+          "unknown": "不假定渠道或设备已到位"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-adoption-path"
+    },
+    {
+      "id": "F26",
+      "title": "把供给能力和用户可负担性分阶段接上",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-build-adoption-path",
+      "trigger": "名义有资源但真正使用不了",
+      "inputs": [
+        "需求",
+        "交付能力",
+        "入口",
+        "价格",
+        "维护"
+      ],
+      "preconditions": [
+        {
+          "condition": "本人需要的服务与实际负担可核",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "先定位短缺、交付能力与进入负担各在哪里",
+        "在供给、融资、资格、维护之间排真实次序",
+        "分别核交付和实际可进入，再观后续负担"
+      ],
+      "artifact": "供给—进入条件安排",
+      "observations": [
+        "所需服务实际可用且负担符合底线"
+      ],
+      "branches": {
+        "supportive": "推进可持续采用",
+        "adverse": "改规模/负担或退出",
+        "unknown": "保留受理与长期负担未知"
+      },
+      "stop_conditions": [
+        "供给总量被当所有人福祉改善"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F26",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20160317006/Press%20Release%20-%20Building%20on%20Mr%20Lee%20Kuan%20Yew%27s%20Legacy%20of%20Housing%20a%20Nation.pdf",
+          "kind": "primary",
+          "read_scope": "已读新闻稿全文，重点1960、1964、1968三步",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_lee_hdb",
+          "original_bottleneck": "住房供给不足，许多居民居住拥挤且设施差；需要可规模执行的公共机构。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "1960成立HDB，林金山担任主席，集中执行首期建房任务。",
+              "claim_type": "institutional_record",
+              "sources": [
+                "H13"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "早期采用基础功能、相对简朴的出租住房设计以增加供应。",
+              "claim_type": "historical_description",
+              "sources": [
+                "H13",
+                "H15"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "1964推出购房安排，1968可用CPF储蓄购房，供给与购买条件分阶段衔接。",
+              "claim_type": "institutional_retrospective",
+              "sources": [
+                "H14"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "出现集中交付住房的机构能力，随后增加从租赁到购买的政策选项。"
+          ],
+          "actual_endpoint": {
+            "institutional_statistic": "NAS/NLB回顾材料记首五年约53,000套。",
+            "conflict": "另检索到CLC/IMF材料写54,430，未完成统计口径校准；本次只写“约5.3万套”，不据差额计算精确增速。",
+            "scope": "交付产出得到支持；并非独立居民福祉效果评估。"
+          },
+          "transfer_limits": [
+            "确有紧急需求，最低规格符合法律和安全要求；资源/审批/工程能力已到位。",
+            "预先记录质量代价、使用者反馈与升级资金；不能只奖励数量。"
+          ],
+          "counterexample": {
+            "observed": "早期数量成就伴随居住质量问题，证明“交付多”不能代替“生活变好”的测量。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "供给—进入条件安排",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "推进可持续采用",
+          "adverse": "改规模/负担或退出",
+          "unknown": "保留受理与长期负担未知"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-adoption-path"
+    },
+    {
+      "id": "F34",
+      "title": "替代渠道必须连同履约能力一起建设",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-build-adoption-path",
+      "trigger": "原渠道排斥或供给受阻",
+      "inputs": [
+        "候选渠道",
+        "产能",
+        "质量",
+        "合同",
+        "制度变化"
+      ],
+      "preconditions": [
+        {
+          "condition": "新伙伴愿意且实际具备或可建能力",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "找真实可进入的新网络而非只换名单",
+        "对照履约缺口建立训练、标准、供给安排",
+        "监测环境变化，触发重新评估交易边界"
+      ],
+      "artifact": "替代渠道与履约计划",
+      "observations": [
+        "真实交付达到要求且可持续"
+      ],
+      "branches": {
+        "supportive": "按履约扩展",
+        "adverse": "换伙伴/结构或退出",
+        "unknown": "仍属提议，不假定产能到位"
+      },
+      "stop_conditions": [
+        "过去长约成功就永久有效"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F34",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.ikeamuseum.com/en/explore/the-story-of-ikea/everything-falls-apart/",
+          "kind": "self_report",
+          "read_scope": "已读L52–79；采购人员具名口述、1989后交货危机、1991 Swedwood",
+          "source_limits": "公司收集的事后职员口述；用于内部反例，不视为独立制度评价"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-08",
+          "original_bottleneck": "部分供应商抵制，愿供货者产能不足；丹麦网络也未满足需求，另设采购公司不能解决全部问题。",
+          "original_action": [
+            "补充专业采购负责人，避免所有供应问题只由创办人处理。",
+            "利用波兰寻求西方贸易的入口联络贸易部长，再由当地经理协助获准访问工厂。",
+            "把设计、采购与制造人员带到现场，用长期采购关系和工艺/工具支持换取稳定供给。",
+            "在随后制度环境崩解时重估组织边界，1991年通过Swedwood取得自有制造能力。"
+          ],
+          "intermediate_change": [
+            "供应端从少数本土现成厂家扩展为有长期关系的跨国网络。",
+            "采购方开始投资供应商能力，而不是只在现成报价中选择。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "IKEA档案叙事与产品图注记录波兰订单、长期供应关系及ÖGLA等实际销售产品；未采用其成本优势百分比作为独立核定效果。",
+            "numbers": [],
+            "causal_limit": "本节点主要依赖企业档案回顾；缺少同期合同、成本账及劳工收益的独立核对。"
+          },
+          "transfer_limits": [
+            "先证明是通道封锁而非产品缺乏需求。",
+            "找到能办理准入和解释本地制度的具体伙伴，核实产能、质量、交付和合同权属。",
+            "持续监控政策、所有权和原料供应变化；交易基础失效时重谈或更换生产边界。"
+          ],
+          "counterexample": {
+            "type": "same_network_later_failure",
+            "content": "东欧制度转型后价格和交付条件突变，长期合同及供应商能力投资未能独立保住供给；IKEA改建Swedwood。",
+            "source_ids": [
+              "E17"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "替代渠道与履约计划",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "按履约扩展",
+          "adverse": "换伙伴/结构或退出",
+          "unknown": "仍属提议，不假定产能到位"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-adoption-path"
+    }
+  ]
+}

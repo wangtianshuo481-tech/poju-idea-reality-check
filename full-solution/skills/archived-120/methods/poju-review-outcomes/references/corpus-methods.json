@@ -1,0 +1,412 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-review-outcomes",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F19",
+      "title": "把执行监督接到真实服务",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "制度或方案存在但未落实",
+      "inputs": [
+        "实际交付",
+        "服务对象",
+        "执行权限",
+        "反馈"
+      ],
+      "preconditions": [
+        {
+          "condition": "有权观察/报告/纠正具体问题",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "从受影响者实际经历找可核偏差",
+        "定位执行主体、权限与缺口",
+        "制作现场记录/纠正提案并核实际变化"
+      ],
+      "artifact": "执行偏差与纠正材料",
+      "observations": [
+        "服务确实发生变化而非文件变多"
+      ],
+      "branches": {
+        "supportive": "保持反馈和维护",
+        "adverse": "更换解释或求助正式渠道",
+        "unknown": "无观察保持未知"
+      },
+      "stop_conditions": [
+        "产出变化直接等同全部福利改善"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F19",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://webdoc.sub.gwdg.de/ebook/p/2005/uni_virginia/xroads.virginia.edu/~hyper/addams/ch13.html",
+          "kind": "self_report",
+          "read_scope": "已读垃圾调查、1037份投诉、监督任职和车辆7/9/13/17的段落",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://digital.janeaddams.ramapo.edu/items/show/6264",
+          "kind": "primary",
+          "read_scope": "已读竞标失败后获任监督、工作副手与进入文官制度段",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_addams_sanitation",
+          "original_bottleneck": "邻里垃圾积存；家庭自扫、劝说、小型焚烧和向市政投诉未解决清运缺口。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "居民及妇女社团系统检查巷道，形成大量可核投诉。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H22"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "投诉和替换监督人员后仍无明显改善；她尝试竞标清运，技术性落选。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H22",
+                "H23"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "1895-04-24获任垃圾监督，跟踪实际车辆与清运，推动承包者增加车辆。",
+              "claim_type": "appointment_corroborated_service_output_self_report",
+              "sources": [
+                "H22",
+                "H24"
+              ]
+            },
+            {
+              "step": 4,
+              "action": "由专业副手继续执行，相关工作进入文官制度。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H23"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "问题证据有了明确责任人；清运车辆/监督被具体检查。"
+          ],
+          "actual_endpoint": {
+            "fact": "获任正式监督职位可由档案项目年表交叉核对。",
+            "actor_report": "自传记车辆从先前7辆到9、13、17辆的扩充及积存垃圾清除。",
+            "scope": "确认服务执行的阶段变化，不把这些产出直接换算健康收益。"
+          },
+          "transfer_limits": [
+            "真实障碍在执行能力/合同责任而非仅认知；有合法监督、专业人员和申诉程序。",
+            "监测服务产出与居民结果分别设指标，不能用报告份数代替改善。"
+          ],
+          "counterexample": {
+            "observed": "前期1037份违规报告和多次人事更换仍没解决问题；信息更多不必然导致行动有效。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "执行偏差与纠正材料",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "保持反馈和维护",
+          "adverse": "更换解释或求助正式渠道",
+          "unknown": "无观察保持未知"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-review-outcomes"
+    },
+    {
+      "id": "M03",
+      "title": "《实践论》（1937）——认知与行动互相修正",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "拒绝的真实理由与原诊断不同，应修订路线；不能只把“再努力”作为反馈处理。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "一个方法须写出可观察的预期，以及预期未出现时如何区分诊断、执行、时机和测量问题。"
+      ],
+      "artifact": "假设—动作—预期—实际—改判记录。",
+      "observations": [
+        "拒绝的真实理由与原诊断不同，应修订路线；不能只把“再努力”作为反馈处理。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "一次成功不能证明理论，一次无回复也不能判死方向；社会反馈有噪声、延迟和他人自主选择。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M03",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "认识来自实践、形成解释后还须回到实践。[英译关键段](https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_16.htm)，认识两个阶段及返回实践部分已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "U16",
+      "title": "现实状态和条件承诺账",
+      "kind": "cross_tradition_product_rule",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "已交付/已联系/有反馈",
+      "inputs": [
+        "本事项当前事实、目标、承诺与版本"
+      ],
+      "steps": [
+        "分别记录制作、发出、送达、有效回应、条件式承诺、正式接受、实际结果"
+      ],
+      "artifact": "分别记录制作、发出、送达、有效回应、条件式承诺、正式接受、实际结果",
+      "observations": [
+        "按原规则的具体证据检查，未发生则保持未观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "意向不等于投资；面试不等于offer；未回复不等于拒绝"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/03_Method_Upgrade_and_Test_Contract.md",
+        "sha256": "363659bdff1a275bce65c45f679e7c1471602d863758a95adb6d282b9af48133",
+        "locator": "U16",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "related_methods_in_source": "review-outcomes、maintain-case-memory",
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "EU03",
+      "title": "Florence Nightingale（弗洛伦斯·南丁格尔）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "把执行记录和实际结果分开；观察具体条件、滞后和个体差异，不能把平均数/表象替代现实过程",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "任务已发出≠对方已收到/接受；材料已上传≠可用；为实际进展定义状态、延迟窗口、反常信号及跟进触发"
+      ],
+      "artifact": "任务已发出≠对方已收到/接受；材料已上传≠可用；为实际进展定义状态、延迟窗口、反常信号及跟进触发",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "历史医学解释和部分措辞已过时；观察到先后不等于因果；不从历史护理建议生成当代医疗处方"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU03",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Nightingale_Notes_on_Nursing_1859.pdf",
+          "kind": "原书扫描/OCR+校对版单页",
+          "read_scope": "护理札记“Observation of the Sick”关键页（印刷65—68附近）；医院札记仅书目/版本入口核实"
+        }
+      ],
+      "mechanism": "把执行记录和实际结果分开；观察具体条件、滞后和个体差异，不能把平均数/表象替代现实过程",
+      "limits": "历史医学解释和部分措辞已过时；观察到先后不等于因果；不从历史护理建议生成当代医疗处方",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "AO11",
+      "title": "Chris Argyris（克里斯·阿吉里斯；含Donald Schön共同理论）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "候选方法：复盘既检查动作，也检查支配动作的假设/目标规则，并以实际动作变化验证学习。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "每轮失败先检查问题定义和假设是否仍有效，允许更换路径；需用户确认价值目标，不自动替用户改价值观。"
+      ],
+      "artifact": "假设变更记录与可观察行动差异。",
+      "observations": [
+        "对照只改动作的复盘：是否减少重复失败，以及不适当改目标的伤害；避免用自评感悟作唯一指标。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不能仅因用户“想通了”就宣称已双环学习；原始模型和实施方式需进一步直接取得。综述指出定义/测量及实践转化困难。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO11",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://hbr.org/1977/09/double-loop-learning-in-organizations",
+          "kind": "原文受限；后世作者系统综述已读，理论候选待补原典",
+          "read_scope": "原文仅书目及付费墙前引言；双环学习定义与测量问题另读2023系统综述关键段落，未冒充原文全文"
+        }
+      ],
+      "mechanism": "候选方法：复盘既检查动作，也检查支配动作的假设/目标规则，并以实际动作变化验证学习。",
+      "limits": "不能仅因用户“想通了”就宣称已双环学习；原始模型和实施方式需进一步直接取得。综述指出定义/测量及实践转化困难。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "W07",
+      "title": "里程碑不等于生活全被解决",
+      "kind": "creative_work_design_constraint",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "一个阶段完成但用户仍有失落或其他困难",
+      "inputs": [
+        "当前目标、本人原话与相关产物"
+      ],
+      "steps": [
+        "记录实际达成范围，承接仍在承担的事情，询问仅会改变后续支持的需要；允许结束帮助而不强设下一挑战。"
+      ],
+      "artifact": "阶段结果与未解事项分列",
+      "observations": [
+        "检查产物是否符合该约束；现实效果另外观察"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "不作治疗承诺，不自动将悲伤或空虚病理化。"
+      ],
+      "source_context": {
+        "document": "33部作品_深度剖析_20261028.md",
+        "sha256": "21597a2a7d88d6815a46abc279daffa7291db5d70216e1ce4a47e169c5a9efb5",
+        "locator": "跨作品比较第7节",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "参考原报告所述已读范围；没有重看、重玩或通读33部原作。",
+      "causal_status": "design_inspiration_not_empirical_evidence",
+      "universal_guarantee": false
+    },
+    {
+      "id": "H06",
+      "title": "根据结果更新",
+      "kind": "earlier_human_understanding_method",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "用户完成、没有完成、得到回复或现实规则改变",
+      "inputs": [
+        "当轮语境、用户意图、相关事实与反馈"
+      ],
+      "steps": [
+        "保存观察结果，比较旧预期，重新选择一步。保留用户亲写和已完成进展"
+      ],
+      "artifact": "保存观察结果，比较旧预期，重新选择一步。保留用户亲写和已完成进展",
+      "observations": [
+        "检查实际产物与下一信号"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "事项结束、用户明确撤回或无需后续判断"
+      ],
+      "source_context": {
+        "document": "破局AI_人性理解与现实破局_深度研究报告.md",
+        "sha256": "cf776e58d20970ba73bcf4d7ec00d9563a57a8509749ed518b4412bc1578243e",
+        "locator": "第10节六张方法卡第6行",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "causal_status": "original_design",
+      "universal_guarantee": false
+    },
+    {
+      "id": "HF06",
+      "title": "草稿、发送、自动回执、真实回复、结果不能互换｜保留原则，限定应用",
+      "kind": "retained_earlier_foundation",
+      "enabled": true,
+      "owner": "poju-review-outcomes",
+      "trigger": "草稿、发送、自动回执、真实回复、结果不能互换",
+      "inputs": [
+        "当前用户要求、处境和适用资料版本"
+      ],
+      "steps": [
+        "分别写已生成/本人报告完成/工具执行回执/对方收到/实际采用/目标变化；写信或角色交接不扩大发送授权。"
+      ],
+      "artifact": "与该原则对应的可用产物及实际状态记录",
+      "observations": [
+        "只核当前任务适用的部分，不恢复旧业务范围"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "把准备完成当现实完成；自动收件确认当认可；跨Agent状态码当用户效果。"
+      ],
+      "source_context": {
+        "document": "破局AI_七条主线深度补强与资料定稿_20261126.md",
+        "sha256": "20258fe631ec7cccb0b840c5457c2bda38e5900807cb079ba22db523df9bd50b",
+        "locator": "HF06",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "original_analysis": "这条旧边界可直接延续到三Agent交付和外部动作；旧联系额度恢复机制本身不迁入当前。\n\n当前处理：分别写已生成/本人报告完成/工具执行回执/对方收到/实际采用/目标变化；写信或角色交接不扩大发送授权。\n\n避免：把准备完成当现实完成；自动收件确认当认可；跨Agent状态码当用户效果。\n\n旧文定位：11_MatchEdu_AI能力白皮书_V1_20260906.txt 第79行（真实回复事件与自动化回复事件在数据上分开）；13_MatchEdu_技术平台与API白皮书_V1_20260906.txt 第93行（没有技术证据时不标“已阅读”）；19_MatchEdu_产品验证与证据白皮书_V1_20260906.txt 第117行（“愿意继续沟通比例”）。\n\n11月依据：破局AI_本次语音完整整理与执行顺序_20261126 (1).md 第36行；破局AI_对话逐项纠偏与七条主线原始证据核查_20261126.md 第67行。",
+      "causal_status": "retained_design_principle",
+      "universal_guarantee": false
+    }
+  ]
+}

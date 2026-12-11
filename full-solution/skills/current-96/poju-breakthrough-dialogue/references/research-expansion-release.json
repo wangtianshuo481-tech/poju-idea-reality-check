@@ -1,0 +1,749 @@
+{
+  "schema": "poju.research-expansion.v2",
+  "version": "2026-11-30.research-expansion-v2",
+  "baseline_method_count": 108,
+  "previous_method_content_count": 117,
+  "new_execution_methods": [
+    "poju-track-opportunity-signals",
+    "poju-resolve-service-cases"
+  ],
+  "current_method_content_count": 119,
+  "canonical_method_upgrades": [
+    {
+      "name": "poju-breakthrough-dialogue",
+      "title": "按当前真实任务协调旧方法与新增执行能力",
+      "canonical_main_sha256": "aa1ac8a9d7ca2125fbcb18de859eab9a29de84f38419a8808f35abe6ccf96f7d",
+      "standalone_main_sha256": "aa1ac8a9d7ca2125fbcb18de859eab9a29de84f38419a8808f35abe6ccf96f7d",
+      "independent_entry_updated_in_this_round": true,
+      "operation_sha256": "ede3cd3351fda033a24f53acbc1afd2289cfa538b8c00945730d32de87598a70",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC002",
+        "SOC003",
+        "GHX028",
+        "ROOT12"
+      ],
+      "scenario_ids": []
+    },
+    {
+      "name": "poju-orchestrate-skill-system",
+      "title": "把方法目录 触发和实际运行分开",
+      "canonical_main_sha256": "18659ba9e9ec6d0f91187265c460212d407ccb0077b09d2b123cf60f247885da",
+      "standalone_main_sha256": "54bf3004eca2037b2e49313c11d7977546732071f62aec30b1f4b280e731169d",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "807333cc07d991a0c29a94f715ffe39be1742c8e82993e6159c8cad8a52951e8",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC002",
+        "SOC003",
+        "EXE11",
+        "EXE12",
+        "GHX001"
+      ],
+      "scenario_ids": [
+        "EXSC10"
+      ]
+    },
+    {
+      "name": "poju-operate-real-world-scenarios",
+      "title": "用覆盖缺口扩展具体任务",
+      "canonical_main_sha256": "2ccf449a9e65eea38f22f3eaa58758f4032a80bf44daeccc9dc86fb346c919db",
+      "standalone_main_sha256": "2ccf449a9e65eea38f22f3eaa58758f4032a80bf44daeccc9dc86fb346c919db",
+      "independent_entry_updated_in_this_round": true,
+      "operation_sha256": "2e04644636a3cc62df805ea909931f5d1937c412d3a2bdc2870d20dc241ace30",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "ROOT06",
+        "GHX001",
+        "EXE03",
+        "LIFE010"
+      ],
+      "scenario_ids": [
+        "SOC-S04",
+        "SOC-S12"
+      ]
+    },
+    {
+      "name": "poju-verify-tool-capabilities",
+      "title": "核当前可用性 具体操作与文件许可",
+      "canonical_main_sha256": "69b98a321ba10b4f048b4393a63d7163eecb028f7ee7c91e34e4f82f7e4fa8f7",
+      "standalone_main_sha256": "1bd3c0083075175133a1cf2d2d5c6d94945831fae4f94474ce2886bc1bb581f4",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "b95b3c60b5f63624c9b1dc50cfa0a512f4d23d4c770e7440bd50fbc2a659db5e",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC029",
+        "GHX014",
+        "GHX020",
+        "GHX025",
+        "EXE21",
+        "ROOT02"
+      ],
+      "scenario_ids": [
+        "SOC-S15",
+        "LC011",
+        "EXSC01",
+        "EXSC07",
+        "EXSC10",
+        "EXSC23",
+        "CX-COM07",
+        "CX-COM17"
+      ]
+    },
+    {
+      "name": "poju-register-research-sources",
+      "title": "登记实际读取和采用边界",
+      "canonical_main_sha256": "7295ffe5ac8dcdca0447914dafe212a76720184b78b7152f482a2fd47656eed0",
+      "standalone_main_sha256": "2da2635259448f5f4e3b678c47ae8d8d070534a164d726821ea67e42d10a47e0",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "4e01491affee34caa446d80cf6a51ef47ef3c1b8906f4d261c8dc216587eed53",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "ROOT01",
+        "ROOT04",
+        "GHX031",
+        "GHX034",
+        "EXE34",
+        "COM32"
+      ],
+      "scenario_ids": [
+        "SOC-S15"
+      ]
+    },
+    {
+      "name": "poju-discover-evidence",
+      "title": "跨平台发现后回业务源核实",
+      "canonical_main_sha256": "4672f5bf683e4db0c5f95acb51ca760e5777021de3233a3dbf33fc937e90b545",
+      "standalone_main_sha256": "5649abf50bf611c939099868073c9ccfc6ac9e264db56f2eab46d9a049eff493",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "82e92e190c0bd2a411876ca83947647f035abd63fe8c6577d227c3dbd939340c",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "ROOT01",
+        "ROOT03",
+        "ROOT04",
+        "ROOT05",
+        "GHX036",
+        "EXE19",
+        "EXE20"
+      ],
+      "scenario_ids": [
+        "EXSC21"
+      ]
+    },
+    {
+      "name": "poju-verify-evidence",
+      "title": "按具体断言核源和真实结果",
+      "canonical_main_sha256": "8309756fee75b614a90cebece9b34f13de951372d509a478752e3cd84e76a794",
+      "standalone_main_sha256": "f72139e8e2c728d26545e2070cd2b0d4f744a751dbc33aca489888b87d7dd9b1",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "0b6c06ed094b763ec62a0e7246467ff6ee89468fad8bcab30c88560c99da2299",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "LIFE015",
+        "LIFE016",
+        "EXE23",
+        "COM30",
+        "COM31",
+        "EXE34"
+      ],
+      "scenario_ids": [
+        "LC003",
+        "LC008"
+      ]
+    },
+    {
+      "name": "poju-connect-opportunity-feedback",
+      "title": "机会变化到本人真正可用的下一步",
+      "canonical_main_sha256": "22a8095370db839bd05a5585152ead1cf5bae679ad1d308465be1408e17e28c9",
+      "standalone_main_sha256": "e13cd3bc6a9dc1b15e6203063e13a75d69af619644b5e1d9f781e130f30a4ac3",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "d373e672788db981111df6d07e0dffc9b9ab18ea6c68b3ce74ef01a74d36808d",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "GHX030",
+        "GHX031",
+        "GHX034",
+        "EXE19",
+        "LIFE016",
+        "EXE20"
+      ],
+      "scenario_ids": [
+        "SOC-S01",
+        "SOC-S02",
+        "SOC-S09",
+        "LC006",
+        "LC013",
+        "EXSC12",
+        "EXSC21"
+      ]
+    },
+    {
+      "name": "poju-prepare-and-track-applications",
+      "title": "实际表单与多阶段办事编号",
+      "canonical_main_sha256": "abe6013516107db1b4f923bea8d605bea2a7e14c4af7ab66b3052b57e2a2efab",
+      "standalone_main_sha256": "a195d06f19ca92c96b2783a7ee9c5cde02dc937fecd6955543cc633fc5cf36ec",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "da282128581297ce5d512513c1ba6bbe65faad5c67c84c3cabba94301b1b7a90",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "LIFE001",
+        "LIFE029",
+        "LIFE015",
+        "LIFE020",
+        "GHX034"
+      ],
+      "scenario_ids": [
+        "SOC-S08",
+        "SOC-S17",
+        "LC001",
+        "LC002",
+        "LC007",
+        "LC008",
+        "LC009",
+        "LC011",
+        "LC012",
+        "LC013",
+        "LC025",
+        "EXSC03",
+        "EXSC14"
+      ]
+    },
+    {
+      "name": "poju-run-outreach-conversations",
+      "title": "暖介绍 多方协商和服务沟通",
+      "canonical_main_sha256": "071d462c72f2307da538ef073fa52e97563eb1b32f7977bf912a6c75c899c84c",
+      "standalone_main_sha256": "89a3e992de624c974b15ddfa9e29da49d7f09fc3c444aae0e41192f78c7547f5",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "d16b7e4437c2c383300943d068374cec46655a3669b396f3a69e1bb5ea48b157",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC019",
+        "SOC017",
+        "LIFE002",
+        "LIFE028",
+        "EXE04"
+      ],
+      "scenario_ids": [
+        "SOC-S07",
+        "SOC-S16",
+        "LC002",
+        "LC024"
+      ]
+    },
+    {
+      "name": "poju-coordinate-meetings-and-promises",
+      "title": "原预约改期和实际人工交接",
+      "canonical_main_sha256": "e118ca297c51aa5ffeaf037c59ad316fe6d46c13cebe18a0755b1347da37059e",
+      "standalone_main_sha256": "fa68f14f547db008c9ac7321b30113f1769e9da99dafd8200882077e67a0d6c6",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "81d6ef616d79bfcb2bac851c67a65b89c8268290146137f392da11d684f86de6",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC005",
+        "SOC030",
+        "EXE04",
+        "EXE05",
+        "EXE21"
+      ],
+      "scenario_ids": [
+        "SOC-S03",
+        "SOC-S11",
+        "SOC-S16",
+        "LC014",
+        "LC015",
+        "LC025",
+        "LC028",
+        "EXSC02",
+        "EXSC09"
+      ]
+    },
+    {
+      "name": "poju-run-receipt-workflows",
+      "title": "接收具体业务状态和迟到结果",
+      "canonical_main_sha256": "8b5a68235ed0408d1442543d75c9d3d407bfbed924561728a9adfe238d3dfcb6",
+      "standalone_main_sha256": "e0bf076f25cbf9bc580255838a63ec4c76a03a94f4a8b3d0",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "a19dada8c4cd6425925cf79a4463e005eceadcbf18e50392a5eca8f7f761192f",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "EXE03",
+        "EXE11",
+        "EXE12",
+        "EXE23",
+        "LIFE025",
+        "COM17",
+        "COM19",
+        "COM22"
+      ],
+      "scenario_ids": [
+        "SOC-S02",
+        "SOC-S06",
+        "SOC-S12",
+        "LC010",
+        "LC011",
+        "LC012",
+        "LC020",
+        "LC022",
+        "LC023",
+        "EXSC01",
+        "EXSC02",
+        "EXSC06",
+        "EXSC09",
+        "EXSC13",
+        "CX-COM12",
+        "CX-COM16",
+        "CX-COM18"
+      ]
+    },
+    {
+      "name": "poju-coordinate-daily-capacity",
+      "title": "按实际负荷和责任例外重排",
+      "canonical_main_sha256": "874e3e31e4acf9fc9818a69f2f4bac8e1cc6ffbe9bced63dc304551c6ba67598",
+      "standalone_main_sha256": "a9f90bb2311fdbb58e3e7683d93ff15b0c2adfd553eba107a195c8dc5ee19675",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "06d5c4d24d490a1bc6e99624c94434c7925a9e9031502f5ba7ab51bfb551e87a",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "COM09",
+        "COM10",
+        "COM11",
+        "LIFE003",
+        "LIFE019",
+        "LIFE031",
+        "LIFE013",
+        "LIFE025"
+      ],
+      "scenario_ids": [
+        "SOC-S01",
+        "SOC-S10",
+        "SOC-S14",
+        "LC014",
+        "LC015",
+        "LC017",
+        "LC018",
+        "LC020",
+        "LC021",
+        "LC022",
+        "LC023",
+        "LC025",
+        "LC026",
+        "CX-COM03",
+        "CX-COM05",
+        "CX-COM10",
+        "CX-COM11",
+        "CX-COM23"
+      ]
+    },
+    {
+      "name": "poju-run-adaptive-practice",
+      "title": "用实际作答与独立复测连接机会",
+      "canonical_main_sha256": "fa7196851f97281f0adbfc16fd9f6eb1649ad16a9a6f0dddccbb631df687fe0f",
+      "standalone_main_sha256": "bdfd15cdc784ef3e78c5bab6b0fa4f1434c5d37b7d9e0a1ab400ed",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "822a53d34cedd9a0f1c474c1b6629f057c4c2f12f52bc5e65c31310018b85b13",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "LIFE015",
+        "LIFE016",
+        "LIFE024",
+        "SOC020",
+        "SOC033",
+        "GHX011"
+      ],
+      "scenario_ids": [
+        "SOC-S08",
+        "SOC-S09",
+        "LC003",
+        "LC005",
+        "LC006",
+        "LC018",
+        "EXSC22"
+      ]
+    },
+    {
+      "name": "poju-make-editable-deliverables",
+      "title": "原件 现行版本与本人修改",
+      "canonical_main_sha256": "4b62fdb388a212ea9918dc97c7d4af1d83b44abcc88b500ec4eb00e66bd4465f",
+      "standalone_main_sha256": "6dc954ada59735b976de718a2dedf0ee2b4d412d193efee776feeb5e0671331f",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "db7c65644417227b6b2250bf749123b302b0fcef37a6fce926eb23eb6ce14405",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC008",
+        "GHX008",
+        "GHX022",
+        "GHX026",
+        "LIFE001"
+      ],
+      "scenario_ids": [
+        "SOC-S04",
+        "SOC-S11",
+        "SOC-S17",
+        "LC001",
+        "LC008",
+        "LC021",
+        "EXSC04",
+        "EXSC13",
+        "CX-COM07"
+      ]
+    },
+    {
+      "name": "poju-provide-emotional-support",
+      "title": "情绪支持和事实反馈分别成立",
+      "canonical_main_sha256": "ce53cdfca8accdbd45f7a32a3cce747d8c12736bc7dac20c86b0a44114246e21",
+      "standalone_main_sha256": "5c379adc518df51dc11cead5ebe5c5dcc676eb461e3ef04c3a115731b7ca27f8",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "8b56dc1263b5c8f9e8c4123dbceda4f3be0e3093c6bb030e352dbc07906c1a0b",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC013",
+        "COM04",
+        "COM05",
+        "COM30",
+        "COM31",
+        "ROOT15"
+      ],
+      "scenario_ids": [
+        "SOC-S05",
+        "SOC-S13",
+        "SOC-S18",
+        "LC016",
+        "CX-COM03",
+        "CX-COM08"
+      ]
+    },
+    {
+      "name": "poju-build-goal-linked-habits",
+      "title": "减少手动打卡并支持中断恢复",
+      "canonical_main_sha256": "ec959ad22f2f245f0b7e84e69024de0742f623bf0dae3be40e43cc8eed047267",
+      "standalone_main_sha256": "7e60703e13ab63052bb40b67be8a74bcb12348ba381c817ea9beadeba9fe3218",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "7f742c125b4590f82f50866f5575e1d83c8fa06b2fbf6bd05366b9f37cda1a33",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "COM04",
+        "COM12",
+        "COM20",
+        "COM22",
+        "COM29"
+      ],
+      "scenario_ids": [
+        "SOC-S10",
+        "SOC-S13",
+        "LC018",
+        "CX-COM04",
+        "CX-COM12",
+        "CX-COM13",
+        "CX-COM22",
+        "CX-COM25"
+      ]
+    },
+    {
+      "name": "poju-choose-companion-intervention",
+      "title": "何时出现和何时安静",
+      "canonical_main_sha256": "174ff94fa7c2bb5a549d13602255b77e4d0da064f4b8c3be9ea0f8",
+      "standalone_main_sha256": "60e015b37df865c0bc5a0f483620bdd78ad211cc885ffe137ece314104714c3e",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "5a4ba92d19711cbb12ace303ed6da4c85fc26eb15bb6209c68bd018cdbcdbc06",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC002",
+        "SOC024",
+        "COM15",
+        "COM21",
+        "COM26",
+        "COM27"
+      ],
+      "scenario_ids": [
+        "SOC-S14",
+        "CX-COM14",
+        "CX-COM19"
+      ]
+    },
+    {
+      "name": "poju-organize-avatar-context",
+      "title": "可核来源的记忆纠错和跨端状态",
+      "canonical_main_sha256": "08dcd920a3f968dc0aeaaed260bba2486f1ad674a4c7babc0f499b6038e66fd6",
+      "standalone_main_sha256": "23bf006f94021c6f5616c9fe7a1761037527f7cb7e890dca1c3f819184fdf7c5",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "4ad2b8e1229ae3cef385944f7eed804685032610b62524fd0b6edb873ab1906a",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC007",
+        "SOC012",
+        "SOC013",
+        "COM06",
+        "COM17",
+        "ROOT15"
+      ],
+      "scenario_ids": [
+        "SOC-S05",
+        "SOC-S06",
+        "LC006",
+        "LC016",
+        "EXSC12",
+        "EXSC15"
+      ]
+    },
+    {
+      "name": "poju-review-outcomes",
+      "title": "用实际取得而非闭案或愉悦验结果",
+      "canonical_main_sha256": "42370b4bfc47cdfd5d0f1c2104153dccbbd41b2e9885a658062cedf80ce6b7f7",
+      "standalone_main_sha256": "30a9a47170609a9ce1e87d58705d789b45933e1cf7380ac59a6a054d7ea11c96",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "bc6d3bf6254955f39990e8c0ac213191baa16d0cf59529d181d2ac3cbdb2df93",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "EXE23",
+        "LIFE016",
+        "COM01",
+        "COM30",
+        "COM31"
+      ],
+      "scenario_ids": [
+        "SOC-S13",
+        "LC019",
+        "LC028",
+        "EXSC20",
+        "CX-COM01",
+        "CX-COM10"
+      ]
+    },
+    {
+      "name": "poju-attribute-outcome-changes",
+      "title": "把流程变化和因果效果分开",
+      "canonical_main_sha256": "cca7d40e8908b4cb064920c6255eeb5c26ee4f1e58bf7edb9d53c399816b467b",
+      "standalone_main_sha256": "a5a880a8ad2bd7f2158cd9d23710bc3716f6defbb0ac71fd5a28cf3e5d8be8f5",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "34a151c9327d837710346d8ec651760e4fecd44e99a328472d8078fafa63091e",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "COM05",
+        "COM30",
+        "COM31",
+        "EXE23",
+        "EXE29",
+        "EXE33"
+      ],
+      "scenario_ids": [
+        "LC019",
+        "EXSC20"
+      ]
+    },
+    {
+      "name": "poju-check-skill-handoff",
+      "title": "实际接手与责任交回",
+      "canonical_main_sha256": "ddfc94b2bc070ead82ee37d7f258527bd947212ae2dc4a192b59dfa4c118146b",
+      "standalone_main_sha256": "7485c32586103fdb35082f262a0d1daf9c55a9e0c7f39dd772c24a34b3c6945d",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "6297e4c7e4db24a761534673c28c51b2062c56381b74c0999595268cadc347d0",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "EXE05",
+        "EXE10",
+        "EXE21",
+        "GHX004"
+      ],
+      "scenario_ids": [
+        "EXSC11",
+        "EXSC17",
+        "CX-COM16"
+      ]
+    },
+    {
+      "name": "poju-recover-skill-runs",
+      "title": "在等候和不确定动作后接续",
+      "canonical_main_sha256": "309db4cb16f3e3874c7499ffffd49c9ada046784b11fe156fcc8412f03ed201c",
+      "standalone_main_sha256": "3301ed5b68c5982953ab0e256ce0cc1ee8dccc2a93f386e42f58009719d035f9",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "e28fe54fd9930617decef71d31b67e377b8455b5cd83bcdb8171b23f17b09158",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "EXE11",
+        "EXE12",
+        "EXE13",
+        "GHX018",
+        "GHX019"
+      ],
+      "scenario_ids": [
+        "LC012",
+        "EXSC11",
+        "EXSC14",
+        "EXSC17",
+        "CX-COM20"
+      ]
+    },
+    {
+      "name": "poju-deliver-accessible-help",
+      "title": "给同等可达的现实办理入口",
+      "canonical_main_sha256": "b8be8850c2fd07f39a564e387dd40acd5d0fe3cffbd1355882ca9a6af1fe0d4f",
+      "standalone_main_sha256": "c398074177c0f0a855f3e1886dc73f2dfcec4fa2ba725aa46b15523e2707ca5c",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "8f41243534e756c4748e37295655db16240c23945dd2c7489164dd04fd3d5b43",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "COM23",
+        "COM22",
+        "LIFE018",
+        "LIFE027",
+        "EXE10"
+      ],
+      "scenario_ids": [
+        "LC027",
+        "CX-COM21"
+      ]
+    },
+    {
+      "name": "poju-redesign-access-path",
+      "title": "资源资格到实际服务取得",
+      "canonical_main_sha256": "5db913f7114cef23868c1ad8a37df26c6d90fa88afe7e56d0ab12b2f6eeeb92a",
+      "standalone_main_sha256": "ca3024169f54ba569fd4dee701d9491c070a80da79137e8c005ed3d6dbe050f7",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "ef82b3320673aa02da74d2116af464bc280fc062c5d27f74d42f36c53821e24d",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "EXE22",
+        "EXE23",
+        "LIFE004",
+        "LIFE029"
+      ],
+      "scenario_ids": [
+        "LC009",
+        "LC010",
+        "LC013",
+        "LC027",
+        "EXSC07",
+        "EXSC19",
+        "EXSC23",
+        "CX-COM17"
+      ]
+    },
+    {
+      "name": "poju-build-support-network",
+      "title": "把关系与照护落实到有限承担",
+      "canonical_main_sha256": "d905dd28d42baf9b5ee111d1be29ecf5ac6ac3a623ec30b83abf4b93834d9a51",
+      "standalone_main_sha256": "9aae4925b3f1a286a46f9a8ec7f40853eabd14e2c1ad55f6b10e0e819ed06824",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "a2186dd01180cdc21641d06a29a9e0547687d749f3a25477fc294282081786bd",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "SOC019",
+        "LIFE017",
+        "LIFE019",
+        "LIFE014",
+        "LIFE013"
+      ],
+      "scenario_ids": [
+        "SOC-S07",
+        "SOC-S18",
+        "LC010",
+        "LC015",
+        "LC016",
+        "LC027",
+        "LC028",
+        "EXSC19",
+        "CX-COM21"
+      ]
+    },
+    {
+      "name": "poju-plan-career-transition",
+      "title": "从标准职业要求到真实试做与入口",
+      "canonical_main_sha256": "c99adef69db8df137c0a4a2705675cef93eb11885a0df1abc",
+      "standalone_main_sha256": null,
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "a88861112c20bba99d07b8bfe3a7c3604b164a25fccee57e51b0d5911a3d5345",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "LIFE011",
+        "LIFE012",
+        "LIFE015",
+        "LIFE022",
+        "LIFE023",
+        "GHX010"
+      ],
+      "scenario_ids": [
+        "LC003",
+        "LC007"
+      ]
+    },
+    {
+      "name": "poju-evaluate-skill-system",
+      "title": "以具体任务终态和持续保持验收",
+      "canonical_main_sha256": "213565e92995f1b64fd213e96d5175f875570e35a04bdac4518885880b7bb112",
+      "standalone_main_sha256": "41d1785d24635dcbd664e8fe2936d4029a6131ad5e424955ec9ebe0f2a867301",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "433119139939a05717dfd096db3c968e96d3a972829a55fc1a01dd8f1ba9b1c6",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "EXE28",
+        "EXE29",
+        "EXE30",
+        "EXE31",
+        "EXE32",
+        "EXE33",
+        "COM30",
+        "COM31"
+      ],
+      "scenario_ids": [
+        "EXSC24"
+      ]
+    },
+    {
+      "name": "poju-handoff-across-devices",
+      "title": "同一事项在手机 桌面和手表接续",
+      "canonical_main_sha256": "8763a9f4bce6270df25c2c34124aaca9f3428cbc0b215448d5b6e0f93e234ec6",
+      "standalone_main_sha256": null,
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "bc9abc1b6be7e5f919969afbf566452a3cda2e3e3afdc9a1d5d9b4f2ce30cacd",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "ROOT07",
+        "COM16",
+        "COM17",
+        "COM21"
+      ],
+      "scenario_ids": [
+        "LC017",
+        "CX-COM15",
+        "CX-COM19",
+        "CX-COM20"
+      ]
+    },
+    {
+      "name": "poju-reconnect-after-interruption",
+      "title": "积压逐项选择并允许改变目标",
+      "canonical_main_sha256": "c3ae65b05da1efc924dbd0edb92929709b82e0188d6e2ddb6b0dcbe21275fdac",
+      "standalone_main_sha256": "0ac24be4964a80dc507b23236f06a1b25c2aa6d37a83d41458b69626b1e8ed00",
+      "independent_entry_updated_in_this_round": false,
+      "operation_sha256": "4cf1513fe61fb2db1e64a5ab23f8d936d784dde68f2c1c527664da28d1b58e56",
+      "resource": "references/expansion-operation.md",
+      "source_ids": [
+        "COM09",
+        "COM10",
+        "COM26",
+        "SOC024"
+      ],
+      "scenario_ids": [
+        "EXSC16",
+        "CX-COM09",
+        "CX-COM14",
+        "CX-COM25"
+      ]
+    }
+  ],
+  "explicit_intent_routes": {
+    "opportunity_signal": [
+      "poju-track-opportunity-signals",
+      "poju-connect-opportunity-feedback"
+    ],
+    "service_case": [
+      "poju-resolve-service-cases",
+      "poju-run-receipt-workflows"
+    ]
+  },
+  "new_source_records": 187,
+  "new_task_designs": 95,
+  "source_scope": "Selected public primary records and explicitly retained candidates; not exhaustive web coverage",
+  "operation_scope": "Canonical methods and local reference execution; main application/provider accounts not deployed"
+}

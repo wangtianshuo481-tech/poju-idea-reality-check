@@ -1,0 +1,521 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-design-shared-rules",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F09",
+      "title": "把分散投入组织成持续服务",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "个人各自拥有少量资源",
+      "inputs": [
+        "需求",
+        "贡献者",
+        "资源",
+        "维护",
+        "共同规则"
+      ],
+      "preconditions": [
+        {
+          "condition": "参与自愿且持续贡献可承担",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "先核共享是否真有用",
+        "明确贡献、使用、保管、争议和退出",
+        "从小规模共享过渡到可维护安排"
+      ],
+      "artifact": "共享服务规则与分工",
+      "observations": [
+        "资源实际可用，维护责任有人承担"
+      ],
+      "branches": {
+        "supportive": "保留有效规则再扩大",
+        "adverse": "调整贡献或退出",
+        "unknown": "不把模拟角色当资源到位"
+      },
+      "stop_conditions": [
+        "共享名义掩盖门槛和维护成本"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F09",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.benjaminfranklin.org/p/benjaminfranklin-autobiography-1706.html?m=0",
+          "kind": "self_report",
+          "read_scope": "已读图书馆筹资/规则、医院由Bond提出/条件配捐的完整相关段",
+          "source_limits": "见节点原始阅读记录"
+        },
+        {
+          "url": "https://staging.oll.libertyfund.org/titles/bigelow-the-works-of-benjamin-franklin-vol-i-autobiography-letters-and-misc-writings-1725-1734/read",
+          "kind": "self_report",
+          "read_scope": "已读订阅者、收费、章程与100会员部分",
+          "source_limits": "见节点原始阅读记录"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "history_franklin_library",
+          "original_bottleneck": "书籍稀缺且进口成本高；Junto成员各有少量书，小范围共用先行。",
+          "original_action": [
+            {
+              "step": 1,
+              "action": "先在Junto聚会场所共享成员藏书，观察实际便利。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H20"
+              ]
+            },
+            {
+              "step": 2,
+              "action": "Brockden将计划写成协议，招募约50位付初费及年费者。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H20",
+                "H21"
+              ]
+            },
+            {
+              "step": 3,
+              "action": "集中购书、固定借阅时段、设置未还赔偿承诺；后取得法人章程。",
+              "claim_type": "retrospective_actor_account",
+              "sources": [
+                "H20",
+                "H21"
+              ]
+            }
+          ],
+          "intermediate_change": [
+            "个人书本变为可借的共同集合；出资、保管与归还责任具体化。"
+          ],
+          "actual_endpoint": {
+            "reported_actual_output": "图书馆实际开始购书与借阅，并取得章程，会员由50扩大至100的数字见另一转录。",
+            "scope": "已核原始自传的机构建立记述；本次独立运营账目/读者影响材料未取得。"
+          },
+          "transfer_limits": [
+            "资源可共同使用且可计费/保管，参与自愿，违约规则合法且可接受。",
+            "需检验非付费群体是否也需服务，避免把会员效果外推全体。"
+          ],
+          "counterexample": {
+            "within_record": "最初人数少、筹款困难，说明倡议声望不能替代实际付费承诺。"
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "共享服务规则与分工",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "保留有效规则再扩大",
+          "adverse": "调整贡献或退出",
+          "unknown": "不把模拟角色当资源到位"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-support-network"
+    },
+    {
+      "id": "F36",
+      "title": "把维护激励与最需要者可进入同时设计",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "成果建成却无人持续维护",
+      "inputs": [
+        "真实需求",
+        "维护劳动",
+        "资源权利",
+        "收益",
+        "排除风险"
+      ],
+      "preconditions": [
+        {
+          "condition": "操作者有参与权和可承担的安排",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "先从实际需求和劳动负担重设设计",
+        "将持续维护的收益与责任透明分配",
+        "检查最需要者是否被排除及指标是否被操纵"
+      ],
+      "artifact": "维护与覆盖安排",
+      "observations": [
+        "成果持续存在且目标人群实际受益"
+      ],
+      "branches": {
+        "supportive": "维持并追分布变化",
+        "adverse": "改进入/收益/维护条件",
+        "unknown": "缺长期观察不推定持续"
+      },
+      "stop_conditions": [
+        "种植/开班/上线数量当长期成功"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F36",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://loe.org/shows/segments.html?programID=04-P13-00045&segmentID=3",
+          "kind": "primary",
+          "read_scope": "已读L37–54；农村需求、妇女小组、存活后补偿、公民与环境教育",
+          "source_limits": "负责人自述；广播开头的累计种树数未作为审计后的成活数采用"
+        },
+        {
+          "url": "https://www2.hws.edu/news/transcripts/08/08blackwell_maathai.aspx",
+          "kind": "primary",
+          "read_scope": "已读L127–138；听取农村需求、专业教学不适配、互教采种与繁殖",
+          "source_limits": "回忆性演讲；本节点仅使用植树组织段，未核政治事件段落"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-12",
+          "original_bottleneck": "外部林业知识与专业身份形成参与门槛；一次性植树宣传不等于长期成活，也不直接解决妇女劳动和收益。",
+          "original_action": [
+            "先在妇女组织中听取具体生计困难，将树木种类和用途接到地方需要。",
+            "专业教学过于复杂后，采用妇女之间互教采种、繁殖和苗圃管理。",
+            "以地方小组组织苗圃、申请工具、记录及分配；总部提供支持而非包办劳动。",
+            "逐渐把奖励与维护/成活连接；同时保持对土地、水和政治障碍的追踪。"
+          ],
+          "intermediate_change": [
+            "专业身份门槛下降，地方参与者掌握可操作技能和组织职责。",
+            "育苗与维护有短期现金回报，同时与木材/果实等长期用途连接。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "1982年独立田野作者观察到运行中的妇女苗圃、管理能力和现金支付；后来当事访谈说明存活激励。",
+            "numbers": [],
+            "causal_limit": "不采用广播开头的累计种树数作为审计后的成活、森林恢复、收入或和平效果；早期定性观察并非长期因果评价。"
+          },
+          "transfer_limits": [
+            "先问受益者是否拥有土地、水、时间和成果处置权。",
+            "奖励对象应可核查且不会挤出本地生态/生活目标，采样成活与净劳动负担。",
+            "若最需要者因参与成本被排除，调整资源和进入规则；不以完成总量掩盖覆盖不平等。"
+          ],
+          "counterexample": {
+            "type": "independent_field_counterevidence",
+            "content": "Thrupp指出最贫困者覆盖不足、仪式种植缺少直接社会利益；妇女参与本身不能证明减负和公平。",
+            "source_ids": [
+              "E27"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "维护与覆盖安排",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "维持并追分布变化",
+          "adverse": "改进入/收益/维护条件",
+          "unknown": "缺长期观察不推定持续"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-repair-coordination"
+    },
+    {
+      "id": "F38",
+      "title": "把分散供给接成有规则的集体议价",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "个人缺交易筹码且共同需要明显",
+      "inputs": [
+        "供给",
+        "成员",
+        "渠道",
+        "短期承受",
+        "结算"
+      ],
+      "preconditions": [
+        {
+          "condition": "自愿且存在合法的共同交易安排",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "核真实共同利益与可聚合资源",
+        "把收集、质量、议价、结算、争议写全",
+        "先用小范围真实交易核可行，再看新出现的瓶颈"
+      ],
+      "artifact": "共同交易与透明结算方案",
+      "observations": [
+        "交易条件实际变化且成员能持续参与"
+      ],
+      "branches": {
+        "supportive": "推进经验证环节",
+        "adverse": "改规则或退出",
+        "unknown": "不凭名单假定共同授权"
+      },
+      "stop_conditions": [
+        "联合口号替代日常履约制度"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F38",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.amuldairy.com/history.php",
+          "kind": "primary",
+          "read_scope": "已读L48–65；中间商、集体停供、联合社、冬季积压与1955新厂",
+          "source_limits": "合作社自述；不将其宏观扶贫宣传当独立效果评估"
+        },
+        {
+          "url": "https://www.fao.org/4/ap299e/ap299e.pdf",
+          "kind": "self_report",
+          "read_scope": "已读版权/作者、致谢方法，以及pp.3–6，L190–229：质量计价、支付、设备、支持服务",
+          "source_limits": "作者来自Anand乳农组织并有实施经历，不完全独立；文中部分后期产量口径异常，未采用"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-04",
+          "original_bottleneck": "乳品易腐，单个乳农难自行运输和巴氏杀菌；承包商控制到孟买的通路，生产者难议价。",
+          "original_action": [
+            "在村级建立由生产者组成的奶业合作社，再组成拥有加工设施的联合社。",
+            "向孟买采购体系提出从联合社购买的要求，并在被拒后集体停供。",
+            "借政治组织者协调与谈判，把抗议转为获准供货的合同地位。",
+            "逐步取得加工设备，以检测脂肪含量计价并及时付款，强化成员持续交售的信任。"
+          ],
+          "intermediate_change": [
+            "单个农户变为有集中供应能力的交易方。",
+            "质量计价和支付兑现将共同组织变为可重复的日常交易。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "联合社注册并实际向孟买供奶；FAO材料记载1952年原Polson采购合同被取消，Kaira供货转给Amul。",
+            "numbers": [
+              {
+                "value": 5000,
+                "unit": "升/日，1948年底联合社处理量",
+                "source_id": "E08",
+                "interpretation": "组织发展指标；不是农户收入因果效应"
+              }
+            ],
+            "causal_limit": "渠道和采购组织改变有交叉记录；未取得成员收入与非成员的同期对照估计。"
+          },
+          "transfer_limits": [
+            "可集中供给且成员有真实交售/退出规则。",
+            "先核实短期损失承受能力、法律/采购环境和潜在替代买家。",
+            "集体议价后必须落实称量、质量、分配和付款制度，否则内部信任崩溃。"
+          ],
+          "counterexample": {
+            "type": "next_binding_constraint",
+            "content": "取得城市市场后仍因冬季过剩轮流拒收成员鲜奶；所有权改变不自动创造全年需求。",
+            "source_ids": [
+              "E07",
+              "E09"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "共同交易与透明结算方案",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "推进经验证环节",
+          "adverse": "改规则或退出",
+          "unknown": "不凭名单假定共同授权"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-negotiate-interests"
+    },
+    {
+      "id": "M12",
+      "title": "《组织起来》（1943）——把分散资源变成可协作能力",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "没有人明确接受分工时，状态保持提议，不能显示团队已到位。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "找互补资源与愿意合作的人，明确投入、分工、权益、核验和退出；个人方法无法完成的环节由真实服务或合作补齐。"
+      ],
+      "artifact": "自愿合作方案、责任表和条件承诺账。",
+      "observations": [
+        "没有人明确接受分工时，状态保持提议，不能显示团队已到位。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "组织会增加协调成本，也可能出现搭便车；Agent生成一个角色不是增加一个真实帮手。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M12",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "组织互助、共享劳动与资源，原文有自愿参加的限定。[原文](https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19431129.htm)，合作形式相关段已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "AA11",
+      "title": "旺加里·马塔伊",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "从妇女的燃料/水/食物/收入困境出发，选能同时影响多个需求的具体行动，并解释环境与生活的连接",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "为候选破局动作列直接收益、附带收益、依赖关系及产权/维护条件；让用户看到动作如何改变生活，不用宣传式“全能解法”。"
+      ],
+      "artifact": "为候选破局动作列直接收益、附带收益、依赖关系及产权/维护条件；让用户看到动作如何改变生活，不用宣传式“全能解法”。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "演讲中种树数量等是本人报告，本次未独立核验；种植不保证每种生态/产权条件有效，早期可见变化不等于长期结果。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA11",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.archive.globalpolicy.org/component/content/article/176-general/31892.html",
+          "kind": "本人原始公开演讲转载",
+          "read_scope": "演讲L47—62关键段落已读；诺贝尔主站403，采用注明来源Nobelprize的Global Policy Forum转载；未读完整项目评估"
+        }
+      ],
+      "mechanism": "从妇女的燃料/水/食物/收入困境出发，选能同时影响多个需求的具体行动，并解释环境与生活的连接",
+      "limits": "演讲中种树数量等是本人报告，本次未独立核验；种植不保证每种生态/产权条件有效，早期可见变化不等于长期结果。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "AO02",
+      "title": "Elinor Ostrom（埃莉诺·奥斯特罗姆）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "多人困局可通过共同制定的准入、分配、监测、冲突解决及制度认可条件改善；市场/中央命令不是仅有选项。",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "组织/家庭/共同项目中，先查谁有权决定、谁承担成本、谁得到收益、谁能改规则，再制作可协商的最小合作安排。"
+      ],
+      "artifact": "参与者—资源—权利—成本收益表；合作条款/退出与争议机制。",
+      "observations": [
+        "观察实际参与、履约及冲突成本；比较规则变更与仅增加个人提醒的作用。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "合作取决于资源性质、信任、沟通和合法规则；不能假设陌生人只要交流就必然合作，也不能把案例相关性变成普遍因果。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AO02",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
+          "kind": "原作者理论、跨案例及实验研究回顾",
+          "read_scope": "原始文献关键段落已读：IAD、案例编码、通信实验、规则与边界"
+        }
+      ],
+      "mechanism": "多人困局可通过共同制定的准入、分配、监测、冲突解决及制度认可条件改善；市场/中央命令不是仅有选项。",
+      "limits": "合作取决于资源性质、信任、沟通和合法规则；不能假设陌生人只要交流就必然合作，也不能把案例相关性变成普遍因果。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "R05",
+      "original_case_id": "C01",
+      "title": "绿带运动的交付与维护",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-design-shared-rules",
+      "trigger": "成果建成但使用、维护和受益不明",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "分交付、使用、改善及各自观察窗与证据。",
+        "明确真实执行者、维护劳动、补给、进入规则及复核责任；参与者要能接受。",
+        "有限试行保留未用、失败与错误更正，到期按成本与真实需求决定继续/改/停。"
+      ],
+      "artifact": "维护与责任试行稿、原始观察及决策理由",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "无人维护、结果不可核、负担超限或缺必要许可时不启动有关执行；不能让一人无限补位。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "C01 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

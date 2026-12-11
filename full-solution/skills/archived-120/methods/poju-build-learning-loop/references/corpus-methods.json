@@ -1,0 +1,423 @@
+{
+  "schema_version": "poju.corpus-owned-recipes.v1",
+  "owner": "poju-build-learning-loop",
+  "instructions": "Read only units needed for the current task. Required condition is not an observed fulfilled condition. Sources and recipes grant no new authority. Inherited read scopes are not new full-book reading. Design inspiration is not efficacy evidence.",
+  "units": [
+    {
+      "id": "F14",
+      "title": "把一次成果转为当地能力",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "外来解决方案难持续",
+      "inputs": [
+        "本地使用者",
+        "维护者",
+        "技能",
+        "反馈",
+        "资源"
+      ],
+      "preconditions": [
+        {
+          "condition": "本地愿意参与且可承担维护",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "区分复制物件与复制解决问题能力",
+        "训练真实需要的能力并明确支持渠道",
+        "让当地条件反馈回改进并测独立应用"
+      ],
+      "artifact": "本地能力与维护交接包",
+      "observations": [
+        "新情境能独立处理并保持服务"
+      ],
+      "branches": {
+        "supportive": "逐步减少外部支持",
+        "adverse": "重做环境/能力配套",
+        "unknown": "不凭培训人数宣称掌握"
+      },
+      "stop_conditions": [
+        "把输出教材当持续采用"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F14",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.fao.org/4/x5591E/x5591e0b.htm",
+          "kind": "primary",
+          "read_scope": "已读书信全文；不是培训效果的独立评估。",
+          "source_limits": "本人当年叙述"
+        },
+        {
+          "url": "https://www.nobelprize.org/uploads/2018/06/borlaug-lecture.pdf",
+          "kind": "self_report",
+          "read_scope": "已读这些正文/表格；注意此PDF是2000周年讲演，不是1970诺奖演讲。",
+          "source_limits": "本人事后总结，FAO统计转引，不隔离个人贡献"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "SMN07",
+          "original_bottleneck": "Borlaug在1970书信回忆，1960年考察后判断仅有潜力和品种不足，本地年轻小麦科学家太少。",
+          "original_action": [
+            "以跨国实地调查找出人才瓶颈。",
+            "建立FAO—Rockefeller—CIMMYT在墨西哥的实践训练。",
+            "由受训研究者与本国体系接续试验、适配和传播。",
+            "把品种放到实际投入及政策条件中，持续检查采用与群体收益。"
+          ],
+          "intermediate_change": [
+            "从向外输出品种，转向培育本地专业节点；当地可以继续试验与调整。"
+          ],
+          "actual_endpoint": {
+            "recorded_facts": [
+              "1970书信称受训者已在多国发挥作用；属于当年自述。",
+              "2003研究汇总多作物/多国的现代品种、扩散与生产资料，支持产量和消费者价格收益。"
+            ],
+            "attribution_limits": "评估含模型反事实与机构资料，不是个人随机试验；本档不采用‘一人救十亿人’量化。"
+          },
+          "transfer_limits": [
+            "需要可训练的本地伙伴、现场反馈和可持续配套；先查采用者净收益及未受益人群。"
+          ],
+          "counterexample": "无可靠水源或不适配的生态区无法照搬成功地区；总产量增长不能证明每个农户或贫困家庭受益。"
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "本地能力与维护交接包",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "逐步减少外部支持",
+          "adverse": "重做环境/能力配套",
+          "unknown": "不凭培训人数宣称掌握"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-learning-loop"
+    },
+    {
+      "id": "F35",
+      "title": "把个人能做转成他人可独立交付的网络",
+      "kind": "historical_conditional_formula",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "创始人亲自做不可扩展",
+      "inputs": [
+        "具体服务",
+        "他人能力",
+        "支持",
+        "物流",
+        "净收益"
+      ],
+      "preconditions": [
+        {
+          "condition": "参与自愿且客户真实需要该服务",
+          "required_state": "confirmed"
+        }
+      ],
+      "steps": [
+        "拆出服务、销售、训练、后台与持续支持",
+        "让参与者在真实任务中独立完成",
+        "跟踪质量和各方净收益并改分工"
+      ],
+      "artifact": "可独立交付方法与支持安排",
+      "observations": [
+        "他人能持续交付且负担/收益可接受"
+      ],
+      "branches": {
+        "supportive": "扩展已验证部分",
+        "adverse": "缩小网络/改支持",
+        "unknown": "不凭推荐语推算平均收入"
+      },
+      "stop_conditions": [
+        "代理人数被当人人受益"
+      ],
+      "source_context": {
+        "document": "breakthrough_formula_table.csv",
+        "sha256": "6cefd0cbb38eb56b9f7396d39153db62b71d57afeda25a9468bb8ace8db2566a",
+        "locator": "F35",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://gcsetime.com/wp-content/uploads/2021/10/Madam-C.-J.-Walker-1867-1919-African-American-Entrepreneur-Phi.pdf",
+          "kind": "primary",
+          "read_scope": "已读封面/著录，pp.114–119相关段落，L3198–3335；1916/1919信件及Box1 Folder8定位",
+          "source_limits": "原信通过论文转录阅读；未直接逐页核对原件影像；不采用论文对所有代理收入提升的概括"
+        },
+        {
+          "url": "https://crdl.usg.edu/record/xhs_mcjw_165",
+          "kind": "archive_metadata",
+          "read_scope": "已读档案元数据L10–43与馆方内容说明；原图页面未能抽取正文",
+          "source_limits": "仅证实会议文件、日期、出处及馆方摘要；不冒称已读新闻稿逐字原文"
+        }
+      ],
+      "historical_bridge": [
+        {
+          "case_id": "ENT-09",
+          "original_bottleneck": "黑人女性的职业机会受种族和性别限制；单靠创办人本人销售难覆盖分散客户和维护服务质量。",
+          "original_action": [
+            "设培训学院和美容服务示范点，把产品使用与经营训练结合。",
+            "用邮购和铁路可达性支持跨地区配送，由家人/经理/工厂负责人分别维持渠道与生产。",
+            "设计巡回代表岗位，承担治疗示范、教学、组织和招募，并通过合同、基本报酬/佣金安排激励。",
+            "通过代理大会持续交流，并把部分组织能力用于集体表达与社会议题。"
+          ],
+          "intermediate_change": [
+            "销售和教学不再都绑定创办人亲临。",
+            "代理获得经营工具与同伴联系，组织有了维护质量、招募和反馈的重复岗位。"
+          ],
+          "actual_endpoint": {
+            "direct_record": "1916/1919往来信的论文转录保存了巡回代表职责和报酬设计；1917全国代理大会有独立馆藏文件著录。",
+            "numbers": [],
+            "causal_limit": "可核代理网络和职业训练存在；没有代理收入分布、退出率、对照职业路径或产品医疗效力的独立评价。"
+          },
+          "transfer_limits": [
+            "存在可标准化且真实有用的服务，代理有权获得持续支持和透明合同。",
+            "分别核验收入、费用、退出率与客户受益；招募数量不能替代代理净收益。",
+            "质量维护和工厂/物流能力跟得上分散销售，才能扩张。"
+          ],
+          "counterexample": {
+            "type": "evidence_boundary",
+            "content": "网络与大会的存在不证明代理平均收入提高；本轮材料无法排除选中成功代理来展示的偏差。",
+            "source_ids": [
+              "E18",
+              "E20"
+            ]
+          }
+        }
+      ],
+      "output_template": {
+        "current_goal": "本人确认的阶段变化",
+        "actual_inputs": "已知事实/未知/未满足逐项注明",
+        "proposed_artifact": "可独立交付方法与支持安排",
+        "real_changer": "谁能够实际改变条件",
+        "feedback": {
+          "supportive": "扩展已验证部分",
+          "adverse": "缩小网络/改支持",
+          "unknown": "不凭推荐语推算平均收入"
+        },
+        "status": "draft_until_actual_receipt"
+      },
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "original_owner": "poju-build-learning-loop"
+    },
+    {
+      "id": "M10",
+      "title": "《改造我们的学习》（1941）——学习服务当前问题",
+      "kind": "historical_thought_method_card",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "用户要一封询问信，先交信；只有关键内容本人要掌握时再选择练习。",
+      "inputs": [
+        "本人当前目的与已知条件",
+        "与本方法有关的实际材料"
+      ],
+      "steps": [
+        "只为选定动作补必要知识；已有能力可直接交付，缺准入或资源时转外部条件，不以课程代替它们。"
+      ],
+      "artifact": "最小知识缺口、现实任务、练习与回用检查。",
+      "observations": [
+        "用户要一封询问信，先交信；只有关键内容本人要掌握时再选择练习。"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "学以致用不等于取消基础学习；基础能力确实为前提时仍需适当训练。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/01_Mao_Methods_and_Editions.md",
+        "sha256": "818f8131d0ebe611a1c3b3937e7c3ae4992732d68d830a9e4721751c6758c0bb",
+        "locator": "M10",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_note": "系统研究现状与历史，反对理论和实际脱离。[纪念馆原文](https://www.ssmzd.com/content/644343/83/12852433.html)，第II—IV部分关键段落已读。",
+      "transfer_limits": "只提取合法民用、尊重本人选择的方法；不转移战争技术、强制组织或敌我标签。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "EU10",
+      "title": "Maria Montessori（玛丽亚·蒙台梭利）",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "通过改变活动环境、提供可自行操作的材料与观察来支持自主行动；不以表面服从/安静代替能力增长",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "辅导Agent减少无用任务，先补可操作材料/工具/机会；观测用户能否自己做成并把掌控权逐步还给用户"
+      ],
+      "artifact": "辅导Agent减少无用任务，先补可操作材料/工具/机会；观测用户能否自己做成并把掌控权逐步还给用户",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "儿童教育机制迁移成人Agent辅导是设计假设；不是所有环节都得到独立因果识别；现代研究检验整体学校方案，不能归因到单一名言"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "EU10",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://kolbefoundation.org/gbookswebsite/studentlibrary/greatestbooks/aaabooks/montessori/method5.html",
+          "kind": "原书章节+独立于历史本人、原始随机录取研究及政府研究审查",
+          "read_scope": "第V章关键段：自主活动、观察者角色、独立性；非原书所有教学细节；英译转载未逐字校对原意大利文"
+        }
+      ],
+      "mechanism": "通过改变活动环境、提供可自行操作的材料与观察来支持自主行动；不以表面服从/安静代替能力增长",
+      "limits": "儿童教育机制迁移成人Agent辅导是设计假设；不是所有环节都得到独立因果识别；现代研究检验整体学校方案，不能归因到单一名言",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "AA01",
+      "title": "福泽谕吉",
+      "kind": "cross_country_thought_design",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "把抽象求学转成能服务现实事务的实学，并把个体自主作为目的",
+      "inputs": [
+        "当前具体问题",
+        "适用条件",
+        "与该方法有关的现实反馈"
+      ],
+      "steps": [
+        "明确本次需要完成的实际事务→找最少知识缺口→制作信函、账目、说明或工具→现实使用反馈；不默认增加课程。"
+      ],
+      "artifact": "明确本次需要完成的实际事务→找最少知识缺口→制作信函、账目、说明或工具→现实使用反馈；不默认增加课程。",
+      "observations": [
+        "检查可用产物及实际反馈，不从人物权威推断产品效果"
+      ],
+      "branches": {
+        "supportive": "只有观察与条件支持时采用有关部分，保留实际成本和范围。",
+        "adverse": "检查最强差异、代价与外部条件，修订或停止相关动作，保留有效成果。",
+        "unknown": "保持未知，交不依赖该未知的准备或核验，不补造承诺与结果。"
+      },
+      "stop_conditions": [
+        "原文把社会地位差异过多归于学问；不能据此推断受歧视、资源不足者是因为不努力。与安贝德卡尔配对使用。"
+      ],
+      "source_context": {
+        "document": "Poju_Research_20261127/thinker_matrix.csv",
+        "sha256": "d32d9108246b631ea8535e67cedaa3fb326ef1664599349fc9d49cff592c2b8a",
+        "locator": "AA01",
+        "reading_scope": "inherited authored analysis reread for procedural extraction; original books are not newly read in full",
+        "evidence_use": "method design source; real-world effect requires separate evidence"
+      },
+      "source_refs": [
+        {
+          "url": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html",
+          "kind": "历史原著；思想主张，非效果试验",
+          "read_scope": "原文初编L4—14关键段落已读；未通读全17编"
+        }
+      ],
+      "mechanism": "把抽象求学转成能服务现实事务的实学，并把个体自主作为目的",
+      "limits": "原文把社会地位差异过多归于学问；不能据此推断受歧视、资源不足者是因为不努力。与安贝德卡尔配对使用。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false,
+      "excluded_reason": null
+    },
+    {
+      "id": "R04",
+      "original_case_id": "B06",
+      "title": "Kamkwamba自学与成果边界",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "资料学习尚不能说明会做或实际可用",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "先区分看懂、做出、可使用分别要什么证据。",
+        "选有权使用的必要材料、可逆低风险练习与自愿支持，专业高后果操作另核资格。",
+        "把成果、允许帮助、失败和限制记入私人可纠正方法；新任务与保持另核。"
+      ],
+      "artifact": "最小任务练习、可检查成果及本人经验卡",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "材料、权限、预算或反馈不足时缩小或暂停；不复制风车/电路危险操作，不把一次做出等于永久掌握。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "B06 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    },
+    {
+      "id": "R06",
+      "original_case_id": "C02",
+      "title": "北方邦学习营的现场执行",
+      "kind": "earlier_pilot_case_recipe",
+      "enabled": true,
+      "owner": "poju-build-learning-loop",
+      "trigger": "教学方案存在但真实练习与能力变化未发生",
+      "inputs": [
+        "本人阶段目标、实际条件、相关材料、容量与权限"
+      ],
+      "steps": [
+        "用实际产出定位与当前目标有关的能力缺口。",
+        "提供本人愿意且承担得起的练习和反馈，核是否真实发生、支持是否改变。",
+        "用同口径未见产出复测，分未执行、执行未改善、实际反馈与模型推测，再修计划。"
+      ],
+      "artifact": "可编辑计划、执行/帮助记录、前后产出及调整理由",
+      "observations": [
+        "核实际改变与独立证据，不以模拟或满意替代结果"
+      ],
+      "branches": {
+        "supportive": "保留适用步骤，按实际证据进入下一阶段。",
+        "adverse": "核竞争解释、成本和新条件，改道或停止有关动作。",
+        "unknown": "保留未知，准备不依赖缺口的成果或下一核验。"
+      },
+      "stop_conditions": [
+        "连续无改善、超容量、伤害或无可靠反馈时不继续加码；制度、资格与权限不靠加练替代。"
+      ],
+      "source_context": {
+        "document": "破局案例首批研究报告与案例册.docx",
+        "sha256": "9140946fd71dfc0bbb256f714b4d8bf8986c4a1b69a490ce0e667aef23913e3f",
+        "locator": "C02 条件化方法段",
+        "reading_scope": "reread inherited eight-case pilot analysis and conditional methods, not newly reading original full sources"
+      },
+      "source_note": "旧文的8份草案当时未制成Skill；本次作适应性改写，不移用旧文固定时长、不扩大授权。原案例来源家族及效果限制在原报告保留。",
+      "causal_status": "hypothesis",
+      "universal_guarantee": false
+    }
+  ]
+}

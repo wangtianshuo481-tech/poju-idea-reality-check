@@ -1,0 +1,886 @@
+{
+  "kind": "internal_engineering_checks",
+  "baseline": "534c822cbca2cdfdb502b79882426d1b633638dc",
+  "generatedAt": "2026-11-20T14:31:23.953Z",
+  "passed": true,
+  "results": [
+    {
+      "script": "batch59/source-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 5014,
+      "log": "batch59_source-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 38,
+        "realProviderCalls": 0,
+        "syntheticProviderCalls": 1
+      }
+    },
+    {
+      "script": "batch59/exploration-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4029,
+      "log": "batch59_exploration-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 31,
+        "syntheticProviderCalls": 1,
+        "realProviderCalls": 0
+      }
+    },
+    {
+      "script": "batch59/source-exploration-backup-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4983,
+      "log": "batch59_source-exploration-backup-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 19,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch59/component-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1144,
+      "log": "batch59_component-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 32,
+        "actualCallbacks": true,
+        "browser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch59/i18n-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 6762,
+      "log": "batch59_i18n-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 2279,
+        "languages": 24,
+        "newMessages": 47
+      }
+    },
+    {
+      "script": "batch59/interrupted-cost-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4716,
+      "log": "batch59_interrupted-cost-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 8,
+        "syntheticProviderCalls": 1,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch2/start-draft-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1599,
+      "log": "batch2_start-draft-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 115,
+        "actualReactHandlers": true,
+        "actualShelfWriteAndJournal": true,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "humanAcceptance": "deferred-by-user"
+      }
+    },
+    {
+      "script": "batch1/task-materials-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3889,
+      "log": "batch1_task-materials-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 117,
+        "syntheticModelCalls": 6,
+        "realModelCalls": 0,
+        "productionWrites": 0,
+        "scope": "Actual v2 upload/parse/start/attach/generation/citation/artifact APIs; scoped permission, owner, CAS, idempotency, withdrawal and race."
+      }
+    },
+    {
+      "script": "batch1/task-materials-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 874,
+      "log": "batch1_task-materials-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 110,
+        "actualReactHandlers": true,
+        "realFilesAndHashes": true,
+        "transport": "controlled upload and library stubs",
+        "nativeBrowser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch1/backup-continuity-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 6693,
+      "log": "batch1_backup-continuity-test.mjs.log",
+      "detail": {
+        "checks": 132,
+        "failures": [],
+        "stages": [
+          {
+            "label": "legal historical graph enters export after A→B→A",
+            "completed": true
+          },
+          {
+            "label": "same owner clears and restores IDs, versions, relations, then continues",
+            "completed": true
+          },
+          {
+            "label": "cross owner cannot carry historical method authority",
+            "completed": true
+          },
+          {
+            "label": "removing a platform method is only a future configuration change",
+            "completed": true
+          },
+          {
+            "label": "personal background permission cannot be restored as historical authority",
+            "completed": true
+          },
+          {
+            "label": "shared background permission cannot be restored as historical authority",
+            "completed": true
+          },
+          {
+            "label": "pure saved work without a method has the same restore continuity",
+            "completed": true
+          },
+          {
+            "label": "owned method withdrawal cannot acquire authority from an older backup",
+            "completed": true
+          },
+          {
+            "label": "restored proof fails permanently after later background withdrawal",
+            "completed": true
+          },
+          {
+            "label": "old pure backup cannot reset later local background withdrawal",
+            "completed": true
+          },
+          {
+            "label": "old pure backup cannot reset later shared background withdrawal",
+            "completed": true
+          },
+          {
+            "label": "a failed context CAS cannot invalidate a valid backup fingerprint",
+            "completed": true
+          },
+          {
+            "label": "a concurrent privacy commit cannot re-create a prepared restore proof",
+            "completed": true
+          },
+          {
+            "label": "forged grant identity cannot recover authority",
+            "completed": true
+          },
+          {
+            "label": "unavailable guide revision cannot recover authority",
+            "completed": true
+          },
+          {
+            "label": "structurally valid modified artifact graph cannot recover authority",
+            "completed": true
+          }
+        ],
+        "usedPreSwitchArchiveToIsolateA03": false,
+        "syntheticProviderCalls": 28,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "realSQLiteTransactions": true,
+        "productionWrites": 0,
+        "notCovered": [
+          "real sign-in/browser/multiple physical devices",
+          "real provider output quality",
+          "shared method withdrawal and source-material revocation",
+          "server-state loss / backup portability across server replacement"
+        ]
+      }
+    },
+    {
+      "script": "batch1/chat-recovery-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 7036,
+      "log": "batch1_chat-recovery-test.mjs.log",
+      "detail": {
+        "checks": 152,
+        "actualReactHandlers": true,
+        "realReceiptAPI": true,
+        "realProviderCalls": 0,
+        "productionWrites": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "batch34/continuity-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3336,
+      "log": "batch34_continuity-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 541,
+        "materials": 506,
+        "historyTurns": 55,
+        "realApi": true,
+        "syntheticModelCalls": 8,
+        "realModelCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch34/ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 715,
+      "log": "batch34_ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 18,
+        "actualComponentCallbacks": true,
+        "realModelCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "browserAcceptance": false
+      }
+    },
+    {
+      "script": "b50/creator-intake-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3933,
+      "log": "b50_creator-intake-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 59,
+        "productionWrites": 0,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "b51/quality-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 5158,
+      "log": "b51_quality-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 75,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "observedLearningEffect": false
+      }
+    },
+    {
+      "script": "b37/d3-share-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3864,
+      "log": "b37_d3-share-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 58,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "b43/teach-accept-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 5392,
+      "log": "b43_teach-accept-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 89,
+        "modelCalls": 1,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "b55/teaching-inbox-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4068,
+      "log": "b55_teaching-inbox-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 66,
+        "browserAutomation": false,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "measuredLearningOutcomes": false
+      }
+    },
+    {
+      "script": "b34/explore-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 9703,
+      "log": "b34_explore-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 282,
+        "main": {
+          "generated": 30,
+          "duplicates": 6,
+          "calls": 12,
+          "searches": 8,
+          "recommended": 5
+        },
+        "capacity": [
+          {
+            "n": 100,
+            "state": "completed",
+            "generated": 100,
+            "duplicates": 20,
+            "evaluated": 80,
+            "rejected": 11,
+            "candidates": 10,
+            "recommended": 5,
+            "calls": 16,
+            "searches": 10,
+            "verified": 0,
+            "ms": 189
+          },
+          {
+            "n": 500,
+            "state": "completed",
+            "generated": 500,
+            "duplicates": 100,
+            "evaluated": 400,
+            "rejected": 57,
+            "candidates": 12,
+            "recommended": 5,
+            "calls": 39,
+            "searches": 12,
+            "verified": 0,
+            "ms": 1779
+          }
+        ],
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "b34/explore-selves-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3995,
+      "log": "b34_explore-selves-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 124,
+        "modelCalls": {
+          "explore_understand": 2,
+          "explore_dimensions": 1,
+          "explore_branches": 1,
+          "explore_screen": 1,
+          "explore_queries": 1,
+          "explore_verify": 2,
+          "explore_diagnose": 1,
+          "explore_plans": 2,
+          "explore_review": 1,
+          "explore_talk": 12,
+          "explore_table_open": 17,
+          "explore_table_reply": 2
+        },
+        "sampleSeats": 6,
+        "realProviderCalls": 0,
+        "networkRequests": 0
+      }
+    },
+    {
+      "script": "m25/professional-evidence-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4201,
+      "log": "m25_professional-evidence-test.mjs.log",
+      "detail": {
+        "checks": 55,
+        "syntheticFetches": 4,
+        "realNetworkRequests": 0,
+        "realModelCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "m25/professional-evidence-agent-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3496,
+      "log": "m25_professional-evidence-agent-test.mjs.log",
+      "detail": {
+        "checks": 8,
+        "syntheticModelReplies": 3,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "m26/file-export-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3833,
+      "log": "m26_file-export-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "tests": 15,
+        "passedCount": 15,
+        "failedCount": 0,
+        "networkAttempts": 0,
+        "providerCalls": 0,
+        "productionWrites": 0,
+        "repoEdits": 0,
+        "tempCleaned": true,
+        "results": [
+          {
+            "name": "Markdown bytes preserve exact CRLF, fences, escaped pipes, Chinese/Japanese, and trailing newline",
+            "status": "passed"
+          },
+          {
+            "name": "Workspace revision 65, revision 0 and title160 are exportable; legacy bounds stay scoped",
+            "status": "passed"
+          },
+          {
+            "name": "DOCX opens as an actual ZIP with document table and XML-escaped text",
+            "status": "passed"
+          },
+          {
+            "name": "XLSX worksheet encodes every value as a string and contains no formula cells",
+            "status": "passed"
+          },
+          {
+            "name": "Python openpyxl independently reads complete XLSX cell text, type, dimensions, freeze and filter",
+            "status": "passed",
+            "detail": {
+              "reader": "openpyxl",
+              "warnings": []
+            }
+          },
+          {
+            "name": "CSV independently parses quotes, commas and escaped table pipes, and neutralizes all formula prefixes",
+            "status": "passed"
+          },
+          {
+            "name": "Backtick fenced sample table is not exported as an actual spreadsheet",
+            "status": "passed"
+          },
+          {
+            "name": "GFM tilde fenced sample table must not become a real exported spreadsheet",
+            "status": "passed"
+          },
+          {
+            "name": "Four-backtick fence remains open when its code contains a three-backtick line",
+            "status": "passed"
+          },
+          {
+            "name": "No-table CSV/XLSX fail clearly without changing Markdown text",
+            "status": "passed"
+          },
+          {
+            "name": "Bad hash is rejected before any file or font work across all supported formats",
+            "status": "passed"
+          },
+          {
+            "name": "Workspace filename survives UTF-8 encoding when title truncation crosses an emoji pair",
+            "status": "passed"
+          },
+          {
+            "name": "PDF.js recovers complete long Chinese/Japanese content and a multi-page table from actual PDF bytes",
+            "status": "passed",
+            "detail": {
+              "pages": 3,
+              "bytes": 6457383,
+              "markers": 180
+            }
+          },
+          {
+            "name": "PDF unsupported glyph fails explicitly without silently dropping text",
+            "status": "passed"
+          },
+          {
+            "name": "Invalid unpaired surrogate is rejected rather than leaking replacement text into output",
+            "status": "passed"
+          }
+        ]
+      }
+    },
+    {
+      "script": "batch59/export-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 17527,
+      "log": "batch59_export-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 91,
+        "cases": [
+          {
+            "lang": "en",
+            "bytes": 277888,
+            "fonts": 1,
+            "extractedCharacters": 85,
+            "pages": 1
+          },
+          {
+            "lang": "zh",
+            "bytes": 1040328,
+            "fonts": 15,
+            "extractedCharacters": 32,
+            "pages": 1
+          },
+          {
+            "lang": "ja",
+            "bytes": 907964,
+            "fonts": 12,
+            "extractedCharacters": 47,
+            "pages": 1
+          },
+          {
+            "lang": "ar",
+            "bytes": 393540,
+            "fonts": 2,
+            "extractedCharacters": 126,
+            "pages": 1
+          },
+          {
+            "lang": "hi",
+            "bytes": 375154,
+            "fonts": 2,
+            "extractedCharacters": 95,
+            "pages": 1
+          },
+          {
+            "lang": "th",
+            "bytes": 298377,
+            "fonts": 2,
+            "extractedCharacters": 81,
+            "pages": 1
+          },
+          {
+            "lang": "my",
+            "bytes": 371175,
+            "fonts": 2,
+            "extractedCharacters": 104,
+            "pages": 1
+          },
+          {
+            "lang": "ne",
+            "bytes": 375179,
+            "fonts": 2,
+            "extractedCharacters": 94,
+            "pages": 1
+          },
+          {
+            "lang": "ko",
+            "bytes": 1311842,
+            "fonts": 2,
+            "extractedCharacters": 55,
+            "pages": 1
+          }
+        ],
+        "stress": [
+          {
+            "id": "long-mixed",
+            "characters": 5700,
+            "pages": 4,
+            "bytes": 1963808,
+            "logicalText": "full_exact",
+            "independentCharacterInventory": "full_exact",
+            "docxParagraphs": "full_exact",
+            "nativeSpeakerReview": "not_run"
+          },
+          {
+            "id": "table-across-pages",
+            "characters": 6596,
+            "pages": 4,
+            "bytes": 1967929,
+            "logicalText": "full_exact",
+            "independentCharacterInventory": "full_exact",
+            "docxParagraphs": "full_exact",
+            "nativeSpeakerReview": "not_run"
+          }
+        ],
+        "limitations": {
+          "arabicExtraction": "standard reader visual order and directional controls differ; logical order and complete character inventory verified separately",
+          "nativeSpeakerReview": "not_run",
+          "physicalScreenReader": "not_run",
+          "externalOfficeVisualReview": "not_run"
+        },
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "b18/access-policy-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 521,
+      "log": "b18_access-policy-test.mjs.log",
+      "detail": {
+        "checks": 1040
+      }
+    },
+    {
+      "script": "m25/release-assets-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4416,
+      "log": "m25_release-assets-test.mjs.log",
+      "detail": {
+        "checks": 5994,
+        "retainedAssets": 1903,
+        "windowReleases": 5,
+        "completeArchivesVerified": 5,
+        "temporaryFixture": true
+      }
+    },
+    {
+      "script": "batch59/asset-encoding-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 10047,
+      "log": "batch59_asset-encoding-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 5993,
+        "retainedAssets": 1903,
+        "windowReleases": 5,
+        "identityOutput": true,
+        "archivedGzipCases": 8,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "remaining/adopted-actions-api-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3840,
+      "log": "remaining_adopted-actions-api-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 52,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "remaining/adopted-actions-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1467,
+      "log": "remaining_adopted-actions-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 29,
+        "actualReactCallbacks": true,
+        "browser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "remaining/learning-followthrough-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 3554,
+      "log": "remaining_learning-followthrough-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 27,
+        "realProviderCalls": 0,
+        "productionWrites": 0,
+        "humanLearningEffect": "not_measured"
+      }
+    },
+    {
+      "script": "remaining/learning-followthrough-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1002,
+      "log": "remaining_learning-followthrough-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 25,
+        "actualReactHandlers": true,
+        "actualShelfWriteAndJournal": true,
+        "browser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "remaining/source-review-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 717,
+      "log": "remaining_source-review-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 47,
+        "actualReactCallbacks": true,
+        "browser": false,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "remaining/i18n-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 821,
+      "log": "remaining_i18n-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 183,
+        "newMessages": 50,
+        "primaryLanguages": [
+          "zh",
+          "en",
+          "ja"
+        ],
+        "extendedLanguages": "existing English fallback where no locale translation exists"
+      }
+    },
+    {
+      "script": "remaining/model-comparison-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1394,
+      "log": "remaining_model-comparison-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 103,
+        "networkRequests": 0,
+        "realProviderCalls": 0,
+        "productionWrites": 0,
+        "scope": "Tool contract, blocked live execution, exact captured-work preservation, dated-price/cost validation, frozen unknowns, metadata-only blinding and human rubric. Synthetic test outputs are not A47 results."
+      }
+    },
+    {
+      "script": "b54/learning-path-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 4153,
+      "log": "b54_learning-path-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 74,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0,
+        "browserAutomation": false,
+        "measuredMastery": false
+      }
+    },
+    {
+      "script": "b54/learning-path-ui-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1678,
+      "log": "b54_learning-path-ui-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 52,
+        "browserAutomation": false,
+        "realProviderCalls": 0,
+        "networkRequests": 0,
+        "productionWrites": 0
+      }
+    },
+    {
+      "script": "batch59/current-graph-test.mjs",
+      "status": "passed",
+      "exitCode": 0,
+      "ms": 1147,
+      "log": "batch59_current-graph-test.mjs.log",
+      "detail": {
+        "passed": true,
+        "checks": 13,
+        "currentGraphComplete": true,
+        "archiveCases": 3,
+        "realProviderCalls": 0,
+        "productionWrites": 0
+      }
+    }
+  ],
+  "sourceHashes": {
+    "lib/server/unified/workspace-exploration.ts": "4e2a7e90780b68289623545637a5d284ec54ccf89682a02bbfd095c5be1d1fe9",
+    "lib/server/unified/workspace-source-status.ts": "ed842a2984ba9db21a2de1ba737efcc73a0e2e0f64519b625d40514ef5b36707",
+    "lib/server/unified/explore.ts": "7cc29c3258b33ffa50ae673da166d5717e3a9c42057e129e8328dfc546b85ee2",
+    "lib/server/unified/explore-selves.ts": "c65b7f7c88285d5d992d7b1fc7dd79b8f00f42ff0308b7bdd41a34dd73ecc905",
+    "lib/server/unified/account.ts": "588ee76ab2cd452c0e19ee2df320d8cdcc2f5accca282b01d6090ad27def57d4",
+    "lib/unified/operations.ts": "8d97b81835b4d2cf36f3e66cff2abe2a260b49e9dc09424f6e9e3159a771e94d",
+    "lib/pdf-export.ts": "0c2eef35e4d5c5c57c68a19ab1f400c9b5f27eb52c2669e1c38f3cb5717ca719",
+    "lib/file-export.ts": "f5713b70a21a407a77f70085acabee34083812dbec3aed70e1c5414f9d7a8500",
+    "lib/export-font-manifest.json": "3ea4d094b2485a87803a6a78ff6c06b6304c4fb5d7b6ffa637dd7a33d58c2758",
+    "lib/unified/table-grid.ts": "b73e5b70612bb7ea99bb457429f1890a3289028645e073dc4f64b7836aa9ed07",
+    "lib/unified/learning-evidence.ts": "24054089f99bcaffaa55e9d59fba3d2039d7397d2500c6f0b09a62",
+    "lib/i18n/cat-batch59.ts": "3d756c63e1c732b7ce62d78a839c2faa04d2cb408ac43c75e178e9bc2d3a7301",
+    "components/unified/u-shell.tsx": "507f2abf792352b5c7f0b16a114b6453c895049da7f52b375cc48e1f08cea411",
+    "components/unified/u-table-editor.tsx": "214e3ed65e871044fa90b8b6d2fdc58cea3a48b664204b434116a565fec1ca8e",
+    "components/unified/u-workspace-exploration.tsx": "19c38db0e002567c44dc6f3572bafca77ac025ad2d683892fdc4a7a0b57a7a65",
+    "components/unified/u-student-chat.tsx": "f8a23a2b50c88ff33ca401617920c095ef921b650433db1094fa046e4dde4174",
+    "components/unified/u-guide.tsx": "3b4eccd5dbcb16657b5de1bf1d35ddc6587b00d1200035a9bbab877481dbd708",
+    "components/products/workspace-start.tsx": "49f3623e364d1047cc50d0ac85f32f871ae1e817ea5338bd978aa15266564e11",
+    "components/products/workspace-shell.css": "78116954995cd7288384bce442c9b36a40f6342a08a30ff08bff727fbf154ce1",
+    "scripts/compact-release-assets.mjs": "544b4d8791d6a6e2039658ed2aa8a515e64be3db9adbfa6f9fcf4af44ff05093",
+    "scripts/retain-release-assets.mjs": "54d25798098413308ea1b9fd07727e4b062567f04ad3d6762e33183fc6c5fc57",
+    "scripts/capture-release-assets.py": "81f3c99e81e79fbb73972728a7e27656b741c949cbfab371d43b4114a2788247",
+    "scripts/run-framework.mjs": "730ad3c4d6f4acd5be34291df98a6beb784cc2b5b22f5731398203f07b20931e",
+    "package.json": "8dcd6c2d505b045f3cacbbbcc96cdfeb2b0c1092476ef7e425fa2facbc60f387",
+    "pnpm-lock.yaml": "7023fd8cc5d7c68c99eca26c7ff5f31e32734781d1221802a023d2bf5b191ba6",
+    "lib/unified/source-review.ts": "e313fbbd5f020880fb0406bd3bf1d30dc40ce50fb78acb16da2738531a484dec",
+    "lib/i18n/cat-remaining.ts": "2fb2f2c4f920e7d7979d0cc7c5435428a5aee42084ddc34ca098b94cecd7bbbe",
+    "lib/server/unified/learning-path.ts": "740815e78a2c14503560ea4ec9630cf545627b00560d2ae5a2e336d588fea107",
+    "components/unified/u-learning-path.tsx": "3002d6dccb536daada45cb6a5f09c7a55ae16d9511aa22ec4b6b7106d547b4f4",
+    "components/unified/u-task-evidence.tsx": "6ae349e6bb525c48240c7da731182be0fa995236a6fb901268c90d97839e2ec3",
+    "scripts/remaining/model-comparison.mjs": "7923be73816bdf6b49035a2339a0249647b5a7a09ccadde1512b5fb7593a81a1",
+    "scripts/current-client-assets.mjs": "49ccd42e494f5f078bceab16b38dd76849d9d44bad067d59b60ed41dd439fbe5",
+    "scripts/batch59/current-graph-test.mjs": "a9d4fe0b06d0cca859a2aa79d33f855816a73995c269ea25e6276affad2b746b",
+    "scripts/batch59/built-assets-test.mjs": "de7571110d4a6d219d07cff8fc92699e22a29f919120d385e7b8fc1aec0e6d23"
+  },
+  "realProviderCalls": 0,
+  "productionTestWrites": 0,
+  "realModelComparison": {
+    "status": "blocked",
+    "reason": "No existing local provider credential or authenticated browser session; no confirmed price/cost evidence",
+    "strongSubstituteBlindReview": "not_run"
+  },
+  "humanAcceptance": "pending_actual_participants",
+  "physicalPhoneScreenReaderAndNativeSpeakerAcceptance": "not_run"
+}

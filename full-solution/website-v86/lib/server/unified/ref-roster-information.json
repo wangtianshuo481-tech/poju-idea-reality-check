@@ -1,0 +1,726 @@
+{
+ "version": "jp-information-rosters-20261118-v1",
+ "checkedOn": "2026-11-18",
+ "scopes": [
+  {
+   "id": "jp-info-20261118-1",
+   "schoolCode": "F112310102538",
+   "schoolName": "東京情報大学",
+   "unit": "総合情報学部 総合情報学科",
+   "kind": "faculty",
+   "source": {
+    "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/",
+    "title": "総合情報学部 総合情報学科",
+    "checkedOn": "2026-11-18"
+   },
+   "expected": 45,
+   "entries": [
+    {
+     "name": "加藤 恒昭",
+     "refId": "jp-faculty-info-edfc70888dbfd7f42bcd",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/katou_t/"
+    },
+    {
+     "name": "斎藤 卓也",
+     "refId": "jp-faculty-info-1e26f87fcee95b95dfa5",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/saito-taku/"
+    },
+    {
+     "name": "朴 鍾杰",
+     "refId": "jp-faculty-info-972aef3b976f5d752c96",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/park-j/"
+    },
+    {
+     "name": "マッキン ケネスジェームス",
+     "refId": "jp-faculty-info-4f55de4e52b720c009aa",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/mackin-k/"
+    },
+    {
+     "name": "向井 信彦",
+     "refId": "jp-faculty-info-efe1155cae3e7f8b2b70",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/mukai_nobuhiko/"
+    },
+    {
+     "name": "岸本 頼紀",
+     "refId": "jp-faculty-info-13e8ed6ccbff3086b541",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/kishimoto-y/"
+    },
+    {
+     "name": "秋山 実穂",
+     "refId": "jp-faculty-info-3bee136e1516ea9df9ef",
+     "match": "new",
+     "unit": "情報システム学系 / AI・システムデザイン研究室",
+     "role": "助教",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/akiyama/"
+    },
+    {
+     "name": "鈴木 英男",
+     "refId": "jp-faculty-info-a6c071347025746e2908",
+     "match": "new",
+     "unit": "情報システム学系 / ゲーム・loT研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/suzuki-h/"
+    },
+    {
+     "name": "大城 正典",
+     "refId": "jp-faculty-info-5da43cbdd9f35746f27f",
+     "match": "new",
+     "unit": "情報システム学系 / ゲーム・loT研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/ohshiro-m/"
+    },
+    {
+     "name": "大見 嘉弘",
+     "refId": "jp-faculty-info-9fa541ca0b1eda1261c8",
+     "match": "new",
+     "unit": "情報システム学系 / ゲーム・loT研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/ohmi-y/"
+    },
+    {
+     "name": "河野 義広",
+     "refId": "jp-faculty-info-b912af03beb4c6bbe10c",
+     "match": "new",
+     "unit": "情報システム学系 / ゲーム・loT研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/kawano-y/"
+    },
+    {
+     "name": "駒形 英樹",
+     "refId": "jp-faculty-info-9edceb63d67a207ab2ea",
+     "match": "new",
+     "unit": "情報システム学系 / ゲーム・loT研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/komagata/"
+    },
+    {
+     "name": "花田 真樹",
+     "refId": "jp-faculty-info-7f1b70f7934fb1e46656",
+     "match": "new",
+     "unit": "情報システム学系 / ネットワーク・セキュリティ研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/hanada-m/"
+    },
+    {
+     "name": "佐藤 哲也",
+     "refId": "jp-faculty-info-63b06f96ee0ea08ba94b",
+     "match": "new",
+     "unit": "情報システム学系 / ネットワーク・セキュリティ研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/satou_t/"
+    },
+    {
+     "name": "森口 一郎",
+     "refId": "jp-faculty-info-eb02101e762f4648514b",
+     "match": "new",
+     "unit": "情報システム学系 / ネットワーク・セキュリティ研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/moriguchi-i/"
+    },
+    {
+     "name": "早稲田 篤志",
+     "refId": "jp-faculty-info-8df788fe6a9b0be52894",
+     "match": "new",
+     "unit": "情報システム学系 / ネットワーク・セキュリティ研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/waseda/"
+    },
+    {
+     "name": "石田 裕貴",
+     "refId": "jp-faculty-info-d688667ca31457053bd4",
+     "match": "new",
+     "unit": "情報システム学系 / ネットワーク・セキュリティ研究室",
+     "role": "助教",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/ishida-y/"
+    },
+    {
+     "name": "佐藤 啓之",
+     "refId": "jp-faculty-info-eb00afea573f40ceea71",
+     "match": "new",
+     "unit": "データサイエンス学系 / データサイエンス基盤研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/sato-k/"
+    },
+    {
+     "name": "釣井 達也",
+     "refId": "jp-faculty-info-b534f7ee017b83eaa32a",
+     "match": "new",
+     "unit": "データサイエンス学系 / データサイエンス基盤研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/tsurii-t/"
+    },
+    {
+     "name": "藤原 丈史",
+     "refId": "jp-faculty-info-17d5535bffa00d9f26a0",
+     "match": "new",
+     "unit": "データサイエンス学系 / データサイエンス基盤研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/fujiwara-t/"
+    },
+    {
+     "name": "塩崎 公大",
+     "refId": "jp-faculty-info-da28435a152ba213125a",
+     "match": "new",
+     "unit": "データサイエンス学系 / データサイエンス基盤研究室",
+     "role": "助教",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/shiozaki-m/"
+    },
+    {
+     "name": "堀田 淳之介",
+     "refId": "jp-faculty-info-83d5d63442e101afbda5",
+     "match": "new",
+     "unit": "データサイエンス学系 / データサイエンス基盤研究室",
+     "role": "助教",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/horita-j/"
+    },
+    {
+     "name": "富田 瑞樹",
+     "refId": "jp-faculty-info-aff0047bd834f87ff2eb",
+     "match": "new",
+     "unit": "データサイエンス学系 / 生命・環境科学研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/tomita-m/"
+    },
+    {
+     "name": "村上 洋一",
+     "refId": "jp-faculty-info-49e7b809fe7a6d657267",
+     "match": "new",
+     "unit": "データサイエンス学系 / 生命・環境科学研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/murakami/"
+    },
+    {
+     "name": "田中 啓介",
+     "refId": "jp-faculty-info-2bc07e987e26f0957cdc",
+     "match": "new",
+     "unit": "データサイエンス学系 / 生命・環境科学研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/tanaka-k/"
+    },
+    {
+     "name": "石原 学",
+     "refId": "jp-faculty-info-031a5833821e6f6cd507",
+     "match": "new",
+     "unit": "情報メディア学系 / メディアデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/ishihara/"
+    },
+    {
+     "name": "西村 明",
+     "refId": "jp-faculty-info-3e00276c3c64582483f4",
+     "match": "new",
+     "unit": "情報メディア学系 / メディアデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/nishimura-a/"
+    },
+    {
+     "name": "松下 孝太郎",
+     "refId": "jp-faculty-info-87532ae60042f6e2d4f0",
+     "match": "new",
+     "unit": "情報メディア学系 / メディアデザイン研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/matsushita-k/"
+    },
+    {
+     "name": "植田 寛",
+     "refId": "jp-faculty-info-07bf228eccd81e26639a",
+     "match": "new",
+     "unit": "情報メディア学系 / メディアデザイン研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/ueda-y/"
+    },
+    {
+     "name": "藤田 修平",
+     "refId": "jp-faculty-info-70302e26c6f30b125664",
+     "match": "new",
+     "unit": "情報メディア学系 / メディアデザイン研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/fuzita-s/"
+    },
+    {
+     "name": "中島 淳",
+     "refId": "jp-faculty-info-a93df2b66979275d264e",
+     "match": "new",
+     "unit": "情報メディア学系 / メディアデザイン研究室",
+     "role": "助教",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/nakajima-k/"
+    },
+    {
+     "name": "秋元 大輔",
+     "refId": "jp-faculty-info-062cb2c20c15aa48f48e",
+     "match": "new",
+     "unit": "情報メディア学系 / メディア文化研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/akimoto/"
+    },
+    {
+     "name": "久保谷 政義",
+     "refId": "jp-faculty-info-a0f6109b29628473a531",
+     "match": "new",
+     "unit": "情報メディア学系 / メディア文化研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/kuboya_masayoshi/"
+    },
+    {
+     "name": "圓岡 偉男",
+     "refId": "jp-faculty-info-590b65bcac5f94f28bf4",
+     "match": "new",
+     "unit": "情報メディア学系 / メディア文化研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/tsuburaoka-h/"
+    },
+    {
+     "name": "酒井 登",
+     "refId": "jp-faculty-info-4c69902c625482c0893e",
+     "match": "new",
+     "unit": "情報メディア学系 / メディア文化研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/sakai_noboru/"
+    },
+    {
+     "name": "堂下 浩",
+     "refId": "jp-faculty-info-06f9391e04941db2d51b",
+     "match": "new",
+     "unit": "情報メディア学系 / 経営情報研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/domoto-h/"
+    },
+    {
+     "name": "池田 幸代",
+     "refId": "jp-faculty-info-493b383e723cb3974403",
+     "match": "new",
+     "unit": "情報メディア学系 / 経営情報研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/ikeda-y/"
+    },
+    {
+     "name": "樋口 大輔",
+     "refId": "jp-faculty-info-e19fc0ca3ae8e0e4c402",
+     "match": "new",
+     "unit": "情報メディア学系 / 経営情報研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/higuchi-d/"
+    },
+    {
+     "name": "山口 豊",
+     "refId": "jp-faculty-info-b5ea340503d0e006d9da",
+     "match": "new",
+     "unit": "情報メディア学系 / 心理学研究室",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/yutaka-y/"
+    },
+    {
+     "name": "小早川 睦貴",
+     "refId": "jp-faculty-info-ac6141dee65888a79143",
+     "match": "new",
+     "unit": "情報メディア学系 / 心理学研究室",
+     "role": "准教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/mututaka-k/"
+    },
+    {
+     "name": "滑川 敬章",
+     "refId": "jp-faculty-info-9d3a2bd92cc4255129fb",
+     "match": "new",
+     "unit": "総合情報学部 教職課程",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/namekawa_takafumi/"
+    },
+    {
+     "name": "原田 恵理子",
+     "refId": "jp-faculty-info-c70c372af70c785153c6",
+     "match": "new",
+     "unit": "総合情報学部 教職課程",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/harada-e/"
+    },
+    {
+     "name": "肥後 利朗",
+     "refId": "jp-faculty-info-7271a027e3edf9577279",
+     "match": "new",
+     "unit": "総合情報学部 教職課程",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/higo-t/"
+    },
+    {
+     "name": "加藤 俊文",
+     "refId": "jp-faculty-info-15984ed68997a9ffa9c8",
+     "match": "new",
+     "unit": "総合情報学部 教養担当",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/katou_toshifumi/"
+    },
+    {
+     "name": "金子 保敏",
+     "refId": "jp-faculty-info-dd027e4cb8126258c9eb",
+     "match": "new",
+     "unit": "総合情報学部 教養担当",
+     "role": "教授",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/kaneko_yasutoshi/"
+    }
+   ]
+  },
+  {
+   "id": "jp-info-20261118-2",
+   "schoolCode": "F112310102538",
+   "schoolName": "東京情報大学",
+   "unit": "総合情報学部 総合情報学科",
+   "kind": "lab",
+   "source": {
+    "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/",
+    "title": "総合情報学部 総合情報学科",
+    "checkedOn": "2026-11-18"
+   },
+   "expected": 9,
+   "entries": [
+    {
+     "name": "AI・システムデザイン研究室",
+     "refId": "jp-lab-info-12c04cac98c62bdd1798",
+     "match": "new",
+     "unit": "情報システム学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "ゲーム・loT研究室",
+     "refId": "jp-lab-info-26aedb6370853efa69d5",
+     "match": "new",
+     "unit": "情報システム学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "ネットワーク・セキュリティ研究室",
+     "refId": "jp-lab-info-b333b5cf61cd24dcc37a",
+     "match": "new",
+     "unit": "情報システム学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "データサイエンス基盤研究室",
+     "refId": "jp-lab-info-20dd0931f6c375ec56d7",
+     "match": "new",
+     "unit": "データサイエンス学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "生命・環境科学研究室",
+     "refId": "jp-lab-info-62ea25a288bbf7d4a937",
+     "match": "new",
+     "unit": "データサイエンス学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "メディアデザイン研究室",
+     "refId": "jp-lab-info-8449cd1992ecc7641cc4",
+     "match": "new",
+     "unit": "情報メディア学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "メディア文化研究室",
+     "refId": "jp-lab-info-19edacf8d8a19d79ce34",
+     "match": "new",
+     "unit": "情報メディア学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "経営情報研究室",
+     "refId": "jp-lab-info-c5495b2666c39ec536ac",
+     "match": "new",
+     "unit": "情報メディア学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    },
+    {
+     "name": "心理学研究室",
+     "refId": "jp-lab-info-603cca86aa7ce5bf923f",
+     "match": "new",
+     "unit": "情報メディア学系",
+     "url": "https://www.tuis.ac.jp/department/teacher/gakubu_informatics/"
+    }
+   ]
+  },
+  {
+   "id": "jp-info-20261118-3",
+   "schoolCode": "F101310100267",
+   "schoolName": "北海道情報大学",
+   "unit": "大学院 研究室紹介",
+   "kind": "faculty",
+   "source": {
+    "url": "https://www.do-johodai.ac.jp/laboratory/",
+    "title": "研究室紹介",
+    "checkedOn": "2026-11-18"
+   },
+   "expected": 26,
+   "entries": [
+    {
+     "name": "吉見 明希",
+     "refId": "jp-faculty-info-cc7704673481cc3e75ef",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "准教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/aki_yoshimi/"
+    },
+    {
+     "name": "向原 強",
+     "refId": "jp-faculty-info-bc90566e2cda3d624726",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/tsuyoshi_mukohara/"
+    },
+    {
+     "name": "越野 一博",
+     "refId": "jp-faculty-info-c892998c76277f6480de",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/koshino_kazuhiro/"
+    },
+    {
+     "name": "長尾 光悦",
+     "refId": "jp-faculty-info-772bace8691ebdafcd46",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/mitsuyoshi_nagao/"
+    },
+    {
+     "name": "本間 直幸",
+     "refId": "jp-faculty-info-5dac81fd092b922d65f5",
+     "match": "new",
+     "unit": "メディカル・ヘルスケアIT分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/naoyuki_honma/"
+    },
+    {
+     "name": "栗原 純一",
+     "refId": "jp-faculty-info-c14f725ca2d7348f5e0f",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/junichi_kurihara/"
+    },
+    {
+     "name": "髙井 那美",
+     "refId": "jp-faculty-info-a0b324bf096dba7b6c24",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "副学長",
+     "url": "https://www.do-johodai.ac.jp/laboratory/nami_takai/"
+    },
+    {
+     "name": "柿並 義宏",
+     "refId": "jp-faculty-info-31ab5cd5ac15bf8dc6b2",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/yoshihiro_kakinami/"
+    },
+    {
+     "name": "遠藤 雄一",
+     "refId": "jp-faculty-info-18c665d5bf1a9e3a35ae",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "准教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "安田 光孝",
+     "refId": "jp-faculty-info-a47e34652abfed648957",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "山北 隆典",
+     "refId": "jp-faculty-info-8a31a5d58c5fe3843af7",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "広奥 暢",
+     "refId": "jp-faculty-info-6e1b223ed41d4cbd7016",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "准教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "佐瀬 雄治",
+     "refId": "jp-faculty-info-a5a6d11acb44e9cf35a8",
+     "match": "new",
+     "unit": "メディカル・ヘルスケアIT分野",
+     "role": "准教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "西部 俊哉",
+     "refId": "jp-faculty-info-b8533479805d9613d991",
+     "match": "new",
+     "unit": "メディカル・ヘルスケアIT分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "隼田 尚彦",
+     "refId": "jp-faculty-info-3ed11e564f6fa1693a67",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/"
+    },
+    {
+     "name": "福沢 康弘",
+     "refId": "jp-faculty-info-9dda60b640305ba293ea",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/yasuhiro_fukuzawa/"
+    },
+    {
+     "name": "斎藤 一",
+     "refId": "jp-faculty-info-dbb250f097da5f3ed574",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/hajime_saito/"
+    },
+    {
+     "name": "内山 俊郎",
+     "refId": "jp-faculty-info-1aef20049cc7115295a2",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/toshio_uchiyama/"
+    },
+    {
+     "name": "藤原 孝幸",
+     "refId": "jp-faculty-info-266770cbf633a347baf9",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/takayuki_fujiwara/"
+    },
+    {
+     "name": "坂本 英樹",
+     "refId": "jp-faculty-info-9fcd607f6b12e923bf82",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/hideki_sakamoto/"
+    },
+    {
+     "name": "尾崎 博一",
+     "refId": "jp-faculty-info-6e51d38b7244564b9ced",
+     "match": "new",
+     "unit": "システムデザイン分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/hirokazu_ozaki/"
+    },
+    {
+     "name": "向田 茂",
+     "refId": "jp-faculty-info-b048450425451c4c510d",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/shigeru_mukaida/"
+    },
+    {
+     "name": "伊藤 正彦",
+     "refId": "jp-faculty-info-1cbbb8cfe1ba18b8d0d6",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/masahiko-itoh/"
+    },
+    {
+     "name": "齋藤 静司",
+     "refId": "jp-faculty-info-e0192e5c02bc47f62640",
+     "match": "new",
+     "unit": "メディカル・ヘルスケアIT分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/seiji_saito/"
+    },
+    {
+     "name": "甫喜本 司",
+     "refId": "jp-faculty-info-cdfc40cb48770398e031",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "role": "教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/tsukasa_hokimoto/"
+    },
+    {
+     "name": "湯村 翼",
+     "refId": "jp-faculty-info-93fc9718b42ad71429df",
+     "match": "new",
+     "unit": "クリエイティブメディア分野",
+     "role": "准教授",
+     "url": "https://www.do-johodai.ac.jp/laboratory/tsubasa_yumura/"
+    }
+   ]
+  },
+  {
+   "id": "jp-info-20261118-4",
+   "schoolCode": "F101310100267",
+   "schoolName": "北海道情報大学",
+   "unit": "デジタルビジネス・マネジメント分野",
+   "kind": "lab",
+   "source": {
+    "url": "https://www.do-johodai.ac.jp/laboratory/tsuyoshi_mukohara/",
+    "title": "GIS,データアナリティクスを活用した意思決定支援研究",
+    "checkedOn": "2026-11-18"
+   },
+   "expected": null,
+   "entries": [
+    {
+     "name": "向原研究室",
+     "refId": "jp-lab-info-5167d7c85b754dc1c642",
+     "match": "new",
+     "unit": "デジタルビジネス・マネジメント分野",
+     "url": "https://www.do-johodai.ac.jp/laboratory/tsuyoshi_mukohara/"
+    }
+   ]
+  },
+  {
+   "id": "jp-info-20261118-5",
+   "schoolCode": "F101310100267",
+   "schoolName": "北海道情報大学",
+   "unit": "情報メディア学部 情報メディア学科",
+   "kind": "lab",
+   "source": {
+    "url": "https://www.do-johodai.ac.jp/teachers/tsubasayumura/",
+    "title": "湯村 翼 准教授",
+    "checkedOn": "2026-11-18"
+   },
+   "expected": null,
+   "entries": [
+    {
+     "name": "空間インタラクション研究室（湯村研究室）",
+     "refId": "jp-lab-info-bfdf8a4be3cb59e38170",
+     "match": "new",
+     "unit": "情報メディア学部 情報メディア学科",
+     "url": "https://www.yumulab.org/"
+    }
+   ]
+  }
+ ]
+}
