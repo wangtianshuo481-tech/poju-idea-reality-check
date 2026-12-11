@@ -131,7 +131,7 @@
       "id": "U05",
       "category": "产品/实践方法官方文档",
       "title": "LaunchDarkly, managing guarded rollouts",
-      "url": "https://launchdarkly.com/docs/home/releases/managing-guarded-rollouts",
+      "url": "https://launchdarkly.com/docs/home/user/managing-guarded-rollouts",
       "reading_scope": "官方帮助页监控、指标、退回选段",
       "finding": "有限范围试行、监测退化、保留停止和回退条件。",
       "transfer_limit": "软件回退不能抹消既往后果；人生许多决定不可撤销。",

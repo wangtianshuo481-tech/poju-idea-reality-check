@@ -99,7 +99,7 @@ function ourRun() {
 }
 
 // ---------- the running server's view ----------
-const asOwner = {headers: {cookie: "__sites_local_auth=1"}, redirect: "manual"};
+const asOwner = {headers: {cookie: "REDACTED"}, redirect: "manual"};
 async function serverView() {
   const get = async p => {try {const r = await fetch(base + p, {...asOwner, signal: AbortSignal.timeout(60000)}); if (!r.ok) return {httpStatus: r.status}; const j = await r.json(); return j?.data ?? j;} catch (e) {return {error: String(e.message ?? e)};}};
   const health = await get("/api/v2/health"), ref = await get("/api/v2/ref/stats");

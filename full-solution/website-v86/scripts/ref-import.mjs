@@ -25,7 +25,7 @@ const opt=(k,d)=>{const i=args.indexOf(k);return i>=0&&i+1<args.length?args[i+1]
 const flag=k=>args.includes(k);
 const H=`http://127.0.0.1:${Number(opt('--port','5182'))}`;
 const sha=b=>createHash('sha256').update(b).digest('hex');
-const call=async(m,p,b)=>{const r=await fetch(H+'/api/v2'+p,{method:m,headers:{cookie:'__sites_local_auth=1',origin:H,'content-type':'application/json','x-poju-lang':'zh'},...(b?{body:JSON.stringify(b)}:{})});
+const call=async(m,p,b)=>{const r=await fetch(H+'/api/v2'+p,{method:m,headers:{cookie:'REDACTED',origin:H,'content-type':'application/json','x-poju-lang':'zh'},...(b?{body:JSON.stringify(b)}:{})});
  const j=await r.json().catch(()=>({error:{code:'BAD_RESPONSE',message:`HTTP ${r.status}`}}));if(j.error){const e=new Error(`${p}: ${j.error.code} ${j.error.message}`);e.code=j.error.code;e.status=r.status;throw e;}return j.data;};
 
 async function importLibrary(dir){
