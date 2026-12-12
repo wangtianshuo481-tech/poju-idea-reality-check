@@ -25,7 +25,7 @@ Collect before advising. Label anything inferred as a guess.
 
 ### Step 2: Convert positions to interests
 
-For each stated position, ask "why is that important to you?" and "what would that get you?" until the answer is a need (clarity, respect, autonomy, predictability, recognition), not a demand. Two people fighting over a conference room (positions) often need quiet focus and a place to take calls (interests) - two different rooms solve it. Do not move on until each side's interest is written in one sentence that side would endorse.
+For each stated position, ask "why is that important to you" and "what would that get you" until the answer is a need (clarity, respect, autonomy, predictability, recognition), not a demand. Two people fighting over a conference room (positions) often need quiet focus and a place to take calls (interests) - two different rooms solve it. Do not move on until each side's interest is written in one sentence that side would endorse.
 
 ### Step 3: Prepare the opening statement (NVC frame)
 
@@ -35,14 +35,14 @@ Coach the initiating party to speak in four parts, without evaluation:
 Observation: "When <specific, factual event>..."   (facts a camera would capture)
 Feeling:     "...I felt <emotion>..."
 Need:        "...because I need <clarity / respect / support>..."
-Request:     "...Would you be willing to <specific, doable action>?"
+Request:     "...Would you be willing to <specific, doable action>"
 ```
 
 A request is not a demand - the other person may say no, which opens negotiation rather than ending it.
 
 **Bad:** "You're unreliable and you clearly don't respect the team's time. You need to start showing up."
 
-**Good:** "When the last two Monday standups started without you, I felt frustrated, because I need to be able to plan the sprint with the whole picture. Would you be willing to message the channel by 9:00 if you're going to miss it?"
+**Good:** "When the last two Monday standups started without you, I felt frustrated, because I need to be able to plan the sprint with the whole picture. Would you be willing to message the channel by 9:00 if you're going to miss it"
 
 The bad version generalizes ("unreliable"), mind-reads ("don't respect"), and issues a demand - it triggers defense. The good version cites two checkable facts, owns the feeling, names the need, and makes one small, refusable request.
 

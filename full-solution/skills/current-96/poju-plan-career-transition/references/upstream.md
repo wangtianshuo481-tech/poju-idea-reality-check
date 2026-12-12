@@ -32,7 +32,7 @@ Say which classification applies and why before proceeding.
 
 ### Step 3: Frame the real question
 
-State precisely what is being decided, what problem it solves, and whether that is the right problem. Surface hidden assumptions ("this assumes the promotion won't come through - is that confirmed?").
+State precisely what is being decided, what problem it solves, and whether that is the right problem. Surface hidden assumptions ("this assumes the promotion won't come through - is that confirmed").
 
 ### Step 4: Define weighted criteria, then score
 
@@ -71,7 +71,7 @@ Assume it is one year later and the decision failed badly. Write the story of wh
 - Anchoring: question whoever supplied the first number or framing.
 - Overconfidence: attach an honest confidence percentage to the expected outcome.
 
-Finish with inversion: ask "what would guarantee failure?" and confirm the chosen option avoids those things.
+Finish with inversion: ask "what would guarantee failure" and confirm the chosen option avoids those things.
 
 ### Step 8: Decide, commit, and journal
 
