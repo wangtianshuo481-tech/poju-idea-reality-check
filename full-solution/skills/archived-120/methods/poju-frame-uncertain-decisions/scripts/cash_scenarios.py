@@ -117,7 +117,7 @@ def calculate(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", nargs="?", type=Path, help="JSON file, or omit to read stdin")
+    parser.add_argument("input", nargs="", type=Path, help="JSON file, or omit to read stdin")
     args = parser.parse_args()
     try:
         if args.input is None:

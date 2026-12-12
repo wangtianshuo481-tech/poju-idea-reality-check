@@ -27,7 +27,7 @@ that remain useful outside the conversation.
 ### Explicit-model mode
 
 Use the requested model when the user names it or an unambiguous alias. Read
-[the catalog](references/catalog.md), then read only that model's card. Add a
+the catalog, then read only that model's card. Add a
 second model only when the user permits it and the first model leaves a distinct
 gap that materially affects the result.
 
@@ -43,7 +43,7 @@ framework.
    completed attempt.
 2. Identify the dominant uncertainty: missing evidence, unclear values,
    multiple criteria, causal ambiguity, dynamics, time pressure, or audience.
-3. Read [the catalog](references/catalog.md) and shortlist the models whose
+3. Read the catalog and shortlist the models whose
    selection cues match.
 4. Choose one primary model. Add at most two complementary models only when each
    has a separate role in a clear sequence.
@@ -93,7 +93,7 @@ trigger a review.
 
 ## Catalog Routing
 
-[The catalog](references/catalog.md) is the single index for model names,
+The catalog is the single index for model names,
 aliases, selection cues, category counts, and combination recipes. Read it to
 resolve an explicit alias or make an authorized automatic selection, then load
 only the selected model card or cards.
@@ -108,7 +108,7 @@ only the selected model card or cards.
 - Do not combine near-duplicates merely to appear thorough.
 - Preserve each model's artifact and show how one output becomes the next
   model's input.
-- Read the combination recipes in [the catalog](references/catalog.md) before
+- Read the combination recipes in the catalog before
   constructing a sequence.
 
 ## Shape the Response
@@ -133,15 +133,15 @@ argument, draft, or textbook logic task in any language. It has three modes:
 - **solve** — work a specific task (validate a syllogism, build a truth table,
   apply a Mill's method, reconstruct an enthymeme).
 
-Read [the logic overview](logic/overview.md) first — it carries the core
+Read the logic overview first — it carries the core
 contract, the analysis procedure, and the verdict format. Then read only the
 reference needed:
 
-- [Logic overview](logic/overview.md) — modes, argument reconstruction, laws of
+- Logic overview — modes, argument reconstruction, laws of
   thought, verdict format.
-- [Fallacy taxonomy](logic/fallacies.md) — named errors (English + Latin) with
+- Fallacy taxonomy — named errors (English + Latin) with
   modern examples.
-- [Formal validity](logic/formal-validity.md) — syllogism rules and
+- Formal validity — syllogism rules and
   propositional/truth-functional tests.
-- [Induction](logic/induction.md) — generalization, Mill's methods, analogy,
+- Induction — generalization, Mill's methods, analogy,
   hypothesis strength.

@@ -325,12 +325,12 @@ After elevation, where will the constraint move?
 
 ## Key Questions
 
-- "What's the ONE thing limiting throughput?"
-- "Is the constraint ever idle? Why?"
-- "Are we improving a non-constraint while ignoring the constraint?"
-- "Are non-constraint improvements building inventory?"
-- "What should the rest of the system do to serve the constraint?"
-- "If we improve this, where will the constraint move?"
+- "What's the ONE thing limiting throughput"
+- "Is the constraint ever idle? Why"
+- "Are we improving a non-constraint while ignoring the constraint"
+- "Are non-constraint improvements building inventory"
+- "What should the rest of the system do to serve the constraint"
+- "If we improve this, where will the constraint move"
 
 ## Goldratt's Wisdom
 

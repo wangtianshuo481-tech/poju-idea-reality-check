@@ -6,7 +6,7 @@
 
 # Discriminate competing hypotheses
 
-Use this narrow workflow after evidence has been reconstructed. Reuse existing case/evidence/decision-review skills for source verification, temporal reconstruction and action approval. Read [the worksheet](references/worksheet.md) for the deliverable and [provenance](references/provenance.md) for scope. Do not repeat a generic critique or manufacture a preferred explanation.
+Use this narrow workflow after evidence has been reconstructed. Reuse existing case/evidence/decision-review skills for source verification, temporal reconstruction and action approval. Read [the worksheet](worksheet.md) for the deliverable and [provenance](provenance.md) for scope. Do not repeat a generic critique or manufacture a preferred explanation.
 
 ## Build an identifiable question
 1. Specify the bounded outcome, unit, time window and information cutoff. Separate observed phenomenon from its proposed cause. Identify which facts are measured, source-reported, inferred or unavailable.
@@ -31,7 +31,7 @@ This instruction-only skill grants no permissions, purchases, API calls, credent
 
 ## 本案相关的来源方法
 
-遇到对应触发时，按需读取[来源方法与操作卡](references/corpus-methods.json)：F03、F27、F31、U12、EU01、EU02、EU08、AO04、H02、R01。逐项核当前前提、动作、产物、代价、反例与反馈分支；其中史实、作者观点、实证结果和本项目转化各有证据范围，不能用人物权威替代验证。已写好的同一机制不重复安装，不将所有来源同时塞给用户。
+遇到对应触发时，按需读取[来源方法与操作卡](corpus-methods.json)：F03、F27、F31、U12、EU01、EU02、EU08、AO04、H02、R01。逐项核当前前提、动作、产物、代价、反例与反馈分支；其中史实、作者观点、实证结果和本项目转化各有证据范围，不能用人物权威替代验证。已写好的同一机制不重复安装，不将所有来源同时塞给用户。
 
 ## 研究方法进入本次操作
 

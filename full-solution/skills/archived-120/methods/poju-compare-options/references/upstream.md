@@ -54,7 +54,7 @@ This skill applies proven decision-making frameworks—pros/cons analysis, weigh
 
 8. **Run a pre-mortem** — Imagine it is 12 months from now and the chosen option has failed spectacularly. Brainstorm every plausible cause. Use this list to add mitigations or re-weight criteria.
 
-9. **Check for bias** — Review the analysis for sunk-cost fallacy, status-quo bias, and confirmation bias. Ask: "Would I choose this if I were starting fresh?"
+9. **Check for bias** — Review the analysis for sunk-cost fallacy, status-quo bias, and confirmation bias. Ask: "Would I choose this if I were starting fresh"
 
 10. **Document and decide** — Write a one-paragraph decision summary: chosen option, top three reasons, top two risks and their mitigations, and a review date.
 
@@ -125,5 +125,5 @@ C – Mobile App | 600 | 3 | 60% | 12 | **90**
 - Export your scoring matrix to a shared doc so stakeholders can see and challenge the inputs, not just the conclusion
 
 ## Related Skills
-- [task-planner](../../productivity/task-planner/SKILL.md)
-- [note-taker](../../productivity/note-taker/SKILL.md)
+- task-planner
+- note-taker

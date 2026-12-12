@@ -104,21 +104,21 @@ Before approving any significant recommendation, evaluate:
 
 ### For Anchoring
 - Generate estimate BEFORE seeing others' numbers
-- Ask: "What if the true number is 2x or 0.5x?"
+- Ask: "What if the true number is 2x or 0.5x"
 - Use multiple independent estimators
 
 ### For Confirmation Bias
 - Assign someone to argue the opposite position
-- Ask: "What would make us wrong?"
+- Ask: "What would make us wrong"
 - Seek out critics, not supporters
 
 ### For Overconfidence
 - Widen confidence intervals (usually too narrow)
 - Use reference class forecasting (base rates)
-- Ask: "How often have similar predictions been right?"
+- Ask: "How often have similar predictions been right"
 
 ### For Sunk Cost
-- Ask: "Would we start this project today knowing what we know?"
+- Ask: "Would we start this project today knowing what we know"
 - Ignore past investment when evaluating future returns
 - Consider opportunity cost of continuing
 
@@ -183,12 +183,12 @@ Before approving any significant recommendation, evaluate:
 - [ ] Comfortable defending decision process (not just outcome)
 
 ## Key Questions
-- "What would have to be true for this to be wrong?"
-- "How confident am I, and what's driving that confidence?"
-- "What would an outsider with fresh eyes conclude?"
-- "Am I reasoning toward a conclusion I already want?"
-- "What's the base rate of success for decisions like this?"
-- "If I'm wrong, how will I know, and when?"
+- "What would have to be true for this to be wrong"
+- "How confident am I, and what's driving that confidence"
+- "What would an outsider with fresh eyes conclude"
+- "Am I reasoning toward a conclusion I already want"
+- "What's the base rate of success for decisions like this"
+- "If I'm wrong, how will I know, and when"
 
 ## Kahneman's Warning
 "We can be blind to the obvious, and we are also blind to our blindness."

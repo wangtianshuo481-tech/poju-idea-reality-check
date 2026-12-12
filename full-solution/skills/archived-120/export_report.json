@@ -10090,697 +10090,697 @@
       "kind": "current_canonical_catalog"
     },
     {
-      "path": "runtime/controller/SKILL.md",
+      "path": "runtime/poju-breakthrough-controller/SKILL.md",
       "bytes": 16107,
       "sha256": "aa1ac8a9d7ca2125fbcb18de859eab9a29de84f38419a8808f35abe6ccf96f7d",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/agents/openai.yaml",
+      "path": "runtime/poju-breakthrough-controller/agents/openai.yaml",
       "bytes": 456,
       "sha256": "cf81b1cfbb3f0fa624f3813104be869f88a30f2bd9e10e01f5a34a9740e55442",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/assets/icon.svg",
+      "path": "runtime/poju-breakthrough-controller/assets/icon.svg",
       "bytes": 667,
       "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/action-precision-evidence.json",
+      "path": "runtime/poju-breakthrough-controller/references/action-precision-evidence.json",
       "bytes": 165848,
       "sha256": "a29a548526b336752933f93b05ec7a25ad6cc279be1ca8386121f801f15fa059",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/action-precision-gap-map.json",
+      "path": "runtime/poju-breakthrough-controller/references/action-precision-gap-map.json",
       "bytes": 16150,
       "sha256": "d8aae2dc0bc3999594bd833a424418a48d21f7ee4d8f138c4cb4b8d432a5e9ff",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/action-precision-notices.md",
+      "path": "runtime/poju-breakthrough-controller/references/action-precision-notices.md",
       "bytes": 5409,
       "sha256": "5f9d3a6c861cef953d1976845f948773e4d8954018d5b1eba6cc259df0576308",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/action-precision-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/action-precision-release.json",
       "bytes": 1505,
       "sha256": "8dc91c4266eff425941df1cc87af7bc62cb66b59675109bcbbd19c2fd87dbaed",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/action-precision-sources.json",
+      "path": "runtime/poju-breakthrough-controller/references/action-precision-sources.json",
       "bytes": 66935,
       "sha256": "6a940c5f4dbdae1fc92df282a5e5882173c85b08422913f02898eddf5e03bab8",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/action-precision.md",
+      "path": "runtime/poju-breakthrough-controller/references/action-precision.md",
       "bytes": 2231,
       "sha256": "91ef9a96b6a7db06d03ea4b7ab841050804dcc65811ebfb95c14bf851160e1da",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/companion-method-contracts.json",
+      "path": "runtime/poju-breakthrough-controller/references/companion-method-contracts.json",
       "bytes": 250663,
       "sha256": "481f1f2a28bcfcc14c0ce7e5dd35fc788689bdecfdf35650fa5783adc12a5a74",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/companion-operation.md",
+      "path": "runtime/poju-breakthrough-controller/references/companion-operation.md",
       "bytes": 1533,
       "sha256": "3fbb2ba80d003a6d15f76a29be52acad4ae7922fb326db4bcb78d9cfa2fa4eda",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/companion-provenance.json",
+      "path": "runtime/poju-breakthrough-controller/references/companion-provenance.json",
       "bytes": 11763,
       "sha256": "f952cfa06d80d864375caf49cafe430a69f8ee76a13e72e641dbd44c4f882348",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/companion-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/companion-release.json",
       "bytes": 1226,
       "sha256": "fabe3916ecb59c6a5f227b7ad9c02ac892f3c6614d11a64d2bf705ad9445ce59",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/companion-source-conversion.json",
+      "path": "runtime/poju-breakthrough-controller/references/companion-source-conversion.json",
       "bytes": 80446,
       "sha256": "6787afb226e26e508cc204966447be99111457d50d67dd903641a52139207b3e",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/corpus-methods.json",
+      "path": "runtime/poju-breakthrough-controller/references/corpus-methods.json",
       "bytes": 2207,
       "sha256": "bce749b915e5ea4815cb44f23bcf8efd80b26dab42e3730542e799cf691cf8e7",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/emotion-habit-contract.md",
+      "path": "runtime/poju-breakthrough-controller/references/emotion-habit-contract.md",
       "bytes": 2251,
       "sha256": "4bcb0eed66c9dfe007e2ca96abbec8f7684dbf45fd139ffdff1f68fcba080826",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/emotion-habit-operation.md",
+      "path": "runtime/poju-breakthrough-controller/references/emotion-habit-operation.md",
       "bytes": 989,
       "sha256": "8b399810c4f2881c9a8f5aea6ac35f3d0e61ffd1739ce05a5db7754553123a0d",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/emotion-habit-provenance.json",
+      "path": "runtime/poju-breakthrough-controller/references/emotion-habit-provenance.json",
       "bytes": 1578,
       "sha256": "112a52012e8afa1a68395036c0e6336231a0965bcadc2807982b662dbb2513a2",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/emotion-habit-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/emotion-habit-release.json",
       "bytes": 6870,
       "sha256": "dab5ccc4ac114556679f9a9237ae85898931eb6c3946b35a635e10066d3c1e5e",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/emotion-habit-sources.json",
+      "path": "runtime/poju-breakthrough-controller/references/emotion-habit-sources.json",
       "bytes": 127223,
       "sha256": "164d5b55bbf903ef35411b1e0fe4b7c957c07b6e14def6335d96011e1d335450",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/evidence-snapshot-contract.md",
+      "path": "runtime/poju-breakthrough-controller/references/evidence-snapshot-contract.md",
       "bytes": 1111,
       "sha256": "493a2a6dfef0e341b461e51855f773a4de6615e6278daccde",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/expansion-operation.md",
+      "path": "runtime/poju-breakthrough-controller/references/expansion-operation.md",
       "bytes": 2026,
       "sha256": "ede3cd3351fda033a24f53acbc1afd2289cfa538b8c00945730d32de87598a70",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/gap-evidence-index.json",
+      "path": "runtime/poju-breakthrough-controller/references/gap-evidence-index.json",
       "bytes": 99283,
       "sha256": "25a0578898695ac7ac644577b6f5329e437c5471b623b1620ebf88ccbd040531",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/gap-integration.md",
+      "path": "runtime/poju-breakthrough-controller/references/gap-integration.md",
       "bytes": 1134,
       "sha256": "459f04230dedb11e5275ea72ca28016b4baba17cef1a0e429240f1c0b55d235f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/gap-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/gap-release.json",
       "bytes": 6114,
       "sha256": "9149540bf1d87015529d0e02edb4df4d677c6d4aa68c71b417e020217ade6105",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/host-integration.md",
+      "path": "runtime/poju-breakthrough-controller/references/host-integration.md",
       "bytes": 4640,
       "sha256": "74ee0dd04c82eed803cf97255efaacfe27851c0640da2038193f7521c36cbd5f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/independent-source-applications.md",
+      "path": "runtime/poju-breakthrough-controller/references/independent-source-applications.md",
       "bytes": 1490,
       "sha256": "2dc45ae91ea3fa9d7efe25da90bbf8178937dfab04ee12f83746ce9574e0809e",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/independent-upstream-sources.json",
+      "path": "runtime/poju-breakthrough-controller/references/independent-upstream-sources.json",
       "bytes": 3059,
       "sha256": "29c77450aae83018d254498a2c92dd77cc620bdb1bf9603e8b6eaecdeeed5a48",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/method.md",
+      "path": "runtime/poju-breakthrough-controller/references/method.md",
       "bytes": 2511,
       "sha256": "c9b842e63348eb0cad80d5aa12aa09e0aa5b3f5ab830c5ec69a720c44f129355",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/modules.json",
+      "path": "runtime/poju-breakthrough-controller/references/modules.json",
       "bytes": 14683209,
       "sha256": "60b79d14701d865b8e3320578a6e8d10f330a46d37a8cd58850566aec4732d35",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/CHANGELOG.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/CHANGELOG.md",
       "bytes": 3284,
       "sha256": "c99d8b742bbc3a4380d3bddad253858d86677223673ec1d0fa312994a7b39d04",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/LICENSE",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/LICENSE",
       "bytes": 1068,
       "sha256": "86f31932146d11b545cae94a0fa29621218f1946b85e334c3befedb59f1e80dc",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/README.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/README.md",
       "bytes": 5555,
       "sha256": "208e71b57ded1a3292aa368bc9f44d68fb2ba8ff90caaa10fc5e1ec9644d8fee",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/assets/behavior-canvas.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/assets/behavior-canvas.md",
       "bytes": 3428,
       "sha256": "1b8e7e50a11ce2f949f0cc79b32d00bfff0bc7a280f89daa160bc79f3ecffe62",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/assets/output-template.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/assets/output-template.md",
       "bytes": 7291,
       "sha256": "6b0380ae13f947d97bf59ce9b0393721efa605c15e8d5b0e5b2b4c440da4f6a5",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/assets/practitioner-worksheet.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/assets/practitioner-worksheet.md",
       "bytes": 7011,
       "sha256": "ae8dc9e14a5f0e48620ce7b7fb11c06bbea05eaf24be234c3b5e86b81e8f3697",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/credits.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/credits.md",
       "bytes": 4509,
       "sha256": "9e3e115951152f671a5d7617ec233d09eeddcbe48bf705aff186e614b6d2d1e6",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/original_SKILL.md.txt",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/original_SKILL.md.txt",
       "bytes": 8599,
       "sha256": "16d8083b74e7e4ed038d7bf4b658071653d5a68ed4cfe89d7df78da51f33992f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/com-b-bcw-bct/bct-taxonomy.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/com-b-bcw-bct/bct-taxonomy.md",
       "bytes": 46827,
       "sha256": "1d3f476402f10f4f1e98efee2c9803d5f686964345515c5272020a9b0e89d691",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/com-b-bcw-bct/com-b-abbreviations-reference.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/com-b-bcw-bct/com-b-abbreviations-reference.md",
       "bytes": 1206,
       "sha256": "e66bfb3b78348233988713a2e869850add054b6fa2a5d5a3785305dde49e043a",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/com-b-bcw-bct/com-b-to-bcw-intervention-function-mapping.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/com-b-bcw-bct/com-b-to-bcw-intervention-function-mapping.md",
       "bytes": 4120,
       "sha256": "9f20099beb83968cbd780b51ec8079acaf0cc78af2d1574853b85ea1d1f170c3",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/flow.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/flow.md",
       "bytes": 7837,
       "sha256": "d27da3d0574aecea2e41e94d487ca352eb8bba3ce71d566201b2db2041412ed2",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/guide.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/guide.md",
       "bytes": 9630,
       "sha256": "c7c8effd678e87551003ee0c8a5d2400764838f074c7b1164907a6312a67cc6d",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/capability-lenses.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/capability-lenses.md",
       "bytes": 47826,
       "sha256": "2189b204bf739aad305dd8459dc9228a6614c33e0935c33cbeab52c2e6f0d7ba",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/lens-map.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/lens-map.md",
       "bytes": 7185,
       "sha256": "9c00bd3978ab78b56bcd1af5be23ca32d80e815b3ac321dc07cc8f424c7a543a",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/motivation-lenses.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/motivation-lenses.md",
       "bytes": 35881,
       "sha256": "9b3e8dfdfdf78a59d5030ee397a9bb246a53fed6bbddcdaeaece90e854278b65",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/physical-opportunity-lenses.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/physical-opportunity-lenses.md",
       "bytes": 26533,
       "sha256": "a8a44299cc7d14d6ab2198dab262f6b77e0329f7ce52cbcfe14e6d49e2d86425",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/social-opportunity-lenses.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/johnpcutler__change-lenses-and-actions/references/lenses/social-opportunity-lenses.md",
       "bytes": 29061,
       "sha256": "7aa2bc0a4540d193a1180f36aea020505dc9be6e2ce70260f546f704551822db",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/LICENSE",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/LICENSE",
       "bytes": 1068,
       "sha256": "e3a42425298b52150bd1a4ba42c7b169f3575f3b7291aa024c1f0f37dc4bb166",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/README.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/README.md",
       "bytes": 2932,
       "sha256": "64853ab0ca15fbca8c61378bca2a015f6550cff9bd9c883a14b9f622ce836e27",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/original_SKILL.md.txt",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/original_SKILL.md.txt",
       "bytes": 9660,
       "sha256": "c8bb0870604908957fbb30ff07dc4a3370eb8d39a72305045653c179ff6169e1",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/references/com-b-log-near-misses-2026-06-19.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/references/com-b-log-near-misses-2026-06-19.md",
       "bytes": 12947,
       "sha256": "244b36c4135f102bb08915802ac5c5cabfaf6233ab3c8dffda9b59ff6adde63f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/references/com-b.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/references/com-b.md",
       "bytes": 5289,
       "sha256": "c556abaa28d558bea38c39f8b0768d29fdcbe5f3075b26d68df549dc435210fa",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/references/example.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/com-b/references/example.md",
       "bytes": 980,
       "sha256": "ef84ddfd4c9a5d04f63e7f2622f52748d444babc763e8c8f5b298415dfa92603",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/README.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/README.md",
       "bytes": 3459,
       "sha256": "a1da8b0350d3d3d396a6d09da634d73ea35fca8c47d42014e625bd5d82398096",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/original_SKILL.md.txt",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/original_SKILL.md.txt",
       "bytes": 9361,
       "sha256": "9fa8aac5c954deabdedcfd6fd453594abc7c085bc15f12412c3ffce8b04647fb",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/references/cynefin-billing-migration-2026-06-19.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/references/cynefin-billing-migration-2026-06-19.md",
       "bytes": 19661,
       "sha256": "2ad61da8903793f2681f2e1a383eeb9c04d9b7de1675d9ad96c2504c0d4cfc72",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/references/cynefin.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/references/cynefin.md",
       "bytes": 10130,
       "sha256": "68e1462f8c461cdd56b95555af27e34e7789f73746df6b4de7604136fb71bd8f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/references/example.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/cynefin/references/example.md",
       "bytes": 958,
       "sha256": "707b7539c31d2e7f453e0b40410fd0bf8515e7b869bb7be0754fd1420ba51dbb",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/README.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/README.md",
       "bytes": 3220,
       "sha256": "b131784766c24027c1cf925a88afa55776c1f67a057e83c044e3b144e74565c3",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/original_SKILL.md.txt",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/original_SKILL.md.txt",
       "bytes": 8386,
       "sha256": "2888575c370d58c94d80471938e35ec2e062d025caecacf837bc0340cd6f6615",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/references/example.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/references/example.md",
       "bytes": 1010,
       "sha256": "b27a92e3e2c9b561fd47ed20239dc0c92fdd544cbd4c237384de7ca8215cde8a",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/references/force-field-analysis-four-day-week-2026-06-19.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/references/force-field-analysis-four-day-week-2026-06-19.md",
       "bytes": 11489,
       "sha256": "4524fa9e4c6c52217f54dba151eb4f072ee1fbab46637fdb6c6d41320316bc37",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/references/force-field.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/l4ci__skills/plugins/latticework/skills/force-field-analysis/references/force-field.md",
       "bytes": 6750,
       "sha256": "7c87f00e1cf49797504ec77c1e47cc69eea5fad3f25e8e57b9c1ba117f8f5705",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/LICENSE",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/LICENSE",
       "bytes": 1120,
       "sha256": "8082f26863dc4b4758997ee3ab7cc2f4a16c3428c6db09ba87b4aca1823e73ec",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/packages/vscode-agent-tasks/LICENSE",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/packages/vscode-agent-tasks/LICENSE",
       "bytes": 1071,
       "sha256": "9550ead608d6190bc8021bc480e6a6015e9296818f6ac632ae87ee890a49ea81",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/original_SKILL.md.txt",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/original_SKILL.md.txt",
       "bytes": 6609,
       "sha256": "53c6ae58c039cf4c5ceaed984f893265b61fe8626533f1b0de627880f04a91b3",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/references/frameworks.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/references/frameworks.md",
       "bytes": 4947,
       "sha256": "33f58fec6db3514ef334b7c6d8fdfac315ed84872934d41bde2e8014fda2ae63",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/diagnosis.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/diagnosis.md",
       "bytes": 5745,
       "sha256": "ca90862a89a3e83e0fd9d2b4d32f84fc0f928658f0effb9c7ce81cb949487a10",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/dual-process.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/dual-process.md",
       "bytes": 3187,
       "sha256": "444229ac5cde60a4ecf7454f1331a05cb372eedb50bd83d8ce016482ff54bd31",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/ethics.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/ethics.md",
       "bytes": 2469,
       "sha256": "7414a81acb106576d65da86cffd020ab4414433218f90ea6de38e92a46d4fbab",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/interventions.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/interventions.md",
       "bytes": 5140,
       "sha256": "ad3eff1fedb963f33bb91f18a117e315978cc8a5fae27e290a7f29bfb5a9f98f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/workshop.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/rules/workshop.md",
       "bytes": 4102,
       "sha256": "d1e4ec09434e0b06bcd1b8676e2f901277178e6343a432d270c0b84a522f5cbd",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/templates/intervention-plan.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/templates/intervention-plan.md",
       "bytes": 1552,
       "sha256": "497db5661b088ef4907c1fbf11c34d31d63a0d67aa697b687e9c13ee02920417",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/templates/workshop.md",
+      "path": "runtime/poju-breakthrough-controller/references/new-upstream/mthines__agent-skills/skills/design/behavioral-design/templates/workshop.md",
       "bytes": 1263,
       "sha256": "b6c32dc149ddcee7ac0ce5f75d6026376317217f2617a9172d383ae8b9d16601",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/order-agency-risk-upgrade.md",
+      "path": "runtime/poju-breakthrough-controller/references/order-agency-risk-upgrade.md",
       "bytes": 893,
       "sha256": "46384c55d4e99db105d13f0a6a9e0a9e4b78d2c9e3d37df32b7e129e9b8bde4b",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/phases.json",
+      "path": "runtime/poju-breakthrough-controller/references/phases.json",
       "bytes": 4234,
       "sha256": "923d4d2d7f9601a0a1cb7adfda53bd193545baeb0ac9f414808f7c0686d99c0c",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/provenance.md",
+      "path": "runtime/poju-breakthrough-controller/references/provenance.md",
       "bytes": 418,
       "sha256": "d19b76978da780621346a3314fd4a37c2bd07ed6d0c38bb962a794799cc750f9",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/real-world-operation.md",
+      "path": "runtime/poju-breakthrough-controller/references/real-world-operation.md",
       "bytes": 3823,
       "sha256": "d8056f5d5692229823a9d15a4d18512589b2e410b0ac1e94ac201a8e15e18d74",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/registry.json",
+      "path": "runtime/poju-breakthrough-controller/references/registry.json",
       "bytes": 162849,
       "sha256": "6d6dbd9bb66f74153187f915e4d9fd1ea9d6f6da5b84d1b77f7a38a87910bbf5",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/research-expansion-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/research-expansion-release.json",
       "bytes": 24202,
       "sha256": "db9f7ff810164b77ca5f21481f650b56aa4044b1b779db072f7ecb6584e58cb7",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/research-sources.json",
+      "path": "runtime/poju-breakthrough-controller/references/research-sources.json",
       "bytes": 19286,
       "sha256": "a0c1db5956944613781e4185f2574d7ee4d9a914a7a7db49b80e7347857f3c79",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/resource-version-selection.json",
+      "path": "runtime/poju-breakthrough-controller/references/resource-version-selection.json",
       "bytes": 1511,
       "sha256": "16df8ba7444cda5c301cac761dacd4ecfcd37c70149d8e917db3daa3472ea541",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/restored-corpus-units.json",
+      "path": "runtime/poju-breakthrough-controller/references/restored-corpus-units.json",
       "bytes": 453316,
       "sha256": "22921cce84aa590e9d9c613c850d29770282bf22b9d2e2cc3b807339565da24a",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/roles.json",
+      "path": "runtime/poju-breakthrough-controller/references/roles.json",
       "bytes": 945,
       "sha256": "6a3f48a64e2dee99f30f6c512451f695899375ee17c8482dc9dcdbc1cf937d2f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/routing-policy.json",
+      "path": "runtime/poju-breakthrough-controller/references/routing-policy.json",
       "bytes": 2726,
       "sha256": "0d5aed76d89fe7e3d4e747d9abbc3e67e90b05a4c4fb88fecdd180a9959e37b2",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/runtime-gate-notices.md",
+      "path": "runtime/poju-breakthrough-controller/references/runtime-gate-notices.md",
       "bytes": 857,
       "sha256": "2b6594c4a9a3351397c89311b5fded4af7963d889c31189c550f6498d41c37ff",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/runtime-gate-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/runtime-gate-release.json",
       "bytes": 492,
       "sha256": "7dcff4e09871f03599c387291ef5382e9bbe9439d64be6534c18565a364bd039",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/runtime-gate-sources.json",
+      "path": "runtime/poju-breakthrough-controller/references/runtime-gate-sources.json",
       "bytes": 12183,
       "sha256": "d519754e6299010846ba411cd4cf6f9246c7ce3cec110f8886a9ca38dc7f5e60",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/runtime-gate.md",
+      "path": "runtime/poju-breakthrough-controller/references/runtime-gate.md",
       "bytes": 4134,
       "sha256": "aa50b07ec4283550679c227163e0549bd58a4e94516aa4e7ec86dc0d92d77095",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/scene-execution-release.json",
+      "path": "runtime/poju-breakthrough-controller/references/scene-execution-release.json",
       "bytes": 11879,
       "sha256": "1c3a988275702fd56a8f73011dd5e0433f296ab5168ddd052d659c7e660e9dff",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/snapshot-overlay-contract.md",
+      "path": "runtime/poju-breakthrough-controller/references/snapshot-overlay-contract.md",
       "bytes": 1475,
       "sha256": "0e9d737c147d88af31e549839676312cb86e131c7b2f3335332036b313b2a689",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/snapshot-restoration-receipt.json",
+      "path": "runtime/poju-breakthrough-controller/references/snapshot-restoration-receipt.json",
       "bytes": 16610,
       "sha256": "068b784247907b88d3d5d7ef29a2a8eb0af12763bbd23fdeb5abe62b9b2ca6e0",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/snapshot-supplement-20261127.md",
+      "path": "runtime/poju-breakthrough-controller/references/snapshot-supplement-20261127.md",
       "bytes": 8515,
       "sha256": "742acf1de334a56d9a2b2d8ddff7866f4b642dd7981b88fc3abe3451183f1c0d",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/standalone-scope.md",
+      "path": "runtime/poju-breakthrough-controller/references/standalone-scope.md",
       "bytes": 1288,
       "sha256": "9b25d467aab3042256d23b2f842cecd293688e7473bee292e19e4ab074f3c27a",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/references/validation-20261121.json",
+      "path": "runtime/poju-breakthrough-controller/references/validation-20261121.json",
       "bytes": 1481,
       "sha256": "89cffcb7d60cb8749c541ddd667888a66c2209d10d840c3b18c37647999157bc",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/audit_companion_release.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/audit_companion_release.py",
       "bytes": 4295,
       "sha256": "0e9a4c896bb7c3448ca6442be43688785f364ddd4ede300c30d04525de3fe985",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/audit_emotion_habit_release.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/audit_emotion_habit_release.py",
       "bytes": 5614,
       "sha256": "533954b53d9e4d435048d325999c07996279db37012ea30063a8381dbac2540f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/decision_math.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/decision_math.py",
       "bytes": 5034,
       "sha256": "91d4ab0f82648d3d8ef0281b6425a5d30ee32b7a6205460a9d56c8fc1fc3bc5e",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/poju_runtime.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/poju_runtime.py",
       "bytes": 28384,
       "sha256": "7700cef9848ee3684ed4e798424742aaf8ee2601cfe9dc76530e511b3b5d9e01",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/query_action_precision_sources.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/query_action_precision_sources.py",
       "bytes": 956,
       "sha256": "f51c35084b4dae8ec9dff3a03a59b9c198fb0b5d7c007ea1ee84aca6ad2bc6ff",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/query_bundled_sources.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/query_bundled_sources.py",
       "bytes": 1820,
       "sha256": "9da0a0058827f87062c314bf54fefba707855fce0f89bd3c253098732b95869b",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/query_emotion_habit_sources.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/query_emotion_habit_sources.py",
       "bytes": 844,
       "sha256": "b4afd23fd712ae165474e81c1a8b62a302a6880e740f540eb8ae09cfc93e07a2",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/query_gap_sources.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/query_gap_sources.py",
       "bytes": 1274,
       "sha256": "1edc18e0127314cf1c394bb0910d243fe3a806a45ac3fd2069a6b63fcdc3d570",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/sync_companion_catalog.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/sync_companion_catalog.py",
       "bytes": 14771,
       "sha256": "7a4ecb6cd285c6fe09bb941a6a19e72f0e02b67660089f2461b840339b620bcb",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/sync_emotion_habit_catalog.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/sync_emotion_habit_catalog.py",
       "bytes": 10488,
       "sha256": "a1fb346b3c9ca3ad6f90c49c5c0d5d049bae9463d440633f9717a964aa3e178f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_bundled_sources.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_bundled_sources.py",
       "bytes": 2511,
       "sha256": "e9be0e01779eea2d722fe23315f7194f22b12f9d36f2a9f6181dd0dc3f6f7ff2",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_catalog_integrity.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_catalog_integrity.py",
       "bytes": 2449,
       "sha256": "3ea7779624a708fb67fbf8ee0cd72d995d558f57b3a2bb0e3c40af4bd05d425c",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_decision_math.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_decision_math.py",
       "bytes": 2325,
       "sha256": "4842f5e4daddcccff6c59161ff6764cc31ea7011b693fc88e6ed9894b8d6c548",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_evidence_snapshots.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_evidence_snapshots.py",
       "bytes": 4093,
       "sha256": "396f45f669b00f15323ddf0ad8d93a5e8442411a1e5d68c9ba91c4d47492e6f8",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_gap_routes.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_gap_routes.py",
       "bytes": 3112,
       "sha256": "76b94c9d9cbf90e787a7586fec9e02f64254d66e68ebfa159ae92be08d86eac6",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_gap_sources.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_gap_sources.py",
       "bytes": 1340,
       "sha256": "40df2b6595649e6a02aea5ede11ce5e3b8ec0048da6d4846b8768e155a0c8169",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_method_contract_loading.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_method_contract_loading.py",
       "bytes": 5110,
       "sha256": "e24dc6a7d3d7e9505d3c6cbbacfac799b76c3bb99741341120eda682d0abb64f",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_research_expansion_catalog.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_research_expansion_catalog.py",
       "bytes": 2686,
       "sha256": "a86e1d3064f5076b227abedaeaec7ef1d9f44ddd1a8c20df2824c449468c72d1",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_runtime.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_runtime.py",
       "bytes": 8513,
       "sha256": "cdd606dda18843868e72e24d623ce0ba27bc0d0ad3dbfd69fedfe83a7674d8cd",
       "kind": "current_controller_runtime"
     },
     {
-      "path": "runtime/controller/scripts/test_scene_execution_catalog.py",
+      "path": "runtime/poju-breakthrough-controller/scripts/test_scene_execution_catalog.py",
       "bytes": 4208,
       "sha256": "2fd03a93e26b6175a1a412f4f2de86660084eb1a413ba85a152521b05f082e02",
       "kind": "current_controller_runtime"

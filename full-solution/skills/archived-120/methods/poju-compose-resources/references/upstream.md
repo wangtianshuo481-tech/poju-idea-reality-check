@@ -150,7 +150,7 @@ Treat surprises as opportunities:
 ## Contingency Response
 
 Causal mindset: "That wasn't in the plan—it's a problem"
-Effectual mindset: "That's unexpected—how can we use it?"
+Effectual mindset: "That's unexpected—how can we use it"
 
 Examples:
 - Competitor launches similar product
@@ -159,7 +159,7 @@ Examples:
 
 - Key hire falls through
   Causal: "We're behind plan"
-  Effectual: "Maybe we don't need that role; what can we do with who we have?"
+  Effectual: "Maybe we don't need that role; what can we do with who we have"
 
 - Customer wants something different
   Causal: "That's not our product"
@@ -334,12 +334,12 @@ How it differs from start: [Evolution]
 
 ## Key Questions
 
-- "What can I do with what I have?"
-- "What am I willing to lose?"
-- "Who might want to co-create this?"
-- "How can I leverage this surprise?"
-- "What can I control right now?"
-- "What's the smallest action that teaches me something?"
+- "What can I do with what I have"
+- "What am I willing to lose"
+- "Who might want to co-create this"
+- "How can I leverage this surprise"
+- "What can I control right now"
+- "What's the smallest action that teaches me something"
 
 ## Sarasvathy's Wisdom
 

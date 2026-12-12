@@ -147,7 +147,7 @@ def revoke_document(db,doc_id):
 def search_people(db,name,limit=10):
     """Exact/sub-string name discovery; results contain no inferred life story."""
     term=name.replace('\\','\\\\').replace('%','\\%').replace('_','\\_')
-    rows=db.execute("SELECT person_id,name,occupation,country,wikidata_url,acquisition_level FROM people_catalogue WHERE name LIKE ? ESCAPE '\\' LIMIT ?",('%'+term+'%',min(20,max(1,limit))))
+    rows=db.execute("SELECT person_id,name,occupation,country,wikidata_url,acquisition_level FROM people_catalogue WHERE name LIKE ? ESCAPE '\\' LIMIT ",('%'+term+'%',min(20,max(1,limit))))
     return {'people':[dict(x) for x in rows],'use':'discovery_only_not_biography_content'}
 
 def read_original_passage(mount_path,passage_id,scope,host_grant,allowed_root):

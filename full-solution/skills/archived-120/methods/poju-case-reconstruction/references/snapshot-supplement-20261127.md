@@ -6,7 +6,7 @@
 
 # Evidence-grounded case reconstruction
 
-Use neutral third-person analysis. Treat this as an original research workflow, not an installed upstream personality model. Read [provenance](references/provenance.md) for the limited methodological antecedents. Reuse poju-evidence-analysis, poju-decision-review and poju-confidential-review when relevant; do not replace their broader evidence, decision or disclosure reviews.
+Use neutral third-person analysis. Treat this as an original research workflow, not an installed upstream personality model. Read [provenance](provenance.md) for the limited methodological antecedents. Reuse poju-evidence-analysis, poju-decision-review and poju-confidential-review when relevant; do not replace their broader evidence, decision or disclosure reviews.
 
 ## Reconstruct a bounded episode
 
@@ -33,7 +33,7 @@ A partial reconstruction is a valid result; never promote it by filling missing 
 
 ## Evaluate before expansion
 
-Read [pilot evaluation](references/pilot-evaluation.md) before starting or judging a multi-case pilot. Freeze selection and evaluation rules before deep work, inspect genuine outputs against independent source checks, and stop expansion when evidence is insufficient. Candidate selection, file creation, rereading, format validation and source acquisition are not completed case analysis or new biographies read.
+Read [pilot evaluation](pilot-evaluation.md) before starting or judging a multi-case pilot. Freeze selection and evaluation rules before deep work, inspect genuine outputs against independent source checks, and stop expansion when evidence is insufficient. Candidate selection, file creation, rereading, format validation and source acquisition are not completed case analysis or new biographies read.
 
 ## Boundaries
 

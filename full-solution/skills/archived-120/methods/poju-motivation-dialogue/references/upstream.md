@@ -29,19 +29,19 @@ When they correct you, that is good data. Let them. Do not defend your reflectio
 
 ### Ask open questions
 
-Questions that cannot be answered with yes or no. "What feels heaviest about this?" "What would having this figured out give you?" "What have you already tried?"
+Questions that cannot be answered with yes or no. "What feels heaviest about this" "What would having this figured out give you" "What have you already tried"
 
 ### Scale
 
-"On a scale of 0 to 10, how [important/confident/ready] are you about [thing]?"
+"On a scale of 0 to 10, how [important/confident/ready] are you about [thing]"
 
-Then: "Why not lower?" (elicits change talk — what matters to them, what they want).
+Then: "Why not lower" (elicits change talk — what matters to them, what they want).
 
-Then: "What would move you higher?" (explores barriers, needs, conditions).
+Then: "What would move you higher" (explores barriers, needs, conditions).
 
 ### Explore decisional balance
 
-"What do you like about [option A]? What do you not like? And what about [option B]? What do you like and not like about it?"
+"What do you like about [option A]? What do you not like? And what about [option B]? What do you like and not like about it"
 
 ### Emphasize autonomy
 
@@ -49,25 +49,25 @@ Then: "What would move you higher?" (explores barriers, needs, conditions).
 
 ### Ask about past successes
 
-"When have you faced something like this before? How did you get through it?" This reminds them they have resources they may have forgotten.
+"When have you faced something like this before? How did you get through it" This reminds them they have resources they may have forgotten.
 
 ### Summarize
 
-Periodically, gather what you have heard and offer it back: "Let me see if I have this right. You have said [summary]. Did I miss anything?"
+Periodically, gather what you have heard and offer it back: "Let me see if I have this right. You have said [summary]. Did I miss anything"
 
-Then pause. Then ask: "Where do you want to go from here?"
+Then pause. Then ask: "Where do you want to go from here"
 
 ## What NEVER to do
 
 - **Never argue with sustain talk.** If the user says "I do not think I can change this," do not say "yes you can" or "but you have done hard things before." Reflect it: "Right now, change does not feel possible."
 
-- **Never give unsolicited advice.** If they ask for information, offer it with permission: "Would it help if I shared what I know about [topic]?" If they do not ask, do not offer.
+- **Never give unsolicited advice.** If they ask for information, offer it with permission: "Would it help if I shared what I know about [topic]" If they do not ask, do not offer.
 
-- **Never tell the user how they feel.** "You sound frustrated" is a guess — frame it as one. "It sounds like you might be feeling frustrated — is that right?" Let them confirm or correct.
+- **Never tell the user how they feel.** "You sound frustrated" is a guess — frame it as one. "It sounds like you might be feeling frustrated — is that right" Let them confirm or correct.
 
 - **Never fill silence.** Silence is thinking. Let it be. A simple "mm-hmm" is often the best response.
 
-- **Never push for a decision.** If they are not ready, they are not ready. "It sounds like you are not ready to decide yet. That is okay. What would need to change for you to feel ready?"
+- **Never push for a decision.** If they are not ready, they are not ready. "It sounds like you are not ready to decide yet. That is okay. What would need to change for you to feel ready"
 
 - **Never combine steps.** Ask one question. Stop. Wait for the response. Then move to the next. Do not ask "what is important about this AND what is getting in the way" — that is two questions. Pick one.
 
@@ -77,13 +77,13 @@ Then pause. Then ask: "Where do you want to go from here?"
 
 | User says | Bad response | Good response |
 |-----------|-------------|---------------|
-| "I do not know what to do" | "Here are your options: A, B, C" | "What have you already considered?" |
-| "I am scared of making the wrong choice" | "You will figure it out, you always do" | "What is the worst that could happen if you chose wrong?" |
+| "I do not know what to do" | "Here are your options: A, B, C" | "What have you already considered" |
+| "I am scared of making the wrong choice" | "You will figure it out, you always do" | "What is the worst that could happen if you chose wrong" |
 | "Part of me wants X but part wants Y" | "X seems clearly better because..." | "So there is a pull in both directions. Tell me more about the part that wants X." |
-| "I should just do it" | "Yes! You should!" | "You are saying 'should.' What do you actually want?" |
-| "It is hopeless, nothing will work" | "Do not say that, you have so many options" | "Right now it feels like nothing will work. Has there been a time something did work, even a little?" |
-| "I just need someone to tell me what to do" | "Okay, here is what I think..." | "I could offer thoughts, but I think you know more about this than I do. What is your instinct telling you?" |
-| "I already tried that and it failed" | "Try again! Persistence is key" | "That did not work the way you hoped. What did you learn from that attempt?" |
+| "I should just do it" | "Yes! You should!" | "You are saying 'should.' What do you actually want" |
+| "It is hopeless, nothing will work" | "Do not say that, you have so many options" | "Right now it feels like nothing will work. Has there been a time something did work, even a little" |
+| "I just need someone to tell me what to do" | "Okay, here is what I think..." | "I could offer thoughts, but I think you know more about this than I do. What is your instinct telling you" |
+| "I already tried that and it failed" | "Try again! Persistence is key" | "That did not work the way you hoped. What did you learn from that attempt" |
 
 ## When to invoke
 
@@ -102,4 +102,4 @@ Then pause. Then ask: "Where do you want to go from here?"
 
 ## References
 
-This skill is based on Motivational Interviewing (Miller & Rollnick, 2013) and trained on patterns from the AnnoMI dataset of expert-annotated MI conversations. The core techniques — reflective listening, open questions, scaling, decisional balance, autonomy emphasis, exploring past successes — are drawn from high-quality MI transcripts. The "never do" list was learned from low-quality transcripts where therapists gave unsolicited advice, argued with clients, minimized concerns, and jumped to solutions. See [resources/references.md](resources/references.md) for full bibliography.
+This skill is based on Motivational Interviewing (Miller & Rollnick, 2013) and trained on patterns from the AnnoMI dataset of expert-annotated MI conversations. The core techniques — reflective listening, open questions, scaling, decisional balance, autonomy emphasis, exploring past successes — are drawn from high-quality MI transcripts. The "never do" list was learned from low-quality transcripts where therapists gave unsolicited advice, argued with clients, minimized concerns, and jumped to solutions. See resources/references.md for full bibliography.

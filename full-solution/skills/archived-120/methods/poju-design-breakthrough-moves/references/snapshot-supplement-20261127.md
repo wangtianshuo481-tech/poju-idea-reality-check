@@ -10,7 +10,7 @@
 
 1. 先接住本轮请求。本人只想倾诉时回应体验；已求方案或草稿时直接给可用成果。复用已确认内容，不重做人生问卷。
 2. 用一句可纠正的话描述“想达到什么—被什么条件卡住”。把实际限制、本人担忧、他人说法和待核实规则分开；保留竞争解释，不能从同一现象直接断定唯一根因。
-3. 从 [干预机制与交付契约](references/method.md) 中选与本案有关的机制，寻找能改变资源、条件、关系、流程、时序或选择范围的动作。只改变措辞、鼓励坚持、补问背景，不能冒充路径设计。
+3. 从 [干预机制与交付契约](method.md) 中选与本案有关的机制，寻找能改变资源、条件、关系、流程、时序或选择范围的动作。只改变措辞、鼓励坚持、补问背景，不能冒充路径设计。
    有历史/实际节点时按poju-compile-breakthrough-formulas提炼并核迁移条件。可用时分别交poju-unlock-complementary-conditions处理多条件，poju-redesign-access-path改进入方式，poju-design-anchor-commitments争取小承诺，poju-build-adoption-path接到真实使用，再以poju-recombine-breakthrough-mechanisms按依赖组合；宿主未实际提供的方法保留待接入，不能假称已调用。
 4. 在证据允许时提出两至三条机制确实不同的路线；数量随实际可行性调整。区分“现有硬约束下能做”与“条件改变后能做”，不把未获批准、未到位资源写成已可执行。必要时保留维持现状、暂停或退出。
 5. 为每条路线说明：改变哪个阻塞、谁有权改变、为什么可能有效、尚未成立的假设、成本与副作用、依赖项。比较本人底线及阶段目标；金额与时间只用已知数或明确标注的假设，不编造成功率。
@@ -29,11 +29,11 @@
 
 用普通语言交付当前阻塞判断、实际不同的候选路线、主要代价、推荐的下一步及成品、何时调整。不要默认展示内部评分表或全部机制。
 
-宿主需要结构化结果时返回 bottleneck、routes、selected_next_step、action_draft、assumptions、evidence_refs、review_trigger、next_question。读取 [来源与边界](references/provenance.md) 区分项目原创综合与上游方法复用。
+宿主需要结构化结果时返回 bottleneck、routes、selected_next_step、action_draft、assumptions、evidence_refs、review_trigger、next_question。读取 [来源与边界](provenance.md) 区分项目原创综合与上游方法复用。
 
 ## 本案相关的来源方法
 
-遇到对应触发时，按需读取[来源方法与操作卡](references/corpus-methods.json)：U06。逐项核当前前提、动作、产物、代价、反例与反馈分支；其中史实、作者观点、实证结果和本项目转化各有证据范围，不能用人物权威替代验证。已写好的同一机制不重复安装，不将所有来源同时塞给用户。
+遇到对应触发时，按需读取[来源方法与操作卡](corpus-methods.json)：U06。逐项核当前前提、动作、产物、代价、反例与反馈分支；其中史实、作者观点、实证结果和本项目转化各有证据范围，不能用人物权威替代验证。已写好的同一机制不重复安装，不将所有来源同时塞给用户。
 
 ## 研究方法进入本次操作
 

@@ -23,15 +23,15 @@ description: 当用户跨语言、地区、制度、生活条件或资源使用�
 
 ## 交付与交接
 
-读取[处境合同与反例](references/context-contract.md)。向宿主提交 locale_context（每字段值、来源、确认状态、用途）、applicability_checks、adaptations、unresolved、artifact、review_trigger。字段是建议补丁，身份与权限来自可信宿主；不能把本文模板写入用户事实。
+读取[处境合同与反例](context-contract.md)。向宿主提交 locale_context（每字段值、来源、确认状态、用途）、applicability_checks、adaptations、unresolved、artifact、review_trigger。字段是建议补丁，身份与权限来自可信宿主；不能把本文模板写入用户事实。
 
 只有依赖变化字段的结果需要复核，保持未受影响成果。语言切换不重建事项、不清除本人编辑、不自动增加任务，身份标签变化本身不构成降低评分理由。
 
 ## 来源与限制
 
-按需读取[公开依据](references/sources.json)。这是原创适配流程，借鉴标准中的语言、格式及情境评估原则，不是国家法律库，也未证明已适合所有语言和人群。当地渠道、翻译质量和用户结果分别验证。
+按需读取[公开依据](sources.json)。这是原创适配流程，借鉴标准中的语言、格式及情境评估原则，不是国家法律库，也未证明已适合所有语言和人群。当地渠道、翻译质量和用户结果分别验证。
 
 
 ## 总控版本中的补充资源
 
-按本案需要读取[本案来源方法与操作卡](references/corpus-methods.json)、[已整理操作补充](references/snapshot-supplement-20261127.md)。它们保留已有资料的操作和来源范围；不增加外部权限，不将历史自述或作品启发升级为效果证明。独立入口与总控补充版的哈希分别记录；整套系统运行时以本次明确加载的版本为准，不假称两个版本相同。
+按本案需要读取[本案来源方法与操作卡](corpus-methods.json)、[已整理操作补充](snapshot-supplement-20261127.md)。它们保留已有资料的操作和来源范围；不增加外部权限，不将历史自述或作品启发升级为效果证明。独立入口与总控补充版的哈希分别记录；整套系统运行时以本次明确加载的版本为准，不假称两个版本相同。

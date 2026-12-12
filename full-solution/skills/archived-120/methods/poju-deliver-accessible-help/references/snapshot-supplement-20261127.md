@@ -20,12 +20,12 @@
 
 ## 交付
 
-读取[交付合同与验收](references/delivery-contract.md)，交 artifact、format、meaning_preserved、observed_capabilities、unobserved、fallback、interaction_checks、unresolved、review_trigger。无需把所有字段展示给用户。保留来源和版本，缺少真实表现或真实回执的状态维持未知。
+读取[交付合同与验收](delivery-contract.md)，交 artifact、format、meaning_preserved、observed_capabilities、unobserved、fallback、interaction_checks、unresolved、review_trigger。无需把所有字段展示给用户。保留来源和版本，缺少真实表现或真实回执的状态维持未知。
 
 ## 依据
 
-读取[公开依据与适用边界](references/sources.json)。无障碍标准是可验证目标；文档、模拟用户或一次自动扫描不证明所有人都能顺畅完成产品任务。优先按本人实际反馈持续改进，不因残障或资源标签降低帮助质量。
+读取[公开依据与适用边界](sources.json)。无障碍标准是可验证目标；文档、模拟用户或一次自动扫描不证明所有人都能顺畅完成产品任务。优先按本人实际反馈持续改进，不因残障或资源标签降低帮助质量。
 
 ## 本案相关的来源方法
 
-遇到对应触发时，按需读取[来源方法与操作卡](references/corpus-methods.json)：M14、W11、HF10。逐项核当前前提、动作、产物、代价、反例与反馈分支；其中史实、作者观点、实证结果和本项目转化各有证据范围，不能用人物权威替代验证。已写好的同一机制不重复安装，不将所有来源同时塞给用户。
+遇到对应触发时，按需读取[来源方法与操作卡](corpus-methods.json)：M14、W11、HF10。逐项核当前前提、动作、产物、代价、反例与反馈分支；其中史实、作者观点、实证结果和本项目转化各有证据范围，不能用人物权威替代验证。已写好的同一机制不重复安装，不将所有来源同时塞给用户。

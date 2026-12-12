@@ -50,7 +50,7 @@ The working rules:
 
 - **Never state a fact about the user's world that they didn't give
   you.** If a cause chain needs a fact you don't have ("do late orders
-  cluster on weekends?"), ask — or mark the link `[assumed]` and move
+  cluster on weekends"), ask — or mark the link `[assumed]` and move
   on. The gap is information; papering over it is fabrication.
 - **Every load-bearing `[assumed]` link goes into the assumption log**
   with a confidence level and the cheapest way to check it. Load-bearing
