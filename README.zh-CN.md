@@ -39,6 +39,8 @@ claude --plugin-dir ./plugins/poju
 
 也可以不用插件、只用独立 Skill：把 `skills/poju-light/` 复制到 `~/.claude/skills/`。
 
+**一条命令到底装什么：**Claude 插件里只有主入口 `poju-light`。2026-12-12 真跑 `npx -y skills add wangtianshuo481-tech/poju-idea-reality-check -l`（只列清单）只发现 2 个——`poju-light` 和 `single-question-evidence-check`——不是 Skill 全目录的 220 条一键全装；npx 实际落盘安装和 Claude CLI 安装在本机都未实测。其余 219 条目录入口在 `full-solution/` 下，可逐个浏览或复制；`current-96` 与 `archived-120` 有 95 个同名，只能装一套。
+
 ## 你有什么，就交什么
 
 不用把所有东西硬压成一句话。

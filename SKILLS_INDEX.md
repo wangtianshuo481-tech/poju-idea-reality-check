@@ -3,6 +3,7 @@
 共 220 个入口：主入口 poju-light + 现行96 + 存档120 + 内部3。全部免费开源，在 GitHub 公开仓。
 **照实：除主入口外未逐个实测验证，存档120是历史版本、可能互相重叠或过时；用前先读 SKILL.md。** 客户0、付款0（2026-12-11锚点，现行未查到），2个陌生账号交题已交付。
 安装主入口：`claude plugin marketplace add wangtianshuo481-tech/poju-idea-reality-check` 然后 `claude plugin install poju@poju-idea-reality-check`（本机未真跑）。或 `npx skills add wangtianshuo481-tech/poju-idea-reality-check`。
+**一条命令到底装什么：**Claude 插件里只有主入口 poju-light。2026-12-12 真跑 `npx -y skills add wangtianshuo481-tech/poju-idea-reality-check -l`（只列清单）只发现 2 个——poju-light 和 single-question-evidence-check（后者不在本目录 220 条内）——不是 220 条一键全装；npx 实际落盘安装和 Claude CLI 安装在本机都未实测。其余 219 条在 full-solution/ 下，可逐个浏览或复制；current-96 与 archived-120 有 95 个同名，只能装一套。
 仓：https://github.com/wangtianshuo481-tech/poju-idea-reality-check · 网站 https://poju-ai-check.pages.dev · 对外名 zaoan，AI 执行。
 
 

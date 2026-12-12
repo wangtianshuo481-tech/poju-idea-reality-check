@@ -39,6 +39,8 @@ claude --plugin-dir ./plugins/poju
 
 Or use the standalone skill without the plugin: copy `skills/poju-light/` into `~/.claude/skills/`.
 
+**What one-command install includes:** the Claude plugin contains the main entry, `poju-light`, only. On 2026-12-12, `npx -y skills add wangtianshuo481-tech/poju-idea-reality-check -l` (list only) discovered 2 skills — `poju-light` and `single-question-evidence-check` — not all 220 entries in the Skill index; actual npx installation to disk and the Claude CLI install were not verified on our machine. The remaining 219 index entries under `full-solution/` can be browsed or copied individually; `current-96` and `archived-120` share 95 names, so install only one set.
+
 ## Start with what you have
 
 You do not need to squeeze everything into one sentence.
