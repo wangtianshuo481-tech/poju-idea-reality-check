@@ -1,3 +1,8 @@
+---
+name: poju-agent-ops
+description: 破局 Agent 运行纪律：契约、熔断、台账、验证门。跑多 agent 或长管线怕翻车时使用；内部文档，部分路径指向原工作区。
+---
+
 # 破局 Agent 运行纪律：契约、熔断、台账、验证门
 
 版本 v1（2026-12-11）。地基：`~/workspace/poju_system/agent_lineage/`（40 机制去重库，

@@ -1,0 +1,245 @@
+{
+  "version": "2026-11-30.scene-execution-v1",
+  "original_embedded_method_count": 106,
+  "original_project_method_count": 108,
+  "new_execution_method_count": 9,
+  "current_method_content_count": 117,
+  "restored_missing_method_names": [
+    "poju-connect-opportunity-feedback",
+    "poju-handoff-across-devices"
+  ],
+  "canonical_method_upgrades": [
+    {
+      "name": "poju-breakthrough-dialogue",
+      "title": "破局连续对话总控",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "47371caf7631c5394d7bb58536d3b6aa7135d24c42b56087326e2edd33a5fce0",
+      "standalone_main_sha256": "47371caf7631c5394d7bb58536d3b6aa7135d24c42b56087326e2edd33a5fce0",
+      "standalone_changed": true,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "d8056f5d5692229823a9d15a4d18512589b2e410b0ac1e94ac201a8e15e18d74"
+    },
+    {
+      "name": "poju-orchestrate-skill-system",
+      "title": "调度真实版本与产物",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "28b375f93a65c49241681d55f63d63a5571b4020d0c775554e534b5a509c24f6",
+      "standalone_main_sha256": "54bf3004eca2037b2e49313c11d7977546732071f62aec30b1f4b280e731169d",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "0f355dca58483827a270208e05e53f6541b51348d8c65fff42bcb9b9343e3b83"
+    },
+    {
+      "name": "poju-core-skill-architecture",
+      "title": "破局 AI 核心能力分层",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "514613ba5288f7bcf3828d6ee03e95936dee3d77dc03f5b7be5016a8a955dfe0",
+      "standalone_main_sha256": "948bfa123a5f09ad7622758e05a57f4fa6822300a0c38cdbe0cd315a07c6d07a",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "0953c971b10143621ee6711201450c805f135b717f2263b019fb17aba9096a87"
+    },
+    {
+      "name": "poju-deliver-next-step",
+      "title": "下一步交付",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "3e0721bd617ec46b7daeea1c4ca5f3d484aaeccd9c079ffb43794a517614dccd",
+      "standalone_main_sha256": "2f2ed1da70ddb52c611312d55cf6716fc799aeeea965cc95aecd9d0199383365",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "90d38f047485e973cd6f295e3549ee05cf13824af808b2819764012f01b76e29"
+    },
+    {
+      "name": "poju-verify-tool-capabilities",
+      "title": "核对真实执行与回执",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "43e2d64471b2274943a89c624ed64595f140ea510adc38174fde7f4543d0a3a5",
+      "standalone_main_sha256": "1bd3c0083075175133a1cf2d2d5c6d94945831fae4f94474ce2886bc1bb581f4",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "1977817389a74712895ff51dc436c98fb1301438d7ee98069d39ef295baa5076"
+    },
+    {
+      "name": "poju-check-skill-handoff",
+      "title": "技能结果交接检查",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "e85b799aff870da47ebb428619ae419dbda974862e51f1d35583d37f355c503a",
+      "standalone_main_sha256": "7485c32586103fdb35082f262a0d1daf9c55a9e0c7f39dd772c24a34b3c6945d",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "a42260597c72e0577a087855626277d6f4b9ef3a8fcd3e0568d65dd46c9bf71e"
+    },
+    {
+      "name": "poju-recover-skill-runs",
+      "title": "技能中断恢复与去重",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "26e85aa8f4c5c397a066384fe9703673bc79ad2861c9028543eeb182cdf516dd",
+      "standalone_main_sha256": "3301ed5b68c5982953ab0e256ce0cc1ee8dccc2a93f386e42f58009719d035f9",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "11e447f7cbcdbf77fe6a5df82d685927f1dec7f2118e11cd2f2287ceeeff109c"
+    },
+    {
+      "name": "poju-connect-opportunity-feedback",
+      "title": "把真实机会接成行动与反馈",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "732b86c2cc375af2863312ec5fce790354ad92f2a5440feb987a24f57155bc88",
+      "standalone_main_sha256": "e13cd3bc6a9dc1b15e6203063e13a75d69af619644b5e1d9f781e130f30a4ac3",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "5856f80dd38b5cd14c112e8ccf5adfd6594258710c6dc252edbdb7e168a41ce6"
+    },
+    {
+      "name": "poju-build-adoption-path",
+      "title": "把机会与成果接到真实采用",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "e2cf4f628d183dd7c2b4ec8ad7cd64a787c310d632751fbfb1f12e00ea055793",
+      "standalone_main_sha256": "6a9c1b0d6d945460af2386b756e55039d032ed6369121bba2b7ce5b86d71608e",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "6303171ccc541586f8e6d6c17581a93a80931ae9cb9131109dde3db6a156978a"
+    },
+    {
+      "name": "poju-build-learning-loop",
+      "title": "把任务缺口接成学习与复测闭环",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "82901a69a375035208d210c84d39d578777b631a8f0a9ae47388902019b31d1d",
+      "standalone_main_sha256": "fe150671bb5a93258f769449625bc92333211a3d484042e5b0a81f891457e5ab",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "a2b12bec02046ed26d844b62c21b3d5687e793076cba7872f9445dc970fb38d5"
+    },
+    {
+      "name": "poju-build-goal-linked-habits",
+      "title": "建立与本人目标有关的小习惯",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "f4134f84bd3d8031b2e91f2058cda16e767e40abc510e5e3f3dd16638fd308fc",
+      "standalone_main_sha256": "7e60703e13ab63052bb40b67be8a74bcb12348ba381c817ea9beadeba9fe3218",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "363d093f1f8e791288fbbf5b09427881d6d00a0e3238bf947d33d5f2ad41e790"
+    },
+    {
+      "name": "poju-build-support-network",
+      "title": "建立有边界的持续支持",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "0aebe90bcebc96a5805c88d1080de35146503530f78daa1ff16daeb3409ca6bb",
+      "standalone_main_sha256": "9aae4925b3f1a286a46f9a8ec7f40853eabd14e2c1ad55f6b10e0e819ed06824",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "e22f0986d561463f83925cc697b593f0caead6dc102c11a664947e4ef90941c5"
+    },
+    {
+      "name": "poju-review-outcomes",
+      "title": "分清成果能力代价与维持",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "e70a1f9387c542edce39cdf00dcf0caec8c2f5fbf1955ab40231836601bffdb4",
+      "standalone_main_sha256": "30a9a47170609a9ce1e87d58705d789b45933e1cf7380ac59a6a054d7ea11c96",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "740873e41977c1d99f74651f2762e49e00018387512557b7ef24a87da62c3f1d"
+    },
+    {
+      "name": "poju-provide-emotional-support",
+      "title": "提供有分寸的情绪支持",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "107a2f4885dfb4c7b2cbade0f8d991ef190c546e7e59ae45fd1b1de9d27fd720",
+      "standalone_main_sha256": "5c379adc518df51dc11cead5ebe5c5dcc676eb461e3ef04c3a115731b7ca27f8",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "909f49c11660a94ceff8e6c5c450d505d5f72305328ead0194c7e5371eb5112c"
+    },
+    {
+      "name": "poju-clarify-values",
+      "title": "目标与价值澄清",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "344106cf16b3b3f7f9809822d2f9949350528e6cc43a799b01fd13f07b1d5528",
+      "standalone_main_sha256": "34013cf8875a4d5e88f7cda5cff5edac65005331fb7d7602efac629fdb40e67b",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "baa8b4b83a991cff86e053458f63af79abefb2c0bd59e22a2a15cb60c6eefe9e"
+    },
+    {
+      "name": "poju-calibrate-forecasts",
+      "title": "有依据地表达预测与不确定性",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "ae02eb2eb470b777db6281651a8cf3aadab7e35d6203ef27d0d37fbf3f280624",
+      "standalone_main_sha256": "70c525138166361321f015428d5faefeb0e950afe8f571f73a5cba7ee7729b10",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "b9c166370cd14b9ef6d1cbbadd4468c1145e1059b6350946f609041011d4bef3"
+    },
+    {
+      "name": "poju-attribute-outcome-changes",
+      "title": "复盘结果并检查因果解释",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "39960ced0c10ed895f442c4dfad0d135ac327c66f2094d75e77dc1d9b3906f85",
+      "standalone_main_sha256": "a5a880a8ad2bd7f2158cd9d23710bc3716f6defbb0ac71fd5a28cf3e5d8be8f5",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "cb151937196030512612000d7110acfd6b9d4897071a5fbfcbdfba7adda0870f"
+    },
+    {
+      "name": "poju-audit-assumptions",
+      "title": "检查路线赖以成立的假设",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "161064453c128f2bcc1b769016c692c1d4ddc7641287128493e0c4dd651be666",
+      "standalone_main_sha256": "cce69c876671cfaad1fa8583873f57c847c40480047fb5c2b431e5e446a765aa",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "86766fb2859b48c1ebd654acab2c6d7041e8ec124a9bc4e2b76983995229f6f9"
+    },
+    {
+      "name": "poju-hypothesis-discrimination",
+      "title": "Discriminate competing hypotheses",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "fc36f82cd28aa34b69eaabea314cacf0229883b8f0090eba5446477178520c19",
+      "standalone_main_sha256": "32640c73b58589a6c2956eb5b2785651495a61c883d55c07013b29641d11402b",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "013c4d7338ec09df53b69e1abaed4206f8190777af340cdbf83eeef601341d9b"
+    },
+    {
+      "name": "poju-verify-evidence",
+      "title": "证据与案例核验",
+      "mode": "enhance_canonical_method",
+      "canonical_main_sha256": "cc4801a5b8d97acd961ffa1a2e4fe7321e213d5109c4b9afc70def5cddedbeae",
+      "standalone_main_sha256": "f72139e8e2c728d26545e2070cd2b0d4f744a751dbc33aca489888b87d7dd9b1",
+      "standalone_changed": false,
+      "resource": "references/real-world-operation.md",
+      "operation_sha256": "0d1961c6403187131ebe0dd1e2fe5b6e6b38484bab943894d7704eb7bc8fdde4"
+    }
+  ],
+  "explicit_intent_routes": {
+    "outreach": [
+      "poju-run-outreach-conversations",
+      "poju-deliver-next-step"
+    ],
+    "schedule": [
+      "poju-coordinate-meetings-and-promises",
+      "poju-coordinate-daily-capacity"
+    ],
+    "apply": [
+      "poju-prepare-and-track-applications",
+      "poju-make-editable-deliverables"
+    ],
+    "practice": [
+      "poju-run-adaptive-practice",
+      "poju-build-learning-loop"
+    ],
+    "editable_output": [
+      "poju-make-editable-deliverables",
+      "poju-deliver-next-step"
+    ],
+    "daily_capacity": [
+      "poju-coordinate-daily-capacity",
+      "poju-deliver-next-step"
+    ],
+    "decision_workspace": [
+      "poju-build-decision-workspaces",
+      "poju-clarify-values"
+    ]
+  },
+  "scope": "One owning controller update; other independent old entries are preserved and may differ",
+  "production_integration": "not_executed_by_this_work"
+}

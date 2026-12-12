@@ -52,7 +52,7 @@ The skill is honest about what it does not know. In Complex or Chaotic situation
 | **Theory of Constraints** (Goldratt) | Prioritization engine; identifies THE one binding constraint, which becomes the critical effort P1 | Step 3 (constraint) and Step 5 (plan ranking) |
 | **Cynefin** (Snowden) | Situation classifier; caps plan confidence and shapes the posture (probes vs commitments vs stabilization) | Step 2 (classification) and confidence markers throughout |
 
-Both frameworks are named in the output so the reasoning is auditable. A user can challenge any recommendation by asking "which constraint does this lift, and what evidence?" The one-page primer is in `references/frameworks.md`.
+Both frameworks are named in the output so the reasoning is auditable. A user can challenge any recommendation by asking "which constraint does this lift, and what evidence" The one-page primer is in `references/frameworks.md`.
 
 ## Inputs
 
@@ -112,7 +112,7 @@ Identify the ONE thing currently limiting progress. State the system and goal in
 
 ### Step 4: Prioritize questions, gaps, and open decisions (Section 4)
 
-Rank the unknowns that block higher-confidence planning, merged with decisions only the user can make. Use a table of 3 to 7 entries with: rank, question or gap, why it matters, whether a user decision is required (and whether it blocks P1), and how to resolve it. The "Decision required?" column flags items that need a user call before the relevant effort can start.
+Rank the unknowns that block higher-confidence planning, merged with decisions only the user can make. Use a table of 3 to 7 entries with: rank, question or gap, why it matters, whether a user decision is required (and whether it blocks P1), and how to resolve it. The "Decision required" column flags items that need a user call before the relevant effort can start.
 
 ### Step 5: Write the prioritized action plan (Section 5)
 

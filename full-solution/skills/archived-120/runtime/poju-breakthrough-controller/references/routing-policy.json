@@ -1,0 +1,130 @@
+{
+  "listen": [
+    "poju-provide-emotional-support"
+  ],
+  "clarify": [
+    "poju-situation-intake",
+    "poju-question-next"
+  ],
+  "explore": [
+    "poju-design-breakthrough-moves",
+    "poju-expand-options",
+    "poju-stress-test-paths"
+  ],
+  "compare": [
+    "poju-compare-options",
+    "poju-clarify-values"
+  ],
+  "deliver": [
+    "poju-deliver-next-step"
+  ],
+  "learn": [
+    "poju-build-learning-loop",
+    "poju-test-independent-performance"
+  ],
+  "make_method": [
+    "poju-compose-personal-methods",
+    "poju-verify-tool-capabilities"
+  ],
+  "stage_progress": [
+    "poju-contract-stage-goals",
+    "poju-explain-stage-progress"
+  ],
+  "research": [
+    "poju-register-research-sources",
+    "poju-discover-evidence",
+    "poju-verify-evidence"
+  ],
+  "corpus": [
+    "poju-build-stage-corpus",
+    "poju-audit-case-selection"
+  ],
+  "historical_link": [
+    "poju-link-case-mechanisms"
+  ],
+  "feedback": [
+    "poju-review-outcomes",
+    "poju-revalidate-dependent-results"
+  ],
+  "pause": [],
+  "restore_order": [
+    "poju-restore-working-order",
+    "poju-deliver-next-step"
+  ],
+  "active_options": [
+    "poju-build-active-options",
+    "poju-deliver-next-step"
+  ],
+  "error_review": [
+    "poju-prevent-decision-errors",
+    "poju-review-outcomes"
+  ],
+  "historical_replay": [
+    "poju-replay-decisions",
+    "poju-calibrate-forecasts"
+  ],
+  "task_transfer": [
+    "poju-test-task-transfer",
+    "poju-test-independent-performance"
+  ],
+  "shared_rules": [
+    "poju-design-shared-rules",
+    "poju-prevent-decision-errors"
+  ],
+  "cost_structure": [
+    "poju-redesign-cost-structure",
+    "poju-build-adoption-path"
+  ],
+  "expert_inquiry": [
+    "poju-build-support-network",
+    "poju-verify-evidence"
+  ],
+  "restore_capacity": [
+    "poju-restore-action-capacity"
+  ],
+  "explore_identity": [
+    "poju-explore-possible-selves"
+  ],
+  "access_resources": [
+    "poju-redesign-access-path"
+  ],
+  "support_network": [
+    "poju-build-support-network"
+  ],
+  "power_communication": [
+    "poju-negotiate-interests"
+  ],
+  "intervention_review": [
+    "poju-map-causal-loops"
+  ],
+  "adoption_path": [
+    "poju-build-adoption-path"
+  ],
+  "switch_path": [
+    "poju-reset-unattainable-goals"
+  ],
+  "outcome_profile": [
+    "poju-review-outcomes"
+  ],
+  "effect_comparison": [
+    "poju-test-agent-outcomes"
+  ],
+  "support_effects": [
+    "poju-evaluate-skill-system"
+  ],
+  "companion_intervention": [
+    "poju-choose-companion-intervention"
+  ],
+  "reconnect": [
+    "poju-reconnect-after-interruption"
+  ],
+  "emotional_support": [
+    "poju-provide-emotional-support"
+  ],
+  "micro_action": [
+    "poju-deliver-next-step"
+  ],
+  "micro_habit": [
+    "poju-build-goal-linked-habits"
+  ]
+}

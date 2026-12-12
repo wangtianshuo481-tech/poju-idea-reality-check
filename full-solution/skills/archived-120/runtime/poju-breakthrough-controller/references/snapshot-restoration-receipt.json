@@ -1,0 +1,489 @@
+{
+  "summary": {
+    "snapshot_methods_with_missing_resources": 53,
+    "missing_resources_restored": 67,
+    "snapshot_main_supplements": 37,
+    "resource_variants_retained": 15,
+    "source_units": 161,
+    "enabled_units": 160,
+    "owner_count": 62,
+    "independent_entry_exists_but_bundle_body_has_supplements": 34,
+    "current_live_resources_also_restored": 10,
+    "new_conceptual_skills": 0,
+    "new_source_units": 0
+  },
+  "restored": [
+    {
+      "method": "poju-adapt-context-and-locale",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-adapt-context-and-locale",
+      "resource": "references/supported-participation.md"
+    },
+    {
+      "method": "poju-attribute-outcome-changes",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-audit-binding-constraint",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-audit-case-selection",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-backcast-path",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "scripts/rebuild_reviewed_catalog.py"
+    },
+    {
+      "method": "poju-build-learning-loop",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-build-stage-corpus",
+      "resource": "scripts/test_batch_recovery.py"
+    },
+    {
+      "method": "poju-build-support-network",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-build-support-network",
+      "resource": "references/expert-inquiry.md"
+    },
+    {
+      "method": "poju-calibrate-forecasts",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-check-evidence-coverage",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-clarify-values",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-compare-options",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "references/corpus-coverage.md"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "references/corpus-units.json"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "scripts/query_method_units.py"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "scripts/test_corpus_methods.py"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "scripts/validate_formulas.py"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "scripts/validate_method_coverage.py"
+    },
+    {
+      "method": "poju-compose-personal-methods",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-compose-resources",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-contract-stage-goals",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-coordinate-avatars",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-deliver-accessible-help",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-deliver-next-step",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-design-breakthrough-moves",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-design-negotiation-packages",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-design-small-experiment",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-diagnose-bottleneck",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-discover-evidence",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-evaluate-skill-system",
+      "resource": "references/complete-system-comparison.md"
+    },
+    {
+      "method": "poju-evaluate-skill-system",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-expand-options",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-explain-stage-progress",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-hypothesis-discrimination",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-link-case-mechanisms",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-maintain-case-memory",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-manage-runway",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-map-causal-loops",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-map-issue-evidence",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-map-stakeholders",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-negotiate-interests",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-neutral-interview",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "references/artifact-method-continuity.md"
+    },
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "references/collective-mechanisms.md"
+    },
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "references/order-agency-controls.md"
+    },
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "scripts/test_corpus_dispatch.py"
+    },
+    {
+      "method": "poju-repair-coordination",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-reset-unattainable-goals",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-resolve-contradictions",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-revalidate-dependent-results",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-review-outcomes",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-roles-council",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-scenario-planning",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-set-action-triggers",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-situation-intake",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-stage-commitments",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-stress-test-paths",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-test-independent-performance",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-test-task-transfer",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-transfer-case-mechanisms",
+      "resource": "references/corpus-methods.json"
+    },
+    {
+      "method": "poju-verify-evidence",
+      "resource": "references/corpus-methods.json"
+    }
+  ],
+  "live_added": [
+    {
+      "method": "poju-attribute-outcome-changes",
+      "resource": "references/global-ladder-extension.md"
+    },
+    {
+      "method": "poju-audit-case-selection",
+      "resource": "references/global-ladder-extension.md"
+    },
+    {
+      "method": "poju-build-stage-corpus",
+      "resource": "references/global-ladder-extension.md"
+    },
+    {
+      "method": "poju-case-reconstruction",
+      "resource": "references/global-ladder-extension.md"
+    },
+    {
+      "method": "poju-link-case-mechanisms",
+      "resource": "references/global-ladder-extension.md"
+    },
+    {
+      "method": "poju-register-research-sources",
+      "resource": "references/global-ladder-extension.md"
+    },
+    {
+      "method": "poju-research-history-ladder",
+      "resource": "references/ladder-contract.md"
+    },
+    {
+      "method": "poju-research-history-ladder",
+      "resource": "references/research-methods.md"
+    },
+    {
+      "method": "poju-research-history-ladder",
+      "resource": "scripts/refine_cohorts.py"
+    },
+    {
+      "method": "poju-research-history-ladder",
+      "resource": "scripts/research_ladder.py"
+    }
+  ],
+  "variants": [
+    {
+      "method": "fenshen-agent-build-skills",
+      "resource": "references/a01-architecture.md",
+      "snapshot_variant": "references/snapshot-variants/references/a01-architecture.md",
+      "selected": "snapshot",
+      "current_sha256": "f9fa836c193894857d7443d77a26198f17f9f06db39f618a3b0bb26e0a7e1e83",
+      "snapshot_sha256": "e244e2fad7e4a0496d59bad2c027039fc14dbe6307eccd2672b9b46e23efa1c3"
+    },
+    {
+      "method": "fenshen-agent-build-skills",
+      "resource": "references/contracts.md",
+      "snapshot_variant": "references/snapshot-variants/references/contracts.md",
+      "selected": "snapshot",
+      "current_sha256": "2d1275ffbd2577e31f9b6681faba32dfc2449d22bed7cc7398e4bf6d91b0a8b3",
+      "snapshot_sha256": "108ee1cd8e473d11def027bbea5bdc0843eddf31bcddceb763a1c85d8156bd06"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "references/routing-policy.json",
+      "snapshot_variant": "references/snapshot-variants/references/routing-policy.json",
+      "selected": "snapshot",
+      "current_sha256": "7d48e3b8306bf92d125983c7cc41b2fee3d0ac8015d4b8f2472e54bb86759202",
+      "snapshot_sha256": "b54b982d8fa75c6a2df3b6c74b3754bd45d44c0b5002122f5580a3fa19e9a3e2"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "scripts/poju_runtime.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/poju_runtime.py",
+      "selected": "snapshot",
+      "current_sha256": "fc504a598e2f2c68c60b9e1bb9768c99bdfac524790f31640cec0c7e030d86c9",
+      "snapshot_sha256": "fb9fde5f0842a966a839d58027bebc526a3a9877b9053b6a4447495e4d00a1d0"
+    },
+    {
+      "method": "poju-breakthrough-dialogue",
+      "resource": "scripts/test_catalog_integrity.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/test_catalog_integrity.py",
+      "selected": "current_retained",
+      "current_sha256": "bb46853533f95658e7fb7bca3979a6b27ccf5090f0e69d99285a1cbcdb60761a",
+      "snapshot_sha256": "ccd8f12ba71a5fd1998f4bd5181e7aaf291e480da7b49ebeec18c02895167499"
+    },
+    {
+      "method": "poju-build-stage-corpus",
+      "resource": "scripts/audit_batch.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/audit_batch.py",
+      "selected": "snapshot",
+      "current_sha256": "78fc6d0f06b19c0371faf8921465e68593c441bead784f8234f5a4cc6644218c",
+      "snapshot_sha256": "79b8e1a94dd6dec98868ca44c95bbb8a37a2b31e0e1fa2708efdc46b9d4b0b2a"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "references/formula-contract.md",
+      "snapshot_variant": "references/snapshot-variants/references/formula-contract.md",
+      "selected": "current_retained",
+      "current_sha256": "8469ca2ac870242199d12ac0a9c9ab700627d04594d3bfb29b8d8f07d6813b3e",
+      "snapshot_sha256": "c61cff5147e581839c16cb468c8fca4e8b3f39360869a27a29763b57e5ea4238"
+    },
+    {
+      "method": "poju-compile-breakthrough-formulas",
+      "resource": "scripts/find_formulas.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/find_formulas.py",
+      "selected": "merged_query_and_current_case_refinements",
+      "current_sha256": "900a4895dfc14f2aa9249436162127ef07241d12a27b78d830596b222211c9a6",
+      "snapshot_sha256": "a6364377d73bf4a4f440c810a1f337dcb11b7f338a45d3b0e0dc785ed5cf13af",
+      "merged_sha256": "14135aa95b64e007bc940723d89232677c9d8ea2872fe71141bf6ab65e72a986"
+    },
+    {
+      "method": "poju-deliver-next-step",
+      "resource": "references/method.md",
+      "snapshot_variant": "references/snapshot-variants/references/method.md",
+      "selected": "snapshot",
+      "current_sha256": "a0704188764903b64ae2633fa4727ae2d9a63348db9c28bf58433b59fdafaf72",
+      "snapshot_sha256": "13c39535f176177f54195d4c0d73c34d4d2f761839790e87b771cdaca1a1fbb1"
+    },
+    {
+      "method": "poju-evaluate-skill-system",
+      "resource": "references/evaluation_contract.md",
+      "snapshot_variant": "references/snapshot-variants/references/evaluation_contract.md",
+      "selected": "current_retained",
+      "current_sha256": "a6089acf63a9e64654288d9ef01ff0b63af528b33e235fed31fbb6fb5be28ee2",
+      "snapshot_sha256": "804033a9ccf4a87cb343395e6a6f8cd44fa8fc45b05c86c216a0732259763548"
+    },
+    {
+      "method": "poju-orchestrate-skill-system",
+      "resource": "scripts/skill_system_runtime.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/skill_system_runtime.py",
+      "selected": "snapshot",
+      "current_sha256": "758d3e819a0f81b159de9c719529dd302e9745d30881ed76201d0b336486579f",
+      "snapshot_sha256": "eff04deeeede5ecb5c64ebf164490b6e4224c9714e0c1b0444b972a8ff368f47"
+    },
+    {
+      "method": "poju-project-context",
+      "resource": "references/current-product.md",
+      "snapshot_variant": "references/snapshot-variants/references/current-product.md",
+      "selected": "snapshot",
+      "current_sha256": "cee7ef132968772aaa47678a2efdf72194a5fcc67e79c1ce38ff1cfda88c79f8",
+      "snapshot_sha256": "e7fc556fe78e34a5861901eba2573a03a9ab27d81998924892fe8a47c47ea1ac"
+    },
+    {
+      "method": "poju-project-context",
+      "resource": "references/decision-register.json",
+      "snapshot_variant": "references/snapshot-variants/references/decision-register.json",
+      "selected": "snapshot",
+      "current_sha256": "898f01e994749209d346331fafd59022a8c3c2d05dafe852474bc7bfd09faa77",
+      "snapshot_sha256": "ee63f70da12fbeaf5e4f2e5ab44177e015d5e176174096988d867fb74677fae5"
+    },
+    {
+      "method": "poju-replay-decisions",
+      "resource": "scripts/epochal_adapter.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/epochal_adapter.py",
+      "selected": "snapshot",
+      "current_sha256": "df6ba8608bc8d1042dd499637614f48391cb421155c9934e9fe2ac2e028603c1",
+      "snapshot_sha256": "ac0951117a125a1db4da4efc13ecb319b70180299b0f6b06540b190bfe5a6674"
+    },
+    {
+      "method": "poju-replay-decisions",
+      "resource": "scripts/test_temporal_replay.py",
+      "snapshot_variant": "references/snapshot-variants/scripts/test_temporal_replay.py",
+      "selected": "snapshot",
+      "current_sha256": "3e16f177cb5fb2e0b40e50db073bc52cd293da2c5f9710496df26afbe5a23d3f",
+      "snapshot_sha256": "c8bc0ba3e8426b314938bea2006f2e290137d3237717439ef2619dcd5956cc3e"
+    }
+  ],
+  "supplemented_main_methods": [
+    "poju-adapt-context-and-locale",
+    "poju-attribute-outcome-changes",
+    "poju-audit-binding-constraint",
+    "poju-audit-case-selection",
+    "poju-backcast-path",
+    "poju-breakthrough-dialogue",
+    "poju-build-active-options",
+    "poju-build-learning-loop",
+    "poju-build-stage-corpus",
+    "poju-build-support-network",
+    "poju-calibrate-forecasts",
+    "poju-case-reconstruction",
+    "poju-clarify-values",
+    "poju-compile-breakthrough-formulas",
+    "poju-compose-personal-methods",
+    "poju-contract-stage-goals",
+    "poju-coordinate-avatars",
+    "poju-deliver-accessible-help",
+    "poju-deliver-next-step",
+    "poju-design-breakthrough-moves",
+    "poju-diagnose-bottleneck",
+    "poju-discover-evidence",
+    "poju-evaluate-skill-system",
+    "poju-explain-stage-progress",
+    "poju-hypothesis-discrimination",
+    "poju-link-case-mechanisms",
+    "poju-neutral-interview",
+    "poju-orchestrate-skill-system",
+    "poju-prevent-decision-errors",
+    "poju-replay-decisions",
+    "poju-restore-working-order",
+    "poju-revalidate-dependent-results",
+    "poju-review-outcomes",
+    "poju-situation-intake",
+    "poju-test-independent-performance",
+    "poju-test-task-transfer",
+    "poju-verify-evidence"
+  ]
+}

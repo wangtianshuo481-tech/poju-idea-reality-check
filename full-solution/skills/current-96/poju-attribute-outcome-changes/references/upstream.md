@@ -332,12 +332,12 @@ Next: [Follow-up investigation]
 
 ## Key Questions
 
-- "What would I expect to see if my hypothesis is true?"
-- "What would I expect to see if my hypothesis is false?"
-- "Can this hypothesis be proven wrong?"
-- "Am I testing my hypothesis or confirming my beliefs?"
-- "What's the simplest explanation that fits the data?"
-- "What evidence would change my mind?"
+- "What would I expect to see if my hypothesis is true"
+- "What would I expect to see if my hypothesis is false"
+- "Can this hypothesis be proven wrong"
+- "Am I testing my hypothesis or confirming my beliefs"
+- "What's the simplest explanation that fits the data"
+- "What evidence would change my mind"
 
 ## Feynman's Wisdom
 

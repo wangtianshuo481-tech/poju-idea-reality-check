@@ -71,7 +71,7 @@ def verify(root):
             'catalog_phase_coverage_verified':True,'current_runtime_catalog_matches':True}
 
 def runtime_smoke(root):
-    runtime_path=root/'runtime/controller/scripts/poju_runtime.py'
+    runtime_path=root/'runtime/poju-breakthrough-controller/scripts/poju_runtime.py'
     spec=importlib.util.spec_from_file_location('poju_export_runtime',runtime_path)
     rt=importlib.util.module_from_spec(spec)
     sys.modules[spec.name]=rt
@@ -104,7 +104,7 @@ def local_tests(root):
         ('opportunity-signals',root/'methods/poju-track-opportunity-signals/scripts/test_signals.py'),
         ('service-cases',root/'methods/poju-resolve-service-cases/scripts/test_service_cases.py'),
         ('scenario-index',root/'methods/poju-operate-real-world-scenarios/scripts/test_lookup.py'),
-        ('expanded-catalogue',root/'runtime/controller/scripts/test_research_expansion_catalog.py'),
+        ('expanded-catalogue',root/'runtime/poju-breakthrough-controller/scripts/test_research_expansion_catalog.py'),
     ]
     qa=root/'qa'
     qa.mkdir(exist_ok=True)
