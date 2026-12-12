@@ -34,12 +34,12 @@ function result(){
  <h2>想要有人替你去查真的？</h2>
  <p>破局免费诊断：把想法、文件或网站交过来，我们去查外部证据和反面证据，告诉你能不能干、卡在哪一环。免费第一轮，名额有限。</p>
  <div class="row"><a class="btn" href="https://tally.so/r/e5646Q">交免费诊断</a></div>
- <div class="row"><button class="btn ghost" style="flex:1" id="copy">复制结果</button><button class="btn ghost" style="flex:1" id="again">重新测</button></div>
+ <div class="row"><button class="btn ghost" style="flex:1" id="copy">复制结果（含本页链接）</button><button class="btn ghost" style="flex:1" id="again">重新测</button></div>
  <p><a href="../">← 全部 70 个测试</a></p>`;
  window.scrollTo(0,0);
  document.getElementById('again').onclick=()=>{step=0;render()};
  document.getElementById('copy').onclick=async e=>{
-   const t=`【${T.title}】\n${b.title}\n${b.interpretation}\n下一步：${b.nextAction}\n要核实：${b.evidence}\n先停线：${b.stopWhen}\n（自测，不查外部事实，未经真人效果验证）`;
+   const t=`我做了一个免费自测：【${T.title}】\n按我自己的选择，分流到：${b.title}\n${b.interpretation}\n下一步只做这一件：${b.nextAction}\n要核实：${b.evidence}\n什么时候先停：${b.stopWhen}\n${location.href}\n（AI 生成的自测，不查外部事实，未经真人效果验证；这不是对任何人的结论，复制内容不含我填写的文字）`;
    try{await navigator.clipboard.writeText(t);e.target.textContent='已复制 ✓'}catch(_){e.target.textContent='复制失败，长按文字复制'}};
 }
 render();

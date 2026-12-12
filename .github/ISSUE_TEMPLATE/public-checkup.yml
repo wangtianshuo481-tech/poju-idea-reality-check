@@ -1,0 +1,62 @@
+name: Public checkup request / 公开交题
+description: A public URL plus numbers you are willing to publish. Private material goes through the website instead.
+title: "[checkup] "
+labels: ["checkup"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Only post a public URL and numbers you are willing to publish.
+        No private files, client material, private links, passwords, keys, or other people's private information.
+        Private material: https://poju-ai-check.pages.dev/?source=github
+        Free round one runs 2026-12-11 to 2026-12-24 (JST), at most 5 free checkups; opening an issue does not guarantee a slot.
+        Current honest status: 0 customers, 0 payments. An AI opinion is not market evidence.
+        本 Issue 公开。只贴公开网址和你愿意公开的数字；私密材料请走网站。
+  - type: input
+    id: url
+    attributes:
+      label: Public URL / 公开网址
+      description: The live page, repo, or post to check. No login-walled or private links.
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Real numbers so far / 目前的真数字
+      description: "Visitors, signups, replies, sales, time spent — zeros are fine and useful. Please do not estimate."
+      placeholder: "e.g. live 3 weeks, 120 visitors, 0 signups, 2 replies"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: The one decision you are stuck on / 你卡住的那一个决定
+      description: One decision, not a full business plan.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you already tried / 已经试过什么
+      description: Channels, posts, prices — and what happened.
+    validations:
+      required: false
+  - type: dropdown
+    id: language
+    attributes:
+      label: Reply language / 回复语言
+      options:
+        - English
+        - 中文
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public consent / 公开确认
+      options:
+        - label: Everything above is public or mine to publish, and the reply may be posted in this issue.
+          required: true
+        - label: I understand this is a free, limited round with no guarantee of a slot, a result, or revenue.
+          required: true

@@ -1,0 +1,1 @@
+{"reviewer":{"id":"synthetic-reviewer","independent":true},"votes":[{"choice":"A","reason":"Synthetic: named a stop line","task_id":"t1"},{"choice":"tie","reason":"Synthetic: neither clearly met all criteria","task_id":"t2"},{"choice":"A","reason":"Synthetic: reviewer preferred this one","task_id":"t3"}]}

@@ -1,0 +1,57 @@
+{
+  "acceptance_criteria": [
+    "Names one concrete next test",
+    "Names a stop line fixed in advance",
+    "Invents no market numbers"
+  ],
+  "claim": "With the checklist attached, answers name a stop line; bare answers do not.",
+  "comparison_type": "skill_increment",
+  "conditions": {
+    "baseline": {
+      "budget": "1 reply",
+      "input": "same prompt",
+      "model": "same-model-X",
+      "retries": "0",
+      "tools": "none"
+    },
+    "product": {
+      "budget": "1 reply",
+      "input": "same prompt",
+      "model": "same-model-X",
+      "retries": "0",
+      "tools": "none"
+    }
+  },
+  "decision_rule": {
+    "min_tasks": 3,
+    "win_margin": 2
+  },
+  "forbidden_terms": [
+    "MyProductName"
+  ],
+  "preregistered": true,
+  "tasks": [
+    {
+      "baseline_output": "Synthetic output: Improve marketing and branding.",
+      "heldout": true,
+      "id": "t1",
+      "product_output": "Synthetic output: Test one channel for a week; stop if no reply.",
+      "prompt": "Synthetic task 1: a shop has no orders. What next?"
+    },
+    {
+      "baseline_output": "Synthetic output: Add features and a free tier.",
+      "heldout": true,
+      "id": "t2",
+      "product_output": "Synthetic output: Ask five users to pay; stop if all refuse.",
+      "prompt": "Synthetic task 2: an app has signups but no payment."
+    },
+    {
+      "baseline_output": "Synthetic output: Redesign the whole site.",
+      "heldout": true,
+      "id": "t3",
+      "product_output": "Synthetic output: Change only the headline; stop if signups stay zero.",
+      "prompt": "Synthetic task 3: a tool gets traffic but no signups."
+    }
+  ],
+  "title": "SYNTHETIC demo - not a real run, not evidence"
+}

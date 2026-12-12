@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private material / 私密材料（走网站，不进公开 Issue）
+    url: https://poju-ai-check.pages.dev/?source=github
+    about: Ideas, files, or numbers you do not want public.

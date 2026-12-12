@@ -1,0 +1,17 @@
+name: Error or improvement / 错误或改进
+description: A broken link, a wrong number, an unclear step, or a suggested fix.
+title: "[fix] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and where / 哪里错了
+      description: File or page, what it says, and what is actually true. Links to sources help.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix (optional) / 建议怎么改（可选）
+    validations:
+      required: false

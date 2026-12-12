@@ -1,0 +1,49 @@
+{
+  "_note": "合成示例：项目名与小时数是演示输入，不是市场数字；项目甲陌生人信号2来自本项目台账锚点（交题2/交付2/¥0，自有记录不冒充外部证据，故external_evidence留空），其余 unknown 照实。",
+  "boundary": {
+    "available_hours": 6,
+    "hard_limits": [
+      "不借钱",
+      "不牺牲已定责任"
+    ]
+  },
+  "projects": [
+    {
+      "critical_unknown": "陌生人会不会持续来",
+      "external_evidence": [],
+      "name": "项目甲（免费逐案诊断）",
+      "next_test": {
+        "action": "只改一个变量再跑一轮分发",
+        "hours": 3,
+        "observable_signal": "新陌生人交题数",
+        "stop_line": "事前写明的曝光分母下双0则停该组合",
+        "stop_triggered": false
+      },
+      "outcome": "陌生人持续交题",
+      "preserve": [
+        "交付记录",
+        "可跑脚本"
+      ],
+      "stranger_signals": 2,
+      "sunk_cost": "已投入的搭建时间（不计）"
+    },
+    {
+      "critical_unknown": "有没有人要",
+      "external_evidence": [],
+      "name": "项目乙（未验证）",
+      "next_test": {
+        "action": "",
+        "hours": null,
+        "observable_signal": "",
+        "stop_line": "",
+        "stop_triggered": false
+      },
+      "outcome": "有人愿用",
+      "preserve": [
+        "规格卡"
+      ],
+      "stranger_signals": null,
+      "sunk_cost": "规格卡"
+    }
+  ]
+}
