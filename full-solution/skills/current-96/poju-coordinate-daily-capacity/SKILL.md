@@ -15,4 +15,4 @@ description: 在现实工作、学习、照护与必要生活责任间安排可�
 6. 暂停时保留成果并停止相应触发；回来只接本次需要。时点/责任变化只重算受影响块，不让中断变成补做债务。
 7. 现金安排如需Actual Budget，使用正式Node客户端及真实预算版本；它不是任意HTTP预算接口。签约、应收、到账、费用与可用余额分开，不推断投资或法律结果。
 
-读 [日程、照护与现金操作](references/operation.md) 与 [来源](references/sources.json)。参考时间程序可算候选空档并生成ICS草案，不能证明日历已写或他人已认领。公开代码参照含 [Actual许可](references/upstream/actualbudget/LICENSE.txt) 与 [API入口](references/upstream/actualbudget/packages/api/index.ts)，不含完整依赖或用户财务数据。
+读 [日程、照护与现金操作](references/operation.md) 与 [来源](references/sources.json)。参考时间程序可算候选空档并生成ICS草案，不能证明日历已写或他人已认领。公开代码参照含 [Actual许可](https://github.com/actualbudget/actual/blob/master/LICENSE.txt) 与 [API入口](https://github.com/actualbudget/actual/blob/master/packages/api/index.ts)，不含完整依赖或用户财务数据。

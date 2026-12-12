@@ -63,7 +63,7 @@ class EvidenceSnapshots(unittest.TestCase):
 
     def test_missing_body_version_is_not_filled_from_current_document(self):
         self.doc();r=search_evidence(self.db,'Eligibility',self.scope,'empirical_support')
-        self.db.execute("UPDATE turn_receipts SET document_versions='{}' WHERE receipt_id=?",(r['receipt_id'],))
+        self.db.execute("UPDATE turn_receipts SET document_versions='{}' WHERE receipt_id=",(r['receipt_id'],))
         self.assertFalse(validate_model_proposal(self.db,self.scope,self.proposal(r['receipt_id']))['valid_structure'])
 
 
