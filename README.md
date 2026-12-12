@@ -6,6 +6,14 @@ Poju is a personal project. This free package helps you turn what you already ha
 
 Repository: `poju-idea-reality-check` · [中文说明](README.zh-CN.md)
 
+## Quick entry
+
+- **Bring an idea, files, or a website:** https://poju-ai-check.pages.dev/?source=github — free round one, 2026-12-11 to 2026-12-24 (JST), at most 5 free checkups; nothing can be bought yet.
+- **70 free self-tests (Chinese):** https://poju-ai-check.pages.dev/tests70/ — AI-generated, not verified with real users, and they do not check external facts; answers stay local.
+- **See the work first:** [two real requests, two same-round deliveries](examples/two-real-deliveries.md) — anonymous public-thread cases with the honest denominator; they do not count as customers or payments.
+- **Install the Skill:** use the Claude Code commands below, or see the free [Poju Light listing on Agensi](https://www.agensi.io/skills/poju-light). A directory listing is not market validation; submissions without a public page are not listed here as live.
+- **Public question:** [Issue #1](https://github.com/wangtianshuo481-tech/poju-idea-reality-check/issues/1) — only numbers you are willing to make public; never private files or credentials.
+
 ## Install in Claude Code
 
 This repository is also a Claude Code plugin marketplace. In your shell:

@@ -6,6 +6,14 @@
 
 仓库：`poju-idea-reality-check` · [English](README.md)
 
+## 快速入口
+
+- **交想法、文件或网站：**https://poju-ai-check.pages.dev/?source=github ——免费第一轮 2026-12-11 至 12-24（JST），最多 5 份免费体检，现在不能购买。
+- **70 个免费自测：**https://poju-ai-check.pages.dev/tests70/ ——AI 生成、未经真人效果验证、不查外部事实；答案只在本地。
+- **先看成品：**[两次真交题，两次当轮交付](examples/two-real-deliveries.zh-CN.md)——公开帖匿名案例并写清诚实分母；这两单不计作客户或付款。
+- **安装 Skill：**用下面的 Claude Code 命令，或看 Agensi 上的免费 [Poju Light 上架页](https://www.agensi.io/skills/poju-light)。目录上架不算市场验证；还没有公开页面的投稿，不在这里写成已上线。
+- **公开交题：**[Issue #1](https://github.com/wangtianshuo481-tech/poju-idea-reality-check/issues/1)——只写你愿意公开的数字，绝不要提交私人文件或凭据。
+
 ## 在 Claude Code 里安装
 
 本仓库也是一个 Claude Code 插件市场。在终端运行：
