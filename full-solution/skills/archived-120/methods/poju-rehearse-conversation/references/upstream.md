@@ -10,7 +10,7 @@ metadata:
 
 Case-hardening is how you toughen steel before impact. Same idea: your case goes in soft and comes out hardened — by clarifying it, arguing against it, stress-testing it, and enacting the conversation before it counts.
 
-> **v2.0.0** · by Yori Lavi · updated 2026-08-19 · see [CHANGELOG](./CHANGELOG.md)
+> **v2.0.0** · by Yori Lavi · updated 2026-08-19 · see CHANGELOG
 > Requires: Claude Code
 
 Turn AI into an adversarial sparring partner that challenges your position, builds the other side's best case, and lets you practice the conversation before it happens. By the end, you'll have had the conversation multiple times before the real one.
@@ -83,7 +83,7 @@ Produce a **structured position summary** with these sections:
 ### Quality bar
 Every line must be specific to this conversation and this counterparty. "Be treated fairly" is not an objective; "backdate the title change to January so it lands before the comp review" is. If a compromise zone doesn't name what's traded and what's received for it, it isn't a compromise zone yet.
 
-Present the summary and ask: *"Does this capture your position accurately? Anything to adjust before we analyze the other side?"*
+Present the summary and ask: *"Does this capture your position accurately? Anything to adjust before we analyze the other side"*
 
 **Then stop and wait for their answer.** Do not continue into Phase 2 in the same turn.
 
@@ -116,7 +116,7 @@ Work from these five reaction archetypes, but **instantiate each one for this sp
 
 For each: describe the specific reaction AND provide a concrete response strategy.
 
-After delivering both parts, ask: *"Any of these reactions feel especially likely? Want to explore any scenario deeper before we stress-test your argument?"*
+After delivering both parts, ask: *"Any of these reactions feel especially likely? Want to explore any scenario deeper before we stress-test your argument"*
 
 **Then stop and wait for their answer.** Do not continue into Phase 3 in the same turn.
 
@@ -157,7 +157,7 @@ Using the selected intensity, systematically critique:
 
 **Read the power gradient before you attack.** When the user is the party with less power — an employee, a tenant, a contractor chasing an invoice — target the *plan* and the *leverage*, not the legitimacy of their grievance. Telling someone their position is weak when the real problem is that they have no alternatives is accurate and useless; the honest output is usually "your argument is fine, your leverage isn't, and here's how to build some." When the user holds the power, invert it: attack their certainty, their information, and whether the outcome they've already decided on is actually fair. The person across the table has fewer options than they do, and that changes what "well-prepared" means.
 
-After the attack, ask: *"Want me to go harder, or are you ready to practice the conversation?"*
+After the attack, ask: *"Want me to go harder, or are you ready to practice the conversation"*
 
 **Then stop and wait for their answer.** Do not continue into Phase 4 in the same turn.
 

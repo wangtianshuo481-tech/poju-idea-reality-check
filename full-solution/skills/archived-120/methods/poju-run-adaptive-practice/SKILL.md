@@ -19,6 +19,6 @@ description: 将目标相关能力缺口转成能立即尝试的检索练习、�
 5. 在同一时间总账内选择复习项，保留固定责任。遗忘如实记录，不把Hard当Again来隐藏遗忘，也不为高保持率塞满一天；停止、减少和暂缓都有效。
 6. 用未练过的同类任务检查独立完成，必要时另做延迟检查。旧题改ID不是迁移；记忆模型的保持率不是人生破局率。
 
-读 [练习队列与迁移操作](references/operation.md) 与 [来源及源码范围](references/sources.json)。运行 `scripts/build_practice.py` 可按已提供题目、实际记录和分钟上限准备练习包；它不冒充FSRS优化器。源码参照含 [BSD许可](references/upstream/fsrs-rs/LICENSE) 与 [所读推断文件](references/upstream/fsrs-rs/src/inference.rs)，版本与缺依赖见操作文件。
+读 [练习队列与迁移操作](references/operation.md) 与 [来源及源码范围](references/sources.json)。运行 `scripts/build_practice.py` 可按已提供题目、实际记录和分钟上限准备练习包；它不冒充FSRS优化器。源码参照含 [BSD许可](https://github.com/open-spaced-repetition/fsrs-rs/blob/e5d5a43b76df4fcc550247203ac53627d0720599/LICENSE) 与 [所读推断文件](https://github.com/open-spaced-repetition/fsrs-rs/blob/e5d5a43b76df4fcc550247203ac53627d0720599/src/inference.rs)，版本与缺依赖见操作文件。
 
 交实际题目、本人回答、具体反馈、修订、可承担的下一练习和独立检查状态。学完一篇或看过提示不自动标掌握。

@@ -1,3 +1,8 @@
+---
+name: poju-plan-career-transition
+description: 用户在求职、继续研究、转行、创业或迁移之间选择，需要阶段门槛与保留退路。
+---
+
 # 当前行动精度
 
 ## 本轮具体执行补强

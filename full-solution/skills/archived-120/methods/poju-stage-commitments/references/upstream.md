@@ -298,12 +298,12 @@ Average: [X]
 
 ## Key Questions
 
-- "How hard would it be to undo this?"
-- "Are we treating this like a one-way door when it's actually two-way?"
-- "Can we pilot this to make it more reversible?"
-- "What's the cost of being wrong vs. the cost of delay?"
-- "Who else would be affected if we reverse?"
-- "Is this actually irreversible, or does it just feel that way?"
+- "How hard would it be to undo this"
+- "Are we treating this like a one-way door when it's actually two-way"
+- "Can we pilot this to make it more reversible"
+- "What's the cost of being wrong vs. the cost of delay"
+- "Who else would be affected if we reverse"
+- "Is this actually irreversible, or does it just feel that way"
 
 ## Bezos' Wisdom
 

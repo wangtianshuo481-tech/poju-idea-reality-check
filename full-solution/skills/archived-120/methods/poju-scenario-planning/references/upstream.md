@@ -16,11 +16,11 @@ Scenario planning builds a small set of divergent but **equally plausible** stor
 
 Invoke when:
 
-- A decision depends on how the environment evolves over 3–10 years and at least two material uncertainties could swing either way — "how will enterprise AI procurement look in 2030?", "plausible futures for grid storage".
+- A decision depends on how the environment evolves over 3–10 years and at least two material uncertainties could swing either way — "how will enterprise AI procurement look in 2030", "plausible futures for grid storage".
 
 Do NOT invoke when:
 
-- The question is "when will X happen?", has one uncertainty, or a horizon under 12 months — one dated prediction is `foresight`; a trend's rate and curvature is `trend-analysis`.
+- The question is "when will X happen", has one uncertainty, or a horizon under 12 months — one dated prediction is `foresight`; a trend's rate and curvature is `trend-analysis`.
 - The question is about the present — `five-forces-analysis` (industry structure) or `position-competitor` (market map).
 - A probability on a specific variable is needed — `bayesian-update` or `delphi-method` estimate it; scenarios do not.
 - Only the macro-factor inventory is wanted — `steep-pestle-analysis` produces it and feeds step 2.
@@ -30,7 +30,7 @@ Do NOT invoke when:
 
 ### 1 — Frame the focal question and horizon
 
-Name the decision the scenarios must inform, the decision-maker and the horizon (3–10 years). "Commit €40 M to an in-house claims platform over 2027–2030?" is a focal question; "the future of AI" is not. A scenario set with no decision behind it is entertainment.
+Name the decision the scenarios must inform, the decision-maker and the horizon (3–10 years). "Commit €40 M to an in-house claims platform over 2027–2030" is a focal question; "the future of AI" is not. A scenario set with no decision behind it is entertainment.
 
 ### 2 — Identify the driving forces
 

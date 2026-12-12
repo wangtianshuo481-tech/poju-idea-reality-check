@@ -35,7 +35,7 @@
     },
     {
       "suite": "expanded-catalogue",
-      "script": "runtime/controller/scripts/test_research_expansion_catalog.py",
+      "script": "runtime/poju-breakthrough-controller/scripts/test_research_expansion_catalog.py",
       "returncode": 0,
       "passed": true
     }
