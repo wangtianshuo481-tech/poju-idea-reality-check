@@ -62,7 +62,7 @@
 
 ## 70 个免费自测和 Skill 全目录
 
-- [tests70/](tests70/)：10 个方向 70 个免费自测（静态源码；答案只在本地、不上传；自测不查外部事实、未经真人效果验证，尚未部署成可玩网站）。
+- [70 个免费自测（可玩版）](https://poju-ai-check.pages.dev/tests70/)：10 个方向 70 个中文免费静态自测，AI 生成、未经真人效果验证；自测不查外部事实，结果只来自你自己的选择。静态源码：[tests70/](tests70/)（答案只在本地、不上传）。
 - [SKILLS_INDEX.md](SKILLS_INDEX.md)：免费 Skill 全目录（220 条：主入口 + 现行 96 + 存档 120 + 内部 3；除主入口外未逐个实测）。
 - [skills/single-question-evidence-check/](skills/single-question-evidence-check/)：单题证据核查小工具（离线、只用 Python 标准库；不联网、不编数字；目前零外部使用者）。
 
@@ -75,7 +75,7 @@
 - `calibration/`：公开登记表格式，样本 0
 - `datasets/`：51 个冷启动案例，含前置资产、证据等级和来源
 - [SKILLS_INDEX.md](SKILLS_INDEX.md)：免费 Skill 全目录（220 条：主入口 + 现行 96 + 存档 120 + 内部 3；除主入口外未逐个实测）
-- [tests70/](tests70/)：70 个免费自测（静态源码；答案不上传；尚未部署成可玩网站）
+- [tests70/](tests70/)：70 个免费自测（静态源码；答案不上传；可玩版 https://poju-ai-check.pages.dev/tests70/ ，AI 生成未验证、不查外部事实）
 - [skills/single-question-evidence-check/](skills/single-question-evidence-check/)：单题证据核查小工具（目前零外部使用者）
 
 ## 许可证和品牌
