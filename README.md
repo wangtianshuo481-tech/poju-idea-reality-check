@@ -89,7 +89,7 @@ Do not post private files or credentials in a public issue; see [CONTRIBUTING.md
 
 ## 70 free self-tests and the full Skill index
 
-- [tests70/](tests70/) — 70 free self-tests across 10 directions (static source; answers stay local and are not uploaded; self-tests do not check external facts, have not been verified with real users, and are not yet deployed as a playable site).
+- [Play the 70 free self-tests (Chinese)](https://poju-ai-check.pages.dev/tests70/) — 70 free static self-tests across 10 directions, AI-generated and not verified with real users; self-tests do not check external facts, and results come only from your own choices. Static source: [tests70/](tests70/) (answers stay local and are not uploaded).
 - [SKILLS_INDEX.md](SKILLS_INDEX.md) — full free Skill index (220 entries: main entry + current 96 + archived 120 + internal 3; except the main entry, not individually verified).
 - [skills/single-question-evidence-check/](skills/single-question-evidence-check/) — a small offline checker for one specific claim (Python standard library only; it does not browse or invent numbers; zero external users so far).
 
@@ -102,7 +102,7 @@ Do not post private files or credentials in a public issue; see [CONTRIBUTING.md
 - `calibration/` — public ledger format, sample size 0
 - `datasets/` — 51 cold-start cases with prerequisites, evidence grades, and sources
 - [SKILLS_INDEX.md](SKILLS_INDEX.md) — full free Skill index (220 entries: main entry + current 96 + archived 120 + internal 3; except the main entry, not individually verified)
-- [tests70/](tests70/) — 70 free self-tests (static source; answers not uploaded; not yet deployed as a playable site)
+- [tests70/](tests70/) — 70 free self-tests (static source; answers not uploaded; playable in Chinese at https://poju-ai-check.pages.dev/tests70/ — AI-generated, unverified, does not check external facts)
 - [skills/single-question-evidence-check/](skills/single-question-evidence-check/) — offline single-question evidence checker (zero external users so far)
 
 ## License and brand
