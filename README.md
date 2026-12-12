@@ -87,6 +87,12 @@ Free round one runs 2026-12-11 to 2026-12-24 (JST): at most 5 free checkups, 0 c
 
 Do not post private files or credentials in a public issue; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 70 free self-tests and the full Skill index
+
+- [tests70/](tests70/) — 70 free self-tests across 10 directions (static source; answers stay local and are not uploaded; self-tests do not check external facts, have not been verified with real users, and are not yet deployed as a playable site).
+- [SKILLS_INDEX.md](SKILLS_INDEX.md) — full free Skill index (220 entries: main entry + current 96 + archived 120 + internal 3; except the main entry, not individually verified).
+- [skills/single-question-evidence-check/](skills/single-question-evidence-check/) — a small offline checker for one specific claim (Python standard library only; it does not browse or invent numbers; zero external users so far).
+
 ## Repository map
 
 - `checklists/` — one-page pre-build checklist
@@ -95,6 +101,9 @@ Do not post private files or credentials in a public issue; see [CONTRIBUTING.md
 - `examples/` — self-case
 - `calibration/` — public ledger format, sample size 0
 - `datasets/` — 51 cold-start cases with prerequisites, evidence grades, and sources
+- [SKILLS_INDEX.md](SKILLS_INDEX.md) — full free Skill index (220 entries: main entry + current 96 + archived 120 + internal 3; except the main entry, not individually verified)
+- [tests70/](tests70/) — 70 free self-tests (static source; answers not uploaded; not yet deployed as a playable site)
+- [skills/single-question-evidence-check/](skills/single-question-evidence-check/) — offline single-question evidence checker (zero external users so far)
 
 ## License and brand
 

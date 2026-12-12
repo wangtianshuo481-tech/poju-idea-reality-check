@@ -60,6 +60,12 @@
 
 不要在公开 Issue 里提交私人文件或凭据；见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
+## 70 个免费自测和 Skill 全目录
+
+- [tests70/](tests70/)：10 个方向 70 个免费自测（静态源码；答案只在本地、不上传；自测不查外部事实、未经真人效果验证，尚未部署成可玩网站）。
+- [SKILLS_INDEX.md](SKILLS_INDEX.md)：免费 Skill 全目录（220 条：主入口 + 现行 96 + 存档 120 + 内部 3；除主入口外未逐个实测）。
+- [skills/single-question-evidence-check/](skills/single-question-evidence-check/)：单题证据核查小工具（离线、只用 Python 标准库；不联网、不编数字；目前零外部使用者）。
+
 ## 目录
 
 - `checklists/`：一页“先别开发”检查清单
@@ -68,6 +74,9 @@
 - `examples/`：自判案例
 - `calibration/`：公开登记表格式，样本 0
 - `datasets/`：51 个冷启动案例，含前置资产、证据等级和来源
+- [SKILLS_INDEX.md](SKILLS_INDEX.md)：免费 Skill 全目录（220 条：主入口 + 现行 96 + 存档 120 + 内部 3；除主入口外未逐个实测）
+- [tests70/](tests70/)：70 个免费自测（静态源码；答案不上传；尚未部署成可玩网站）
+- [skills/single-question-evidence-check/](skills/single-question-evidence-check/)：单题证据核查小工具（目前零外部使用者）
 
 ## 许可证和品牌
 

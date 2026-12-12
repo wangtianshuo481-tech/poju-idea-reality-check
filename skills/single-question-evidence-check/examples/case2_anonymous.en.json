@@ -1,0 +1,39 @@
+{
+  "question": "Among top planner categories, which type to test first?",
+  "claim": "Test first a weekly meal planner that generates a week of meals plus a shopping list from household size and dietary restrictions, rather than a generic digital planner static pack",
+  "evidence": [
+    {
+      "source": "Etsy public pages (2026-12-12 delivery record)",
+      "finding": "A digital planner that day had a $0.92 promotional price and the page showed 9.8k ratings; there was also a $0.91 pack with 705 hyperlinked pages + 6 notebooks; generic static packs are in a price war",
+      "stance": "supports",
+      "tier": "primary",
+      "limitation": "That day's promotional prices will change; 9.8k ratings may be a shop-level signal and are not treated as per-item sales; public-page observation is not a category census",
+      "url": ""
+    },
+    {
+      "source": "Etsy public pages and the 2026-12-12 delivery record",
+      "finding": "Blank weekly meal planner grids have free versions; the testable difference is only in generating a week of meals + a shopping list from household size and dietary restrictions, not in the blank template itself",
+      "stance": "supports",
+      "tier": "secondary",
+      "limitation": "This is a category observation plus a hypothesis still to test; it does not prove anyone will pay for a generated version",
+      "url": ""
+    },
+    {
+      "source": "Scope of the 2026-12-12 public-page check",
+      "finding": "Search volume, category listing count, and true per-item sales are all unknown; ratings are not treated as sales",
+      "stance": "unknown",
+      "tier": "secondary",
+      "limitation": "Key demand volume and true transactions could not be found, so the current material cannot settle whether demand is strong or weak",
+      "url": ""
+    }
+  ],
+  "user_numbers": {
+    "designs_per_week": "5,000+ (publicly self-reported by the other party, not independently verified)",
+    "top10_planners": "8/10 (publicly self-reported by the other party, not independently verified)",
+    "traffic_chatgpt": "80% (publicly self-reported by the other party, not independently verified)",
+    "traffic_google": "10% (publicly self-reported by the other party, not independently verified)",
+    "types": "257 (publicly self-reported by the other party, not independently verified)"
+  },
+  "next_test": "Original delivery suggestion: put the same real, deliverable paid-pack entry point on two result pages and compare clicks and real checkouts per 100 completed designs; this round was not sent out, and whether the other party acted on it was not re-checked",
+  "stop_line": "To fill in (the original delivery record set no quantitative stop line; not backfilled by invention); as of a re-check at 2026-12-12 05:14 JST there was still no response, and the current state after that is unknown — this proves only that delivery was completed, not adoption"
+}
