@@ -124,7 +124,11 @@ The tests are AI-generated, not verified with real users, and do not check exter
 - `checklists/` — one-page pre-build checklist
 - `templates/` — idea, files, website, and stop-line templates
 - `skills/poju-light/` — light AI skill
-- `examples/` — self-case
+- `examples/` — self-case and two anonymous public-thread deliveries (not customer cases)
+- [diy-prompt/](diy-prompt/) — copy the full DIY prompt, then see the same question checked against public APIs
+- [skills-packs/](skills-packs/) — index of 4 free, offline Skill packs (each pack states its own limits; zero external users so far)
+- [plugins/poju/](plugins/poju/) — Claude Code plugin (marketplace manifest in `.claude-plugin/`)
+- [full-solution/](full-solution/) — public full solution; see its README for what is included, its limits, and what was excluded
 - `calibration/` — public ledger format, sample size 0
 - `datasets/` — 51 cold-start cases with prerequisites, evidence grades, and sources
 - [SKILLS_INDEX.md](SKILLS_INDEX.md) — full free Skill index (220 entries: main entry + current 96 + archived 120 + internal 3; except the main entry, not individually verified)

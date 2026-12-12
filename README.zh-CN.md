@@ -6,6 +6,31 @@
 
 仓库：`poju-idea-reality-check` · [English](README.md)
 
+## 在 Claude Code 里安装
+
+本仓库也是一个 Claude Code 插件市场。在终端运行：
+
+```bash
+claude plugin marketplace add wangtianshuo481-tech/poju-idea-reality-check
+claude plugin install poju@poju-idea-reality-check
+```
+
+然后启动 Claude Code，运行：
+
+```text
+/poju:poju-light
+```
+
+交想法、文件或网站都可以。这个 Skill 会分清事实与猜测、找出最危险假设，并写出一轮真实测试草案（过关、调整与停止线）。它不给想法打分，不做完整市场调研，也不替你执行测试。
+
+不安装、只用本地副本试一次：
+
+```bash
+claude --plugin-dir ./plugins/poju
+```
+
+也可以不用插件、只用独立 Skill：把 `skills/poju-light/` 复制到 `~/.claude/skills/`。
+
 ## 你有什么，就交什么
 
 不用把所有东西硬压成一句话。
@@ -45,6 +70,8 @@
 ## 破局判自己
 
 [“破局判自己”案例](examples/poju-itself-draft.zh-CN.md)写了方法、哪些事还没被证明。它不是客户案例。
+
+[两次真交题，两次当轮交付](examples/two-real-deliveries.zh-CN.md)——2026-12-12 公开帖里的匿名案例，诚实分母一并写清（[English](examples/two-real-deliveries.md)）。这两单不计作客户或付款。
 
 ## 照实说
 
@@ -97,7 +124,11 @@ AI 生成、未经真人效果验证；自测不查外部事实，答案只在�
 - `checklists/`：一页“先别开发”检查清单
 - `templates/`：想法、文件、网站和停止线模板
 - `skills/poju-light/`：轻量 AI Skill
-- `examples/`：自判案例
+- `examples/`：自判案例和两次匿名公开帖交付（不是客户案例）
+- [diy-prompt/](diy-prompt/)：复制 DIY Prompt 全文，再看同一道题真查公开接口的结果
+- [skills-packs/](skills-packs/)：4 个免费、离线 Skill 包入口（每包局限以包内说明为准，目前零外部使用者）
+- [plugins/poju/](plugins/poju/)：Claude Code 插件（市场清单在 `.claude-plugin/`）
+- [full-solution/](full-solution/)：完整方案公开版；包含什么、局限和排除了什么，见其 README
 - `calibration/`：公开登记表格式，样本 0
 - `datasets/`：51 个冷启动案例，含前置资产、证据等级和来源
 - [SKILLS_INDEX.md](SKILLS_INDEX.md)：免费 Skill 全目录（220 条：主入口 + 现行 96 + 存档 120 + 内部 3；除主入口外未逐个实测）
@@ -106,4 +137,4 @@ AI 生成、未经真人效果验证；自测不查外部事实，答案只在�
 
 ## 许可证和品牌
 
-本仓库文件按 [MIT 许可证](LICENSE) 提供。MIT 只覆盖本仓，不授予“破局 / Poju”名称或 logo 的使用权；见[品牌保留说明](BRAND.md)。核心系统和客户材料不在本仓。
+本仓库文件按 [MIT 许可证](LICENSE) 提供。MIT 只覆盖本仓，不授予“破局 / Poju”名称或 logo 的使用权；见[品牌保留说明](BRAND.md)。完整方案公开版在 `full-solution/`；凭据和私人材料不在本仓。
