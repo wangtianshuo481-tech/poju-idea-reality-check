@@ -13,7 +13,7 @@
 | `catalog/phases.json` | 当前 119 项的阶段归属 | 调度与按需检索 |
 | `catalog/scene-execution-release.json` | 第一轮场景执行增强的版本记录 | 117 项时的历史增量，不覆盖当前 119 项目录 |
 | `catalog/research-expansion-release.json` | 后续 2 项新方法、30 项增强、显式意图路由 | 当前增量关系；旧方法增强已经进入当前完整正文／资源 |
-| `runtime/controller/` | 当前总控的完整参考程序、当前资源及原测试文件 | 保持它自己的 `scripts/../references` 相对结构；本地主机示例，不是 Web 应用后端 |
+| `runtime/poju-breakthrough-controller/` | 当前总控的完整参考程序、当前资源及原测试文件 | 保持它自己的 `scripts/../references` 相对结构；本地主机示例，不是 Web 应用后端 |
 | `export_report.json` | 每个导出负载文件的路径、字节数、SHA-256 | 对应 1,392 个内容负载文件，检查没有截断或漏文件 |
 | `verify_corpus.py` | 可随文件夹移动运行的完整性和加载校验 | 核验完整目录、119 项加载、阶段归属与显式路由边界 |
 | `portable_verification.json`、`qa/*.log` | 本次在导出目录中实际运行的便携验证记录 | 本地验证证据；不表示主产品已部署或外部服务已连接 |
@@ -24,14 +24,14 @@
 - 保留全部原文。没有将旧独立入口中的正文替换进来，也没有用摘要代替当前规范正文。登记中 `independent_copy`、`entry_mode` 等字段是原始元数据，不是本次重新安装或确认 119 个独立入口的声明。
 - 主文仍名为 `SKILL.md`，使文中的 `references/...`、`scripts/...` 等链接继续相对当前方法目录解析。这里只是开发内容的文件名，不意味着本次已经安装到 Claude 或本产品中。
 - 一些资源是明确保留的历史快照、早期正文、上游原稿或嵌套的控制器材料。这些均原样保留，供理解来源和迁移。**内容选择以本目录根层 `catalog/modules.json`、`registry.json`、当前 release 为准。不得从嵌套快照重新生成当前目录，也不得让旧快照覆盖当前主文。**
-- `runtime/controller/references/modules.json` 与 `catalog/modules.json` 是同一份当前内容的逐字节副本；前者为原参考程序保持相对路径。二者是同一版本的两个存放位置，不是两套方法。
+- `runtime/poju-breakthrough-controller/references/modules.json` 与 `catalog/modules.json` 是同一份当前内容的逐字节副本；前者为原参考程序保持相对路径。二者是同一版本的两个存放位置，不是两套方法。
 - 资源保留已有上游 URL、许可证、作者与限制说明。第三方公开原稿仍属于其原作者；把它放进开发资料不等于获得新的许可、专利实施许可或该产品的私有技术。
 
 ## 本地可运行范围
 
 | 模块 | 已有内容／程序 | 能验证什么 | 仍需主产品实现什么 |
 |---|---|---|---|
-| 总控与规范内容加载 | `runtime/controller/scripts/poju_runtime.py` | 明确租户／事项／分身范围、状态版本、按需主文加载、资源校验、显式意图路由、证据读用约定 | 真实模型适配、当前用户身份、Web UI、服务进程、主产品状态连接、生产调度策略 |
+| 总控与规范内容加载 | `runtime/poju-breakthrough-controller/scripts/poju_runtime.py` | 明确租户／事项／分身范围、状态版本、按需主文加载、资源校验、显式意图路由、证据读用约定 | 真实模型适配、当前用户身份、Web UI、服务进程、主产品状态连接、生产调度策略 |
 | 场景索引 | `methods/poju-operate-real-world-scenarios/scripts/lookup.py` | 原 108 项场景索引与两轮设计材料、来源角色、缺口、36 项操作约定的本地查找 | 根据当前处境选择场景、实际业务连接器、持续结果更新 |
 | 机会信号 | `methods/poju-track-opportunity-signals/scripts/signals.py` | 已提供观察记录的身份、版本、重复、期限、资格未知、承受能力筛选 | 真实搜索／授权数据采集、通知投递、申请提交、资格机构核定 |
 | 服务个案 | `methods/poju-resolve-service-cases/scripts/service_cases.py` | 个案材料、版本、观察、重复与失序、退款／改期／取消等结果状态和转人工材料 | 服务商真实鉴权／签名、提交渠道、对账读取、真实退款到账与实际服务完成 |
@@ -60,7 +60,7 @@ Windows 可使用 `python` 替代 `python3`。脚本根据自身路径找内容�
 
 ## 原测试如何使用
 
-`runtime/controller/scripts/` 原样保留历史和当前测试。其中某些测试专门核对原个人入口或旧目录身份，移到 Claude 工程后不能照搬其“本机已安装入口”的断言。本次便携验证运行的是与本导出结构相符的测试，原测试未被修改为假通过。
+`runtime/poju-breakthrough-controller/scripts/` 原样保留历史和当前测试。其中某些测试专门核对原个人入口或旧目录身份，移到 Claude 工程后不能照搬其“本机已安装入口”的断言。本次便携验证运行的是与本导出结构相符的测试，原测试未被修改为假通过。
 
 不要运行 `sync_*` 或带 `--write` 的维护脚本去反向重建当前资料；它们作为历史维护实现保留，不是本次安装步骤。不要把此方法文件夹覆盖当前应用源码、用户数据库或正在使用的设置。应先检查 Claude 当前代码和数据，再按接口逐项迁移、验证与接入。
 
