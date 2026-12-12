@@ -6,6 +6,31 @@ Poju is a personal project. This free package helps you turn what you already ha
 
 Repository: `poju-idea-reality-check` · [中文说明](README.zh-CN.md)
 
+## Install in Claude Code
+
+This repository is also a Claude Code plugin marketplace. In your shell:
+
+```bash
+claude plugin marketplace add wangtianshuo481-tech/poju-idea-reality-check
+claude plugin install poju@poju-idea-reality-check
+```
+
+Then start Claude Code and run:
+
+```text
+/poju:poju-light
+```
+
+Bring an idea, files, or a website. The skill organizes facts versus guesses, names the riskiest assumption, and drafts one real-world test with pass, change, and stop lines. It does not score ideas, do complete market research, or execute the test for you.
+
+To try a local checkout for one session without installing:
+
+```bash
+claude --plugin-dir ./plugins/poju
+```
+
+Or use the standalone skill without the plugin: copy `skills/poju-light/` into `~/.claude/skills/`.
+
 ## Start with what you have
 
 You do not need to squeeze everything into one sentence.
@@ -46,6 +71,8 @@ The free package helps you ask the right question. It does not pretend that an A
 
 The [case about Poju itself](examples/poju-itself-draft.md) shows the method and what remains unproven. It is not a customer case.
 
+[Two real requests, two same-round deliveries](examples/two-real-deliveries.md) — anonymous public-thread cases from 2026-12-12, honest denominator included ([中文](examples/two-real-deliveries.zh-CN.md)).
+
 ## Honest status
 
 > Status as of 2026-12-11: 0 customers, 0 payments, 0 public calibration cases. We publish the method, our self-verdict, and the empty ledger first; verdicts entered there are locked before testing, and misses stay.
@@ -71,4 +98,4 @@ Do not post private files or credentials in a public issue; see [CONTRIBUTING.md
 
 ## License and brand
 
-The files in this repository are under the [MIT License](LICENSE). MIT covers only this repository and does not grant rights to the “破局 / Poju” name or logo; see the [brand notice](BRAND.md). The core system and client material are not in this repository.
+The files in this repository are under the [MIT License](LICENSE). MIT covers only this repository and does not grant rights to the “破局 / Poju” name or logo; see the [brand notice](BRAND.md). The full public solution is in `full-solution/`; credentials and private material are not in this repository.

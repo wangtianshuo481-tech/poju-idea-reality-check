@@ -1,0 +1,14 @@
+{
+  "name": "poju-idea-reality-check",
+  "description": "Poju free idea reality check plugin",
+  "owner": {
+    "name": "zaoan"
+  },
+  "plugins": [
+    {
+      "name": "poju",
+      "source": "./plugins/poju",
+      "description": "Organize an idea, files, or website into facts vs guesses, the riskiest assumption, and one real-world test draft with pass and stop lines."
+    }
+  ]
+}
