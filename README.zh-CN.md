@@ -66,6 +66,32 @@
 - [SKILLS_INDEX.md](SKILLS_INDEX.md)：免费 Skill 全目录（220 条：主入口 + 现行 96 + 存档 120 + 内部 3；除主入口外未逐个实测）。
 - [skills/single-question-evidence-check/](skills/single-question-evidence-check/)：单题证据核查小工具（离线、只用 Python 标准库；不联网、不编数字；目前零外部使用者）。
 
+### 先做核心 15 个自测
+
+AI 生成、未经真人效果验证；自测不查外部事实，答案只在本地、不上传。全部 70 个：https://poju-ai-check.pages.dev/tests70/
+
+- [D22 产品做好了，为什么没人开始试？](https://poju-ai-check.pages.dev/tests70/d22/)
+- [D23 有人来问，却为什么没有人付款？](https://poju-ai-check.pages.dev/tests70/d23/)
+- [D25 用户问：为什么不用GPT？你能展示什么？](https://poju-ai-check.pages.dev/tests70/d25/)
+- [F36 知道该做什么，却总是开始不了？](https://poju-ai-check.pages.dev/tests70/f36/)
+- [F42 这条路还值得继续吗？怎样保住已有成果？](https://poju-ai-check.pages.dev/tests70/f42/)
+- [A04 投了很多简历，卡点到底在哪里？](https://poju-ai-check.pages.dev/tests70/a04/)
+- [A01 这份工作，我该留、谈，还是走？](https://poju-ai-check.pages.dev/tests70/a01/)
+- [B13 离开AI提示，你还能做出来吗？](https://poju-ai-check.pages.dev/tests70/b13/)
+- [B08 课程看懂了，为什么一做就不会？](https://poju-ai-check.pages.dev/tests70/b08/)
+- [C15 研究做了很久，为什么没有可交付进展？](https://poju-ai-check.pages.dev/tests70/c15/)
+- [E29 老板说的“做好”，到底指什么？](https://poju-ai-check.pages.dev/tests70/e29/)
+- [G46 对方说有兴趣，怎样推进到一次真实合作？](https://poju-ai-check.pages.dev/tests70/g46/)
+- [H52 消息发了没回复，下一步怎么判断？](https://poju-ai-check.pages.dev/tests70/h52/)
+- [I57 几个方向都想做，现在先推进哪一个？](https://poju-ai-check.pages.dev/tests70/i57/)
+- [J68 Skill越装越多，当前到底该调用哪几个？](https://poju-ai-check.pages.dev/tests70/j68/)
+
+### 可跑的 Skill 包、公开交题和视频
+
+- [skills-packs/](skills-packs/)：本仓已有 4 个免费、离线 Skill 包的入口；每包的局限以包内说明为准，目前零外部使用者。
+- [公开交题 Issue #1](https://github.com/wangtianshuo481-tech/poju-idea-reality-check/issues/1)：发一个卡住的决定，只写你愿意公开的数字。不要提交私人文件、凭据或保密材料。网站入口：https://poju-ai-check.pages.dev/?source=github
+- YouTube：[早安 / zaoan](https://www.youtube.com/@zaoanpoju)
+
 ## 目录
 
 - `checklists/`：一页“先别开发”检查清单

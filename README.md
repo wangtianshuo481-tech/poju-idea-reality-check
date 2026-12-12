@@ -93,6 +93,32 @@ Do not post private files or credentials in a public issue; see [CONTRIBUTING.md
 - [SKILLS_INDEX.md](SKILLS_INDEX.md) — full free Skill index (220 entries: main entry + current 96 + archived 120 + internal 3; except the main entry, not individually verified).
 - [skills/single-question-evidence-check/](skills/single-question-evidence-check/) — a small offline checker for one specific claim (Python standard library only; it does not browse or invent numbers; zero external users so far).
 
+### Start with 15 of the tests (Chinese)
+
+The tests are AI-generated, not verified with real users, and do not check external facts; answers stay local. All 70: https://poju-ai-check.pages.dev/tests70/
+
+- [D22 产品做好了，为什么没人开始试？](https://poju-ai-check.pages.dev/tests70/d22/)
+- [D23 有人来问，却为什么没有人付款？](https://poju-ai-check.pages.dev/tests70/d23/)
+- [D25 用户问：为什么不用GPT？你能展示什么？](https://poju-ai-check.pages.dev/tests70/d25/)
+- [F36 知道该做什么，却总是开始不了？](https://poju-ai-check.pages.dev/tests70/f36/)
+- [F42 这条路还值得继续吗？怎样保住已有成果？](https://poju-ai-check.pages.dev/tests70/f42/)
+- [A04 投了很多简历，卡点到底在哪里？](https://poju-ai-check.pages.dev/tests70/a04/)
+- [A01 这份工作，我该留、谈，还是走？](https://poju-ai-check.pages.dev/tests70/a01/)
+- [B13 离开AI提示，你还能做出来吗？](https://poju-ai-check.pages.dev/tests70/b13/)
+- [B08 课程看懂了，为什么一做就不会？](https://poju-ai-check.pages.dev/tests70/b08/)
+- [C15 研究做了很久，为什么没有可交付进展？](https://poju-ai-check.pages.dev/tests70/c15/)
+- [E29 老板说的“做好”，到底指什么？](https://poju-ai-check.pages.dev/tests70/e29/)
+- [G46 对方说有兴趣，怎样推进到一次真实合作？](https://poju-ai-check.pages.dev/tests70/g46/)
+- [H52 消息发了没回复，下一步怎么判断？](https://poju-ai-check.pages.dev/tests70/h52/)
+- [I57 几个方向都想做，现在先推进哪一个？](https://poju-ai-check.pages.dev/tests70/i57/)
+- [J68 Skill越装越多，当前到底该调用哪几个？](https://poju-ai-check.pages.dev/tests70/j68/)
+
+### Runnable Skill packs, public questions, and video
+
+- [skills-packs/](skills-packs/) — index of 4 free, offline Skill packs already in this repository. Each pack states its own limits; zero external users so far.
+- [Public opt-in Issue #1](https://github.com/wangtianshuo481-tech/poju-idea-reality-check/issues/1) — post one decision you are stuck on, with only numbers you are willing to make public. Do not post private files, credentials, or confidential material. Website entry: https://poju-ai-check.pages.dev/?source=github
+- YouTube: [早安 / zaoan](https://www.youtube.com/@zaoanpoju)
+
 ## Repository map
 
 - `checklists/` — one-page pre-build checklist
